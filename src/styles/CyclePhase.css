@@ -1,0 +1,44 @@
+.cycle-phase {
+  background: linear-gradient(135deg, var(--surface-color) 0%, rgba(255, 255, 255, 0.5) 100%);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+}
+
+.phase-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.phase-icon {
+  font-size: 32px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.phase-info h2 {
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.phase-info p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.phase-indicator {
+  height: 8px;
+  background-color: var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.phase-bar {
+  height: 100%;
+  background-color: var(--phase-color);
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}

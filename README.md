@@ -1,21 +1,142 @@
-L’objectif est de choisir un projet d’implémentation de votre choix (petite application, petit jeu, …) a faire en groupe (2, ou 3). Ce projet doit être:
+# MyCycle - Application de suivi des menstruations
 
-- **Petit, mais non trivial**. Ce ne doit pas être quelque chose de faisable en une poignée de prompts (vous avez 2 semaines pour le faire). L’idée est d’avoir un retour d’expérience avec un projet qui commence à passer à l’échelle. Disons au moins une vingtaine de fichiers de code et une cinquantaine de commits (ça peut paraître gros! mais vous allez voir, ça passe très vite).
-- **Visible sur Git**. Pour pouvoir jeter un oeil sur le code et le développement, le code doit être visible (pour moi, vous pouvez le garder privé), ainsi que des informations basiques de développement. Pour ce faire, j’ai crée un “hook” (comme présenté en classe par Tristan!)  qui devrait se charger automatiquement sur Vibe (testé avec 3.1.2). Le hook ne fait qu’enregistrer des informations. On pourra s’en servir pour analyser des données de développement. Vous devez commencer par forker le repo template: https://github.com/rrobbes/mini-project-template/ , quand vous lancez l’agent dans le repo 
-- **Utilisable par un agent**. Un petit côté experimental: votre application doit être au moins partiellement (c’est pas forcément évident pour toutes les scénarios) utilisable par un agent. Ça peut être soit par une interface en ligne de commande (en parallèle à une interface web/graphique), soit par un serveur MCP. Si vous avez des difficultés à imaginer quoi faire dans votre cas, envoyez-moi un mail et on en parle. Si vous voulez, vous pouvez même faire un “skill” (comme présenté en classe par Paul!) afin d’enseigner à votre agent comment utiliser l’application.
-- **Utilisez Vibe**. Certains d’entre vous utilisent Claude, Codex, … le hook ne marchera pas avec ces agents.
+MyCycle est une application web inspirée de Flo, conçue pour vous aider à suivre votre cycle menstruel, enregistrer vos symptômes et obtenir des insights personnalisés sur votre santé.
 
-Dans le cas ou vous avez déjà commencé dans la demi-heure, je pense que ça ne vous prendra pas trop de temps de “recommencer” avec le template du repo.  
+## Fonctionnalités
 
-Timeline:
-- D’ici **mercredi 18** maximum: 
-	- un membre du groupe doit forker le projet (clicker sur un bouton): https://github.com/rrobbes/mini-project-template/ 
-	- inviter votre binôme.
-	- m’inviter en tant que membre du projet (rrobbes sur GitHub). 
-	- lancer Vibe une fois dans le repo, “truster” la configuration, et vérifier que des événements s’enregistrent dans le dossier events. 
-- D'ici **vendredi 20**: 
-	- faire au moins un premier commit d’un README.md avec un plan initial du projet. 
-	- m’envoyer un mail si vous avez des difficultés à envisager comment faire que votre application soit utilisable par un agent.
-- Jusqu’a **lundi 30**:
-  - travail sur le mini-projet.
-  - ajouter un fichier "report.md" ou vous faîtes une (brève) réflexion sur votre processus de travail, les facilités, les difficultés.
+### 📅 Suivi du cycle menstruel
+- Enregistrez vos périodes avec la date de début et de fin
+- Suivi du niveau de flux (léger, normal, abondant, spotting)
+- Prédiction des prochaines règles
+- Prédiction de l'ovulation et de la fenêtre fertile
+
+### 💭 Journal des symptômes
+- Enregistrez vos symptômes physiques et émotionnels
+- Suivi de l'intensité (léger, modéré, sévère)
+- Ajout de notes personnalisées
+- Catégorisation des symptômes
+
+### 📊 Statistiques et insights
+- Durée moyenne du cycle
+- Durée moyenne des règles
+- Analyse de la régularité du cycle
+- Statistiques des symptômes par type et par phase
+- Répartition des phases du cycle
+- Historique des cycles
+
+### 🎨 Interface intuitive
+- Calendrier interactif avec indication des phases
+- Navigation par onglets
+- Design moderne et coloré
+- Adapté aux mobile
+
+## Installation
+
+1. Clonez ce dépôt :
+```bash
+cd /home/debian/my_cycle
+```
+
+2. Installez les dépendances :
+```bash
+cd mycycle
+npm install
+```
+
+3. Lancez l'application :
+```bash
+npm run dev
+```
+
+4. Ouvrez votre navigateur à l'adresse :
+```
+http://localhost:5173
+```
+
+## Utilisation
+
+### Enregistrer une période
+1. Cliquez sur "Accueil"
+2. Cliquez sur le bouton "Enregistrer règles"
+3. Sélectionnez la date de début et éventuellement la date de fin
+4. Choisissez le niveau de flux
+5. Validez
+
+### Enregistrer un symptôme
+1. Cliquez sur "Accueil" ou "Symptômes"
+2. Cliquez sur "Ajouter symptôme"
+3. Sélectionnez la date, le type de symptôme et l'intensité
+4. Ajoutez des notes si nécessaire
+5. Validez
+
+### Consulter le calendrier
+1. Cliquez sur "Calendrier"
+2. Naviguez entre les mois
+3. Cliquez sur un jour pour voir les détails
+
+### Voir les statistiques
+1. Cliquez sur "Statistiques"
+2. Consultez vos données de cycle et de symptômes
+
+### Personnaliser l'application
+1. Cliquez sur "Paramètres"
+2. Modifiez les paramètres du cycle
+3. Activez/désactivez les notifications
+4. Changez l'apparence
+
+## Stockage des données
+
+Toutes vos données sont stockées localement dans votre navigateur via localStorage. Elles ne sont pas envoyées sur des serveurs externes.
+
+### Exporter vos données
+1. Allez dans "Paramètres" > "Données"
+2. Cliquez sur "Exporter les données"
+3. Un fichier JSON sera téléchargé
+
+### Importer vos données
+1. Allez dans "Paramètres" > "Données"
+2. Cliquez sur "Importer les données"
+3. Sélectionnez votre fichier JSON
+
+### Réinitialiser les données
+1. Allez dans "Paramètres" > "Données"
+2. Cliquez sur "Réinitialiser les données"
+3. Confirmez la suppression
+
+## Technologie
+
+- **Framework**: React 18
+- **Routing**: React Router DOM 6
+- **Build**: Vite
+- **Stockage**: localStorage
+- **Styling**: CSS Modules
+
+## Structure du projet
+
+```
+mycycle/
+├── public/           # Fichiers statiques
+├── src/
+│   ├── components/   # Composants React
+│   ├── hooks/        # Hooks personnalisés
+│   ├── utils/        # Fonctions utilitaires
+│   ├── styles/       # Fichiers CSS
+│   ├── App.jsx       # Composant principal
+│   └── main.jsx      # Point d'entrée
+├── .gitignore
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## Contribution
+
+Les contributions sont les bienvenues ! N'hésitez pas à proposer des améliorations ou à signaler des bugs.
+
+## Licence
+
+Ce projet est sous licence MIT.
+
+## Auteur
+
+Créé avec ❤️ pour vous aider à mieux comprendre votre cycle menstruel.
