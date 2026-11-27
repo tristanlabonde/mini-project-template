@@ -1,0 +1,18 @@
+{
+  "seq": 183,
+  "received_at": "2026-11-27T09:06:22.233670+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "eQdId2LEP",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && F=\"--file /tmp/mycycle-test.json\" && echo \"=== date invalide ===\" ; node cli/mycycle.js add-period --start 2026-13-45 $F ; echo \"rc=$?\" ; echo \"=== type inconnu ===\" ; node cli/mycycle.js add-symptom --date 2026-11-27 --type xxx $F ; echo \"rc=$?\" ; echo \"=== end avant start ===\" ; node cli/mycycle.js add-period --start 2026-11-27 --end 2026-11-20 $F ; echo \"rc=$?\" ; echo \"=== commande inconnue ===\" ; node cli/mycycle.js foobar ; echo \"rc=$?\" ; echo \"=== add-period sans --start ===\" ; node cli/mycycle.js add-period $F ; echo \"rc=$?\" ; echo \"=== chevauchement (warning) ===\" && node cli/mycycle.js add-period --start 2026-10-30 --file /tmp/ov.json && node cli/mycycle.js add-period --start 2026-10-31 --file /tmp/ov.json ; echo \"=== list symptom-types ===\" && node cli/mycycle.js list symptom-types $F | head -6 && rm -f /tmp/ov.json"
+    }
+  }
+}

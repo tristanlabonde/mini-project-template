@@ -113,6 +113,14 @@ Le fichier de données de la CLI a **le même format que l'export web**
 (Paramètres > Données) : on peut donc importer l'export du navigateur dans la CLI
 et vice versa.
 
+### Skill Vibe pour agent
+
+Le projet embarque un skill Vibe dans `.vibe/skills/mycycle/SKILL.md` (référence
+complète des commandes dans `references/commands.md`). Au premier lancement dans
+ce dossier (ou après `/reload`), l'agent dispose du skill **mycycle** : il sait
+alors quelles commandes CLI utiliser pour lire, enregistrer ou prédire des données
+de cycle (`/mycycle` pour l'invoquer manuellement).
+
 ## Stockage des données
 
 Toutes vos données sont stockées localement dans votre navigateur via localStorage. Elles ne sont pas envoyées sur des serveurs externes.
