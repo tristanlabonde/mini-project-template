@@ -86,6 +86,33 @@ http://localhost:5173
 3. Activez/désactivez les notifications
 4. Changez l'apparence
 
+## Utilisation en ligne de commande (CLI / agent)
+
+MyCycle est aussi utilisable **par un agent** via une CLI Node qui partage la même
+logique métier que l'app web (`src/utils/`) :
+
+```bash
+npm run cli -- help                          # liste des commandes
+npm run cli -- today                         # jour du cycle, phase, prédictions du jour
+npm run cli -- predict                       # prochaines règles, ovulation, fenêtre fertile
+npm run cli -- add-period --start 2026-11-24 --end 2026-11-28 --flow medium
+npm run cli -- add-symptom --date 2026-11-27 --type cramps --severity severe --notes "..."
+npm run cli -- list periods                  # ou: list symptoms | list symptom-types
+npm run cli -- stats                         # moyennes, régularité, symptômes fréquents
+npm run cli -- export --out data.json        # export JSON (même format que l'export web)
+npm run cli -- import data.json              # import JSON
+npm run cli -- edit-period <id> --end 2026-11-30
+npm run cli -- delete-period <id> | delete-symptom <id>
+npm run cli -- reset --yes                   # supprime toutes les données
+```
+
+Options globales : `--file <chemin>` (fichier de données, défaut `~/.mycycle/data.json`)
+et `--json` (sortie JSON brute, pratique pour un agent).
+
+Le fichier de données de la CLI a **le même format que l'export web**
+(Paramètres > Données) : on peut donc importer l'export du navigateur dans la CLI
+et vice versa.
+
 ## Stockage des données
 
 Toutes vos données sont stockées localement dans votre navigateur via localStorage. Elles ne sont pas envoyées sur des serveurs externes.
