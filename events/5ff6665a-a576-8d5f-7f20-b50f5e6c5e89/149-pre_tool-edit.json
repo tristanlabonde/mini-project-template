@@ -1,0 +1,29 @@
+{
+  "seq": 149,
+  "received_at": "2026-11-27T08:57:36.109121+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "4Ep1McdOA",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "old_string": [
+        "# MyCycle - Application de suivi des menstruations",
+        "",
+        "MyCycle est une application web inspirée de Flo, conçue pour vous aider à suivre votre cycle menstruel, enregistrer vos symptômes et obtenir des insights personnalisés sur votre santé."
+      ],
+      "new_string": [
+        "# MyCycle - Application de suivi des menstruations",
+        "",
+        "MyCycle est une application web inspirée de Flo, conçue pour vous aider à suivre votre cycle menstruel, enregistrer vos symptômes et obtenir des insights personnalisés sur votre santé.",
+        "",
+        "> 📋 **Planning du projet** (fonctionnalités priorisées, planning jour par jour jusqu'à la deadline du lundi 30/11) : voir [PLANNING.md](./PLANNING.md)."
+      ]
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 MyCycle est une application web inspirée de Flo, conçue pour vous aider à suivre votre cycle menstruel, enregistrer vos symptômes et obtenir des insights personnalisés sur votre santé.
 
+> 📋 **Planning du projet** (fonctionnalités priorisées, planning jour par jour jusqu'à la deadline du lundi 30/11) : voir [PLANNING.md](./PLANNING.md).
+
 ## Fonctionnalités
 
 ### 📅 Suivi du cycle menstruel
