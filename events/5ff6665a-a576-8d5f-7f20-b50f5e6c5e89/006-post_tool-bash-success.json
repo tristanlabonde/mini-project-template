@@ -1,0 +1,46 @@
+{
+  "seq": 6,
+  "received_at": "2026-11-27T08:27:06.223785+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "bCAZTSeTb",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "total 116",
+        "drwxrwxr-x 7 tcollemiche tcollemiche  4096 nov.  27 09:22 .",
+        "drwxr-xr-x 4 tcollemiche tcollemiche  4096 nov.  19 17:25 ..",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche  1152 nov.  19 17:21 AGENTS.md",
+        "drwxrwxr-x 3 tcollemiche tcollemiche  4096 nov.  27 09:22 events",
+        "drwxrwxr-x 8 tcollemiche tcollemiche  4096 nov.  27 09:15 .git",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche   215 nov.  19 17:17 .gitignore",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche   590 nov.  19 17:17 index.html",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche   445 nov.  19 17:17 package.json",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche 59562 nov.  19 17:17 package-lock.json",
+        "drwxrwxr-x 2 tcollemiche tcollemiche  4096 nov.  19 17:17 public",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche  3748 nov.  19 17:17 README.md",
+        "drwxrwxr-x 6 tcollemiche tcollemiche  4096 nov.  19 17:17 src",
+        "drwxrwxr-x 3 tcollemiche tcollemiche  4096 nov.  19 17:21 .vibe",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche   133 nov.  19 17:17 vite.config.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 73
+  }
+}

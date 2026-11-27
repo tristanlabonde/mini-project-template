@@ -108,26 +108,41 @@ Toutes vos données sont stockées localement dans votre navigateur via localSto
 - **Framework**: React 18
 - **Routing**: React Router DOM 6
 - **Build**: Vite
-- **Stockage**: localStorage
-- **Styling**: CSS Modules
+- **État global**: Context API (`CycleContext`) + localStorage
+- **Styling**: CSS classique co-localisé avec chaque composant
 
 ## Structure du projet
 
 ```
 mycycle/
-├── public/           # Fichiers statiques
+├── public/            # Fichiers statiques (manifest, icônes)
 ├── src/
-│   ├── components/   # Composants React
-│   ├── hooks/        # Hooks personnalisés
-│   ├── utils/        # Fonctions utilitaires
-│   ├── styles/       # Fichiers CSS
-│   ├── App.jsx       # Composant principal
-│   └── main.jsx      # Point d'entrée
+│   ├── constants/     # Constantes métier (phases, symptômes, flux, sévérités)
+│   ├── context/       # CycleContext : état global + persistance localStorage
+│   ├── utils/         # Logique pure : dates.js et cycle.js (calculs, prédictions)
+│   ├── components/    # Composants réutilisables (Navbar, modales, cartes...)
+│   │   └── <Nom>/     #   chaque composant avec son CSS co-localisé
+│   ├── pages/         # Pages routées (Dashboard, Calendar, Symptoms, Stats, Settings)
+│   │   └── <Nom>/     #   chaque page avec son CSS co-localisé
+│   ├── styles/        # global.css : variables CSS, reset, styles de base
+│   ├── App.jsx        # Provider + routes
+│   └── main.jsx       # Point d'entrée
 ├── .gitignore
 ├── package.json
 ├── vite.config.js
 └── README.md
 ```
+
+### Règles d'organisation
+
+- **Une seule source de vérité** : toute la logique de calcul du cycle (phases,
+  prédictions, statistiques) vit dans `src/utils/cycle.js` et n'est jamais
+  copiée dans les composants.
+- **Pas de prop drilling** : les pages lisent l'état via le hook `useCycle()`.
+- **Les fonctions utilitaires sont pures** : elles ne modifient jamais leurs
+  arguments.
+- **CSS co-localisé** : chaque composant/page importe son propre fichier CSS
+  situé dans son dossier.
 
 ## Contribution
 

@@ -1,0 +1,43 @@
+{
+  "seq": 18,
+  "received_at": "2026-11-27T08:27:09.812676+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "A51k0mYFs",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/main.jsx"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "import React from 'react'",
+        "import ReactDOM from 'react-dom/client'",
+        "import App from './App.jsx'",
+        "import './styles/index.css'",
+        "",
+        "ReactDOM.createRoot(document.getElementById('root')).render(",
+        "  <React.StrictMode>",
+        "    <App />",
+        "  </React.StrictMode>,",
+        ")",
+        ""
+      ],
+      "file_size_bytes": 242,
+      "lines_read": 10,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/main.jsx",
+      "returned_bytes": 242,
+      "total_lines": 10,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 335
+  }
+}

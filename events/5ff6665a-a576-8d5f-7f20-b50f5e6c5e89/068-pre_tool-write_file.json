@@ -1,0 +1,30 @@
+{
+  "seq": 68,
+  "received_at": "2026-11-27T08:30:59.008245+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.write_file",
+    "tool_call_id": "k0FvbuOIf",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/main.jsx",
+      "content": [
+        "import React from 'react';",
+        "import ReactDOM from 'react-dom/client';",
+        "import App from './App.jsx';",
+        "import './styles/global.css';",
+        "",
+        "ReactDOM.createRoot(document.getElementById('root')).render(",
+        "  <React.StrictMode>",
+        "    <App />",
+        "  </React.StrictMode>",
+        ");",
+        ""
+      ]
+    }
+  }
+}

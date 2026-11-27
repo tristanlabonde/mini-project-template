@@ -1,0 +1,48 @@
+{
+  "seq": 84,
+  "received_at": "2026-11-27T08:33:08.090625+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.write_file",
+    "tool_call_id": "iWNewnWWi",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/components/CyclePhase/CyclePhase.jsx",
+      "content": [
+        "import React from 'react';",
+        "import './CyclePhase.css';",
+        "",
+        "/**",
+        " * Carte d'affichage de la phase du cycle.",
+        " * `phase` est l'entrée PHASE_INFO correspondant à la phase courante",
+        " * (name, description, longDescription, color, icon).",
+        " */",
+        "function CyclePhase({ phase }) {",
+        "  return (",
+        "    <section className=\"cycle-phase\" style={{ '--phase-color': phase.color }}>",
+        "      <div className=\"phase-header\">",
+        "        <span className=\"phase-icon\" style={{ color: phase.color }}>",
+        "          {phase.icon}",
+        "        </span>",
+        "        <div className=\"phase-info\">",
+        "          <h2>{phase.name}</h2>",
+        "          <p>{phase.description}</p>",
+        "        </div>",
+        "      </div>",
+        "      <div className=\"phase-indicator\">",
+        "        <div className=\"phase-bar\" style={{ backgroundColor: phase.color }}></div>",
+        "      </div>",
+        "    </section>",
+        "  );",
+        "}",
+        "",
+        "export default CyclePhase;",
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "seq": 54,
+  "received_at": "2026-11-27T08:29:24.952309+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "t3OhtdSWY",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src && mkdir -p constants context utils components/Navbar components/CyclePhase components/Predictions components/PeriodTracker components/QuickSymptom pages/Dashboard pages/Calendar pages/Symptoms pages/Stats pages/Settings styles && ls"
+    }
+  }
+}

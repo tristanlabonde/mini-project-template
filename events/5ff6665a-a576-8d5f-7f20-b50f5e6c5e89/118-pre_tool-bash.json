@@ -1,0 +1,18 @@
+{
+  "seq": 118,
+  "received_at": "2026-11-27T08:37:11.516121+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "6kkTnLBDW",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && (npm run dev -- --port 5199 > /tmp/vite-dev.log 2>&1 & echo $! > /tmp/vite.pid) && sleep 4 && curl -s http://localhost:5199/ | head -8 && curl -s -o /dev/null -w \"HTTP %{http_code} sur /src/App.jsx transformé: \" http://localhost:5199/src/App.jsx && curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:5199/src/App.jsx && kill $(cat /tmp/vite.pid)"
+    }
+  }
+}

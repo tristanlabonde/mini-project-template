@@ -1,0 +1,18 @@
+{
+  "seq": 79,
+  "received_at": "2026-11-27T08:31:15.543920+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "WkJKcPX7u",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src && git mv styles/Navbar.css components/Navbar/Navbar.css && git mv styles/CyclePhase.css components/CyclePhase/CyclePhase.css && git mv styles/Predictions.css components/Predictions/Predictions.css && git mv styles/PeriodTracker.css components/PeriodTracker/PeriodTracker.css && git mv styles/QuickSymptom.css components/QuickSymptom/QuickSymptom.css && git mv styles/Dashboard.css pages/Dashboard/Dashboard.css && git mv styles/Calendar.css pages/Calendar/Calendar.css && git mv styles/Symptoms.css pages/Symptoms/Symptoms.css && git mv styles/Stats.css pages/Stats/Stats.css && git mv styles/Settings.css pages/Settings/Settings.css && git rm -q styles/App.css styles/index.css && git rm -q components/Navbar.jsx components/CyclePhase.jsx components/Predictions.jsx components/PeriodTracker.jsx components/QuickSymptom.jsx components/Dashboard.jsx components/Calendar.jsx components/Symptoms.jsx components/Stats.jsx components/Settings.jsx hooks/useCycle.js utils/cycleUtils.js && rmdir hooks 2>/dev/null; git status --short | head -30"
+    }
+  }
+}

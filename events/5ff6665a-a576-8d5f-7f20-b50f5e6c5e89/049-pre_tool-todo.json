@@ -1,0 +1,73 @@
+{
+  "seq": 49,
+  "received_at": "2026-11-27T08:29:05.098598+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "vibe.todo",
+    "tool_call_id": "P6TkTija6",
+    "tool_input": {
+      "action": "write",
+      "todos": [
+        {
+          "id": "1",
+          "content": "Créer constants/cycle.js (phases, flux, symptômes, sévérités avec labels FR)",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "2",
+          "content": "Séparer utils en dates.js + cycle.js (une seule source de vérité, plus de mutation)",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "3",
+          "content": "Créer context/CycleContext.jsx (state global + localStorage + actions CRUD)",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "4",
+          "content": "Refactoriser App.jsx (provider, routes sans props, supprimer événements window vides)",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "5",
+          "content": "Déplacer pages dans pages/<Name>/ avec CSS co-localisé, nettoyer la logique dupliquée",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "6",
+          "content": "Déplacer composants réutilisables dans components/<Name>/ avec CSS co-localisé",
+          "status": "pending",
+          "priority": "medium"
+        },
+        {
+          "id": "7",
+          "content": "Créer styles/global.css (variables + reset), supprimer les 12 anciens fichiers CSS",
+          "status": "pending",
+          "priority": "medium"
+        },
+        {
+          "id": "8",
+          "content": "Corriger les bugs (sévérité/flow en majuscules, noms de symptômes non résolus, date UTC)",
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "id": "9",
+          "content": "Mettre à jour le README (nouvelle structure) et vérifier avec npm run build",
+          "status": "pending",
+          "priority": "high"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "seq": 133,
+  "received_at": "2026-11-27T08:41:13.025328+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "lG3JJWnbk",
+    "tool_input": {
+      "timeout": 120,
+      "command": "curl -s -o /dev/null -w \"HTTP %{http_code}\\n\" http://localhost:5173/ && pgrep -f \"vite\" | head -3"
+    },
+    "tool_status": "failure",
+    "tool_output": null,
+    "tool_output_text": "Tool execution denied by approval callback",
+    "tool_error": "Tool execution denied by approval callback",
+    "duration_ms": 24758
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "seq": 2,
+  "received_at": "2026-11-27T08:26:56.493899+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-cd1b6ad5f09e2461fc653543ea5ff3a8",
+    "prompt": "Regarde ce qui se trouve dans le dossier courant, c'est un début de projet web app pour faire une application de suivi de menstruation. Analyse l'organisation et la structure du code pour en faire quelque qui soit le plus propre possible."
+  }
+}

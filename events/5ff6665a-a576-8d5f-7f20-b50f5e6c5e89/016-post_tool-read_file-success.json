@@ -1,0 +1,39 @@
+{
+  "seq": 16,
+  "received_at": "2026-11-27T08:27:09.730910+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "4LV5Ex1ga",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/vite.config.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "import { defineConfig } from 'vite'",
+        "import react from '@vitejs/plugin-react'",
+        "",
+        "export default defineConfig({",
+        "  plugins: [react()],",
+        "})",
+        ""
+      ],
+      "file_size_bytes": 133,
+      "lines_read": 6,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/vite.config.js",
+      "returned_bytes": 133,
+      "total_lines": 6,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 336
+  }
+}
