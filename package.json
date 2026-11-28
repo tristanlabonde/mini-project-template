@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "mycycle": "node cli/mycycle.js",
+    "test": "node --test src/utils/*.test.js",
+    "cli": "node cli/mycycle.js"
   },
   "dependencies": {
     "react": "^18.2.0",
