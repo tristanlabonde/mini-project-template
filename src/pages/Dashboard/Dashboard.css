@@ -128,6 +128,42 @@
   font-size: 14px;
 }
 
+.period-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.edit-button, .delete-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-button {
+  background-color: rgba(52, 152, 219, 0.2);
+  color: var(--primary-color);
+}
+
+.edit-button:hover {
+  background-color: rgba(52, 152, 219, 0.4);
+}
+
+.delete-button {
+  background-color: rgba(231, 76, 60, 0.2);
+  color: var(--error-color);
+}
+
+.delete-button:hover {
+  background-color: rgba(231, 76, 60, 0.4);
+}
+
 .symptom-item {
   display: flex;
   align-items: center;

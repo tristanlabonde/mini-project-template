@@ -16,11 +16,14 @@ function Dashboard() {
     cycleDay,
     predictions,
     addPeriod,
+    updatePeriod,
+    deletePeriod,
     addSymptom,
   } = useCycle();
 
   const [showPeriodModal, setShowPeriodModal] = useState(false);
   const [showSymptomModal, setShowSymptomModal] = useState(false);
+  const [editingPeriod, setEditingPeriod] = useState(null);
 
   const phaseInfo = PHASE_INFO[currentPhase];
   const lastPeriod = cycleData.periods[cycleData.periods.length - 1] || null;
@@ -80,6 +83,27 @@ function Dashboard() {
             <div className="period-flow">
               Niveau : {FLOW_LABELS[lastPeriod.flowLevel] || lastPeriod.flowLevel}
             </div>
+            <div className="period-actions">
+              <button
+                className="edit-button"
+                onClick={() => {
+                  setEditingPeriod(lastPeriod);
+                  setShowPeriodModal(true);
+                }}
+              >
+                Modifier
+              </button>
+              <button
+                className="delete-button"
+                onClick={() => {
+                  if (window.confirm('Voulez-vous vraiment supprimer cette période ?')) {
+                    deletePeriod(lastPeriod.id);
+                  }
+                }}
+              >
+                Supprimer
+              </button>
+            </div>
           </div>
         </section>
       )}
@@ -107,12 +131,23 @@ function Dashboard() {
 
       {showPeriodModal && (
         <PeriodTracker
-          onClose={() => setShowPeriodModal(false)}
-          onSubmit={(period) => {
-            addPeriod(period);
+          onClose={() => {
             setShowPeriodModal(false);
+            setEditingPeriod(null);
+          }}
+          onSubmit={(periodData) => {
+            if (periodData.action === 'delete') {
+              deletePeriod(periodData.id);
+            } else if (editingPeriod) {
+              updatePeriod(editingPeriod.id, periodData);
+            } else {
+              addPeriod(periodData);
+            }
+            setShowPeriodModal(false);
+            setEditingPeriod(null);
           }}
           existingPeriods={cycleData.periods}
+          initialPeriod={editingPeriod}
         />
       )}
 
