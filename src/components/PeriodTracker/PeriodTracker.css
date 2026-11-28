@@ -119,3 +119,18 @@
   background-color: var(--border-color);
   cursor: not-allowed;
 }
+
+.delete-button {
+  padding: 12px 24px;
+  background-color: var(--error-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+}
