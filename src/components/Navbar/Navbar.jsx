@@ -56,25 +56,31 @@ function Navbar() {
   const location = useLocation();
 
   return (
-    <nav className="navbar">
-      {TABS.map((tab) => (
-        <Link
-          key={tab.path}
-          to={tab.path}
-          className={`nav-item ${location.pathname === tab.path ? 'active' : ''}`}
-        >
-          <svg
-            className="nav-icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
+    <nav className="navbar" role="navigation" aria-label="Navigation principale">
+      {TABS.map((tab) => {
+        const isActive = location.pathname === tab.path;
+        return (
+          <Link
+            key={tab.path}
+            to={tab.path}
+            className={`nav-item ${isActive ? 'active' : ''}`}
+            aria-current={isActive ? 'page' : undefined}
+            aria-label={tab.label}
           >
-            {tab.icon}
-          </svg>
-          <span>{tab.label}</span>
-        </Link>
-      ))}
+            <svg
+              className="nav-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
+              {tab.icon}
+            </svg>
+            <span className="nav-label">{tab.label}</span>
+          </Link>
+        );
+      })}
     </nav>
   );
 }
