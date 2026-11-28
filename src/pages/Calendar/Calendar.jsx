@@ -22,13 +22,14 @@ import './Calendar.css';
 const WEEKDAYS = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 
 function Calendar() {
-  const { cycleData, addPeriod, addSymptom } = useCycle();
+  const { cycleData, addPeriod, updatePeriod, deletePeriod, addSymptom } = useCycle();
 
   const [currentDate, setCurrentDate] = useState(new Date());
   const [selectedDate, setSelectedDate] = useState(new Date());
   const [showMonthPicker, setShowMonthPicker] = useState(false);
   const [showPeriodModal, setShowPeriodModal] = useState(false);
   const [showSymptomModal, setShowSymptomModal] = useState(false);
+  const [editingPeriod, setEditingPeriod] = useState(null);
 
   // Grille du mois affichée : semaines de 7 cases (null = case vide)
   const weeks = useMemo(() => {
@@ -189,6 +190,28 @@ function Calendar() {
                 <div key={period.id} className="period-detail">
                   <p>Début : {formatShortDate(period.startDate)}</p>
                   {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}
+                  <p>Flux : {period.flowLevel}</p>
+                  <div className="period-actions">
+                    <button
+                      className="edit-button"
+                      onClick={() => {
+                        setEditingPeriod(period);
+                        setShowPeriodModal(true);
+                      }}
+                    >
+                      Modifier
+                    </button>
+                    <button
+                      className="delete-button"
+                      onClick={() => {
+                        if (window.confirm('Voulez-vous vraiment supprimer cette période ?')) {
+                          deletePeriod(period.id);
+                        }
+                      }}
+                    >
+                      Supprimer
+                    </button>
+                  </div>
                 </div>
               ))}
             </div>
@@ -232,13 +255,24 @@ function Calendar() {
 
       {showPeriodModal && (
         <PeriodTracker
-          onClose={() => setShowPeriodModal(false)}
-          onSubmit={(period) => {
-            addPeriod(period);
+          onClose={() => {
             setShowPeriodModal(false);
+            setEditingPeriod(null);
+          }}
+          onSubmit={(periodData) => {
+            if (periodData.action === 'delete') {
+              deletePeriod(periodData.id);
+            } else if (editingPeriod) {
+              updatePeriod(editingPeriod.id, periodData);
+            } else {
+              addPeriod(periodData);
+            }
+            setShowPeriodModal(false);
+            setEditingPeriod(null);
           }}
           existingPeriods={cycleData.periods}
-          initialStartDate={selectedDate ? toLocalISODate(selectedDate) : null}
+          initialPeriod={editingPeriod}
+          initialStartDate={!editingPeriod && selectedDate ? toLocalISODate(selectedDate) : null}
         />
       )}
 

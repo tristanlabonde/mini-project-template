@@ -275,6 +275,44 @@
   border-color: var(--primary-color);
 }
 
+/* Period detail actions */
+.period-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.period-actions .edit-button,
+.period-actions .delete-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.period-actions .edit-button {
+  background-color: rgba(52, 152, 219, 0.2);
+  color: var(--primary-color);
+}
+
+.period-actions .edit-button:hover {
+  background-color: rgba(52, 152, 219, 0.4);
+}
+
+.period-actions .delete-button {
+  background-color: rgba(231, 76, 60, 0.2);
+  color: var(--error-color);
+}
+
+.period-actions .delete-button:hover {
+  background-color: rgba(231, 76, 60, 0.4);
+}
+
 .month-picker-overlay {
   position: fixed;
   top: 0;
