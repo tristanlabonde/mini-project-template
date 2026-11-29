@@ -91,6 +91,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
           id={id}
           value={value}
           max={toLocalISODate(new Date())}
+          min={id === 'endDate' ? startDate : undefined}
           onChange={(e) => {
             setValue(e.target.value);
             // Si la date de fin devient antérieure au début, on la réinitialise
