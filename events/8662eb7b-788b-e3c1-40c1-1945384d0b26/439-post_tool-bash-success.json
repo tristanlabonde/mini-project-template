@@ -1,0 +1,41 @@
+{
+  "seq": 439,
+  "received_at": "2026-11-29T00:19:40.059826+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Wm2Oe19YH",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && npm test 2>&1 | tail -10"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && npm test 2>&1 | tail -10",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "  ✔ getEffectiveCycleLength utilise les parametres si aucune mesure (0.063059ms)",
+        "✔ cycle.js - Durées effectives (0.312067ms)",
+        "ℹ tests 44",
+        "ℹ suites 23",
+        "ℹ pass 44",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 331.365911",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

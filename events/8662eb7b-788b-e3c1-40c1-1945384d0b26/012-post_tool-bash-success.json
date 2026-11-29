@@ -1,0 +1,58 @@
+{
+  "seq": 12,
+  "received_at": "2026-11-28T23:27:09.816379+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "MwZWjkqIN",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && find src -type f | sort"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && find src -type f | sort",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "src/App.jsx",
+        "src/components/CyclePhase/CyclePhase.css",
+        "src/components/CyclePhase/CyclePhase.jsx",
+        "src/components/Navbar/Navbar.css",
+        "src/components/Navbar/Navbar.jsx",
+        "src/components/PeriodTracker/PeriodTracker.css",
+        "src/components/PeriodTracker/PeriodTracker.jsx",
+        "src/components/Predictions/Predictions.css",
+        "src/components/Predictions/Predictions.jsx",
+        "src/components/QuickSymptom/QuickSymptom.css",
+        "src/components/QuickSymptom/QuickSymptom.jsx",
+        "src/constants/cycle.js",
+        "src/context/CycleContext.jsx",
+        "src/main.jsx",
+        "src/pages/Calendar/Calendar.css",
+        "src/pages/Calendar/Calendar.jsx",
+        "src/pages/Dashboard/Dashboard.css",
+        "src/pages/Dashboard/Dashboard.jsx",
+        "src/pages/Settings/Settings.css",
+        "src/pages/Settings/Settings.jsx",
+        "src/pages/Stats/Stats.css",
+        "src/pages/Stats/Stats.jsx",
+        "src/pages/Symptoms/Symptoms.css",
+        "src/pages/Symptoms/Symptoms.jsx",
+        "src/styles/global.css",
+        "src/utils/cycle.js",
+        "src/utils/dates.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

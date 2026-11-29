@@ -1,0 +1,41 @@
+{
+  "seq": 406,
+  "received_at": "2026-11-29T00:12:26.789108+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "0gEZRMFX6",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Stats/Stats.css",
+      "new_string": [
+        ".phase-bar-visual {",
+        "  height: 12px;",
+        "  background: var(--phase-color, var(--primary-color));",
+        "  border-radius: var(--border-radius);",
+        "  transition: width 0.5s ease;",
+        "}"
+      ],
+      "old_string": [
+        ".phase-bar-visual {",
+        "  height: 12px;",
+        "  background: var(--phase-color, var(--primary-color));",
+        "  border-radius: var(--border-radius-full);",
+        "  transition: width 0.5s ease;",
+        "}"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/src/pages/Stats/Stats.css",
+      "lines_changed": 6,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

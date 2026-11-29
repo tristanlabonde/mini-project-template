@@ -1,0 +1,52 @@
+{
+  "seq": 76,
+  "received_at": "2026-11-28T23:32:43.292740+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "hW6MrujVi",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --file ./test-data.json export ./test-export.json && cat ./test-export.json | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --file ./test-data.json export ./test-export.json && cat ./test-export.json | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        " Donnees exportees vers : /home/debian/miniproj/mini-project-template/test-export.json",
+        "{",
+        "  \"periods\": [",
+        "    {",
+        "      \"id\": \"1795908746776\",",
+        "      \"startDate\": \"2026-11-24T23:00:00.000Z\",",
+        "      \"endDate\": \"2026-11-28T23:00:00.000Z\",",
+        "      \"flowLevel\": \"heavy\",",
+        "      \"createdAt\": \"2026-11-28T23:32:26.777Z\"",
+        "    }",
+        "  ],",
+        "  \"symptoms\": [",
+        "    {",
+        "      \"id\": \"1795908755364\",",
+        "      \"date\": \"2026-11-25T23:00:00.000Z\",",
+        "      \"type\": \"cramps\",",
+        "      \"severity\": \"severe\",",
+        "      \"notes\": \"Douleurs intenses\",",
+        "      \"createdAt\": \"2026-11-28T23:32:35.364Z\"",
+        "    }",
+        "  ],",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

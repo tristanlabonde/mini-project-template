@@ -1,0 +1,44 @@
+{
+  "seq": 344,
+  "received_at": "2026-11-29T00:04:00.849365+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "mGLxM5fVo",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.css",
+      "new_string": [
+        ".stat-card {",
+        "  display: flex;",
+        "  flex-direction: column;",
+        "  align-items: center;",
+        "  background-color: var(--surface-color);",
+        "  padding: var(--spacing-lg);",
+        "  border-radius: var(--border-radius-lg);",
+        "  box-shadow: var(--shadow);",
+        "}"
+      ],
+      "old_string": [
+        ".stat-card {",
+        "  display: flex;",
+        "  flex-direction: column;",
+        "  align-items: center;",
+        "  background-color: var(--surface-color);",
+        "  padding: var(--spacing-lg);",
+        "  border-radius: var(--border-radius-lg);",
+        "  box-shadow: var(--shadow);",
+        "}"
+      ]
+    },
+    "tool_status": "failure",
+    "tool_output": null,
+    "tool_output_text": "old_string and new_string must differ",
+    "tool_error": "old_string and new_string must differ",
+    "duration_ms": 0
+  }
+}

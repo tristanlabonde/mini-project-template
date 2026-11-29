@@ -1,0 +1,51 @@
+{
+  "seq": 425,
+  "received_at": "2026-11-29T00:16:01.796549+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "7td5lWdEY",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && find events/ -type f | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && find events/ -type f | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/237-post_tool-bash-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/008-pre_tool-read_file.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/145-post_agent.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/386-pre_tool-edit.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/416-pre_tool-edit.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/051-pre_tool-read_file.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/151-post_tool-read_file-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/387-post_tool-edit-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/136-post_tool-edit-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/281-post_tool-read_file-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/084-post_tool-bash-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/401-pre_tool-read_file.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/203-post_tool-write_file-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/213-post_tool-write_file-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/021-pre_tool-read_file.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/094-post_tool-bash-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/303-post_tool-write_file-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/093-pre_tool-bash.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/394-post_tool-bash-success.json",
+        "events/8662eb7b-788b-e3c1-40c1-1945384d0b26/332-post_tool-write_file-success.json",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

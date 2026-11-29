@@ -1,0 +1,39 @@
+{
+  "seq": 68,
+  "received_at": "2026-11-28T23:32:36.404059+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "RbOYspbzx",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --file ./test-data.json list symptoms"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --file ./test-data.json list symptoms",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "",
+        " LISTE DES SYMPTOMES",
+        "======================================================================",
+        "   1. 26 nov. 2026 - Douleurs abdominales (cramps)",
+        "      Severite: Sévère",
+        "      Notes: Douleurs intenses",
+        "      ID: 1795908755364",
+        "",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seq": 60,
+  "received_at": "2026-11-28T23:32:27.202849+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "zBj1WWLYq",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --file ./test-data.json add-period --start 2026-11-25 --end 2026-11-29 --flow heavy"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --file ./test-data.json add-period --start 2026-11-25 --end 2026-11-29 --flow heavy",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "",
+        " Periode ajoutee avec succes !",
+        "   Debut     : mercredi 25 novembre 2026",
+        "   Fin       : dimanche 29 novembre 2026",
+        "   Flux      : Abondant",
+        "   ID        : 1795908746776",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

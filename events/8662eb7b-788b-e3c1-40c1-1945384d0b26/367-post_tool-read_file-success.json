@@ -1,0 +1,45 @@
+{
+  "seq": 367,
+  "received_at": "2026-11-29T00:06:44.444227+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "cGrpYGSot",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "limit": 10,
+      "offset": 72
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "          <h2>Dernière période</h2>",
+        "          <div className=\"period-card\">",
+        "            <div className=\"period-info\">",
+        "              <span className=\"period-date\">{formatDate(lastPeriod.startDate)}</span>",
+        "              {lastPeriod.endDate && (",
+        "                <span className=\"period-duration\">",
+        "                  ({getPeriodLength(lastPeriod)} jours)",
+        "                </span>",
+        "              )}",
+        "            </div>",
+        ""
+      ],
+      "file_size_bytes": 5612,
+      "lines_read": 10,
+      "next_offset": 82,
+      "offset": 72,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "returned_bytes": 412,
+      "total_lines": 168,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "seq": 346,
+  "received_at": "2026-11-29T00:04:07.401309+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "P8hQOTRMz",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.css",
+      "limit": 20,
+      "offset": 28
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "  margin-bottom: var(--spacing-xl);",
+        "}",
+        "",
+        ".stat-card {",
+        "  display: flex;",
+        "  flex-direction: column;",
+        "  align-items: center;",
+        "  background-color: var(--surface-color);",
+        "  padding: var(--spacing-lg);",
+        "  border-radius: var(--border-radius-md);",
+        "  box-shadow: var(--shadow);",
+        "}",
+        "",
+        ".stat-value {",
+        "  font-size: var(--font-size-xl);",
+        "  font-weight: var(--font-weight-bold);",
+        "  color: var(--primary-color);",
+        "}",
+        "",
+        ".stat-card {",
+        ""
+      ],
+      "file_size_bytes": 6507,
+      "lines_read": 20,
+      "next_offset": 48,
+      "offset": 28,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.css",
+      "returned_bytes": 399,
+      "total_lines": 308,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

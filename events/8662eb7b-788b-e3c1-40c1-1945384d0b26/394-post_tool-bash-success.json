@@ -1,0 +1,51 @@
+{
+  "seq": 394,
+  "received_at": "2026-11-29T00:11:25.542593+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "iBDplheVK",
+    "tool_input": {
+      "timeout": 120,
+      "command": "grep -n \"phase\" /home/debian/miniproj/mini-project-template/src/pages/Stats/Stats.jsx | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "grep -n \"phase\" /home/debian/miniproj/mini-project-template/src/pages/Stats/Stats.jsx | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "10:  // Répartition des phases sur un cycle moyen (pourcentage de chaque phase)",
+        "11:  const phaseDistribution = useMemo(() => {",
+        "16:      const phase = getPhaseForCycleDay(day, cycleLength, periodLength);",
+        "17:      counts[phase] = (counts[phase] || 0) + 1;",
+        "22:  // Nombre de symptômes enregistrés par phase du cycle",
+        "26:      const phase = getPhaseForDate(cycleData, symptom.date);",
+        "27:      counts[phase] = (counts[phase] || 0) + 1;",
+        "92:      <section className=\"phase-distribution\">",
+        "93:        <h2>Répartition des phases du cycle</h2>",
+        "94:        <div className=\"phase-chart\">",
+        "95:          {Object.values(CYCLE_PHASES).map((phase) => {",
+        "96:            const info = PHASE_INFO[phase];",
+        "97:            const count = phaseDistribution[phase] || 0;",
+        "101:              <div key={phase} className=\"phase-bar\" style={{ '--phase-color': info.color }}>",
+        "102:                <div className=\"phase-info\">",
+        "103:                  <span className=\"phase-name\">{info.name}</span>",
+        "104:                  <span className=\"phase-percentage\">{percentage}%</span>",
+        "107:                  className=\"phase-bar-visual\"",
+        "146:      <section className=\"symptoms-by-phase\">",
+        "147:        <h2>Symptômes par phase du cycle</h2>",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

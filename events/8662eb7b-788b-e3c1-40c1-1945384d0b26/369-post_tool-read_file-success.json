@@ -1,0 +1,45 @@
+{
+  "seq": 369,
+  "received_at": "2026-11-29T00:06:54.507711+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "nnoJMkNE5",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "limit": 10,
+      "offset": 114
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "            {recentSymptoms.map((symptom) => (",
+        "              <div key={symptom.id} className=\"symptom-item\">",
+        "                <span className=\"symptom-date\">",
+        "                  {formatDate(symptom.date, { month: 'short', day: 'numeric' })}",
+        "                </span>",
+        "                <span className=\"symptom-name\">",
+        "                  {SYMPTOM_BY_ID[symptom.type]?.name || symptom.type}",
+        "                </span>",
+        "                <span className={`symptom-severity severity-${symptom.severity}`}>",
+        "                  {SEVERITY_LABELS[symptom.severity] || symptom.severity}",
+        ""
+      ],
+      "file_size_bytes": 5612,
+      "lines_read": 10,
+      "next_offset": 124,
+      "offset": 114,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "returned_bytes": 561,
+      "total_lines": 168,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

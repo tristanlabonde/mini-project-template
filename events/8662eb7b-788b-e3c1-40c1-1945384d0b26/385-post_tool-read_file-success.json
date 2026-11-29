@@ -1,0 +1,55 @@
+{
+  "seq": 385,
+  "received_at": "2026-11-29T00:09:53.839225+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "nalLRoHxF",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/components/PeriodTracker/PeriodTracker.jsx",
+      "limit": 20,
+      "offset": 80
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "      onSubmit({ id: initialPeriod.id, action: 'delete' });",
+        "    }",
+        "  };",
+        "",
+        "  const renderDateField = (id, value, setValue, label) => (",
+        "    <div className=\"form-group\">",
+        "      <label htmlFor={id}>{label}</label>",
+        "      <div className=\"date-input-container\">",
+        "        <input",
+        "          type=\"date\"",
+        "          id={id}",
+        "          value={value}",
+        "          max={toLocalISODate(new Date())}",
+        "          onChange={(e) => {",
+        "            setValue(e.target.value);",
+        "            // Si la date de fin devient antérieure au début, on la réinitialise",
+        "            if (id === 'startDate' && endDate && endDate < e.target.value) {",
+        "              setEndDate('');",
+        "            }",
+        "          }}",
+        ""
+      ],
+      "file_size_bytes": 6393,
+      "lines_read": 20,
+      "next_offset": 100,
+      "offset": 80,
+      "path": "/home/debian/miniproj/mini-project-template/src/components/PeriodTracker/PeriodTracker.jsx",
+      "returned_bytes": 659,
+      "total_lines": 177,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

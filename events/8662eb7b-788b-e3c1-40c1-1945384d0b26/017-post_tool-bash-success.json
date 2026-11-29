@@ -1,0 +1,38 @@
+{
+  "seq": 17,
+  "received_at": "2026-11-28T23:27:12.925008+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "FmvQ3pfe6",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && git log --oneline --all -10"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && git log --oneline --all -10",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "cce9d0c other[mycycle]: planning",
+        "0000f53 fix[mycycle]: refactorisation",
+        "b0fd277 init: retrieving work from the original repository",
+        "a5851d0 Revise README for project guidelines and deadlines",
+        "ba9eb13 Add project requirements and timeline to README",
+        "0af93d6 Delete events/rel-test directory",
+        "e7f4460 Initial commit: event-logger hook template",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

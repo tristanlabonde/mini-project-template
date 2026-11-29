@@ -1,0 +1,60 @@
+{
+  "seq": 379,
+  "received_at": "2026-11-29T00:09:32.614064+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "ABlE1oSVW",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/components/Predictions/Predictions.jsx",
+      "limit": 25,
+      "offset": 32
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "          <div className=\"prediction-info\">",
+        "            <h3>Prochaines règles</h3>",
+        "            <p>",
+        "              {formatDate(nextPeriod, {",
+        "                weekday: 'long',",
+        "                month: 'long',",
+        "                day: 'numeric',",
+        "              })}",
+        "            </p>",
+        "            {renderDaysUntil(nextPeriod)}",
+        "          </div>",
+        "        </div>",
+        "",
+        "        <div className={cardClass(ovulation)}>",
+        "          <div className=\"prediction-icon\">🌸</div>",
+        "          <div className=\"prediction-info\">",
+        "            <h3>Ovulation</h3>",
+        "            <p>",
+        "              {formatDate(ovulation, {",
+        "                weekday: 'long',",
+        "                month: 'long',",
+        "                day: 'numeric',",
+        "              })}",
+        "            </p>",
+        "            {renderDaysUntil(ovulation)}",
+        ""
+      ],
+      "file_size_bytes": 2277,
+      "lines_read": 25,
+      "next_offset": 57,
+      "offset": 32,
+      "path": "/home/debian/miniproj/mini-project-template/src/components/Predictions/Predictions.jsx",
+      "returned_bytes": 749,
+      "total_lines": 76,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

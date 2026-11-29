@@ -1,0 +1,46 @@
+{
+  "seq": 256,
+  "received_at": "2026-11-28T23:54:45.117192+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ACimMSb1L",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && grep -n \"Layout\\|app-content\\|navbar\" src/styles/global.css"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && grep -n \"Layout\\|app-content\\|navbar\" src/styles/global.css",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "83:  /* Layout */",
+        "84:  --navbar-height: 60px;",
+        "289:   Layout",
+        "298:.app-content {",
+        "301:  padding-bottom: calc(var(--navbar-height) + var(--spacing-xl));",
+        "305:  .app-content {",
+        "315:.navbar {",
+        "320:  height: var(--navbar-height);",
+        "331:  .navbar {",
+        "337:  .app-content {",
+        "338:    padding-top: calc(var(--navbar-height) + var(--spacing-xl));",
+        "576:  .app-content {",
+        "583:  .navbar {",
+        "589:  .app-content {",
+        "590:    padding-top: calc(var(--navbar-height) + var(--spacing-2xl));",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

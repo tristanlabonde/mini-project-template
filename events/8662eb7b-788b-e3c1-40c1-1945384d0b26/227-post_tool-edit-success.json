@@ -1,0 +1,59 @@
+{
+  "seq": 227,
+  "received_at": "2026-11-28T23:50:54.909437+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "RKjqnDiuu",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx",
+      "new_string": [
+        "          {activeSection === 'appearance' && (",
+        "            <div className=\"settings-section\">",
+        "              <h2>Apparence</h2>",
+        "              <div className=\"settings-form\">",
+        "                <div className=\"form-group toggle\">",
+        "                  <label>Mode sombre</label>",
+        "                  <label className=\"switch\">",
+        "                    <input",
+        "                      type=\"checkbox\"",
+        "                      checked={theme.isDark}",
+        "                      onChange={(e) => theme.toggleTheme()}",
+        "                    />",
+        "                    <span className=\"slider\"></span>",
+        "                  </label>",
+        "                </div>"
+      ],
+      "old_string": [
+        "          {activeSection === 'appearance' && (",
+        "            <div className=\"settings-section\">",
+        "              <h2>Apparence</h2>",
+        "              <div className=\"settings-form\">",
+        "                <div className=\"form-group toggle\">",
+        "                  <label>Mode sombre</label>",
+        "                  <label className=\"switch\">",
+        "                    <input",
+        "                      type=\"checkbox\"",
+        "                      checked={cycleData.settings.darkMode}",
+        "                      onChange={(e) => updateSettings({ darkMode: e.target.checked })}",
+        "                    />",
+        "                    <span className=\"slider\"></span>",
+        "                  </label>",
+        "                </div>"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx",
+      "lines_changed": 15,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}
