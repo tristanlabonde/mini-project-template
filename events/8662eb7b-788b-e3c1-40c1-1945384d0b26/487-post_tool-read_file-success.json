@@ -1,0 +1,55 @@
+{
+  "seq": 487,
+  "received_at": "2026-11-29T00:25:36.906126+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "sHw79uMtK",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "limit": 20,
+      "offset": 205
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "                      onClick={() => {",
+        "                        if (window.confirm('Voulez-vous vraiment supprimer cette période ?')) {",
+        "                          deletePeriod(period.id);",
+        "                        }",
+        "                      }}",
+        "                    >",
+        "                      Supprimer",
+        "                    </button>",
+        "                  </div>",
+        "                </div>",
+        "              ))}",
+        "            </div>",
+        "          )}",
+        "",
+        "          {selectedSymptoms.length > 0 && (",
+        "            <div className=\"day-section\">",
+        "              <h4>Symptômes</h4>",
+        "              <div className=\"day-symptoms\">",
+        "                {selectedSymptoms.map((symptom) => (",
+        "                  <div key={symptom.id} className=\"symptom-detail\">",
+        ""
+      ],
+      "file_size_bytes": 10370,
+      "lines_read": 20,
+      "next_offset": 225,
+      "offset": 205,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "returned_bytes": 707,
+      "total_lines": 293,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

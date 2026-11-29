@@ -1,0 +1,60 @@
+{
+  "seq": 481,
+  "received_at": "2026-11-29T00:25:00.897957+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "7qJJsDPC0",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "limit": 25,
+      "offset": 70
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "      {lastPeriod && (",
+        "        <section className=\"last-period\">",
+        "          <h2>Dernière période</h2>",
+        "          <div className=\"period-card\">",
+        "            <div className=\"period-info\">",
+        "              <span className=\"period-date\">{",
+        "                new Date(lastPeriod.startDate).toLocaleDateString('fr-FR', {",
+        "                  weekday: 'long',",
+        "                  year: 'numeric',",
+        "                  month: 'long',",
+        "                  day: 'numeric',",
+        "                })",
+        "              }</span>",
+        "              {lastPeriod.endDate && (",
+        "                <span className=\"period-duration\">",
+        "                  ({getPeriodLength(lastPeriod)} jours)",
+        "                </span>",
+        "              )}",
+        "            </div>",
+        "            <div className=\"period-flow\">",
+        "              Niveau : {FLOW_LABELS[lastPeriod.flowLevel] || lastPeriod.flowLevel}",
+        "            </div>",
+        "            <div className=\"period-actions\">",
+        "              <button",
+        "                className=\"edit-button\"",
+        ""
+      ],
+      "file_size_bytes": 5870,
+      "lines_read": 25,
+      "next_offset": 95,
+      "offset": 70,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "returned_bytes": 944,
+      "total_lines": 175,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}
