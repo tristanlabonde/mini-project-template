@@ -73,19 +73,27 @@ function Dashboard() {
           <h2>Dernière période</h2>
           <div className="period-card">
             <div className="period-info">
-              <span className="period-date">{
-                new Date(lastPeriod.startDate).toLocaleDateString('fr-FR', {
+              <span className="period-date">
+                {new Date(lastPeriod.startDate).toLocaleDateString('fr-FR', {
                   weekday: 'long',
                   year: 'numeric',
                   month: 'long',
                   day: 'numeric',
-                })
-              }</span>
+                })}
+              </span>
               {lastPeriod.endDate && (
-                <span className="period-duration">
-                  ({getPeriodLength(lastPeriod)} jours)
+                <span className="period-to">
+                  → {new Date(lastPeriod.endDate).toLocaleDateString('fr-FR', {
+                    weekday: 'long',
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                  })}
                 </span>
               )}
+              <span className="period-duration">
+                ({getPeriodLength(lastPeriod)} jours)
+              </span>
             </div>
             <div className="period-flow">
               Niveau : {FLOW_LABELS[lastPeriod.flowLevel] || lastPeriod.flowLevel}
