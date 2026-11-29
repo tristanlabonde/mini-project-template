@@ -25,6 +25,15 @@ function Dashboard() {
   const [showSymptomModal, setShowSymptomModal] = useState(false);
   const [editingPeriod, setEditingPeriod] = useState(null);
 
+  // Fonction pour enregistrer rapidement une période commençant aujourd'hui
+  const handleQuickPeriodStart = () => {
+    addPeriod({
+      startDate: toLocalISODate(new Date()),
+      endDate: null,
+      flowLevel: 'medium',
+    });
+  };
+
   const phaseInfo = PHASE_INFO[currentPhase];
   const lastPeriod = cycleData.periods[cycleData.periods.length - 1] || null;
   const recentSymptoms = cycleData.symptoms.slice(0, 3);
@@ -57,13 +66,17 @@ function Dashboard() {
       <section className="quick-actions">
         <h2>Actions rapides</h2>
         <div className="action-buttons">
-          <button className="action-button" onClick={() => setShowPeriodModal(true)}>
+          <button className="action-button" onClick={handleQuickPeriodStart}>
             <span className="action-icon">🩸</span>
-            <span>Enregistrer règles</span>
+            <span>Mes règles commencent aujourd'hui</span>
+          </button>
+          <button className="action-button" onClick={() => setShowPeriodModal(true)}>
+            <span className="action-icon">📅</span>
+            <span>Enregistrer une période</span>
           </button>
           <button className="action-button" onClick={() => setShowSymptomModal(true)}>
             <span className="action-icon">💭</span>
-            <span>Ajouter symptôme</span>
+            <span>Ajouter un symptôme</span>
           </button>
         </div>
       </section>
