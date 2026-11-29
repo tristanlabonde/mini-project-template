@@ -143,10 +143,10 @@ function Symptoms() {
                 <div key={symptom.id} className="symptom-card">
                   <div className="symptom-date">
                     <span className="date-main">
-                      {formatDate(symptom.date, { month: 'short', day: 'numeric' })}
+                      {formatDate(symptom.date, { month: 'short', day: 'numeric', weekday: undefined, year: undefined })}
                     </span>
                     <span className="date-full">
-                      {formatDate(symptom.date, { weekday: 'long' })}
+                      {new Date(symptom.date).toLocaleDateString('fr-FR', { weekday: 'long' })}
                     </span>
                   </div>
 

@@ -1,6 +1,4 @@
-/* ============================================================
-   Modal Component - Styles
-   ============================================================ */
+/* Modal Component Styles */
 
 .modal-overlay {
   position: fixed;
@@ -8,85 +6,51 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: var(--z-modal-backdrop);
-  padding: 20px;
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-  animation: overlayFadeIn 0.2s ease-out;
-}
-
-@keyframes overlayFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes overlayFadeOut {
-  from { opacity: 1; }
-  to { opacity: 0; }
+  padding: var(--spacing-lg);
 }
 
 .modal-content {
-  background-color: var(--surface-color);
+  background-color: var(--surface-elevated);
   border-radius: var(--border-radius-lg);
   width: 100%;
   max-width: 500px;
   max-height: 90vh;
   overflow-y: auto;
-  box-shadow: var(--shadow-xl);
-  z-index: var(--z-modal);
-  animation: modalSlideIn 0.3s ease-out;
+  box-shadow: var(--shadow-lg);
   position: relative;
-}
-
-@keyframes modalSlideIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@keyframes modalSlideOut {
-  from {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-  to {
-    opacity: 0;
-    transform: translateY(20px) scale(0.98);
-  }
 }
 
 .modal-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: var(--spacing-xl);
+  padding: var(--spacing-lg);
   border-bottom: 1px solid var(--border-color);
+  background-color: var(--surface-elevated);
   position: sticky;
   top: 0;
-  background: var(--surface-color);
   z-index: 1;
 }
 
 .modal-header h2 {
   font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-semibold);
   color: var(--text-primary);
   margin: 0;
+}
+
+.modal-body {
+  padding: var(--spacing-lg);
 }
 
 .close-button {
   background: none;
   border: none;
-  font-size: 28px;
+  font-size: var(--font-size-xl);
   color: var(--text-secondary);
   cursor: pointer;
   padding: var(--spacing-xs) var(--spacing-sm);
@@ -96,74 +60,51 @@
 }
 
 .close-button:hover {
-  background-color: var(--surface-elevated);
-  color: var(--text-primary);
-  transform: scale(1.1);
-}
-
-.close-button:active {
-  transform: scale(0.95);
-}
-
-.close-button:focus {
-  outline: 2px solid var(--primary-color);
-  outline-offset: 2px;
-}
-
-.modal-body {
-  padding: var(--spacing-xl);
-}
-
-/* Modal Stack - pour les modales imbriquées */
-.modal-stack .modal-overlay {
-  z-index: calc(var(--z-modal-backdrop) + 10);
-}
-
-.modal-stack .modal-content {
-  z-index: calc(var(--z-modal) + 10);
-  margin-bottom: var(--spacing-xl);
-}
-
-/* Accessibilité */
-.modal-overlay:focus {
-  outline: none;
-}
-
-/* Dark mode support */
-[data-theme="dark"] .modal-overlay {
-  background-color: rgba(0, 0, 0, 0.75);
-}
-
-[data-theme="dark"] .modal-content {
   background-color: var(--surface-color);
-}
-
-[data-theme="dark"] .modal-header {
-  border-bottom-color: var(--border-color);
-}
-
-[data-theme="dark"] .close-button:hover {
-  background-color: var(--surface-elevated);
   color: var(--text-primary);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  border-top: 1px solid var(--border-color);
+  background-color: var(--surface-elevated);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
 }
 
 /* Responsive */
-@media (max-width: 480px) {
+@media (max-width: 768px) {
   .modal-overlay {
     padding: var(--spacing-md);
   }
-
+  
   .modal-content {
-    max-width: 95%;
-    max-height: 95vh;
-    border-radius: var(--border-radius-md);
+    max-width: 95vw;
+    margin: var(--spacing-md);
   }
-
+  
   .modal-header {
-    padding: var(--spacing-lg) var(--spacing-xl);
+    padding: var(--spacing-md);
   }
-
-  .modal-header h2 {
-    font-size: var(--font-size-lg);
+  
+  .modal-body {
+    padding: var(--spacing-md);
+  }
+  
+  .modal-footer {
+    padding: var(--spacing-md);
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  
+  .modal-footer button {
+    width: 100%;
   }
 }

@@ -33,7 +33,7 @@ function Predictions({ predictions }) {
           <div className="prediction-info">
             <h3>Prochaines règles</h3>
             <p>
-              {formatDate(nextPeriod, {
+              {new Date(nextPeriod).toLocaleDateString('fr-FR', {
                 weekday: 'long',
                 month: 'long',
                 day: 'numeric',
@@ -48,7 +48,7 @@ function Predictions({ predictions }) {
           <div className="prediction-info">
             <h3>Ovulation</h3>
             <p>
-              {formatDate(ovulation, {
+              {new Date(ovulation).toLocaleDateString('fr-FR', {
                 weekday: 'long',
                 month: 'long',
                 day: 'numeric',

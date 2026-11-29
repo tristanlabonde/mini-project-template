@@ -35,7 +35,7 @@ function Dashboard() {
         <div className="greeting">
           <h1>Bonjour !</h1>
           <p>
-            {formatDate(new Date(), {
+            {new Date().toLocaleDateString('fr-FR', {
               weekday: 'long',
               month: 'long',
               day: 'numeric',
@@ -73,7 +73,14 @@ function Dashboard() {
           <h2>Dernière période</h2>
           <div className="period-card">
             <div className="period-info">
-              <span className="period-date">{formatDate(lastPeriod.startDate)}</span>
+              <span className="period-date">{
+                new Date(lastPeriod.startDate).toLocaleDateString('fr-FR', {
+                  weekday: 'long',
+                  year: 'numeric',
+                  month: 'long',
+                  day: 'numeric',
+                })
+              }</span>
               {lastPeriod.endDate && (
                 <span className="period-duration">
                   ({getPeriodLength(lastPeriod)} jours)
@@ -115,7 +122,7 @@ function Dashboard() {
             {recentSymptoms.map((symptom) => (
               <div key={symptom.id} className="symptom-item">
                 <span className="symptom-date">
-                  {formatDate(symptom.date, { month: 'short', day: 'numeric' })}
+                  {new Date(symptom.date).toLocaleDateString('fr-FR', { month: 'short', day: 'numeric' })}
                 </span>
                 <span className="symptom-name">
                   {SYMPTOM_BY_ID[symptom.type]?.name || symptom.type}

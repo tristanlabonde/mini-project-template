@@ -1,29 +1,32 @@
+/* Symptoms Page Styles */
+
 .symptoms-page {
-  padding: 20px;
-  max-width: 600px;
+  padding: var(--spacing-lg);
+  max-width: var(--max-width);
   margin: 0 auto;
+  width: 100%;
 }
 
 .symptoms-header {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .symptoms-header h1 {
-  font-size: 24px;
+  font-size: var(--font-size-2xl);
   color: var(--text-primary);
-  margin-bottom: 4px;
+  margin-bottom: var(--spacing-xs);
 }
 
 .symptoms-header p {
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: var(--font-size);
 }
 
 .symptoms-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
-  gap: 12px;
-  margin-bottom: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
 }
 
 .stat-card {
@@ -31,45 +34,50 @@
   flex-direction: column;
   align-items: center;
   background-color: var(--surface-color);
-  padding: 16px;
-  border-radius: 12px;
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow);
 }
 
 .stat-value {
-  font-size: 20px;
-  font-weight: bold;
-  color: var(--primary-color);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
 }
 
 .stat-label {
-  font-size: 12px;
+  font-size: var(--font-size-xs);
   color: var(--text-secondary);
   text-align: center;
+  margin-top: var(--spacing-xs);
 }
 
 .symptoms-controls {
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .category-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 16px;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
 }
 
 .category-filter button {
-  padding: 8px 16px;
+  padding: var(--spacing-sm) var(--spacing-lg);
   background-color: var(--surface-color);
   border: 1px solid var(--border-color);
-  border-radius: 20px;
-  font-size: 14px;
+  border-radius: var(--border-radius-full);
+  font-size: var(--font-size-sm);
   color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--transition);
 }
 
 .category-filter button:hover {
   border-color: var(--primary-color);
+  background-color: rgba(255, 107, 157, 0.1);
 }
 
 .category-filter button.active {
@@ -80,150 +88,174 @@
 
 .search-bar {
   position: relative;
-  margin-bottom: 16px;
+  margin-bottom: var(--spacing-lg);
 }
 
 .search-bar input {
   width: 100%;
-  padding: 12px 40px 12px 12px;
+  padding: var(--spacing-md) var(--spacing-xl) var(--spacing-md) var(--spacing-md);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: var(--border-radius);
   background-color: var(--surface-color);
+  font-size: var(--font-size);
+  color: var(--text-primary);
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
 }
 
 .search-bar span {
   position: absolute;
-  right: 12px;
+  right: var(--spacing-md);
   top: 50%;
   transform: translateY(-50%);
   color: var(--text-secondary);
+  font-size: var(--font-size-lg);
 }
 
 .add-symptom-button {
   width: 100%;
-  padding: 12px;
+  padding: var(--spacing-md) var(--spacing-lg);
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
   border: none;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: 600;
+  border-radius: var(--border-radius);
+  font-size: var(--font-size);
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  transition: all var(--transition);
 }
 
 .add-symptom-button:hover {
   background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
 }
 
 .empty-state {
   text-align: center;
-  padding: 40px 20px;
+  padding: var(--spacing-3xl) var(--spacing-lg);
   color: var(--text-secondary);
 }
 
 .empty-state p {
-  margin-bottom: 8px;
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-size);
 }
 
 .symptoms-timeline {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--spacing-md);
 }
 
 .symptom-card {
   background-color: var(--surface-color);
-  border-radius: 12px;
-  padding: 16px;
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
   box-shadow: var(--shadow);
   position: relative;
 }
 
 .symptom-date {
-  margin-bottom: 12px;
+  margin-bottom: var(--spacing-md);
 }
 
 .date-main {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-primary);
+  font-size: var(--font-size);
 }
 
 .date-full {
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   color: var(--text-secondary);
 }
 
 .symptom-content {
-  margin-bottom: 12px;
+  margin-bottom: var(--spacing-md);
 }
 
 .symptom-category {
   display: inline-block;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 12px;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--border-radius-full);
+  font-size: var(--font-size-xs);
   color: white;
-  font-weight: 600;
-  margin-bottom: 8px;
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .symptom-type {
-  font-size: 16px;
+  font-size: var(--font-size-lg);
   color: var(--text-primary);
-  margin-bottom: 8px;
+  margin-bottom: var(--spacing-sm);
+  font-weight: var(--font-weight-medium);
 }
 
 .symptom-meta {
   display: flex;
-  gap: 8px;
-  margin-bottom: 8px;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+  flex-wrap: wrap;
 }
 
 .severity-badge {
-  padding: 2px 8px;
-  border-radius: 12px;
-  font-size: 11px;
-  font-weight: 600;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--border-radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
+/* High contrast severity badges */
 .severity-mild {
-  background-color: rgba(46, 204, 113, 0.2);
-  color: var(--success-color);
+  background-color: var(--success-color);
+  color: white;
 }
 
 .severity-medium {
-  background-color: rgba(243, 156, 18, 0.2);
-  color: var(--warning-color);
+  background-color: var(--warning-color);
+  color: white;
 }
 
 .severity-severe {
-  background-color: rgba(231, 76, 60, 0.2);
-  color: var(--error-color);
+  background-color: var(--error-color);
+  color: white;
 }
 
 .symptom-notes {
-  font-size: 14px;
+  font-size: var(--font-size);
   color: var(--text-secondary);
-  font-style: italic;
+  font-style: normal;
+  line-height: 1.5;
 }
 
 .symptom-actions {
   position: absolute;
-  top: 16px;
-  right: 16px;
+  top: var(--spacing-md);
+  right: var(--spacing-md);
   display: flex;
-  gap: 8px;
+  gap: var(--spacing-sm);
 }
 
 .action-button {
-  width: 32px;
-  height: 32px;
+  width: 36px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
+  border-radius: var(--border-radius-full);
   border: none;
   cursor: pointer;
-  font-size: 16px;
+  font-size: var(--font-size-lg);
+  transition: all var(--transition);
 }
 
 .action-button.edit {
@@ -232,7 +264,8 @@
 }
 
 .action-button.edit:hover {
-  background-color: rgba(52, 152, 219, 0.4);
+  background-color: var(--accent-color);
+  color: white;
 }
 
 .action-button.delete {
@@ -241,5 +274,36 @@
 }
 
 .action-button.delete:hover {
-  background-color: rgba(231, 76, 60, 0.4);
+  background-color: var(--error-color);
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .symptoms-page {
+    padding: var(--spacing-md);
+  }
+  
+  .symptoms-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .stat-value {
+    font-size: var(--font-size-lg);
+  }
+  
+  .stat-label {
+    font-size: var(--font-size-xs);
+  }
+  
+  .symptom-actions {
+    top: var(--spacing-sm);
+    right: var(--spacing-sm);
+  }
+  
+  .action-button {
+    width: 32px;
+    height: 32px;
+    font-size: var(--font-size);
+  }
 }
