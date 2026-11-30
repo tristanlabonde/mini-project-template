@@ -106,36 +106,31 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 
 ## 2. Planning jour par jour
 
-### Jeudi 27 (J-3) — Fondations « agent » + finitions P0 web
-- Matin : ✅ refactorisation propre (faite)
-- Après-midi :
-  - **G1 CLI** `cli/mycycle.js` (commande par commande, testée à la main)
-  - **A2** édition/suppression de période dans l'UI (calendrier + dashboard)
-  - **A4** bouton « règles commencent aujourd'hui »
-  - **F4** mode sombre câblé (`data-theme` sur `<html>` + variables CSS)
-  - commit à chaque étape
+### Jeudi 27 (J-3) — ✅ fait : refacto propre, G1 CLI, G2 skill, H2 README/PLANNING
+Reste aujourd'hui (finitions core web) :
+1. **A2** édition/suppression de période dans l'UI (historique éditable ✏️/🗑️)
+2. **A4** bouton rapide « Règles commencées aujourd'hui » (1 clic sur le dashboard)
+3. **F4** mode sombre câblé (`data-theme="dark"` sur `<html>` + variables CSS sombres)
+4. **H1** tests unitaires `node --test` (`tests/*.test.js`) + script `npm test`
+- commit à chaque étape
 
-### Vendredi 28 (J-2) — Qualité + skill
-- **H1** tests unitaires des utils (`node --test`), script `npm test`
-- **G2** skill Vibe `skills/mycycle/SKILL.md` + test « l'agent utilise la CLI »
-- **E6** top symptômes par phase dans les stats
-- **B5** (si temps) température basale + humeur quotidienne
-- **F5** onboarding 1er lancement (si temps)
-- **H5/H6** accessibilité + responsive desktop
-- commits fréquents
+### Vendredi 28 (J-2) — Stats + UX
+- **E6** top symptômes de chaque phase (page Stats)
+- **F5** onboarding 1er lancement (longueur cycle, longueur règles, 1re période)
+- **H5/H6** accessibilité (labels, focus) + responsive desktop
+- **B5** température basale + humeur quotidienne (si temps)
 
 ### Samedi 29 (J-1) — Polissage
-- **F6** notifications navigateur (si temps, sinon documenté)
+- **F6** notifications navigateur (si temps, sinon documenté dans README)
 - **E7** export CSV (si temps)
-- **H7** icône PWA propre
-- Revue complète de l'UX (parcours utilisateur de bout en bout)
-- `npm run build` + test manuel de toutes les pages
-- Mise à jour README (section CLI + skill + plan)
+- **H7** icône PWA propre (SVG)
+- Revue UX de bout en bout + `npm run build` + test manuel de chaque page
+- Vérification CLI + skill (`/reload` puis test du skill mycycle)
 
 ### Dimanche 30 (J0) — Livrables
-- **H3** rédaction de `report.md` (processus, choix techniques, difficultés, ce que l'agent a apporté)
-- Vérification finale : build, CLI, tests, parcours web
-- Commit final + push
+- **H3** rédaction de `report.md` (obligatoire : processus, choix, facilités/difficultés, apport de l'agent)
+- Vérification finale : `npm run build`, `npm test`, commandes CLI, parcours web
+- Commit final (+ push si le remote est configuré)
 
 ---
 
