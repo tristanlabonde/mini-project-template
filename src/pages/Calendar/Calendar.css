@@ -216,9 +216,38 @@
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
+.period-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .period-detail p {
   margin: 4px 0;
   color: var(--text-primary);
+}
+
+.period-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.icon-button:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+.icon-button.delete:hover {
+  background-color: rgba(231, 76, 60, 0.15);
 }
 
 .symptom-info {

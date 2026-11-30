@@ -22,12 +22,13 @@ import './Calendar.css';
 const WEEKDAYS = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 
 function Calendar() {
-  const { cycleData, addPeriod, addSymptom } = useCycle();
+  const { cycleData, addPeriod, updatePeriod, deletePeriod, addSymptom } = useCycle();
 
   const [currentDate, setCurrentDate] = useState(new Date());
   const [selectedDate, setSelectedDate] = useState(new Date());
   const [showMonthPicker, setShowMonthPicker] = useState(false);
   const [showPeriodModal, setShowPeriodModal] = useState(false);
+  const [editingPeriod, setEditingPeriod] = useState(null);
   const [showSymptomModal, setShowSymptomModal] = useState(false);
 
   // Grille du mois affichée : semaines de 7 cases (null = case vide)
@@ -74,6 +75,36 @@ function Calendar() {
   const selectedPeriods = selectedDate ? getPeriodsForDate(cycleData.periods, selectedDate) : [];
   const selectedSymptoms = selectedDate ? getSymptomsForDate(cycleData.symptoms, selectedDate) : [];
   const selectedIsPeriod = selectedDate ? isPeriodDay(cycleData.periods, selectedDate) : false;
+
+  const openAddPeriodModal = () => {
+    setEditingPeriod(null);
+    setShowPeriodModal(true);
+  };
+
+  const openEditPeriodModal = (period) => {
+    setEditingPeriod(period);
+    setShowPeriodModal(true);
+  };
+
+  const closePeriodModal = () => {
+    setShowPeriodModal(false);
+    setEditingPeriod(null);
+  };
+
+  const handleSubmitPeriod = (period) => {
+    if (editingPeriod) {
+      updatePeriod(editingPeriod.id, period);
+    } else {
+      addPeriod(period);
+    }
+    closePeriodModal();
+  };
+
+  const handleDeletePeriod = (id) => {
+    if (window.confirm('Supprimer cette période ?')) {
+      deletePeriod(id);
+    }
+  };
 
   return (
     <div className="calendar">
@@ -187,8 +218,26 @@ function Calendar() {
               <h4>Période menstruelle</h4>
               {selectedPeriods.map((period) => (
                 <div key={period.id} className="period-detail">
-                  <p>Début : {formatShortDate(period.startDate)}</p>
-                  {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}
+                  <div className="period-detail-info">
+                    <p>Début : {formatShortDate(period.startDate)}</p>
+                    {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}
+                  </div>
+                  <div className="period-actions">
+                    <button
+                      className="icon-button edit"
+                      onClick={() => openEditPeriodModal(period)}
+                      title="Modifier cette période"
+                    >
+                      ✏️
+                    </button>
+                    <button
+                      className="icon-button delete"
+                      onClick={() => handleDeletePeriod(period.id)}
+                      title="Supprimer cette période"
+                    >
+                      🗑️
+                    </button>
+                  </div>
                 </div>
               ))}
             </div>
@@ -223,7 +272,7 @@ function Calendar() {
             <button className="add-button" onClick={() => setShowSymptomModal(true)}>
               + Ajouter un symptôme
             </button>
-            <button className="add-button" onClick={() => setShowPeriodModal(true)}>
+            <button className="add-button" onClick={openAddPeriodModal}>
               + Enregistrer des règles
             </button>
           </div>
@@ -232,13 +281,11 @@ function Calendar() {
 
       {showPeriodModal && (
         <PeriodTracker
-          onClose={() => setShowPeriodModal(false)}
-          onSubmit={(period) => {
-            addPeriod(period);
-            setShowPeriodModal(false);
-          }}
+          onClose={closePeriodModal}
+          onSubmit={handleSubmitPeriod}
           existingPeriods={cycleData.periods}
-          initialStartDate={selectedDate ? toLocalISODate(selectedDate) : null}
+          initialStartDate={editingPeriod ? null : selectedDate ? toLocalISODate(selectedDate) : null}
+          initialData={editingPeriod}
         />
       )}
 
