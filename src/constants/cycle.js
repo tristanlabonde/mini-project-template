@@ -139,6 +139,38 @@ export const DEFAULT_SETTINGS = {
   lastPeriodStart: null,
   notificationsEnabled: true,
   darkMode: false,
+  // Détail des notifications (types actifs + heure d'envoi)
+  notificationDetails: {
+    periodReminder: true,
+    ovulationReminder: true,
+    cycleEndReminder: true,
+    hour: '09:00',
+  },
 };
+
+// Couleurs principales proposées (apparence)
+export const PRIMARY_COLORS = [
+  { id: 'pink', label: 'Rose', value: '#ff6b9d' },
+  { id: 'purple', label: 'Violet', value: '#9b59b6' },
+  { id: 'blue', label: 'Bleu', value: '#3498db' },
+  { id: 'green', label: 'Vert', value: '#2ecc71' },
+  { id: 'orange', label: 'Orange', value: '#e67e22' },
+];
+
+// Tailles de police proposées (apparence)
+export const FONT_SIZES = [
+  { id: 'small', label: 'Petite' },
+  { id: 'normal', label: 'Normale' },
+  { id: 'large', label: 'Grande' },
+];
+
+// Apparence par défaut (gérée par ThemeContext, clé séparée du cycle)
+export const DEFAULT_APPEARANCE = {
+  theme: null, // null = préférence système
+  primaryColor: PRIMARY_COLORS[0].value,
+  fontSize: 'normal',
+};
+
+export const APPEARANCE_STORAGE_KEY = 'mycycle_appearance';
 
 export const STORAGE_KEY = 'mycycle_data';

@@ -86,11 +86,8 @@
   --container-padding: 20px;
 }
 
-/* Dark Theme */
+/* Dark Theme (la couleur principale est posée en inline par ThemeContext) */
 [data-theme="dark"] {
-  --primary-color: #ff6b9d;
-  --primary-dark: #e85a8a;
-  --primary-light: #ff8fab;
   --secondary-color: #a569bd;
   --accent-color: #3d96d5;
   --background-color: #1a252f;
@@ -663,4 +660,28 @@ textarea {
     left: 50%;
     transform: translateX(-50%);
   }
+}
+
+/* ============================================================
+   Tailles de police globales (data-font-size sur <html>)
+   Tout le design utilise les variables --font-size-*.
+   ============================================================ */
+[data-font-size="small"] {
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 21px;
+  --font-size-3xl: 24px;
+}
+
+[data-font-size="large"] {
+  --font-size-xs: 13px;
+  --font-size-sm: 15px;
+  --font-size: 18px;
+  --font-size-lg: 21px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 33px;
 }

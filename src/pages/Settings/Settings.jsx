@@ -3,6 +3,7 @@ import { useCycle } from '../../context/CycleContext';
 import { useTheme } from '../../context/ThemeContext';
 import { DEFAULT_SETTINGS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
+import { periodsToCsv, symptomsToCsv, downloadCsv } from '../../utils/csv.js';
 import './Settings.css';
 
 const SECTIONS = [
@@ -25,6 +26,42 @@ function Settings() {
       updateSettings({ darkMode: theme.isDark });
     }
   }, [theme.isDark, cycleData.settings.darkMode, updateSettings]);
+
+  const notificationDetails = {
+    ...DEFAULT_SETTINGS.notificationDetails,
+    ...(cycleData.settings.notificationDetails || {}),
+  };
+
+  const updateNotificationDetails = (updates) => {
+    updateSettings({
+      notificationDetails: { ...notificationDetails, ...updates },
+    });
+  };
+
+  // Activer les notifications : demande la permission navigateur si besoin
+  const handleToggleNotifications = async (e) => {
+    const enabled = e.target.checked;
+    updateSettings({ notificationsEnabled: enabled });
+    if (enabled && 'Notification' in window && Notification.permission === 'default') {
+      await Notification.requestPermission();
+    }
+  };
+
+  // Envoie une notification de test (vérifie que tout fonctionne)
+  const testNotification = () => {
+    if (!('Notification' in window)) {
+      alert('Les notifications ne sont pas supportées par ce navigateur.');
+      return;
+    }
+    if (Notification.permission !== 'granted') {
+      alert('Permission refusée : activez les notifications dans les réglages du navigateur.');
+      return;
+    }
+    new Notification('MyCycle 🔔', {
+      body: 'Ceci est une notification de test — tout fonctionne !',
+      icon: '/vite.svg',
+    });
+  };
 
   const handleResetData = () => {
     if (
@@ -190,57 +227,87 @@ function Settings() {
                     <input
                       type="checkbox"
                       checked={cycleData.settings.notificationsEnabled}
-                      onChange={(e) =>
-                        updateSettings({ notificationsEnabled: e.target.checked })
-                      }
+                      onChange={handleToggleNotifications}
                     />
                     <span className="slider"></span>
                   </label>
                 </div>
 
-                <div className="notification-options">
-                  <div className="form-group toggle">
-                    <label>Notification de début de règles</label>
-                    <label className="switch">
-                      <input type="checkbox" defaultChecked />
-                      <span className="slider"></span>
-                    </label>
-                  </div>
+                {cycleData.settings.notificationsEnabled && (
+                  <>
+                    <div className="notification-options">
+                      <div className="form-group toggle">
+                        <label>Notification de début de règles</label>
+                        <label className="switch">
+                          <input
+                            type="checkbox"
+                            checked={notificationDetails.periodReminder}
+                            onChange={(e) =>
+                              updateNotificationDetails({ periodReminder: e.target.checked })
+                            }
+                          />
+                          <span className="slider"></span>
+                        </label>
+                      </div>
 
-                  <div className="form-group toggle">
-                    <label>Notification d'ovulation</label>
-                    <label className="switch">
-                      <input type="checkbox" defaultChecked />
-                      <span className="slider"></span>
-                    </label>
-                  </div>
+                      <div className="form-group toggle">
+                        <label>Notification d'ovulation</label>
+                        <label className="switch">
+                          <input
+                            type="checkbox"
+                            checked={notificationDetails.ovulationReminder}
+                            onChange={(e) =>
+                              updateNotificationDetails({ ovulationReminder: e.target.checked })
+                            }
+                          />
+                          <span className="slider"></span>
+                        </label>
+                      </div>
 
-                  <div className="form-group toggle">
-                    <label>Notification de fin de cycle</label>
-                    <label className="switch">
-                      <input type="checkbox" defaultChecked />
-                      <span className="slider"></span>
-                    </label>
-                  </div>
-                </div>
+                      <div className="form-group toggle">
+                        <label>Notification de fin de cycle</label>
+                        <label className="switch">
+                          <input
+                            type="checkbox"
+                            checked={notificationDetails.cycleEndReminder}
+                            onChange={(e) =>
+                              updateNotificationDetails({ cycleEndReminder: e.target.checked })
+                            }
+                          />
+                          <span className="slider"></span>
+                        </label>
+                      </div>
+                    </div>
 
-                <div className="form-group">
-                  <label>Heure des notifications</label>
-                  <select defaultValue="09:00">
-                    {['08:00', '09:00', '10:00', '11:00', '12:00', '14:00', '16:00', '18:00', '20:00'].map(
-                      (hour) => (
-                        <option key={hour} value={hour}>
-                          {hour}
-                        </option>
-                      )
-                    )}
-                  </select>
-                </div>
+                    <div className="form-group">
+                      <label>Heure des notifications</label>
+                      <select
+                        value={notificationDetails.hour}
+                        onChange={(e) => updateNotificationDetails({ hour: e.target.value })}
+                      >
+                        {['08:00', '09:00', '10:00', '11:00', '12:00', '14:00', '16:00', '18:00', '20:00'].map(
+                          (hour) => (
+                            <option key={hour} value={hour}>
+                              {hour}
+                            </option>
+                          )
+                        )}
+                      </select>
+                    </div>
 
-                <p className="note">
-                  Note : les notifications fonctionnent mieux lorsque l'application est
-                  ouverte en arrière-plan.
-                </p>
+                    <div className="form-group">
+                      <button className="data-action-button" onClick={testNotification}>
+                        🔔 Tester la notification
+                      </button>
+                    </div>
+
+                    <p className="note">
+                      {typeof Notification !== 'undefined'
+                        ? `Permission navigateur : ${Notification.permission}`
+                        : "Les notifications ne sont pas supportées par ce navigateur."}
+                    </p>
+                  </>
+                )}
               </div>
             </div>
           )}
@@ -264,15 +331,16 @@ function Settings() {
                 <div className="form-group">
                   <label>Couleur principale</label>
                   <div className="color-options">
-                    {['#ff6b9d', '#9b59b6', '#3498db', '#2ecc71'].map((color, i) => (
-                      <label key={color} className="color-option">
+                    {theme.colors.map((color) => (
+                      <label key={color.id} className="color-option" title={color.label}>
                         <input
                           type="radio"
                           name="primaryColor"
-                          value={color}
-                          defaultChecked={i === 0}
+                          value={color.value}
+                          checked={theme.primaryColor === color.value}
+                          onChange={() => theme.setPrimaryColor(color.value)}
                         />
-                        <span style={{ backgroundColor: color }}></span>
+                        <span style={{ backgroundColor: color.value }}></span>
                       </label>
                     ))}
                   </div>
@@ -280,10 +348,15 @@ function Settings() {
 
                 <div className="form-group">
                   <label>Taille de la police</label>
-                  <select defaultValue="normal">
-                    <option value="small">Petite</option>
-                    <option value="normal">Normale</option>
-                    <option value="large">Grande</option>
+                  <select
+                    value={theme.fontSize}
+                    onChange={(e) => theme.setFontSize(e.target.value)}
+                  >
+                    {theme.fontSizes.map((size) => (
+                      <option key={size.id} value={size.id}>
+                        {size.label}
+                      </option>
+                    ))}
                   </select>
                 </div>
               </div>
@@ -300,7 +373,22 @@ function Settings() {
 
               <div className="data-actions">
                 <button className="data-action-button" onClick={exportData}>
-                  📥 Exporter les données
+                  📥 Exporter les données (JSON)
+                </button>
+                <button
+                  className="data-action-button"
+                  onClick={() => {
+                    downloadCsv(
+                      `mycycle-periodes-${toLocalISODate(new Date())}.csv`,
+                      periodsToCsv(cycleData.periods)
+                    );
+                    downloadCsv(
+                      `mycycle-symptomes-${toLocalISODate(new Date())}.csv`,
+                      symptomsToCsv(cycleData.symptoms)
+                    );
+                  }}
+                >
+                  📊 Exporter en CSV (périodes + symptômes)
                 </button>
                 <label className="data-action-button import">
                   📤 Importer les données
