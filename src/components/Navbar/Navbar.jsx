@@ -1,6 +1,10 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import './Navbar.css';
+import styles from './Navbar.module.css';
+// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
+const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
+const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
+
 
 const TABS = [
   {
@@ -56,15 +60,15 @@ function Navbar() {
   const location = useLocation();
 
   return (
-    <nav className="navbar">
+    <nav className={s('navbar')}>
       {TABS.map((tab) => (
         <Link
           key={tab.path}
           to={tab.path}
-          className={`nav-item ${location.pathname === tab.path ? 'active' : ''}`}
+          className={s(`nav-item ${location.pathname === tab.path ? 'active' : ''}`)}
         >
           <svg
-            className="nav-icon"
+            className={s('nav-icon')}
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"

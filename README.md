@@ -146,7 +146,7 @@ Toutes vos données sont stockées localement dans votre navigateur via localSto
 - **Routing**: React Router DOM 6
 - **Build**: Vite
 - **État global**: Context API (`CycleContext`) + localStorage
-- **Styling**: CSS classique co-localisé avec chaque composant
+- **Styling**: CSS Modules (`.module.css` co-localisé avec chaque composant, scoping automatique) + `styles/global.css` (variables, reset, typographie de base) + `styles/ui.css` (modales/formulaires communs)
 
 ## Structure du projet
 
@@ -178,8 +178,10 @@ mycycle/
 - **Pas de prop drilling** : les pages lisent l'état via le hook `useCycle()`.
 - **Les fonctions utilitaires sont pures** : elles ne modifient jamais leurs
   arguments.
-- **CSS co-localisé** : chaque composant/page importe son propre fichier CSS
-  situé dans son dossier.
+- **CSS Modules** : chaque composant/page a son `X.module.css` co-localisé —
+  les classes sont scopées automatiquement (plus de collisions de noms entre
+  composants). Seuls `styles/global.css` (thème/typo) et `styles/ui.css`
+  (modales/formulaires communs) restent globaux.
 
 ## Contribution
 

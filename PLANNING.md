@@ -106,8 +106,10 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 
 ## 2. Planning jour par jour
 
-### Jeudi 27 (J-3) — ✅ fait : refacto propre, G1 CLI, G2 skill, H2 README/PLANNING
-Reste aujourd'hui (finitions core web) :
+### Jeudi 27 (J-3) — ✅ fait : refacto propre, G1 CLI, G2 skill, H2 README/PLANNING,
+✅ A2/A4 (édition périodes + bouton 1-clic), ✅ fix visuels majeurs (passage aux
+CSS Modules + typographie de base globale — les classes globales se télescopaient,
+ex: `.phase-info` dans CyclePhase et Stats)
 1. ~~**A2** édition/suppression de période dans l'UI~~ ✅ (4ba5953 + 6ad47c6)
 2. ~~**A4** bouton rapide « Règles commencées aujourd'hui »~~ ✅ (4ba5953)
 3. **F4** mode sombre câblé (`data-theme="dark"` sur `<html>` + variables CSS sombres)

@@ -7,7 +7,11 @@ import CyclePhase from '../../components/CyclePhase/CyclePhase';
 import Predictions from '../../components/Predictions/Predictions';
 import PeriodTracker from '../../components/PeriodTracker/PeriodTracker';
 import QuickSymptom from '../../components/QuickSymptom/QuickSymptom';
-import './Dashboard.css';
+import styles from './Dashboard.module.css';
+// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
+const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
+const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
+
 
 function Dashboard() {
   const {
@@ -66,9 +70,9 @@ function Dashboard() {
   };
 
   return (
-    <div className="dashboard">
-      <header className="dashboard-header">
-        <div className="greeting">
+    <div className={s('dashboard')}>
+      <header className={s('dashboard-header')}>
+        <div className={s('greeting')}>
           <h1>Bonjour !</h1>
           <p>
             {formatDate(new Date(), {
@@ -78,10 +82,10 @@ function Dashboard() {
             })}
           </p>
         </div>
-        <div className="header-stats">
-          <div className="stat-card">
-            <span className="stat-value">{cycleDay || '?'}</span>
-            <span className="stat-label">Jour du cycle</span>
+        <div className={s('header-stats')}>
+          <div className={s('stat-card')}>
+            <span className={s('stat-value')}>{cycleDay || '?'}</span>
+            <span className={s('stat-label')}>Jour du cycle</span>
           </div>
         </div>
       </header>
@@ -90,42 +94,42 @@ function Dashboard() {
 
       {predictions && <Predictions predictions={predictions} />}
 
-      <section className="quick-actions">
+      <section className={s('quick-actions')}>
         <h2>Actions rapides</h2>
-        <div className="action-buttons">
+        <div className={s('action-buttons')}>
           <button
-            className="action-button primary"
+            className={s('action-button primary')}
             onClick={handleQuickPeriodToday}
             disabled={periodToday}
             title={periodToday ? 'Une période est déjà enregistrée aujourd\'hui' : 'Enregistrer une période commençant aujourd\'hui'}
           >
-            <span className="action-icon">🩸</span>
+            <span className={s('action-icon')}>🩸</span>
             <span>{periodToday ? 'Règles déjà notées aujourd\'hui' : 'Règles commencées aujourd\'hui'}</span>
           </button>
-          <button className="action-button" onClick={() => { setEditingPeriod(null); setShowPeriodModal(true); }}>
-            <span className="action-icon">📝</span>
+          <button className={s('action-button')} onClick={() => { setEditingPeriod(null); setShowPeriodModal(true); }}>
+            <span className={s('action-icon')}>📝</span>
             <span>Enregistrer règles (dates)</span>
           </button>
-          <button className="action-button" onClick={() => setShowSymptomModal(true)}>
-            <span className="action-icon">💭</span>
+          <button className={s('action-button')} onClick={() => setShowSymptomModal(true)}>
+            <span className={s('action-icon')}>💭</span>
             <span>Ajouter symptôme</span>
           </button>
         </div>
       </section>
 
       {lastPeriod && (
-        <section className="last-period">
+        <section className={s('last-period')}>
           <h2>Dernière période</h2>
-          <div className="period-card">
-            <div className="period-info">
-              <span className="period-date">{formatDate(lastPeriod.startDate)}</span>
+          <div className={s('period-card')}>
+            <div className={s('period-info')}>
+              <span className={s('period-date')}>{formatDate(lastPeriod.startDate)}</span>
               {lastPeriod.endDate && (
-                <span className="period-duration">
+                <span className={s('period-duration')}>
                   ({getPeriodLength(lastPeriod)} jours)
                 </span>
               )}
             </div>
-            <div className="period-flow">
+            <div className={s('period-flow')}>
               Niveau : {FLOW_LABELS[lastPeriod.flowLevel] || lastPeriod.flowLevel}
             </div>
           </div>
@@ -133,18 +137,18 @@ function Dashboard() {
       )}
 
       {recentSymptoms.length > 0 && (
-        <section className="recent-symptoms">
+        <section className={s('recent-symptoms')}>
           <h2>Symptômes récents</h2>
-          <div className="symptoms-list">
+          <div className={s('symptoms-list')}>
             {recentSymptoms.map((symptom) => (
-              <div key={symptom.id} className="symptom-item">
-                <span className="symptom-date">
+              <div key={symptom.id} className={s('symptom-item')}>
+                <span className={s('symptom-date')}>
                   {formatDate(symptom.date, { month: 'short', day: 'numeric' })}
                 </span>
-                <span className="symptom-name">
+                <span className={s('symptom-name')}>
                   {SYMPTOM_BY_ID[symptom.type]?.name || symptom.type}
                 </span>
-                <span className={`symptom-severity severity-${symptom.severity}`}>
+                <span className={`${s('symptom-severity')} ${styles[`severity-${symptom.severity}`] || ''}`}>
                   {SEVERITY_LABELS[symptom.severity] || symptom.severity}
                 </span>
               </div>
@@ -154,31 +158,31 @@ function Dashboard() {
       )}
 
       {periodsDesc.length > 0 && (
-        <section className="periods-history">
+        <section className={s('periods-history')}>
           <h2>Historique des périodes</h2>
-          <div className="periods-list">
+          <div className={s('periods-list')}>
             {periodsDesc.map((period) => (
-              <div key={period.id} className="period-card editable">
-                <div className="period-info">
-                  <span className="period-date">
+              <div key={period.id} className={s('period-card editable')}>
+                <div className={s('period-info')}>
+                  <span className={s('period-date')}>
                     {formatShortDate(period.startDate)}
                     {period.endDate
                       ? ` – ${formatShortDate(period.endDate)}`
                       : ' – en cours'}
                   </span>
-                  <span className="period-duration">{getPeriodLength(period)} j</span>
-                  <span className="period-flow">{FLOW_LABELS[period.flowLevel] || period.flowLevel}</span>
+                  <span className={s('period-duration')}>{getPeriodLength(period)} j</span>
+                  <span className={s('period-flow')}>{FLOW_LABELS[period.flowLevel] || period.flowLevel}</span>
                 </div>
-                <div className="period-actions">
+                <div className={s('period-actions')}>
                   <button
-                    className="icon-button edit"
+                    className={s('icon-button edit')}
                     onClick={() => openEditPeriod(period)}
                     title="Modifier cette période"
                   >
                     ✏️
                   </button>
                   <button
-                    className="icon-button delete"
+                    className={s('icon-button delete')}
                     onClick={() => handleDeletePeriod(period.id)}
                     title="Supprimer cette période"
                   >

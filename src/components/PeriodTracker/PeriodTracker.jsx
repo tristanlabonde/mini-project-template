@@ -1,7 +1,11 @@
 import React, { useState } from 'react';
 import { FLOW_LEVELS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
-import './PeriodTracker.css';
+import styles from './PeriodTracker.module.css';
+// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
+const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
+const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
+
 
 /**
  * Modale d'enregistrement / édition d'une période menstruelle.
@@ -48,9 +52,9 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
   };
 
   const renderDateField = (id, value, setValue, label) => (
-    <div className="form-group">
+    <div className={s('form-group')}>
       <label htmlFor={id}>{label}</label>
-      <div className="date-input-container">
+      <div className={s('date-input-container')}>
         <input
           type="date"
           id={id}
@@ -66,32 +70,32 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
         />
       </div>
       {id === 'endDate' && endDate && !isEndDateValid && (
-        <p className="error-message">La date de fin doit être après la date de début</p>
+        <p className={s('error-message')}>La date de fin doit être après la date de début</p>
       )}
     </div>
   );
 
   return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-        <header className="modal-header">
+    <div className={s('modal-overlay')} onClick={onClose}>
+      <div className={s('modal-content')} onClick={(e) => e.stopPropagation()}>
+        <header className={s('modal-header')}>
           <h2>{isEditing ? 'Modifier la période' : 'Enregistrer une période'}</h2>
-          <button className="close-button" onClick={onClose}>
+          <button className={s('close-button')} onClick={onClose}>
             &times;
           </button>
         </header>
 
-        <form onSubmit={handleSubmit} className="period-form">
+        <form onSubmit={handleSubmit} className={s('period-form')}>
           {renderDateField('startDate', startDate, setStartDate, 'Date de début *')}
           {renderDateField('endDate', endDate, setEndDate, 'Date de fin (optionnelle)')}
 
-          <div className="form-group">
+          <div className={s('form-group')}>
             <label>Niveau de flux</label>
-            <div className="flow-level-options">
+            <div className={s('flow-level-options')}>
               {FLOW_LEVELS.map((flow) => (
                 <label
                   key={flow.id}
-                  className={`flow-option ${flowLevel === flow.id ? 'selected' : ''}`}
+                  className={s(`flow-option ${flowLevel === flow.id ? 'selected' : ''}`)}
                 >
                   <input
                     type="radio"
@@ -100,25 +104,25 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
                     checked={flowLevel === flow.id}
                     onChange={() => setFlowLevel(flow.id)}
                   />
-                  <span className="flow-label">{flow.label}</span>
+                  <span className={s('flow-label')}>{flow.label}</span>
                 </label>
               ))}
             </div>
           </div>
 
           {hasOverlap() && (
-            <div className="warning-message">
+            <div className={s('warning-message')}>
               ⚠️ Attention : cette période chevauche une période existante
             </div>
           )}
 
-          <div className="form-actions">
-            <button type="button" className="cancel-button" onClick={onClose}>
+          <div className={s('form-actions')}>
+            <button type="button" className={s('cancel-button')} onClick={onClose}>
               Annuler
             </button>
             <button
               type="submit"
-              className="submit-button"
+              className={s('submit-button')}
               disabled={!isStartDateValid || !isEndDateValid}
             >
               {isEditing ? 'Mettre à jour' : 'Enregistrer'}

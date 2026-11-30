@@ -2,7 +2,11 @@ import React, { useState } from 'react';
 import { useCycle } from '../../context/CycleContext';
 import { DEFAULT_SETTINGS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
-import './Settings.css';
+import styles from './Settings.module.css';
+// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
+const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
+const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
+
 
 const SECTIONS = [
   { id: 'profile', label: '👤 Profil' },
@@ -62,14 +66,14 @@ function Settings() {
   const getDataSize = () => (JSON.stringify(cycleData).length / 1024).toFixed(2);
 
   return (
-    <div className="settings-page">
-      <header className="settings-header">
+    <div className={s('settings-page')}>
+      <header className={s('settings-header')}>
         <h1>Paramètres</h1>
       </header>
 
-      <div className="settings-content">
-        <aside className="settings-sidebar">
-          <nav className="settings-nav">
+      <div className={s('settings-content')}>
+        <aside className={s('settings-sidebar')}>
+          <nav className={s('settings-nav')}>
             {SECTIONS.map((section) => (
               <button
                 key={section.id}
@@ -82,44 +86,44 @@ function Settings() {
           </nav>
         </aside>
 
-        <main className="settings-main">
+        <main className={s('settings-main')}>
           {activeSection === 'profile' && (
-            <div className="settings-section">
+            <div className={s('settings-section')}>
               <h2>Profil</h2>
-              <div className="profile-card">
-                <div className="profile-avatar">
+              <div className={s('profile-card')}>
+                <div className={s('profile-avatar')}>
                   <span>👩</span>
                 </div>
-                <div className="profile-info">
+                <div className={s('profile-info')}>
                   <h3>Utilisateur MyCycle</h3>
                   <p>mycycle@email.com</p>
                 </div>
               </div>
-              <div className="profile-stats">
-                <div className="stat-item">
-                  <span className="stat-value">{cycleData.periods.length}</span>
-                  <span className="stat-label">Périodes enregistrées</span>
+              <div className={s('profile-stats')}>
+                <div className={s('stat-item')}>
+                  <span className={s('stat-value')}>{cycleData.periods.length}</span>
+                  <span className={s('stat-label')}>Périodes enregistrées</span>
                 </div>
-                <div className="stat-item">
-                  <span className="stat-value">{cycleData.symptoms.length}</span>
-                  <span className="stat-label">Symptômes enregistrés</span>
+                <div className={s('stat-item')}>
+                  <span className={s('stat-value')}>{cycleData.symptoms.length}</span>
+                  <span className={s('stat-label')}>Symptômes enregistrés</span>
                 </div>
-                <div className="stat-item">
-                  <span className="stat-value">
+                <div className={s('stat-item')}>
+                  <span className={s('stat-value')}>
                     {cycleData.settings.averageCycleLength || DEFAULT_SETTINGS.averageCycleLength}{' '}
                     jours
                   </span>
-                  <span className="stat-label">Cycle moyen</span>
+                  <span className={s('stat-label')}>Cycle moyen</span>
                 </div>
               </div>
             </div>
           )}
 
           {activeSection === 'cycle' && (
-            <div className="settings-section">
+            <div className={s('settings-section')}>
               <h2>Paramètres du cycle</h2>
-              <div className="settings-form">
-                <div className="form-group">
+              <div className={s('settings-form')}>
+                <div className={s('form-group')}>
                   <label>Durée moyenne du cycle (en jours)</label>
                   <input
                     type="number"
@@ -132,12 +136,12 @@ function Settings() {
                     min="18"
                     max="45"
                   />
-                  <p className="help-text">
+                  <p className={s('help-text')}>
                     La durée moyenne d'un cycle menstruel est de 28 jours
                   </p>
                 </div>
 
-                <div className="form-group">
+                <div className={s('form-group')}>
                   <label>Durée moyenne des règles (en jours)</label>
                   <input
                     type="number"
@@ -150,15 +154,15 @@ function Settings() {
                     min="1"
                     max="10"
                   />
-                  <p className="help-text">
+                  <p className={s('help-text')}>
                     La durée moyenne des règles est de 3 à 7 jours
                   </p>
                 </div>
 
                 {cycleData.settings.lastPeriodStart && (
-                  <div className="form-group">
+                  <div className={s('form-group')}>
                     <label>Dernière période enregistrée</label>
-                    <p className="read-only-value">
+                    <p className={s('read-only-value')}>
                       {formatDate(cycleData.settings.lastPeriodStart, {
                         year: 'numeric',
                         month: 'long',
@@ -172,12 +176,12 @@ function Settings() {
           )}
 
           {activeSection === 'notifications' && (
-            <div className="settings-section">
+            <div className={s('settings-section')}>
               <h2>Notifications</h2>
-              <div className="settings-form">
-                <div className="form-group toggle">
+              <div className={s('settings-form')}>
+                <div className={s('form-group toggle')}>
                   <label>Activer les notifications</label>
-                  <label className="switch">
+                  <label className={s('switch')}>
                     <input
                       type="checkbox"
                       checked={cycleData.settings.notificationsEnabled}
@@ -185,37 +189,37 @@ function Settings() {
                         updateSettings({ notificationsEnabled: e.target.checked })
                       }
                     />
-                    <span className="slider"></span>
+                    <span className={s('slider')}></span>
                   </label>
                 </div>
 
-                <div className="notification-options">
-                  <div className="form-group toggle">
+                <div className={s('notification-options')}>
+                  <div className={s('form-group toggle')}>
                     <label>Notification de début de règles</label>
-                    <label className="switch">
+                    <label className={s('switch')}>
                       <input type="checkbox" defaultChecked />
-                      <span className="slider"></span>
+                      <span className={s('slider')}></span>
                     </label>
                   </div>
 
-                  <div className="form-group toggle">
+                  <div className={s('form-group toggle')}>
                     <label>Notification d'ovulation</label>
-                    <label className="switch">
+                    <label className={s('switch')}>
                       <input type="checkbox" defaultChecked />
-                      <span className="slider"></span>
+                      <span className={s('slider')}></span>
                     </label>
                   </div>
 
-                  <div className="form-group toggle">
+                  <div className={s('form-group toggle')}>
                     <label>Notification de fin de cycle</label>
-                    <label className="switch">
+                    <label className={s('switch')}>
                       <input type="checkbox" defaultChecked />
-                      <span className="slider"></span>
+                      <span className={s('slider')}></span>
                     </label>
                   </div>
                 </div>
 
-                <div className="form-group">
+                <div className={s('form-group')}>
                   <label>Heure des notifications</label>
                   <select defaultValue="09:00">
                     {['08:00', '09:00', '10:00', '11:00', '12:00', '14:00', '16:00', '18:00', '20:00'].map(
@@ -228,7 +232,7 @@ function Settings() {
                   </select>
                 </div>
 
-                <p className="note">
+                <p className={s('note')}>
                   Note : les notifications fonctionnent mieux lorsque l'application est
                   ouverte en arrière-plan.
                 </p>
@@ -237,26 +241,26 @@ function Settings() {
           )}
 
           {activeSection === 'appearance' && (
-            <div className="settings-section">
+            <div className={s('settings-section')}>
               <h2>Apparence</h2>
-              <div className="settings-form">
-                <div className="form-group toggle">
+              <div className={s('settings-form')}>
+                <div className={s('form-group toggle')}>
                   <label>Mode sombre</label>
-                  <label className="switch">
+                  <label className={s('switch')}>
                     <input
                       type="checkbox"
                       checked={cycleData.settings.darkMode}
                       onChange={(e) => updateSettings({ darkMode: e.target.checked })}
                     />
-                    <span className="slider"></span>
+                    <span className={s('slider')}></span>
                   </label>
                 </div>
 
-                <div className="form-group">
+                <div className={s('form-group')}>
                   <label>Couleur principale</label>
-                  <div className="color-options">
+                  <div className={s('color-options')}>
                     {['#ff6b9d', '#9b59b6', '#3498db', '#2ecc71'].map((color, i) => (
-                      <label key={color} className="color-option">
+                      <label key={color} className={s('color-option')}>
                         <input
                           type="radio"
                           name="primaryColor"
@@ -269,7 +273,7 @@ function Settings() {
                   </div>
                 </div>
 
-                <div className="form-group">
+                <div className={s('form-group')}>
                   <label>Taille de la police</label>
                   <select defaultValue="normal">
                     <option value="small">Petite</option>
@@ -282,18 +286,18 @@ function Settings() {
           )}
 
           {activeSection === 'data' && (
-            <div className="settings-section">
+            <div className={s('settings-section')}>
               <h2>Gestion des données</h2>
-              <div className="data-info">
+              <div className={s('data-info')}>
                 <p>Vos données sont stockées localement dans votre navigateur.</p>
                 <p>Taille des données : {getDataSize()} Ko</p>
               </div>
 
-              <div className="data-actions">
-                <button className="data-action-button" onClick={exportData}>
+              <div className={s('data-actions')}>
+                <button className={s('data-action-button')} onClick={exportData}>
                   📥 Exporter les données
                 </button>
-                <label className="data-action-button import">
+                <label className={s('data-action-button import')}>
                   📤 Importer les données
                   <input
                     type="file"
@@ -302,12 +306,12 @@ function Settings() {
                     style={{ display: 'none' }}
                   />
                 </label>
-                <button className="data-action-button reset" onClick={handleResetData}>
+                <button className={s('data-action-button reset')} onClick={handleResetData}>
                   🗑️ Réinitialiser les données
                 </button>
               </div>
 
-              <div className="data-warning">
+              <div className={s('data-warning')}>
                 <p>
                   ⚠️ Attention : La réinitialisation des données supprimera toutes vos
                   périodes et symptômes enregistrés de manière permanente.
@@ -317,10 +321,10 @@ function Settings() {
           )}
 
           {activeSection === 'about' && (
-            <div className="settings-section">
+            <div className={s('settings-section')}>
               <h2>À propos de MyCycle</h2>
-              <div className="about-content">
-                <div className="app-icon">🌸</div>
+              <div className={s('about-content')}>
+                <div className={s('app-icon')}>🌸</div>
                 <h3>MyCycle</h3>
                 <p>Version 1.0.0</p>
                 <p>
@@ -328,7 +332,7 @@ function Settings() {
                   vous aider à mieux comprendre votre cycle.
                 </p>
 
-                <div className="features-list">
+                <div className={s('features-list')}>
                   <h4>Fonctionnalités</h4>
                   <ul>
                     <li>Suivi des périodes menstruelles</li>
@@ -340,7 +344,7 @@ function Settings() {
                   </ul>
                 </div>
 
-                <div className="credits">
+                <div className={s('credits')}>
                   <p>Développé avec ❤️ pour vous aider à prendre soin de votre santé</p>
                 </div>
               </div>

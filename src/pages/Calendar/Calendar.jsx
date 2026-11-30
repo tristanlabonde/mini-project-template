@@ -17,7 +17,11 @@ import {
 } from '../../utils/cycle.js';
 import PeriodTracker from '../../components/PeriodTracker/PeriodTracker';
 import QuickSymptom from '../../components/QuickSymptom/QuickSymptom';
-import './Calendar.css';
+import styles from './Calendar.module.css';
+// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
+const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
+const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
+
 
 const WEEKDAYS = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 
@@ -107,35 +111,35 @@ function Calendar() {
   };
 
   return (
-    <div className="calendar">
-      <header className="calendar-header">
-        <div className="calendar-nav">
-          <button onClick={goToPreviousMonth} className="nav-button">
+    <div className={s('calendar')}>
+      <header className={s('calendar-header')}>
+        <div className={s('calendar-nav')}>
+          <button onClick={goToPreviousMonth} className={s('nav-button')}>
             <span>‹</span>
           </button>
           <button
             onClick={() => setShowMonthPicker(!showMonthPicker)}
-            className="month-button"
+            className={s('month-button')}
           >
             {getMonthName(currentDate)}
           </button>
-          <button onClick={goToNextMonth} className="nav-button">
+          <button onClick={goToNextMonth} className={s('nav-button')}>
             <span>›</span>
           </button>
         </div>
-        <button onClick={goToToday} className="today-button">
+        <button onClick={goToToday} className={s('today-button')}>
           Aujourd'hui
         </button>
       </header>
 
       {showMonthPicker && (
-        <div className="month-picker-overlay" onClick={() => setShowMonthPicker(false)}>
-          <div className="month-picker" onClick={(e) => e.stopPropagation()}>
+        <div className={s('month-picker-overlay')} onClick={() => setShowMonthPicker(false)}>
+          <div className={s('month-picker')} onClick={(e) => e.stopPropagation()}>
             {Array.from({ length: 12 }, (_, i) => i).map((month) => (
               <button
                 key={month}
                 onClick={() => selectMonth(month)}
-                className={`month-option ${month === currentDate.getMonth() ? 'selected' : ''}`}
+                className={s(`month-option ${month === currentDate.getMonth() ? 'selected' : ''}`)}
               >
                 {new Date(currentDate.getFullYear(), month, 1).toLocaleDateString('fr-FR', {
                   month: 'long',
@@ -146,20 +150,20 @@ function Calendar() {
         </div>
       )}
 
-      <div className="weekdays">
+      <div className={s('weekdays')}>
         {WEEKDAYS.map((day) => (
-          <div key={day} className="weekday">
+          <div key={day} className={s('weekday')}>
             {day}
           </div>
         ))}
       </div>
 
-      <div className="calendar-grid">
+      <div className={s('calendar-grid')}>
         {weeks.map((week, weekIndex) => (
-          <div key={weekIndex} className="calendar-week">
+          <div key={weekIndex} className={s('calendar-week')}>
             {week.map((day, dayIndex) => {
               if (!day) {
-                return <div key={dayIndex} className="calendar-day empty"></div>;
+                return <div key={dayIndex} className={s('calendar-day empty')}></div>;
               }
 
               const isToday = isSameDay(day, new Date());
@@ -171,18 +175,22 @@ function Calendar() {
               return (
                 <div
                   key={dayIndex}
-                  className={`calendar-day${isToday ? ' today' : ''}${
-                    isSelected ? ' selected' : ''
-                  }${isPeriod ? ' period' : ''}${hasSymptoms ? ' has-symptom' : ''}`}
+                  className={[
+                    s('calendar-day'),
+                    isToday && s('today'),
+                    isSelected && s('selected'),
+                    isPeriod && s('period'),
+                    hasSymptoms && s('has-symptom'),
+                  ].filter(Boolean).join(' ')}
                   onClick={() => setSelectedDate(day)}
                   style={
                     !isPeriod && !hasSymptoms ? { '--phase-color': phaseColor } : undefined
                   }
                 >
-                  <div className="day-number">{day.getDate()}</div>
-                  {isPeriod && <div className="period-indicator"></div>}
-                  {hasSymptoms && <div className="symptom-indicator">💭</div>}
-                  {isToday && <div className="today-indicator"></div>}
+                  <div className={s('day-number')}>{day.getDate()}</div>
+                  {isPeriod && <div className={s('period-indicator')}></div>}
+                  {hasSymptoms && <div className={s('symptom-indicator')}>💭</div>}
+                  {isToday && <div className={s('today-indicator')}></div>}
                 </div>
               );
             })}
@@ -191,8 +199,8 @@ function Calendar() {
       </div>
 
       {selectedDate && (
-        <div className="day-details">
-          <div className="day-details-header">
+        <div className={s('day-details')}>
+          <div className={s('day-details-header')}>
             <h3>
               {formatDate(selectedDate, {
                 weekday: 'long',
@@ -202,9 +210,9 @@ function Calendar() {
               })}
             </h3>
             {selectedPhaseInfo && (
-              <div className="day-phase">
+              <div className={s('day-phase')}>
                 <span
-                  className="phase-badge"
+                  className={s('phase-badge')}
                   style={{ backgroundColor: selectedPhaseInfo.color }}
                 >
                   {selectedPhaseInfo.name}
@@ -214,24 +222,24 @@ function Calendar() {
           </div>
 
           {selectedIsPeriod && (
-            <div className="day-section">
+            <div className={s('day-section')}>
               <h4>Période menstruelle</h4>
               {selectedPeriods.map((period) => (
-                <div key={period.id} className="period-detail">
-                  <div className="period-detail-info">
+                <div key={period.id} className={s('period-detail')}>
+                  <div className={s('period-detail-info')}>
                     <p>Début : {formatShortDate(period.startDate)}</p>
                     {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}
                   </div>
-                  <div className="period-actions">
+                  <div className={s('period-actions')}>
                     <button
-                      className="icon-button edit"
+                      className={s('icon-button edit')}
                       onClick={() => openEditPeriodModal(period)}
                       title="Modifier cette période"
                     >
                       ✏️
                     </button>
                     <button
-                      className="icon-button delete"
+                      className={s('icon-button delete')}
                       onClick={() => handleDeletePeriod(period.id)}
                       title="Supprimer cette période"
                     >
@@ -244,18 +252,18 @@ function Calendar() {
           )}
 
           {selectedSymptoms.length > 0 && (
-            <div className="day-section">
+            <div className={s('day-section')}>
               <h4>Symptômes</h4>
-              <div className="day-symptoms">
+              <div className={s('day-symptoms')}>
                 {selectedSymptoms.map((symptom) => (
-                  <div key={symptom.id} className="symptom-detail">
-                    <div className="symptom-info">
-                      <span className="symptom-type">{symptom.type}</span>
-                      <span className={`symptom-severity severity-${symptom.severity}`}>
+                  <div key={symptom.id} className={s('symptom-detail')}>
+                    <div className={s('symptom-info')}>
+                      <span className={s('symptom-type')}>{symptom.type}</span>
+                      <span className={`${s('symptom-severity')} ${styles[`severity-${symptom.severity}`] || ''}`}>
                         {symptom.severity}
                       </span>
                     </div>
-                    {symptom.notes && <p className="symptom-notes">{symptom.notes}</p>}
+                    {symptom.notes && <p className={s('symptom-notes')}>{symptom.notes}</p>}
                   </div>
                 ))}
               </div>
@@ -263,16 +271,16 @@ function Calendar() {
           )}
 
           {!selectedIsPeriod && selectedSymptoms.length === 0 && (
-            <div className="day-section empty">
+            <div className={s('day-section empty')}>
               <p>Aucun événement enregistré pour ce jour</p>
             </div>
           )}
 
-          <div className="day-actions">
-            <button className="add-button" onClick={() => setShowSymptomModal(true)}>
+          <div className={s('day-actions')}>
+            <button className={s('add-button')} onClick={() => setShowSymptomModal(true)}>
               + Ajouter un symptôme
             </button>
-            <button className="add-button" onClick={openAddPeriodModal}>
+            <button className={s('add-button')} onClick={openAddPeriodModal}>
               + Enregistrer des règles
             </button>
           </div>

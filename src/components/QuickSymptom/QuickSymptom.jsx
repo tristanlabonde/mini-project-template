@@ -6,7 +6,11 @@ import {
   SEVERITY_LEVELS,
 } from '../../constants/cycle.js';
 import { toLocalISODate } from '../../utils/dates.js';
-import './QuickSymptom.css';
+import styles from './QuickSymptom.module.css';
+// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
+const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
+const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
+
 
 /**
  * Modale d'ajout / édition d'un symptôme.
@@ -66,48 +70,46 @@ function QuickSymptom({ onClose, onSubmit, date: externalDate, initialData = nul
   };
 
   return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal-content quick-symptom-modal" onClick={(e) => e.stopPropagation()}>
-        <header className="modal-header">
+    <div className={s('modal-overlay')} onClick={onClose}>
+      <div className={s('modal-content quick-symptom-modal')} onClick={(e) => e.stopPropagation()}>
+        <header className={s('modal-header')}>
           <h2>{initialData ? 'Modifier le symptôme' : 'Ajouter un symptôme'}</h2>
-          <button className="close-button" onClick={onClose}>
+          <button className={s('close-button')} onClick={onClose}>
             &times;
           </button>
         </header>
 
-        <form onSubmit={handleSubmit} className="symptom-form">
-          <div className="form-group">
+        <form onSubmit={handleSubmit} className={s('symptom-form')}>
+          <div className={s('form-group')}>
             <label>Date</label>
             <input
               type="date"
               value={currentDate}
               max={toLocalISODate(new Date())}
               onChange={(e) => setCurrentDate(e.target.value)}
-              className="date-input"
+              className={s('date-input')}
             />
           </div>
 
-          <div className="form-group">
+          <div className={s('form-group')}>
             <label>Symptôme</label>
-            <div className="symptom-selector">
-              <div className="selected-symptom" onClick={() => setShowPicker(!showPicker)}>
+            <div className={s('symptom-selector')}>
+              <div className={s('selected-symptom')} onClick={() => setShowPicker(!showPicker)}>
                 <span>{symptomName}</span>
-                <span className="dropdown-arrow">{showPicker ? '▲' : '▼'}</span>
+                <span className={s('dropdown-arrow')}>{showPicker ? '▲' : '▼'}</span>
               </div>
 
               {showPicker && !filteredSymptoms && (
-                <div className="symptom-categories">
+                <div className={s('symptom-categories')}>
                   {SYMPTOM_CATEGORIES.map((category) => (
-                    <div key={category.id} className="symptom-category">
+                    <div key={category.id} className={s('symptom-category')}>
                       <h4>{category.name}</h4>
-                      <div className="symptom-grid">
+                      <div className={s('symptom-grid')}>
                         {category.symptoms.map((symptom) => (
                           <button
                             key={symptom.id}
                             type="button"
-                            className={`symptom-button ${
-                              selectedType === symptom.id ? 'selected' : ''
-                            }`}
+                            className={s(`symptom-button ${selectedType === symptom.id ? 'selected' : ''}`)}
                             onClick={() => handleSelectSymptom(symptom)}
                           >
                             {symptom.name}
@@ -120,19 +122,19 @@ function QuickSymptom({ onClose, onSubmit, date: externalDate, initialData = nul
               )}
 
               {showPicker && filteredSymptoms && (
-                <div className="symptom-search-results">
+                <div className={s('symptom-search-results')}>
                   {filteredSymptoms.map((symptom) => (
                     <button
                       key={symptom.id}
                       type="button"
-                      className="symptom-result"
+                      className={s('symptom-result')}
                       onClick={() => handleSelectSymptom(symptom)}
                     >
                       {symptom.name}
                     </button>
                   ))}
                   {filteredSymptoms.length === 0 && (
-                    <p className="no-results">Aucun symptôme trouvé</p>
+                    <p className={s('no-results')}>Aucun symptôme trouvé</p>
                   )}
                 </div>
               )}
@@ -143,17 +145,17 @@ function QuickSymptom({ onClose, onSubmit, date: externalDate, initialData = nul
               placeholder="Rechercher un symptôme..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="symptom-search"
+              className={s('symptom-search')}
             />
           </div>
 
-          <div className="form-group">
+          <div className={s('form-group')}>
             <label>Intensité</label>
-            <div className="severity-options">
+            <div className={s('severity-options')}>
               {SEVERITY_LEVELS.map((level) => (
                 <label
                   key={level.id}
-                  className={`severity-option ${severity === level.id ? 'selected' : ''}`}
+                  className={s(`severity-option ${severity === level.id ? 'selected' : ''}`)}
                 >
                   <input
                     type="radio"
@@ -162,7 +164,7 @@ function QuickSymptom({ onClose, onSubmit, date: externalDate, initialData = nul
                     checked={severity === level.id}
                     onChange={() => setSeverity(level.id)}
                   />
-                  <span className={`severity-label severity-${level.id}`}>
+                  <span className={`${s('severity-label')} ${styles[`severity-${level.id}`] || ''}`}>
                     {level.label}
                   </span>
                 </label>
@@ -170,22 +172,22 @@ function QuickSymptom({ onClose, onSubmit, date: externalDate, initialData = nul
             </div>
           </div>
 
-          <div className="form-group">
+          <div className={s('form-group')}>
             <label>Notes (optionnel)</label>
             <textarea
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Ajoutez des détails sur votre symptôme..."
-              className="notes-input"
+              className={s('notes-input')}
               rows={3}
             />
           </div>
 
-          <div className="form-actions">
-            <button type="button" className="cancel-button" onClick={onClose}>
+          <div className={s('form-actions')}>
+            <button type="button" className={s('cancel-button')} onClick={onClose}>
               Annuler
             </button>
-            <button type="submit" className="submit-button" disabled={!selectedType}>
+            <button type="submit" className={s('submit-button')} disabled={!selectedType}>
               {initialData ? 'Mettre à jour' : 'Ajouter'}
             </button>
           </div>

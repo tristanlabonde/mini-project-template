@@ -346,3 +346,18 @@
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
 }
+
+/* Fix header détail du jour : titre + badge ne se chevauchent plus */
+.day-details-header {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.day-details-header h3 {
+  flex: 1;
+  min-width: 0;
+}
+
+.phase-badge {
+  white-space: nowrap;
+}

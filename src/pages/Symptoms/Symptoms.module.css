@@ -243,3 +243,12 @@
 .action-button.delete:hover {
   background-color: rgba(231, 76, 60, 0.4);
 }
+
+/* Fix débordement des cartes stat */
+.stat-card {
+  min-width: 0;
+}
+
+.stat-label {
+  line-height: 1.3;
+}
