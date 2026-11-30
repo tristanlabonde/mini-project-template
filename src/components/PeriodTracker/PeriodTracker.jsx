@@ -4,13 +4,19 @@ import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import './PeriodTracker.css';
 
 /**
- * Modale d'enregistrement d'une période menstruelle.
- * onSubmit reçoit { startDate, endDate, flowLevel } (dates au format 'YYYY-MM-DD').
+ * Modale d'enregistrement / édition d'une période menstruelle.
+ * - mode ajout : onSubmit reçoit { startDate, endDate, flowLevel }
+ * - mode édition : passer `initialData` = la période existante ; le titre et le
+ *   bouton s'adaptent, et le chevauchement exclut la période éditée.
  */
-function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDate = null }) {
-  const [startDate, setStartDate] = useState(initialStartDate || toLocalISODate(new Date()));
-  const [endDate, setEndDate] = useState('');
-  const [flowLevel, setFlowLevel] = useState('medium');
+function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDate = null, initialData = null }) {
+  const [startDate, setStartDate] = useState(
+    initialData?.startDate || initialStartDate || toLocalISODate(new Date())
+  );
+  const [endDate, setEndDate] = useState(initialData?.endDate || '');
+  const [flowLevel, setFlowLevel] = useState(initialData?.flowLevel || 'medium');
+
+  const isEditing = Boolean(initialData);
 
   const isStartDateValid = startDate && new Date(startDate) <= new Date();
   const isEndDateValid = !endDate || new Date(endDate) >= new Date(startDate);
@@ -21,6 +27,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
     const newStart = new Date(startDate);
     const newEnd = endDate ? new Date(endDate) : newStart;
     return existingPeriods.some((period) => {
+      if (isEditing && period.id === initialData.id) return false;
       const existingStart = new Date(period.startDate);
       const existingEnd = period.endDate ? new Date(period.endDate) : existingStart;
       return newStart <= existingEnd && newEnd >= existingStart;
@@ -68,7 +75,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
     <div className="modal-overlay" onClick={onClose}>
       <div className="modal-content" onClick={(e) => e.stopPropagation()}>
         <header className="modal-header">
-          <h2>Enregistrer une période</h2>
+          <h2>{isEditing ? 'Modifier la période' : 'Enregistrer une période'}</h2>
           <button className="close-button" onClick={onClose}>
             &times;
           </button>
@@ -114,7 +121,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
               className="submit-button"
               disabled={!isStartDateValid || !isEndDateValid}
             >
-              Enregistrer
+              {isEditing ? 'Mettre à jour' : 'Enregistrer'}
             </button>
           </div>
         </form>
