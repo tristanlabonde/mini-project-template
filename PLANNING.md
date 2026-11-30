@@ -2,15 +2,15 @@
 
 **Date de rédaction** : jeudi 27 novembre 2026
 **Deadline du sujet** : lundi 30 novembre 2026 (J0)
-**État actuel** : 27 fichiers de code dans `src/`, 6 commits. MVP web fonctionnel
-(suivi des périodes, symptômes, calendrier, prédictions, stats, paramètres).
+**Dernière mise à jour** : jeudi 27/11 ~10h — bilan : 10 commits, 32 fichiers de code
+(src + cli + skill), CLI ✅, skill ✅, README/PLANNING ✅.
 
 ## Contraintes du sujet (rappel)
 
-- ~20 fichiers de code (✓ atteint), ~50 commits (à accélérer : commit à chaque étape)
-- Application **au moins partiellement utilisable par un agent** → CLI Node obligatoire
-- Fichier `report.md` avec réflexion sur le processus de travail
-- README à jour avec le plan
+- ~20 fichiers de code (✓ atteint : 32), ~50 commits (10 actuellement → commit à chaque étape)
+- Application **au moins partiellement utilisable par un agent** → ✅ CLI + skill faits
+- Fichier `report.md` avec réflexion sur le processus de travail → **reste à faire**
+- README à jour avec le plan → ✅
 
 ---
 
@@ -22,9 +22,9 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | # | Fonctionnalité | Priorité | Statut |
 |---|---|---|---|
 | A1 | Enregistrer une période (début, fin, niveau de flux) | P0 | ✅ |
-| A2 | Modifier / supprimer une période existante (UI d'édition) | P0 | 🔴 |
+| A2 | Modifier / supprimer une période existante (UI d'édition) — `updatePeriod`/`deletePeriod` existent dans le context mais ne sont **jamais appelés** dans l'UI | P0 | 🔴 |
 | A3 | Avertissement de chevauchement de périodes | P1 | ✅ |
-| A4 | Bouton rapide « Mes règles commencent aujourd'hui » | P1 | 🔴 |
+| A4 | Bouton rapide « Mes règles commencent aujourd'hui » (1 clic, sans modal) | P1 | 🔴 |
 | A5 | Historique des périodes trié, avec durée | P1 | ✅ (partiel : tri OK, édition = A2) |
 | A6 | Flux renseigné jour par jour (et pas seulement par période) | P2 | ⚪ |
 | A7 | Périodes prévues vs réelles (comparaison prédiction/réalité) | P2 | ⚪ |
@@ -69,7 +69,7 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | E3 | Symptômes les plus fréquents + par phase | P1 | ✅ |
 | E4 | Historique des cycles (barres) | P1 | ✅ |
 | E5 | Insights textuels personnalisés | P1 | ✅ |
-| E6 | Corrélation symptômes ↔ phase (top symptômes de chaque phase) | P1 | 🔴 |
+| E6 | Corrélation symptômes ↔ phase — compte par phase ✅, **top symptômes de chaque phase** reste à faire | P1 | 🟠 partiel |
 | E7 | Export des stats en CSV / PDF | P2 | 🟡 |
 
 ### F. Paramètres, données & vie privée
@@ -78,7 +78,7 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | F1 | Réglage manuel durées moyennes (cycle, règles) | P0 | ✅ |
 | F2 | Export / import JSON | P0 | ✅ |
 | F3 | Réinitialisation des données (avec confirmation) | P0 | ✅ |
-| F4 | Mode sombre réellement appliqué (thème CSS) | P1 | 🔴 (toggle existe, pas câblé) |
+| F4 | Mode sombre réellement appliqué — le toggle est stocké mais **jamais appliqué** (pas de `data-theme`) | P1 | 🔴 |
 | F5 | Onboarding premier lancement (configurer son cycle) | P1 | 🔴 |
 | F6 | Notifications navigateur (rappel règles/ovulation) via Notification API | P2 | 🟡 |
 | F7 | Données 100 % locales, mention vie privée | P0 | ✅ (README) |
@@ -94,13 +94,13 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 ### H. Qualité & livrables
 | # | Fonctionnalité | Priorité | Statut |
 |---|---|---|---|
-| H1 | Tests unitaires `node --test` sur `utils/cycle.js` + `utils/dates.js` | P1 | 🔴 |
-| H2 | README à jour (install, CLI, structure) + ce PLANNING.md | P0 | 🔴 |
-| H3 | `report.md` : réflexion sur le processus (agent, facilités, difficultés) | P0 | 🔴 (obligatoire) |
-| H4 | ~50 commits (rythme : commit à chaque fonctionnalité) | P0 | 🔴 (6 actuellement) |
+| H1 | Tests unitaires `node --test` sur `utils/cycle.js` + `utils/dates.js` + `utils/storage.js` | P1 | 🔴 (pas de dossier tests/) |
+| H2 | README à jour (install, CLI, skill, structure) + ce PLANNING.md | P0 | ✅ |
+| H3 | `report.md` : réflexion sur le processus (agent, facilités, difficultés) | P0 | 🔴 (obligatoire, pas fait) |
+| H4 | ~50 commits (rythme : commit à chaque fonctionnalité) | P0 | 🔴 (10 actuellement) |
 | H5 | Accessibilité de base (labels, contrastes, focus clavier) | P1 | 🟠 |
-| H6 | Responsive desktop soigné (navbar top, grilles) | P1 | 🟠 |
-| H7 | PWA installable (icône propre, manifest complet) | P2 | 🟡 |
+| H6 | Responsive desktop soigné — media queries présents dans 4 fichiers CSS, à vérifier/compléter | P1 | 🟠 partiel |
+| H7 | PWA installable — manifest ✅, icône par défaut (vite.svg) à remplacer | P2 | 🟡 partiel |
 
 ---
 
