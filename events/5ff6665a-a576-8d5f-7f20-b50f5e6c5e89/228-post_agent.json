@@ -1,0 +1,37 @@
+{
+  "seq": 228,
+  "received_at": "2026-11-27T09:15:13.480590+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-86c9f373045b3bb0ab4faf9652144e0e",
+    "response_text": [
+      "G2 est livré et committé (`779397f`, 9 commits au total).",
+      "",
+      "## Ce qui a été fait",
+      "",
+      "```",
+      ".vibe/skills/mycycle/",
+      "├── SKILL.md                  # frontmatter name=mycycle + description (routing)",
+      "└── references/commands.md    # référence complète : commandes, valeurs contrôlées, codes de sortie, schéma JSON",
+      "```",
+      "",
+      "Le skill enseigne à l'agent :",
+      "- **Règle d'or** : toute lecture/écriture de données de cycle côté agent passe par la CLI (`npm run cli -- ...`), jamais par le `localStorage` du navigateur",
+      "- **Lire avant d'écrire** (`today --json`, `list ... --json`), dates strictes `YYYY-MM-DD` (`date +%F`), `--json` pour parser, valeurs contrôlées (flow/severity/type via `list symptom-types`)",
+      "- **Codes de sortie** 0/1/2, ids obtenus via `list`, interop web↔CLI (même schéma JSON)",
+      "- **Workflows typiques** en tableau (prédictions → `predict --json`, règles commencées → `add-period --start $(date +%F)`, etc.)",
+      "",
+      "**Vérification** : frontmatter validé par parser YAML (name conforme au schéma `^[a-z0-9]+(-[a-z0-9]+)*$` et identique au nom du dossier). La session courante ne le voit pas encore — il faut taper **`/reload`** dans Vibe (ou ouvrir une nouvelle session dans ce dossier) pour que le skill `mycycle` soit découvert via `.vibe/skills/` (project scope). Il sera aussi invocable manuellement avec `/mycycle`.",
+      "",
+      "README et PLANNING.md mis à jour (G1 ✅, G2 ✅).",
+      "",
+      "**Prochaine étape suggérée** : les finitions web P0 — **A2** (éditer/supprimer une période dans l'UI), **A4** (bouton « règles commencent aujourd'hui »), **F4** (mode sombre réellement câblé). Ou bien **H1** (tests unitaires `node --test` sur les utils). Lequel ?"
+    ]
+  }
+}
