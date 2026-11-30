@@ -1,0 +1,32 @@
+{
+  "seq": 545,
+  "received_at": "2026-11-30T10:13:15.699855+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "RpdDJq9Ko",
+    "tool_input": {
+      "timeout": 60,
+      "command": "cd /home/debian/miniproj/mini-project-template && git add events/8662eb7b-788b-e3c1-40c1-1945384d0b26/ && git commit --no-edit"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && git add events/8662eb7b-788b-e3c1-40c1-1945384d0b26/ && git commit --no-edit",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "[main 5266814] Merge remote-tracking branch 'origin/main'",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}
