@@ -1,0 +1,25 @@
+{
+  "seq": 222,
+  "received_at": "2026-11-27T09:14:54.351678+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "mhVvP1thj",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "old_string": [
+        "| G1 | **CLI Node** `cli/mycycle.js` : `today`, `predict`, `add-period`, `add-symptom`, `list`, `stats`, `export`, `import` — même logique métier (`src/utils/`) réutilisée, données dans un fichier JSON (`--file`, défaut `~/.mycycle/data.json`) au même format que l'export web | P0 | 🔴 |",
+        "| G2 | **Skill Vibe** `skills/mycycle/SKILL.md` : enseigne à l'agent quand/how utiliser la CLI | P1 | 🔴 |"
+      ],
+      "new_string": [
+        "| G1 | **CLI Node** `cli/mycycle.js` : `today`, `predict`, `add-period`, `add-symptom`, `list`, `stats`, `export`, `import` — même logique métier (`src/utils/`) réutilisée, données dans un fichier JSON (`--file`, défaut `~/.mycycle/data.json`) au même format que l'export web | P0 | ✅ |",
+        "| G2 | **Skill Vibe** `.vibe/skills/mycycle/SKILL.md` (+ `references/commands.md`) : enseigne à l'agent quand/how utiliser la CLI | P1 | ✅ |"
+      ]
+    }
+  }
+}

@@ -6,7 +6,15 @@ import React, {
   useState,
   useCallback,
 } from 'react';
-import { DEFAULT_SETTINGS, STORAGE_KEY } from '../constants/cycle.js';
+import { STORAGE_KEY } from '../constants/cycle.js';
+import {
+  EMPTY_DATA,
+  normalizeData,
+  createPeriod,
+  createSymptom,
+  sortPeriods,
+  sortSymptoms,
+} from '../utils/storage.js';
 import {
   calculateCycleStats,
   calculateSymptomStats,
@@ -16,32 +24,6 @@ import {
 } from '../utils/cycle.js';
 
 const CycleContext = createContext(null);
-
-const EMPTY_DATA = {
-  periods: [],
-  symptoms: [],
-  settings: { ...DEFAULT_SETTINGS },
-};
-
-/**
- * Normalise les données relues depuis le localStorage :
- * les anciennes versions stockaient sévérité/flux en majuscules
- * (ex: 'MEDIUM') — on les remet en minuscules ('medium').
- */
-function normalizeData(data) {
-  if (!data || typeof data !== 'object') return EMPTY_DATA;
-  return {
-    periods: (data.periods || []).map((p) => ({
-      ...p,
-      flowLevel: (p.flowLevel || 'medium').toLowerCase(),
-    })),
-    symptoms: (data.symptoms || []).map((s) => ({
-      ...s,
-      severity: (s.severity || 'medium').toLowerCase(),
-    })),
-    settings: { ...DEFAULT_SETTINGS, ...(data.settings || {}) },
-  };
-}
 
 function loadStoredData() {
   try {
@@ -87,18 +69,10 @@ export function CycleProvider({ children }) {
 
   const addPeriod = useCallback(
     ({ startDate, endDate = null, flowLevel = 'medium' }) => {
-      const newPeriod = {
-        id: Date.now().toString(),
-        startDate,
-        endDate,
-        flowLevel,
-        createdAt: new Date().toISOString(),
-      };
+      const newPeriod = createPeriod({ startDate, endDate, flowLevel });
       updateData((prev) => ({
         ...prev,
-        periods: [...prev.periods, newPeriod].sort(
-          (a, b) => new Date(a.startDate) - new Date(b.startDate)
-        ),
+        periods: sortPeriods([...prev.periods, newPeriod]),
       }));
     },
     [updateData]
@@ -132,19 +106,10 @@ export function CycleProvider({ children }) {
 
   const addSymptom = useCallback(
     ({ date, type, severity = 'medium', notes = '' }) => {
-      const newSymptom = {
-        id: Date.now().toString(),
-        date,
-        type,
-        severity,
-        notes,
-        createdAt: new Date().toISOString(),
-      };
+      const newSymptom = createSymptom({ date, type, severity, notes });
       updateData((prev) => ({
         ...prev,
-        symptoms: [...prev.symptoms, newSymptom].sort(
-          (a, b) => new Date(b.date) - new Date(a.date)
-        ),
+        symptoms: sortSymptoms([...prev.symptoms, newSymptom]),
       }));
     },
     [updateData]

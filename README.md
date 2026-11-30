@@ -109,6 +109,8 @@ node cli/mycycle.js <commande> [options]
 ### Commandes disponibles
 
 | Commande | Description | Exemple |
+
+| Commande | Description | Exemple |
 |----------|-------------|---------|
 | `today` | Affiche les informations du jour (phase, prédictions, symptômes) | `node cli/mycycle.js today` |
 | `predict` | Affiche les prédictions (prochaines règles, ovulation, fenêtre fertile) | `node cli/mycycle.js predict` |

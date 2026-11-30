@@ -87,8 +87,8 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 ### G. Utilisable par un agent (OBLIGATION DU SUJET)
 | # | Fonctionnalité | Priorité | Statut |
 |---|---|---|---|
-| G1 | **CLI Node** `cli/mycycle.js` : `today`, `predict`, `add-period`, `add-symptom`, `list`, `stats`, `export`, `import` — même logique métier (`src/utils/`) réutilisée, données dans un fichier JSON (`--file`, défaut `~/.mycycle/data.json`) au même format que l'export web | P0 | 🔴 |
-| G2 | **Skill Vibe** `skills/mycycle/SKILL.md` : enseigne à l'agent quand/how utiliser la CLI | P1 | 🔴 |
+| G1 | **CLI Node** `cli/mycycle.js` : `today`, `predict`, `add-period`, `add-symptom`, `list`, `stats`, `export`, `import` — même logique métier (`src/utils/`) réutilisée, données dans un fichier JSON (`--file`, défaut `~/.mycycle/data.json`) au même format que l'export web | P0 | ✅ |
+| G2 | **Skill Vibe** `.vibe/skills/mycycle/SKILL.md` (+ `references/commands.md`) : enseigne à l'agent quand/how utiliser la CLI | P1 | ✅ |
 | G3 | Serveur MCP (alternative à la CLI) | P3 | ⚪ (CLI suffit) |
 
 ### H. Qualité & livrables

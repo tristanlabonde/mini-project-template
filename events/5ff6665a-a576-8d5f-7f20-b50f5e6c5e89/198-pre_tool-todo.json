@@ -1,0 +1,55 @@
+{
+  "seq": 198,
+  "received_at": "2026-11-27T09:07:32.063447+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "vibe.todo",
+    "tool_call_id": "j84ffoc2A",
+    "tool_input": {
+      "action": "write",
+      "todos": [
+        {
+          "id": "1",
+          "content": "Créer src/utils/storage.js (EMPTY_DATA, normalizeData, factories) partagé web/CLI",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "2",
+          "content": "Refactoriser CycleContext.jsx pour utiliser storage.js",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "3",
+          "content": "Créer cli/store.js (fichier JSON ~/.mycycle/data.json, --file)",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "4",
+          "content": "Créer cli/mycycle.js (today, predict, add/edit/delete, list, stats, export/import, reset, --json)",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "5",
+          "content": "Ajouter script npm run cli + tester toutes les commandes à la main",
+          "status": "completed",
+          "priority": "high"
+        },
+        {
+          "id": "6",
+          "content": "Vérifier npm run build (web non cassé) + README section CLI + commit",
+          "status": "completed",
+          "priority": "high"
+        }
+      ]
+    }
+  }
+}

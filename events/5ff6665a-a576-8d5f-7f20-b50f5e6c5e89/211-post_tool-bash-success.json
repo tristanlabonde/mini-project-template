@@ -1,0 +1,45 @@
+{
+  "seq": 211,
+  "received_at": "2026-11-27T09:14:05.814585+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "eisgUcOKd",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cat ~/.vibe/config.toml 2>/dev/null | head -40 ; echo \"---\" ; ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/ && which vibe && vibe skill list 2>&1 | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cat ~/.vibe/config.toml 2>/dev/null | head -40 ; echo \"---\" ; ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/ && which vibe && vibe skill list 2>&1 | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "theme = \"auto\"",
+        "---",
+        "total 20",
+        "drwxrwxr-x  4 tcollemiche tcollemiche 4096 nov.  27 10:13 .",
+        "drwxrwxr-x 10 tcollemiche tcollemiche 4096 nov.  27 10:14 ..",
+        "drwxrwxr-x  2 tcollemiche tcollemiche 4096 nov.  19 17:21 hooks",
+        "-rw-rw-r--  1 tcollemiche tcollemiche 1853 nov.  19 17:21 hooks.toml",
+        "drwxrwxr-x  3 tcollemiche tcollemiche 4096 nov.  27 10:13 skills",
+        "/home/tcollemiche/.local/bin/vibe",
+        "error: unexpected value 'list' for '[INITIAL_PROMPT]' found; no more were expected",
+        "",
+        "Usage: vibe [OPTIONS] [INITIAL_PROMPT] [COMMAND]",
+        "",
+        "For more information, try '--help'.",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 7862
+  }
+}

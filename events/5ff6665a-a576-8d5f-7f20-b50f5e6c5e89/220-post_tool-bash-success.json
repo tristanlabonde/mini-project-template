@@ -1,0 +1,69 @@
+{
+  "seq": 220,
+  "received_at": "2026-11-27T09:14:26.594470+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "SX6ANvCmq",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && python3 -c \"",
+        "import re, sys",
+        "content = open('.vibe/skills/mycycle/SKILL.md').read()",
+        "m = re.match(r'^---\\n(.*?)\\n---\\n', content, re.S)",
+        "assert m, 'pas de frontmatter'",
+        "try:",
+        "    import yaml",
+        "    fm = yaml.safe_load(m.group(1))",
+        "except ImportError:",
+        "    fm = dict(re.findall(r'^(\\w[\\w-]*):\\s*(.+)$', m.group(1), re.M))",
+        "print('frontmatter:', fm)",
+        "assert re.match(r'^[a-z0-9]+(-[a-z0-9]+)*$', fm['name']), 'name invalide'",
+        "assert fm['name'] == 'mycycle', 'name != dossier'",
+        "assert 1 <= len(fm['description']) <= 1024, 'description invalide'",
+        "print('OK: name + description valides, conforme au schema')",
+        "\" && find .vibe/skills -type f"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && python3 -c \"",
+        "import re, sys",
+        "content = open('.vibe/skills/mycycle/SKILL.md').read()",
+        "m = re.match(r'^---\\n(.*?)\\n---\\n', content, re.S)",
+        "assert m, 'pas de frontmatter'",
+        "try:",
+        "    import yaml",
+        "    fm = yaml.safe_load(m.group(1))",
+        "except ImportError:",
+        "    fm = dict(re.findall(r'^(\\w[\\w-]*):\\s*(.+)$', m.group(1), re.M))",
+        "print('frontmatter:', fm)",
+        "assert re.match(r'^[a-z0-9]+(-[a-z0-9]+)*$', fm['name']), 'name invalide'",
+        "assert fm['name'] == 'mycycle', 'name != dossier'",
+        "assert 1 <= len(fm['description']) <= 1024, 'description invalide'",
+        "print('OK: name + description valides, conforme au schema')",
+        "\" && find .vibe/skills -type f"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "frontmatter: {'name': 'mycycle', 'description': 'Use this skill whenever the user talks about their menstrual cycle, periods, symptoms, ovulation, fertility window, or asks to log / read / predict cycle data in this project. MyCycle ships a React web app (npm run dev) and a Node CLI (npm run cli) that share the same business logic in src/utils/ — agents must use the CLI to read or write cycle data.'}",
+        "OK: name + description valides, conforme au schema",
+        ".vibe/skills/mycycle/references/commands.md",
+        ".vibe/skills/mycycle/SKILL.md",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3193
+  }
+}
