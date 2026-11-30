@@ -1,573 +1,773 @@
 #!/usr/bin/env node
-// ============================================================
-// MyCycle CLI — interface en ligne de commande (utilisable par
-// un agent) pour suivre le cycle menstruel.
-//
-// Usage :
-//   node cli/mycycle.js <commande> [options]
-//   npm run cli -- <commande> [options]
-//
-// Options globales (toutes commandes) :
-//   --file <chemin>   fichier de données JSON (défaut: ~/.mycycle/data.json)
-//   --json            sortie JSON brute (pour scripts / agents)
-//
-// Le fichier de données a le même format que l'export de l'app web :
-// il suffit d'importer l'export web avec `mycycle import <fichier>`.
-// ============================================================
 
-import fs from 'node:fs';
-import {
-  PHASE_INFO,
-  FLOW_LEVELS,
-  FLOW_LABELS,
-  SEVERITY_LEVELS,
-  SEVERITY_LABELS,
-  SYMPTOM_BY_ID,
-  SYMPTOM_CATEGORIES,
-} from '../src/constants/cycle.js';
-import {
-  calculateCycleStats,
-  calculateSymptomStats,
-  getCurrentCyclePhase,
-  getCycleDay,
-  getPredictions,
-  isPeriodDay,
-  getPeriodLength,
-} from '../src/utils/cycle.js';
-import {
-  formatDate,
-  formatShortDate,
-  toLocalISODate,
-  daysBetween,
-  startOfDay,
-} from '../src/utils/dates.js';
-import {
-  normalizeData,
-  createPeriod,
-  createSymptom,
-  sortPeriods,
-  sortSymptoms,
-} from '../src/utils/storage.js';
-import { defaultDataFile, loadData, saveData, removeDataFile } from './store.js';
+// =============================================================================
+// MyCycle CLI - Interface en ligne de commande
+// Utilise la même logique métier que l'application web (src/utils/)
+// Stockage : fichier JSON (défaut : ~/.mycycle/data.json)
+// =============================================================================
 
-// ------------------------------------------------------------
-// Mini parseur d'arguments : positionnels + --options
-// ------------------------------------------------------------
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { argv, exit } from 'node:process';
 
-function parseArgs(args) {
-  const positional = [];
+// =============================================================================
+// Configuration et constants
+// =============================================================================
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const PROJECT_ROOT = resolve(__dirname, '..');
+
+// Importer les modules ESM depuis src/utils/
+let cycleUtils, datesUtils, constants;
+
+async function loadUtils() {
+  try {
+    const utilsPath = resolve(PROJECT_ROOT, 'src/utils/cycle.js');
+    const datesPath = resolve(PROJECT_ROOT, 'src/utils/dates.js');
+    const constantsPath = resolve(PROJECT_ROOT, 'src/constants/cycle.js');
+    
+    const cycleModule = await import(`file://${utilsPath}`);
+    const datesModule = await import(`file://${datesPath}`);
+    const constantsModule = await import(`file://${constantsPath}`);
+    
+    cycleUtils = cycleModule;
+    datesUtils = datesModule;
+    constants = constantsModule;
+  } catch (error) {
+    console.error('Erreur : Impossible de charger les modules utils.');
+    console.error('Assurez-vous que src/utils/cycle.js, src/utils/dates.js et src/constants/cycle.js existent.');
+    console.error('Executez depuis la racine du projet : node cli/mycycle.js [command]');
+    exit(1);
+  }
+}
+
+// Structure des données (même format que l'app web)
+const DEFAULT_DATA = {
+  periods: [],
+  symptoms: [],
+  settings: {
+    averageCycleLength: 28,
+    averagePeriodLength: 5,
+    lastPeriodStart: null,
+    notificationsEnabled: true,
+    darkMode: false,
+  },
+};
+
+// =============================================================================
+// Gestion du stockage fichier JSON
+// =============================================================================
+
+function getDefaultDataPath() {
+  return join(process.env.HOME || process.env.USERPROFILE || '/', '.mycycle', 'data.json');
+}
+
+function ensureDirectory(filePath) {
+  const dir = dirname(filePath);
+  if (!existsSync(dir)) {
+    mkdirSync(dir, { recursive: true });
+  }
+}
+
+function loadData(filePath) {
+  if (!existsSync(filePath)) {
+    ensureDirectory(filePath);
+    return JSON.parse(JSON.stringify(DEFAULT_DATA));
+  }
+  try {
+    const raw = readFileSync(filePath, 'utf-8');
+    return JSON.parse(raw);
+  } catch (error) {
+    console.error(`Erreur de lecture du fichier : ${filePath}`);
+    console.error(error.message);
+    exit(1);
+  }
+}
+
+function saveData(filePath, data) {
+  ensureDirectory(filePath);
+  try {
+    writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+  } catch (error) {
+    console.error(`Erreur d ecriture du fichier : ${filePath}`);
+    console.error(error.message);
+    exit(1);
+  }
+}
+
+// =============================================================================
+// Formatage de sortie
+// =============================================================================
+
+function formatDate(date) {
+  if (!date) return 'N/A';
+  return new Date(date).toLocaleDateString('fr-FR', {
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+  });
+}
+
+function formatShortDate(date) {
+  if (!date) return 'N/A';
+  return new Date(date).toLocaleDateString('fr-FR', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+}
+
+function formatFlowLevel(level) {
+  const labels = constants?.FLOW_LABELS || { light: 'Leger', medium: 'Normal', heavy: 'Abondant', spotting: 'Spotting' };
+  return labels[level] || level;
+}
+
+function formatSeverity(level) {
+  const labels = constants?.SEVERITY_LABELS || { mild: 'Leger', medium: 'Modere', severe: 'Severe' };
+  return labels[level] || level;
+}
+
+function formatPhase(phase) {
+  const info = constants?.PHASE_INFO || {};
+  return info[phase]?.name || phase;
+}
+
+function formatSymptomName(symptomId) {
+  const symptom = constants?.SYMPTOM_BY_ID?.[symptomId];
+  return symptom?.name || symptomId;
+}
+
+// =============================================================================
+// Parsing des arguments
+// =============================================================================
+
+// Options globales (peuvent etre n'importe ou dans argv)
+const GLOBAL_OPTIONS = ['--file', '-h', '--help', '-v', '--version', '-j', '--json', '-f', '--force'];
+
+function parseArguments(allArgs) {
+  const globalOptions = {
+    file: null,
+    help: false,
+    version: false,
+    json: false,
+    force: false,
+  };
+  let command = null;
+  let commandArgs = [];
+  
+  // Premier passage : extraire toutes les options globales
+  const remainingArgs = [];
+  let i = 2; // Sauter 'node' et 'cli/mycycle.js'
+  
+  while (i < allArgs.length) {
+    const arg = allArgs[i];
+    
+    if (arg === '--file' && i + 1 < allArgs.length && !allArgs[i + 1].startsWith('-')) {
+      globalOptions.file = allArgs[i + 1];
+      i += 2;
+    } else if (arg === '-h' || arg === '--help') {
+      globalOptions.help = true;
+      i += 1;
+    } else if (arg === '-v' || arg === '--version') {
+      globalOptions.version = true;
+      i += 1;
+    } else if (arg === '-j' || arg === '--json') {
+      globalOptions.json = true;
+      i += 1;
+    } else if (arg === '-f' || arg === '--force') {
+      globalOptions.force = true;
+      i += 1;
+    } else {
+      // Ce n'est pas une option globale, c'est soit la commande soit ses arguments
+      remainingArgs.push(arg);
+      i += 1;
+    }
+  }
+  
+  // Extraire la commande du reste des arguments
+  if (remainingArgs.length > 0) {
+    command = remainingArgs[0];
+    commandArgs = remainingArgs.slice(1);
+  }
+  
+  return { globalOptions, command, commandArgs };
+}
+
+function parseCommandArgs(commandArgs) {
   const options = {};
-  for (let i = 0; i < args.length; i++) {
-    const a = args[i];
-    if (a.startsWith('--')) {
-      const body = a.slice(2);
-      const eq = body.indexOf('=');
-      if (eq !== -1) {
-        options[body.slice(0, eq)] = body.slice(eq + 1);
-      } else if (i + 1 < args.length && !args[i + 1].startsWith('--')) {
-        options[body] = args[++i];
+  const positional = [];
+  
+  let i = 0;
+  while (i < commandArgs.length) {
+    const arg = commandArgs[i];
+    
+    if (arg.startsWith('--')) {
+      const flagName = arg.substring(2);
+      if (i + 1 < commandArgs.length && !commandArgs[i + 1].startsWith('-')) {
+        options[flagName] = commandArgs[i + 1];
+        i += 2;
       } else {
-        options[body] = true;
+        options[flagName] = true;
+        i += 1;
       }
     } else {
-      positional.push(a);
+      positional.push(arg);
+      i += 1;
     }
   }
-  return { positional, options };
+  
+  return { options, positional };
 }
 
-class CliError extends Error {}
+// =============================================================================
+// Commandes CLI
+// =============================================================================
 
-function requireOption(options, name) {
-  const v = options[name];
-  if (v === undefined || v === true || v === '') {
-    throw new CliError(`Option --${name} requise (ex: --${name} 2026-11-27)`);
-  }
-  return v;
+function printHelp() {
+  console.log(`
+MyCycle CLI - Outil de suivi du cycle menstruel en ligne de commande
+
+Usage: node cli/mycycle.js [global-options] <command> [command-options]
+
+Global Options (avant la commande):
+  --file <path>     Chemin vers le fichier de donnees (defaut: ~/.mycycle/data.json)
+  --help, -h        Affiche cette aide
+  --version, -v     Affiche la version
+  --json, -j        Sortie au format JSON
+  --force, -f       Force (pour les commandes dangereuses)
+
+Commands:
+  today              Affiche la phase et le jour du cycle aujourd'hui
+  predict            Affiche les predictions (prochaines regles, ovulation, fenetre fertile)
+  add-period         Ajoute une periode (regles)
+  add-symptom        Ajoute un symptome
+  list <type>        Liste les periods ou symptomes (type: periods, symptoms)
+  stats              Affiche les statistiques du cycle et des symptomes
+  export [file]      Exporte les donnees vers un fichier JSON
+  import <file>      Importe les donnees depuis un fichier JSON
+  settings           Affiche/modifie les parametres
+  clear              Supprime toutes les donnees (avec confirmation)
+
+Command Options for add-period:
+  --start <date>    Date de debut (YYYY-MM-DD)
+  --end <date>      Date de fin (YYYY-MM-DD)
+  --flow <level>    Niveau de flux (light, medium, heavy, spotting)
+
+Command Options for add-symptom:
+  --date <date>     Date (YYYY-MM-DD)
+  --type <symptom>  Type de symptome (ex: cramps, headache)
+  --severity <lev>  Severite (mild, medium, severe)
+  --notes <text>    Notes optionnelles
+
+Examples:
+  node cli/mycycle.js today
+  node cli/mycycle.js --json today
+  node cli/mycycle.js --file ./mydata.json add-period --start 2026-11-27 --end 2026-11-30 --flow heavy
+  node cli/mycycle.js add-symptom --date 2026-11-28 --type cramps --severity severe --notes "Tres fortes"
+  node cli/mycycle.js list periods
+  node cli/mycycle.js stats
+  node cli/mycycle.js export backup.json
+
+Donnees stockees au format : { periods: [...], symptoms: [...], settings: {...} }
+Ce format est compatible avec l'export/import de l'application web.
+`);
 }
 
-/** Valide une date au format strict YYYY-MM-DD (heure locale). */
-function parseISODate(str, optName = 'date') {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(str)) {
-    throw new CliError(`--${optName} invalide : "${str}" (format attendu : YYYY-MM-DD)`);
-  }
-  const d = new Date(`${str}T00:00:00`);
-  if (Number.isNaN(d.getTime()) || toLocalISODate(d) !== str) {
-    throw new CliError(`--${optName} invalide : "${str}" n'est pas une date réelle`);
-  }
-  return str;
+function printVersion() {
+  console.log('MyCycle CLI v1.0.0');
+  console.log('Application de suivi du cycle menstruel');
 }
 
-function parseFlow(flow) {
-  const f = String(flow || 'medium').toLowerCase();
-  if (!FLOW_LEVELS.some((l) => l.id === f)) {
-    throw new CliError(
-      `Niveau de flux invalide : "${flow}". Valeurs : ${FLOW_LEVELS.map((l) => l.id).join(', ')}`
-    );
+function parseDate(dateStr) {
+  if (!dateStr) return null;
+  
+  if (/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
+    const [year, month, day] = dateStr.split('-');
+    return new Date(year, month - 1, day);
   }
-  return f;
+  
+  if (/^\d{2}\/\d{2}\/\d{4}$/.test(dateStr)) {
+    const [day, month, year] = dateStr.split('/');
+    return new Date(year, month - 1, day);
+  }
+  
+  const parsed = new Date(dateStr);
+  if (!isNaN(parsed.getTime())) {
+    return parsed;
+  }
+  
+  console.error(`Format de date invalide : ${dateStr}`);
+  console.log('Formats supportes : YYYY-MM-DD ou DD/MM/YYYY');
+  exit(1);
 }
 
-function parseSeverity(sev) {
-  const s = String(sev || 'medium').toLowerCase();
-  if (!SEVERITY_LEVELS.some((l) => l.id === s)) {
-    throw new CliError(
-      `Sévérité invalide : "${sev}". Valeurs : ${SEVERITY_LEVELS.map((l) => l.id).join(', ')}`
-    );
-  }
-  return s;
-}
-
-function parseSymptomType(type) {
-  const t = String(type || '').toLowerCase();
-  if (!SYMPTOM_BY_ID[t]) {
-    throw new CliError(
-      `Type de symptôme inconnu : "${type}". Voir la liste avec : mycycle list symptom-types`
-    );
-  }
-  return t;
-}
-
-// ------------------------------------------------------------
-// Sortie : texte lisible ou JSON (--json)
-// ------------------------------------------------------------
-
-const useColor = process.stdout.isTTY;
-const c = {
-  bold: (s) => (useColor ? `\x1b[1m${s}\x1b[0m` : s),
-  dim: (s) => (useColor ? `\x1b[2m${s}\x1b[0m` : s),
-  red: (s) => (useColor ? `\x1b[31m${s}\x1b[0m` : s),
-  green: (s) => (useColor ? `\x1b[32m${s}\x1b[0m` : s),
-  cyan: (s) => (useColor ? `\x1b[36m${s}\x1b[0m` : s),
-};
-
-function output(options, text, jsonData) {
+function cmdToday(data, filePath, options) {
+  const cycleDay = cycleUtils.getCycleDay(data);
+  const currentPhase = cycleUtils.getCurrentCyclePhase(data);
+  const predictions = cycleUtils.getPredictions(data);
+  
   if (options.json) {
-    process.stdout.write(JSON.stringify(jsonData, null, 2) + '\n');
+    console.log(JSON.stringify({
+      cycleDay,
+      phase: currentPhase,
+      phaseName: formatPhase(currentPhase),
+      predictions: predictions ? {
+        nextPeriod: predictions.nextPeriod ? formatShortDate(predictions.nextPeriod) : null,
+        ovulation: predictions.ovulation ? formatShortDate(predictions.ovulation) : null,
+        fertileWindow: predictions.fertileWindow ? {
+          start: formatShortDate(predictions.fertileWindow.start),
+          end: formatShortDate(predictions.fertileWindow.end),
+        } : null,
+      } : null,
+    }, null, 2));
+    return;
+  }
+  
+  console.log('\n AUJOURD HUI');
+  console.log('='.repeat(50));
+  console.log(`   Jour du cycle : ${cycleDay || 'N/A'}`);
+  console.log(`   Phase          : ${formatPhase(currentPhase)}`);
+  
+  if (predictions) {
+    console.log('\n PRDICTIONS');
+    console.log('='.repeat(50));
+    if (predictions.nextPeriod) {
+      const days = Math.ceil((predictions.nextPeriod - new Date()) / (1000 * 60 * 60 * 24));
+      console.log(`   Prochaines regles : ${formatDate(predictions.nextPeriod)} (dans ${days} jours)`);
+    }
+    if (predictions.ovulation) {
+      const days = Math.ceil((predictions.ovulation - new Date()) / (1000 * 60 * 60 * 24));
+      console.log(`   Ovulation        : ${formatDate(predictions.ovulation)} (dans ${days} jours)`);
+    }
+    if (predictions.fertileWindow) {
+      const startDays = Math.ceil((predictions.fertileWindow.start - new Date()) / (1000 * 60 * 60 * 24));
+      const endDays = Math.ceil((predictions.fertileWindow.end - new Date()) / (1000 * 60 * 60 * 24));
+      console.log(`   Fenetre fertile  : ${formatShortDate(predictions.fertileWindow.start)} -> ${formatShortDate(predictions.fertileWindow.end)}`);
+      console.log(`                     (${startDays} a ${endDays} jours)`);
+    }
+  }
+  console.log('');
+}
+
+function cmdPredict(data, filePath, options) {
+  const predictions = cycleUtils.getPredictions(data);
+  const cycleStats = cycleUtils.calculateCycleStats(data.periods);
+  
+  if (options.json) {
+    console.log(JSON.stringify({
+      predictions: predictions ? {
+        nextPeriod: predictions.nextPeriod ? formatShortDate(predictions.nextPeriod) : null,
+        ovulation: predictions.ovulation ? formatShortDate(predictions.ovulation) : null,
+        fertileWindow: predictions.fertileWindow ? {
+          start: formatShortDate(predictions.fertileWindow.start),
+          end: formatShortDate(predictions.fertileWindow.end),
+        } : null,
+      } : null,
+      cycleStats,
+    }, null, 2));
+    return;
+  }
+  
+  if (!predictions) {
+    console.log('\n Aucune periode enregistree. Impossible de faire des predictions.');
+    console.log('   Utilisez "add-period" pour enregistrer une periode.');
+    return;
+  }
+
+  console.log('\n PRDICTIONS DU CYCLE');
+  console.log('='.repeat(50));
+  console.log(`   Duree moyenne du cycle : ${cycleStats.averageCycleLength || data.settings.averageCycleLength} jours`);
+  console.log(`   Regularite              : ${cycleStats.regularity || 'N/A'}`);
+  console.log('');
+  console.log(`   Prochaines regles : ${predictions.nextPeriod ? formatDate(predictions.nextPeriod) : 'N/A'}`);
+  console.log(`   Ovulation        : ${predictions.ovulation ? formatDate(predictions.ovulation) : 'N/A'}`);
+  if (predictions.fertileWindow) {
+    console.log(`   Fenetre fertile  : ${formatShortDate(predictions.fertileWindow.start)} -> ${formatShortDate(predictions.fertileWindow.end)}`);
+  }
+  console.log('');
+}
+
+function cmdAddPeriod(data, filePath, commandArgs, options) {
+  const { options: flags } = parseCommandArgs(commandArgs);
+  
+  let startDate = flags.start ? parseDate(flags.start) : null;
+  let endDate = flags.end ? parseDate(flags.end) : null;
+  let flowLevel = flags.flow || 'medium';
+  
+  if (!startDate) {
+    console.error('La date de debut est obligatoire.');
+    console.log('Usage: mycycle add-period --start YYYY-MM-DD [--end YYYY-MM-DD] [--flow light|medium|heavy|spotting]');
+    exit(1);
+  }
+  
+  startDate = datesUtils.startOfDay(startDate);
+  if (endDate) {
+    endDate = datesUtils.startOfDay(endDate);
+  }
+  
+  if (endDate && startDate > endDate) {
+    console.error('La date de fin doit etre apres la date de debut.');
+    exit(1);
+  }
+  
+  const validFlows = ['light', 'medium', 'heavy', 'spotting'];
+  if (!validFlows.includes(flowLevel)) {
+    console.error(`Niveau de flux invalide : ${flowLevel}`);
+    console.log(`Valides : ${validFlows.join(', ')}`);
+    exit(1);
+  }
+  
+  const newPeriod = {
+    id: Date.now().toString(),
+    startDate: startDate.toISOString(),
+    endDate: endDate ? endDate.toISOString() : null,
+    flowLevel,
+    createdAt: new Date().toISOString(),
+  };
+  
+  data.periods.push(newPeriod);
+  data.periods.sort((a, b) => new Date(a.startDate) - new Date(b.startDate));
+  
+  saveData(filePath, data);
+  
+  if (options.json) {
+    console.log(JSON.stringify(newPeriod, null, 2));
   } else {
-    process.stdout.write(text + '\n');
+    console.log('\n Periode ajoutee avec succes !');
+    console.log(`   Debut     : ${formatDate(newPeriod.startDate)}`);
+    console.log(`   Fin       : ${newPeriod.endDate ? formatDate(newPeriod.endDate) : 'En cours'}`);
+    console.log(`   Flux      : ${formatFlowLevel(newPeriod.flowLevel)}`);
+    console.log(`   ID        : ${newPeriod.id}`);
   }
 }
 
-// ------------------------------------------------------------
-// Commandes
-// ------------------------------------------------------------
-
-const commands = {
-  help: {
-    usage: 'help',
-    description: 'Affiche cette aide',
-    run() {
-      process.stdout.write(HELP_TEXT);
-    },
-  },
-
-  today: {
-    usage: 'today [--file F] [--json]',
-    description: "Résumé du jour : jour du cycle, phase, périodes en cours, symptômes du jour, prédictions",
-    run({ options, data }) {
-      const today = new Date();
-      const phase = getCurrentCyclePhase(data);
-      const info = PHASE_INFO[phase];
-      const cycleDay = getCycleDay(data);
-      const predictions = getPredictions(data);
-      const todayPeriod = isPeriodDay(data.periods, today);
-      const todaySymptoms = data.symptoms.filter(
-        (s) => toLocalISODate(s.date) === toLocalISODate(today)
-      );
-
-      const json = {
-        date: toLocalISODate(today),
-        cycleDay,
-        phase,
-        phaseName: info.name,
-        isPeriodDay: todayPeriod,
-        symptoms: todaySymptoms,
-        predictions: predictions
-          ? {
-              nextPeriod: predictions.nextPeriod ? toLocalISODate(predictions.nextPeriod) : null,
-              daysUntilNextPeriod: predictions.nextPeriod
-                ? daysBetween(today, predictions.nextPeriod)
-                : null,
-              ovulation: predictions.ovulation ? toLocalISODate(predictions.ovulation) : null,
-              daysUntilOvulation: predictions.ovulation
-                ? daysBetween(today, predictions.ovulation)
-                : null,
-              fertileWindow: predictions.fertileWindow
-                ? {
-                    start: toLocalISODate(predictions.fertileWindow.start),
-                    end: toLocalISODate(predictions.fertileWindow.end),
-                  }
-                : null,
-            }
-          : null,
-      };
-
-      const lines = [
-        c.bold(`📅 ${formatDate(today)}`),
-        cycleDay ? `Jour du cycle : ${c.bold(String(cycleDay))}` : 'Aucun cycle en cours (aucune période enregistrée)',
-        `Phase : ${info.icon} ${c.bold(info.name)} — ${info.description}`,
-        todayPeriod ? c.red('🩸 Règles en cours aujourd\'hui') : 'Pas de règles aujourd\'hui',
-      ];
-      if (todaySymptoms.length) {
-        lines.push('Symptômes du jour :');
-        for (const s of todaySymptoms) {
-          lines.push(
-            `  • ${SYMPTOM_BY_ID[s.type]?.name || s.type} (${SEVERITY_LABELS[s.severity] || s.severity})${s.notes ? ` — ${s.notes}` : ''}`
-          );
-        }
-      }
-      if (predictions?.nextPeriod) {
-        const d = daysBetween(today, predictions.nextPeriod);
-        lines.push(
-          `Prochaines règles prévues : ${formatShortDate(predictions.nextPeriod)} (${d === 0 ? "aujourd'hui" : d === 1 ? 'demain' : `dans ${d} jours`})`
-        );
-      }
-      if (predictions?.ovulation) {
-        const d = daysBetween(today, predictions.ovulation);
-        lines.push(
-          `Ovulation prévue : ${formatShortDate(predictions.ovulation)} (${d === 0 ? "aujourd'hui" : d < 0 ? `il y a ${-d} j` : d === 1 ? 'demain' : `dans ${d} jours`})`
-        );
-      }
-      output(options, lines.join('\n'), json);
-    },
-  },
-
-  predict: {
-    usage: 'predict [--file F] [--json]',
-    description: 'Prédictions : prochaines règles, ovulation, fenêtre fertile',
-    run({ options, data }) {
-      const predictions = getPredictions(data);
-      if (!predictions) {
-        throw new CliError('Aucune période enregistrée : impossible de prédire. Ajoutez-en une avec `add-period`.');
-      }
-      const today = new Date();
-      const json = {
-        nextPeriod: toLocalISODate(predictions.nextPeriod),
-        daysUntilNextPeriod: daysBetween(today, predictions.nextPeriod),
-        ovulation: toLocalISODate(predictions.ovulation),
-        daysUntilOvulation: daysBetween(today, predictions.ovulation),
-        fertileWindow: {
-          start: toLocalISODate(predictions.fertileWindow.start),
-          end: toLocalISODate(predictions.fertileWindow.end),
-        },
-      };
-      const lines = [
-        c.bold('🔮 Prédictions'),
-        `Prochaines règles : ${c.bold(formatDate(predictions.nextPeriod, { weekday: 'long', day: 'numeric', month: 'long' }))} (dans ${json.daysUntilNextPeriod} j)`,
-        `Ovulation : ${formatDate(predictions.ovulation, { weekday: 'long', day: 'numeric', month: 'long' })} (dans ${json.daysUntilOvulation} j)`,
-        `Fenêtre fertile : du ${formatShortDate(predictions.fertileWindow.start)} au ${formatShortDate(predictions.fertileWindow.end)}`,
-      ];
-      output(options, lines.join('\n'), json);
-    },
-  },
-
-  'add-period': {
-    usage: 'add-period --start YYYY-MM-DD [--end YYYY-MM-DD] [--flow light|medium|heavy|spotting] [--file F] [--json]',
-    description: 'Enregistre une période menstruelle',
-    run({ options, data }) {
-      const startDate = parseISODate(requireOption(options, 'start'), 'start');
-      const endDate = options.end ? parseISODate(options.end, 'end') : null;
-      const flowLevel = parseFlow(options.flow);
-      if (endDate && endDate < startDate) {
-        throw new CliError(`--end (${endDate}) doit être après --start (${startDate})`);
-      }
-      if (startDate > toLocalISODate(new Date())) {
-        throw new CliError(`--start (${startDate}) ne peut pas être dans le futur`);
-      }
-      const period = createPeriod({ startDate, endDate, flowLevel });
-      data.periods = sortPeriods([...data.periods, period]);
-
-      // avertissement de chevauchement (non bloquant)
-      const newStart = startOfDay(startDate);
-      const newEnd = endDate ? startOfDay(endDate) : newStart;
-      const overlap = data.periods.some((p) => {
-        if (p.id === period.id) return false;
-        const s = startOfDay(p.startDate);
-        const e = p.endDate ? startOfDay(p.endDate) : s;
-        return newStart <= e && newEnd >= s;
-      });
-
-      const json = { period, overlap };
-      const lines = [
-        `${c.green('✓')} Période enregistrée : du ${c.bold(formatShortDate(startDate))}${endDate ? ` au ${formatShortDate(endDate)}` : ''} — flux ${FLOW_LABELS[flowLevel]}${endDate ? ` (${getPeriodLength(period)} j)` : ''}`,
-        overlap ? c.red('⚠ cette période chevauche une période existante') : '',
-      ].filter(Boolean);
-      output(options, lines.join('\n'), json);
-      return { data };
-    },
-  },
-
-  'edit-period': {
-    usage: 'edit-period <id> [--start ...] [--end ...] [--flow ...] [--file F] [--json]',
-    description: 'Modifie une période existante (id affiché par `list periods`)',
-    run({ options, positional, data }) {
-      const id = positional[0];
-      if (!id) throw new CliError('Id de période requis (voir `list periods`)');
-      const period = data.periods.find((p) => p.id === id);
-      if (!period) throw new CliError(`Période "${id}" introuvable`);
-      if (options.start) period.startDate = parseISODate(options.start, 'start');
-      if (options.end) period.endDate = parseISODate(options.end, 'end');
-      if (options.end === '') period.endDate = null;
-      if (options.flow) period.flowLevel = parseFlow(options.flow);
-      if (period.endDate && period.endDate < period.startDate) {
-        throw new CliError('La date de fin doit être après la date de début');
-      }
-      data.periods = sortPeriods(data.periods);
-      const json = { period };
-      output(
-        options,
-        `${c.green('✓')} Période ${id} mise à jour : du ${formatShortDate(period.startDate)}${period.endDate ? ` au ${formatShortDate(period.endDate)}` : ''} — flux ${FLOW_LABELS[period.flowLevel]}`,
-        json
-      );
-      return { data };
-    },
-  },
-
-  'delete-period': {
-    usage: 'delete-period <id> [--file F] [--json]',
-    description: 'Supprime une période',
-    run({ options, positional, data }) {
-      const id = positional[0];
-      if (!id) throw new CliError('Id de période requis');
-      const before = data.periods.length;
-      data.periods = data.periods.filter((p) => p.id !== id);
-      if (data.periods.length === before) throw new CliError(`Période "${id}" introuvable`);
-      output(options, `${c.green('✓')} Période ${id} supprimée`, { deleted: id });
-      return { data };
-    },
-  },
-
-  'add-symptom': {
-    usage: 'add-symptom --date YYYY-MM-DD --type <id> [--severity mild|medium|severe] [--notes "..."] [--file F] [--json]',
-    description: 'Enregistre un symptôme (types : voir `list symptom-types`)',
-    run({ options, data }) {
-      const date = parseISODate(requireOption(options, 'date'), 'date');
-      const type = parseSymptomType(requireOption(options, 'type'));
-      const severity = parseSeverity(options.severity);
-      const notes = typeof options.notes === 'string' ? options.notes : '';
-      const symptom = createSymptom({ date, type, severity, notes });
-      data.symptoms = sortSymptoms([...data.symptoms, symptom]);
-      const json = { symptom };
-      const lines = [
-        `${c.green('✓')} Symptôme ajouté le ${formatShortDate(date)} : ${SYMPTOM_BY_ID[type].name} (${SEVERITY_LABELS[severity]})${notes ? ` — ${notes}` : ''}`,
-      ];
-      output(options, lines.join('\n'), json);
-      return { data };
-    },
-  },
-
-  'delete-symptom': {
-    usage: 'delete-symptom <id> [--file F] [--json]',
-    description: 'Supprime un symptôme',
-    run({ options, positional, data }) {
-      const id = positional[0];
-      if (!id) throw new CliError('Id de symptôme requis');
-      const before = data.symptoms.length;
-      data.symptoms = data.symptoms.filter((s) => s.id !== id);
-      if (data.symptoms.length === before) throw new CliError(`Symptôme "${id}" introuvable`);
-      output(options, `${c.green('✓')} Symptôme ${id} supprimé`, { deleted: id });
-      return { data };
-    },
-  },
-
-  list: {
-    usage: 'list periods|symptoms|symptom-types [--file F] [--json]',
-    description: 'Liste les périodes, les symptômes, ou les types de symptômes connus',
-    run({ options, positional, data }) {
-      const what = positional[0];
-      if (what === 'periods') {
-        const periods = sortPeriods(data.periods);
-        const json = { periods };
-        const lines = [c.bold(`🩸 ${periods.length} période(s) enregistrée(s)`)];
-        for (const p of periods) {
-          lines.push(
-            `  [${p.id}] du ${formatShortDate(p.startDate)}${p.endDate ? ` au ${formatShortDate(p.endDate)} (${getPeriodLength(p)} j)` : ' (en cours)'} — flux ${FLOW_LABELS[p.flowLevel] || p.flowLevel}`
-          );
-        }
-        output(options, lines.join('\n'), json);
-      } else if (what === 'symptoms') {
-        const symptoms = sortSymptoms(data.symptoms);
-        const json = { symptoms };
-        const lines = [c.bold(`💭 ${symptoms.length} symptôme(s) enregistré(s)`)];
-        for (const s of symptoms) {
-          lines.push(
-            `  [${s.id}] ${formatShortDate(s.date)} — ${SYMPTOM_BY_ID[s.type]?.name || s.type} (${SEVERITY_LABELS[s.severity] || s.severity})${s.notes ? ` — ${s.notes}` : ''}`
-          );
-        }
-        output(options, lines.join('\n'), json);
-      } else if (what === 'symptom-types') {
-        const lines = [c.bold('Types de symptômes connus :')];
-        const json = { categories: SYMPTOM_CATEGORIES };
-        for (const cat of SYMPTOM_CATEGORIES) {
-          lines.push(`${cat.name} :`);
-          for (const s of cat.symptoms) lines.push(`  ${s.id} — ${s.name}`);
-        }
-        output(options, lines.join('\n'), json);
-      } else {
-        throw new CliError('Précisez quoi lister : periods | symptoms | symptom-types');
-      }
-    },
-  },
-
-  stats: {
-    usage: 'stats [--file F] [--json]',
-    description: 'Statistiques du cycle et des symptômes',
-    run({ options, data }) {
-      const cycleStats = calculateCycleStats(data.periods);
-      const symptomStats = calculateSymptomStats(data.symptoms);
-      const phase = getCurrentCyclePhase(data);
-      const json = {
-        currentPhase: phase,
-        currentCycleDay: getCycleDay(data),
-        periodsCount: data.periods.length,
-        averageCycleLength: cycleStats.averageCycleLength,
-        averagePeriodLength: cycleStats.averagePeriodLength,
-        regularity: cycleStats.regularity,
-        cycleIntervals: cycleStats.intervals,
-        symptoms: symptomStats,
-      };
-      const lines = [
-        c.bold('📊 Statistiques'),
-        `Périodes enregistrées : ${data.periods.length}`,
-        `Durée moyenne du cycle : ${cycleStats.averageCycleLength ? cycleStats.averageCycleLength + ' j' : 'N/A'}`,
-        `Durée moyenne des règles : ${cycleStats.averagePeriodLength ? cycleStats.averagePeriodLength + ' j' : 'N/A'}`,
-        `Régularité : ${cycleStats.regularity || 'N/A'}`,
-        `Symptômes enregistrés : ${symptomStats.total}`,
-      ];
-      if (symptomStats.mostCommon.length) {
-        lines.push('Symptômes les plus fréquents :');
-        for (const m of symptomStats.mostCommon) {
-          lines.push(`  • ${SYMPTOM_BY_ID[m.type]?.name || m.type} : ${m.count}×`);
-        }
-      }
-      output(options, lines.join('\n'), json);
-    },
-  },
-
-  export: {
-    usage: 'export [--out fichier.json] [--file F]',
-    description: "Exporte les données en JSON (stdout si --out absent). Même format que l'export web.",
-    run({ options, data }) {
-      const json = JSON.stringify(normalizeData(data), null, 2);
-      if (options.out && options.out !== true) {
-        fs.writeFileSync(options.out, json + '\n', 'utf8');
-        if (!options.json) process.stdout.write(`${c.green('✓')} Données exportées dans ${options.out}\n`);
-        else process.stdout.write(JSON.stringify({ exported: options.out }) + '\n');
-      } else {
-        process.stdout.write(json + '\n');
-      }
-    },
-  },
-
-  import: {
-    usage: 'import <fichier.json> [--file F] [--json]',
-    description: "Importe des données JSON (remplace les données actuelles). Accepte un export web ou CLI.",
-    run({ options, positional, data }) {
-      const file = positional[0];
-      if (!file) throw new CliError('Chemin du fichier JSON requis');
-      if (!fs.existsSync(file)) throw new CliError(`Fichier introuvable : ${file}`);
-      let parsed;
-      try {
-        parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
-      } catch {
-        throw new CliError(`Fichier invalide (JSON attendu) : ${file}`);
-      }
-      const imported = normalizeData(parsed);
-      output(
-        options,
-        `${c.green('✓')} Données importées : ${imported.periods.length} période(s), ${imported.symptoms.length} symptôme(s)`,
-        { periods: imported.periods.length, symptoms: imported.symptoms.length }
-      );
-      return { data: imported };
-    },
-  },
-
-  reset: {
-    usage: 'reset --yes [--file F]',
-    description: 'Supprime toutes les données (demande --yes pour confirmer)',
-    run({ options, file }) {
-      if (!options.yes) {
-        throw new CliError('Confirmation requise : relancez avec `reset --yes`');
-      }
-      removeDataFile(file);
-      if (options.json) process.stdout.write(JSON.stringify({ reset: true }) + '\n');
-      else process.stdout.write(`${c.green('✓')} Toutes les données ont été supprimées (${file})\n`);
-    },
-  },
-};
-
-// ------------------------------------------------------------
-// Aide
-// ------------------------------------------------------------
-
-const HELP_TEXT = `
-${c.bold('MyCycle CLI')} — suivi de cycle menstruel en ligne de commande
-
-${c.bold('Commandes')}
-  today                          Résumé du jour (phase, jour du cycle, symptômes, prédictions)
-  predict                        Prochaines règles, ovulation, fenêtre fertile
-  add-period --start YYYY-MM-DD [--end YYYY-MM-DD] [--flow light|medium|heavy|spotting]
-  edit-period <id> [--start ...] [--end ...] [--flow ...]
-  delete-period <id>
-  add-symptom --date YYYY-MM-DD --type <id> [--severity mild|medium|severe] [--notes "..."]
-  delete-symptom <id>
-  list periods|symptoms|symptom-types
-  stats                          Moyennes, régularité, symptômes fréquents
-  export [--out fichier.json]    Export JSON (stdout si --out absent)
-  import <fichier.json>          Import JSON (remplace les données)
-  reset --yes                    Supprime toutes les données
-  help                           Cette aide
-
-${c.bold('Options globales')}
-  --file <chemin>   Fichier de données (défaut : ~/.mycycle/data.json)
-  --json            Sortie JSON brute (pour agents / scripts)
-
-${c.bold('Exemples')}
-  npm run cli -- today
-  npm run cli -- add-period --start 2026-11-24 --end 2026-11-28 --flow medium
-  npm run cli -- add-symptom --date 2026-11-27 --type cramps --severity severe --notes "douleurs fortes"
-  npm run cli -- list periods --json
-  npm run cli -- stats --file ./export-web.json
-
-${c.dim("Le fichier de données a le même format que l'export de l'app web (Paramètres > Données).")}
-`;
-
-// ------------------------------------------------------------
-// Point d'entrée
-// ------------------------------------------------------------
-
-function main() {
-  const argv = process.argv.slice(2);
-  if (argv.length === 0 || argv[0] === 'help' || argv[0] === '--help' || argv[0] === '-h') {
-    commands.help.run({ options: {} });
-    process.exit(0);
+function cmdAddSymptom(data, filePath, commandArgs, options) {
+  const { options: flags } = parseCommandArgs(commandArgs);
+  
+  let date = flags.date ? parseDate(flags.date) : null;
+  let type = flags.type || null;
+  let severity = flags.severity || 'medium';
+  let notes = flags.notes || '';
+  
+  if (!date) {
+    console.error('La date est obligatoire.');
+    console.log('Usage: mycycle add-symptom --date YYYY-MM-DD --type <symptom> [--severity mild|medium|severe] [--notes "..."]');
+    exit(1);
   }
-
-  const commandName = argv[0];
-  const command = commands[commandName];
-  if (!command) {
-    process.stderr.write(`Commande inconnue : "${commandName}". Lancez \`mycycle help\`.\n`);
-    process.exit(1);
+  if (!type) {
+    console.error('Le type de symptome est obligatoire.');
+    console.log('Symptomes disponibles :');
+    const symptoms = constants?.ALL_SYMPTOMS || [];
+    symptoms.forEach(s => console.log(`   - ${s.id} (${s.name})`));
+    exit(1);
   }
+  
+  date = datesUtils.startOfDay(date);
+  
+  const validSeverities = ['mild', 'medium', 'severe'];
+  if (!validSeverities.includes(severity)) {
+    console.error(`Niveau de severite invalide : ${severity}`);
+    console.log(`Valides : ${validSeverities.join(', ')}`);
+    exit(1);
+  }
+  
+  const newSymptom = {
+    id: Date.now().toString(),
+    date: date.toISOString(),
+    type,
+    severity,
+    notes,
+    createdAt: new Date().toISOString(),
+  };
+  
+  data.symptoms.push(newSymptom);
+  data.symptoms.sort((a, b) => new Date(b.date) - new Date(a.date));
+  
+  saveData(filePath, data);
+  
+  if (options.json) {
+    console.log(JSON.stringify(newSymptom, null, 2));
+  } else {
+    console.log('\n Symptome ajoute avec succes !');
+    console.log(`   Date      : ${formatDate(newSymptom.date)}`);
+    console.log(`   Type      : ${formatSymptomName(newSymptom.type)} (${newSymptom.type})`);
+    console.log(`   Severite  : ${formatSeverity(newSymptom.severity)}`);
+    if (newSymptom.notes) {
+      console.log(`   Notes     : ${newSymptom.notes}`);
+    }
+    console.log(`   ID        : ${newSymptom.id}`);
+  }
+}
 
-  const { positional, options } = parseArgs(argv.slice(1));
-  const file = typeof options.file === 'string' ? options.file : defaultDataFile();
+function cmdList(data, filePath, commandArgs, options) {
+  const type = commandArgs[0];
+  
+  if (!type || (type !== 'periods' && type !== 'symptoms')) {
+    console.log('\nUsage: mycycle list <periods|symptoms>');
+    return;
+  }
+  
+  if (type === 'periods') {
+    if (options.json) {
+      console.log(JSON.stringify(data.periods, null, 2));
+      return;
+    }
+    
+    console.log('\n LISTE DES PERIODES');
+    console.log('='.repeat(70));
+    if (data.periods.length === 0) {
+      console.log('   Aucune periode enregistree.');
+      return;
+    }
+    
+    data.periods.forEach((period, index) => {
+      const start = formatDate(period.startDate);
+      const end = period.endDate ? formatDate(period.endDate) : 'En cours';
+      const duration = period.endDate ? datesUtils.daysBetween(period.startDate, period.endDate) + 1 : '?';
+      console.log(`   ${index + 1}. ${start} -> ${end} (${duration} jours)`);
+      console.log(`      Flux: ${formatFlowLevel(period.flowLevel)} | ID: ${period.id}`);
+    });
+  } else if (type === 'symptoms') {
+    if (options.json) {
+      console.log(JSON.stringify(data.symptoms, null, 2));
+      return;
+    }
+    
+    console.log('\n LISTE DES SYMPTOMES');
+    console.log('='.repeat(70));
+    if (data.symptoms.length === 0) {
+      console.log('   Aucun symptome enregistre.');
+      return;
+    }
+    
+    data.symptoms.forEach((symptom, index) => {
+      const date = formatShortDate(symptom.date);
+      const name = formatSymptomName(symptom.type);
+      console.log(`   ${index + 1}. ${date} - ${name} (${symptom.type})`);
+      console.log(`      Severite: ${formatSeverity(symptom.severity)}`);
+      if (symptom.notes) {
+        console.log(`      Notes: ${symptom.notes}`);
+      }
+      console.log(`      ID: ${symptom.id}`);
+    });
+  }
+  console.log('');
+}
 
+function cmdStats(data, filePath, commandArgs, options) {
+  const cycleStats = cycleUtils.calculateCycleStats(data.periods);
+  const symptomStats = cycleUtils.calculateSymptomStats(data.symptoms);
+  
+  if (options.json) {
+    console.log(JSON.stringify({
+      cycle: cycleStats,
+      symptoms: symptomStats,
+      settings: data.settings,
+    }, null, 2));
+    return;
+  }
+  
+  console.log('\n STATISTIQUES');
+  console.log('='.repeat(70));
+  
+  console.log('\n   CYCLE MENSTRUEL');
+  console.log('   ' + '-'.repeat(66));
+  console.log(`   Nombre de periodes enregistrees : ${data.periods.length}`);
+  console.log(`   Duree moyenne du cycle          : ${cycleStats.averageCycleLength || 'N/A'} jours`);
+  console.log(`   Duree moyenne des regles         : ${cycleStats.averagePeriodLength || 'N/A'} jours`);
+  console.log(`   Regularite                       : ${cycleStats.regularity || 'N/A'}`);
+  
+  if (cycleStats.lastPeriod) {
+    const lastStart = formatShortDate(cycleStats.lastPeriod.startDate);
+    const lastEnd = cycleStats.lastPeriod.endDate ? formatShortDate(cycleStats.lastPeriod.endDate) : 'En cours';
+    console.log(`   Derniere periode                : ${lastStart} -> ${lastEnd}`);
+  }
+  
+  console.log('\n   SYMPTOMES');
+  console.log('   ' + '-'.repeat(66));
+  console.log(`   Total des symptomes              : ${symptomStats.total}`);
+  console.log(`   Par severite :`);
+  for (const [severity, count] of Object.entries(symptomStats.bySeverity)) {
+    console.log(`      ${formatSeverity(severity)}: ${count}`);
+  }
+  
+  if (symptomStats.mostCommon.length > 0) {
+    console.log(`   Symptomes les plus frequents :`);
+    symptomStats.mostCommon.forEach(({ type, count }) => {
+      console.log(`      ${formatSymptomName(type)}: ${count} fois`);
+    });
+  }
+  
+  console.log('');
+}
+
+function cmdExport(data, filePath, commandArgs, options) {
+  const exportPath = commandArgs[0] || filePath;
+  saveData(exportPath, data);
+  console.log(` Donnees exportees vers : ${resolve(exportPath)}`);
+}
+
+function cmdImport(data, filePath, commandArgs, options) {
+  const importPath = commandArgs[0];
+  
+  if (!importPath) {
+    console.error('Chemin du fichier a importer obligatoire.');
+    console.log('Usage: mycycle import <file>');
+    exit(1);
+  }
+  
+  if (!existsSync(importPath)) {
+    console.error(`Fichier introuvable : ${importPath}`);
+    exit(1);
+  }
+  
   try {
-    const data = loadData(file);
-    const result = command.run({ options, positional, data, file });
-    // Les commandes qui modifient les données renvoient { data }
-    if (result && result.data) {
-      saveData(file, result.data);
+    const raw = readFileSync(importPath, 'utf-8');
+    const importedData = JSON.parse(raw);
+    
+    if (!importedData.periods || !importedData.symptoms || !importedData.settings) {
+      console.error('Format de fichier invalide. Attendu : { periods: [...], symptoms: [...], settings: {...} }');
+      exit(1);
     }
-  } catch (err) {
-    if (err instanceof CliError) {
-      process.stderr.write(`Erreur : ${err.message}\n`);
-      process.exit(2);
-    }
-    throw err;
+    
+    saveData(filePath, importedData);
+    console.log(` Donnees importees depuis : ${resolve(importPath)}`);
+    console.log(`   Periodes: ${importedData.periods.length} | Symptomes: ${importedData.symptoms.length}`);
+  } catch (error) {
+    console.error(`Erreur lors de l import : ${error.message}`);
+    exit(1);
   }
 }
 
-main();
+function cmdSettings(data, filePath, commandArgs, options) {
+  if (options.json) {
+    console.log(JSON.stringify(data.settings, null, 2));
+    return;
+  }
+  
+  console.log('\n PARAMETRES');
+  console.log('='.repeat(70));
+  console.log(`   Duree moyenne du cycle      : ${data.settings.averageCycleLength} jours`);
+  console.log(`   Duree moyenne des regles     : ${data.settings.averagePeriodLength} jours`);
+  console.log(`   Dernier debut de periode     : ${data.settings.lastPeriodStart ? formatDate(data.settings.lastPeriodStart) : 'Non defini'}`);
+  console.log(`   Notifications activees       : ${data.settings.notificationsEnabled ? 'Oui' : 'Non'}`);
+  console.log(`   Mode sombre                  : ${data.settings.darkMode ? 'Oui' : 'Non'}`);
+  console.log('');
+  
+  if (commandArgs.length > 0) {
+    const { options: flags } = parseCommandArgs(commandArgs);
+    const setting = Object.keys(flags)[0];
+    const value = flags[setting];
+    
+    if (setting && value !== undefined && value !== true) {
+      const numValue = Number(value);
+      data.settings[setting] = !isNaN(numValue) ? numValue : value === 'true' ? true : value === 'false' ? false : value;
+      saveData(filePath, data);
+      console.log(` Parametre "${setting}" mis a jour : ${value}`);
+    } else {
+      console.log('   Pour modifier un parametre : mycycle settings <key> <value>');
+      console.log('   Exemple: mycycle settings averageCycleLength 30');
+    }
+  }
+}
+
+function cmdClear(data, filePath, commandArgs, options) {
+  if (!options.force) {
+    console.error(' Cette commande va supprimer toutes vos donnees !');
+    console.log('   Pour confirmer, utilisez : mycycle clear --force');
+    exit(1);
+  }
+  
+  saveData(filePath, JSON.parse(JSON.stringify(DEFAULT_DATA)));
+  console.log(' Toutes les donnees ont ete supprimees.');
+}
+
+// =============================================================================
+// Point d'entree principal
+// =============================================================================
+
+async function main() {
+  await loadUtils();
+  
+  const { globalOptions, command, commandArgs } = parseArguments(argv);
+  
+  if (globalOptions.help) {
+    printHelp();
+    return;
+  }
+  if (globalOptions.version) {
+    printVersion();
+    return;
+  }
+  
+  // Si pas de commande, afficher l'aide
+  if (!command) {
+    printHelp();
+    return;
+  }
+  
+  // Determiner le chemin du fichier de donnees
+  const filePath = globalOptions.file || getDefaultDataPath();
+  let data = loadData(filePath);
+  
+  // Normaliser les donnees (comme dans l'app web)
+  data = {
+    periods: (data.periods || []).map((p) => ({
+      ...p,
+      flowLevel: (p.flowLevel || 'medium').toLowerCase(),
+    })),
+    symptoms: (data.symptoms || []).map((s) => ({
+      ...s,
+      severity: (s.severity || 'medium').toLowerCase(),
+    })),
+    settings: { ...DEFAULT_DATA.settings, ...(data.settings || {}) },
+  };
+  
+  // Appliquer les options globales aux options de commande
+  const commandOptions = { ...globalOptions };
+  delete commandOptions.file;
+  
+  switch (command) {
+    case 'today':
+      cmdToday(data, filePath, commandOptions);
+      break;
+    case 'predict':
+      cmdPredict(data, filePath, commandOptions);
+      break;
+    case 'add-period':
+      cmdAddPeriod(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'add-symptom':
+      cmdAddSymptom(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'list':
+      cmdList(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'stats':
+      cmdStats(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'export':
+      cmdExport(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'import':
+      cmdImport(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'settings':
+      cmdSettings(data, filePath, commandArgs, commandOptions);
+      break;
+    case 'clear':
+      cmdClear(data, filePath, commandArgs, commandOptions);
+      break;
+    default:
+      console.error(`Commande inconnue : ${command}`);
+      console.log('Tapez "node cli/mycycle.js --help" pour voir les commandes disponibles.');
+      exit(1);
+  }
+}
+
+main().catch((error) => {
+  console.error('Erreur inattendue :', error.message);
+  exit(1);
+});

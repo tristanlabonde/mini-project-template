@@ -1,0 +1,29 @@
+{
+  "seq": 108,
+  "received_at": "2026-11-28T23:33:41.818639+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "JDWuu6oM8",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && rm -f ./test-data.json ./test-data2.json ./test-export.json"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && rm -f ./test-data.json ./test-data2.json ./test-export.json",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

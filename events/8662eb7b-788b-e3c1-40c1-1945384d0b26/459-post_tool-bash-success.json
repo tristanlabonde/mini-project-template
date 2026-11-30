@@ -1,0 +1,51 @@
+{
+  "seq": 459,
+  "received_at": "2026-11-29T00:21:29.008352+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "EPD0vqbp7",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && git log --oneline -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && git log --oneline -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "534b56c feat[events]: add session event logs (batch)",
+        "e69ce75 feat[events]: add all remaining session event logs",
+        "bef0f3b feat[events]: add remaining session event logs",
+        "49f56b5 feat[events]: add session event logs from hook",
+        "7926c14 fix[ui]: correction design global et lisibilite",
+        "df49739 feat[settings]: integrate ThemeContext for dark mode toggle",
+        "73d5e4f feat[app]: integrate ThemeProvider for dark mode",
+        "ccbcee7 style[navbar]: improve navbar design and accessibility",
+        "7152fd1 style[modal]: add shared modal styles",
+        "138c411 style[global]: improve design system with CSS variables and dark mode",
+        "eeb6d73 feat[components]: add generic Modal component",
+        "3e3322b feat[context]: add ThemeContext for dark mode management",
+        "ec05604 feat[pages]: add edit/delete period buttons to Calendar",
+        "a615f4a feat[pages]: add edit/delete period buttons to Dashboard",
+        "a0c6f57 feat[components]: add edit/suppression mode to PeriodTracker component",
+        "9922da8 test[utils]: add unit tests for cycle.js and dates.js",
+        "f2f5d32 feat[skill]: add MyCycle Vibe skill",
+        "5c44a3c feat[cli]: add npm scripts for mycycle CLI",
+        "9b9f5b4 feat[cli]: add MyCycle CLI with all commands (today, predict, add-period, add-symptom, list, stats, export, import, settings, clear)",
+        "cce9d0c other[mycycle]: planning",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

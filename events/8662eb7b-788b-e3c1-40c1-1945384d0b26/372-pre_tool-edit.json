@@ -1,0 +1,27 @@
+{
+  "seq": 372,
+  "received_at": "2026-11-29T00:09:02.144961+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "OxKUGeR7r",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+      "old_string": [
+        "                <span className=\"symptom-date\">",
+        "                  {formatDate(symptom.date, { month: 'short', day: 'numeric' })}",
+        "                </span>"
+      ],
+      "new_string": [
+        "                <span className=\"symptom-date\">",
+        "                  {new Date(symptom.date).toLocaleDateString('fr-FR', { month: 'short', day: 'numeric' })}",
+        "                </span>"
+      ]
+    }
+  }
+}

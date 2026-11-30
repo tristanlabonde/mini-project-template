@@ -28,6 +28,16 @@ function Dashboard() {
   const [showPeriodModal, setShowPeriodModal] = useState(false);
   const [editingPeriod, setEditingPeriod] = useState(null);
   const [showSymptomModal, setShowSymptomModal] = useState(false);
+  const [editingPeriod, setEditingPeriod] = useState(null);
+
+  // Fonction pour enregistrer rapidement une période commençant aujourd'hui
+  const handleQuickPeriodStart = () => {
+    addPeriod({
+      startDate: toLocalISODate(new Date()),
+      endDate: null,
+      flowLevel: 'medium',
+    });
+  };
 
   const phaseInfo = PHASE_INFO[currentPhase];
   const lastPeriod = cycleData.periods[cycleData.periods.length - 1] || null;
@@ -75,7 +85,7 @@ function Dashboard() {
         <div className={s('greeting')}>
           <h1>Bonjour !</h1>
           <p>
-            {formatDate(new Date(), {
+            {new Date().toLocaleDateString('fr-FR', {
               weekday: 'long',
               month: 'long',
               day: 'numeric',
@@ -96,23 +106,18 @@ function Dashboard() {
 
       <section className={s('quick-actions')}>
         <h2>Actions rapides</h2>
-        <div className={s('action-buttons')}>
-          <button
-            className={s('action-button primary')}
-            onClick={handleQuickPeriodToday}
-            disabled={periodToday}
-            title={periodToday ? 'Une période est déjà enregistrée aujourd\'hui' : 'Enregistrer une période commençant aujourd\'hui'}
-          >
-            <span className={s('action-icon')}>🩸</span>
-            <span>{periodToday ? 'Règles déjà notées aujourd\'hui' : 'Règles commencées aujourd\'hui'}</span>
+        <div className="action-buttons">
+          <button className="action-button" onClick={handleQuickPeriodStart}>
+            <span className="action-icon">🩸</span>
+            <span>Mes règles commencent aujourd'hui</span>
           </button>
-          <button className={s('action-button')} onClick={() => { setEditingPeriod(null); setShowPeriodModal(true); }}>
-            <span className={s('action-icon')}>📝</span>
-            <span>Enregistrer règles (dates)</span>
+          <button className="action-button" onClick={() => setShowPeriodModal(true)}>
+            <span className="action-icon">📅</span>
+            <span>Enregistrer une période</span>
           </button>
-          <button className={s('action-button')} onClick={() => setShowSymptomModal(true)}>
-            <span className={s('action-icon')}>💭</span>
-            <span>Ajouter symptôme</span>
+          <button className="action-button" onClick={() => setShowSymptomModal(true)}>
+            <span className="action-icon">💭</span>
+            <span>Ajouter un symptôme</span>
           </button>
         </div>
       </section>
@@ -120,17 +125,53 @@ function Dashboard() {
       {lastPeriod && (
         <section className={s('last-period')}>
           <h2>Dernière période</h2>
-          <div className={s('period-card')}>
-            <div className={s('period-info')}>
-              <span className={s('period-date')}>{formatDate(lastPeriod.startDate)}</span>
+          <div className="period-card">
+            <div className="period-info">
+              <span className="period-date">
+                {new Date(lastPeriod.startDate).toLocaleDateString('fr-FR', {
+                  weekday: 'long',
+                  year: 'numeric',
+                  month: 'long',
+                  day: 'numeric',
+                })}
+              </span>
               {lastPeriod.endDate && (
-                <span className={s('period-duration')}>
-                  ({getPeriodLength(lastPeriod)} jours)
+                <span className="period-to">
+                  → {new Date(lastPeriod.endDate).toLocaleDateString('fr-FR', {
+                    weekday: 'long',
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                  })}
                 </span>
               )}
+              <span className="period-duration">
+                ({getPeriodLength(lastPeriod)} jours)
+              </span>
             </div>
             <div className={s('period-flow')}>
               Niveau : {FLOW_LABELS[lastPeriod.flowLevel] || lastPeriod.flowLevel}
+            </div>
+            <div className="period-actions">
+              <button
+                className="edit-button"
+                onClick={() => {
+                  setEditingPeriod(lastPeriod);
+                  setShowPeriodModal(true);
+                }}
+              >
+                Modifier
+              </button>
+              <button
+                className="delete-button"
+                onClick={() => {
+                  if (window.confirm('Voulez-vous vraiment supprimer cette période ?')) {
+                    deletePeriod(lastPeriod.id);
+                  }
+                }}
+              >
+                Supprimer
+              </button>
             </div>
           </div>
         </section>
@@ -141,9 +182,9 @@ function Dashboard() {
           <h2>Symptômes récents</h2>
           <div className={s('symptoms-list')}>
             {recentSymptoms.map((symptom) => (
-              <div key={symptom.id} className={s('symptom-item')}>
-                <span className={s('symptom-date')}>
-                  {formatDate(symptom.date, { month: 'short', day: 'numeric' })}
+              <div key={symptom.id} className="symptom-item">
+                <span className="symptom-date">
+                  {new Date(symptom.date).toLocaleDateString('fr-FR', { month: 'short', day: 'numeric' })}
                 </span>
                 <span className={s('symptom-name')}>
                   {SYMPTOM_BY_ID[symptom.type]?.name || symptom.type}
@@ -197,10 +238,23 @@ function Dashboard() {
 
       {showPeriodModal && (
         <PeriodTracker
-          onClose={closePeriodModal}
-          onSubmit={handleSubmitPeriod}
+          onClose={() => {
+            setShowPeriodModal(false);
+            setEditingPeriod(null);
+          }}
+          onSubmit={(periodData) => {
+            if (periodData.action === 'delete') {
+              deletePeriod(periodData.id);
+            } else if (editingPeriod) {
+              updatePeriod(editingPeriod.id, periodData);
+            } else {
+              addPeriod(periodData);
+            }
+            setShowPeriodModal(false);
+            setEditingPeriod(null);
+          }}
           existingPeriods={cycleData.periods}
-          initialData={editingPeriod}
+          initialPeriod={editingPeriod}
         />
       )}
 

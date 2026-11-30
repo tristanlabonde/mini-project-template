@@ -1,0 +1,19 @@
+{
+  "seq": 339,
+  "received_at": "2026-11-29T00:03:27.697265+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "1ZFHBlnJ9",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.css",
+      "offset": 40,
+      "limit": 60
+    }
+  }
+}

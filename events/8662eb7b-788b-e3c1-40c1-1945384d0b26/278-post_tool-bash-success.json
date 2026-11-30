@@ -1,0 +1,42 @@
+{
+  "seq": 278,
+  "received_at": "2026-11-28T23:56:30.379889+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "XIoBnS3u1",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls -la /home/debian/miniproj/mini-project-template/src/"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls -la /home/debian/miniproj/mini-project-template/src/",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "total 40",
+        "drwxr-xr-x  8 debian debian 4096 Nov 29 00:50 .",
+        "drwxr-xr-x 11 debian debian 4096 Nov 29 00:51 ..",
+        "-rw-r--r--  1 debian debian 1267 Nov 29 00:50 App.jsx",
+        "drwxr-xr-x  8 debian debian 4096 Nov 29 00:48 components",
+        "drwxr-xr-x  2 debian debian 4096 Nov 29 00:24 constants",
+        "drwxr-xr-x  2 debian debian 4096 Nov 29 00:50 context",
+        "-rw-r--r--  1 debian debian  247 Nov 29 00:24 main.jsx",
+        "drwxr-xr-x  7 debian debian 4096 Nov 29 00:24 pages",
+        "drwxr-xr-x  2 debian debian 4096 Nov 29 00:55 styles",
+        "drwxr-xr-x  2 debian debian 4096 Nov 29 00:35 utils",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

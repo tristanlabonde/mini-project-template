@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { FLOW_LEVELS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import styles from './PeriodTracker.module.css';
@@ -8,30 +8,54 @@ const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c)
 
 
 /**
- * Modale d'enregistrement / édition d'une période menstruelle.
- * - mode ajout : onSubmit reçoit { startDate, endDate, flowLevel }
- * - mode édition : passer `initialData` = la période existante ; le titre et le
- *   bouton s'adaptent, et le chevauchement exclut la période éditée.
+ * Modale d'enregistrement/édition d'une période menstruelle.
+ * 
+ * Props:
+ * - onClose: Fonction pour fermer la modale
+ * - onSubmit: Fonction appelée avec { startDate, endDate, flowLevel } (dates au format 'YYYY-MM-DD')
+ * - existingPeriods: Liste des périodes existantes (pour vérifier les chevauchements)
+ * - initialPeriod: Période à éditer (optionnel, si présent = mode édition)
+ * - initialStartDate: Date de début initiale (optionnel, utilisé si initialPeriod non fourni)
  */
-function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDate = null, initialData = null }) {
+function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod = null, initialStartDate = null }) {
+  // Mode édition si initialPeriod est fourni
+  const isEditMode = !!initialPeriod;
+  
+  // Initialiser l'état avec les valeurs de la période à éditer ou les valeurs par défaut
   const [startDate, setStartDate] = useState(
-    initialData?.startDate || initialStartDate || toLocalISODate(new Date())
+    initialPeriod ? toLocalISODate(initialPeriod.startDate) : (initialStartDate || toLocalISODate(new Date()))
   );
-  const [endDate, setEndDate] = useState(initialData?.endDate || '');
-  const [flowLevel, setFlowLevel] = useState(initialData?.flowLevel || 'medium');
+  const [endDate, setEndDate] = useState(
+    initialPeriod && initialPeriod.endDate ? toLocalISODate(initialPeriod.endDate) : ''
+  );
+  const [flowLevel, setFlowLevel] = useState(
+    initialPeriod ? initialPeriod.flowLevel : 'medium'
+  );
 
-  const isEditing = Boolean(initialData);
+  // Mettre à jour l'état si initialPeriod change (pour réutilisation de la modale)
+  useEffect(() => {
+    if (initialPeriod) {
+      setStartDate(toLocalISODate(initialPeriod.startDate));
+      setEndDate(initialPeriod.endDate ? toLocalISODate(initialPeriod.endDate) : '');
+      setFlowLevel(initialPeriod.flowLevel);
+    } else if (initialStartDate) {
+      setStartDate(initialStartDate);
+    }
+  }, [initialPeriod, initialStartDate]);
 
   const isStartDateValid = startDate && new Date(startDate) <= new Date();
   const isEndDateValid = !endDate || new Date(endDate) >= new Date(startDate);
 
-  // Vérifie si la période chevauche une période existante
+  // Vérifie si la période chevauche une période existante (en excluant la période en cours d'édition)
   const hasOverlap = () => {
     if (!startDate) return false;
     const newStart = new Date(startDate);
     const newEnd = endDate ? new Date(endDate) : newStart;
+    
     return existingPeriods.some((period) => {
-      if (isEditing && period.id === initialData.id) return false;
+      // Ignorer la période en cours d'édition
+      if (isEditMode && period.id === initialPeriod.id) return false;
+      
       const existingStart = new Date(period.startDate);
       const existingEnd = period.endDate ? new Date(period.endDate) : existingStart;
       return newStart <= existingEnd && newEnd >= existingStart;
@@ -44,11 +68,22 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
       alert('Veuillez sélectionner une date de début');
       return;
     }
-    onSubmit({
+    
+    // Si c'est une édition, inclure l'ID de la période
+    const periodData = {
       startDate,
       endDate: endDate || null,
       flowLevel,
-    });
+      ...(isEditMode && { id: initialPeriod.id }),
+    };
+    
+    onSubmit(periodData);
+  };
+
+  const handleDelete = () => {
+    if (isEditMode && window.confirm('Voulez-vous vraiment supprimer cette période ?')) {
+      onSubmit({ id: initialPeriod.id, action: 'delete' });
+    }
   };
 
   const renderDateField = (id, value, setValue, label) => (
@@ -59,7 +94,8 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
           type="date"
           id={id}
           value={value}
-          max={toLocalISODate(new Date())}
+          max={id === 'startDate' ? toLocalISODate(new Date()) : undefined}
+          min={id === 'endDate' ? startDate : undefined}
           onChange={(e) => {
             setValue(e.target.value);
             // Si la date de fin devient antérieure au début, on la réinitialise
@@ -76,11 +112,11 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
   );
 
   return (
-    <div className={s('modal-overlay')} onClick={onClose}>
-      <div className={s('modal-content')} onClick={(e) => e.stopPropagation()}>
-        <header className={s('modal-header')}>
-          <h2>{isEditing ? 'Modifier la période' : 'Enregistrer une période'}</h2>
-          <button className={s('close-button')} onClick={onClose}>
+    <div className="modal-overlay" onClick={onClose}>
+      <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+        <header className="modal-header">
+          <h2>{isEditMode ? 'Modifier une période' : 'Enregistrer une période'}</h2>
+          <button className="close-button" onClick={onClose}>
             &times;
           </button>
         </header>
@@ -116,8 +152,17 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
             </div>
           )}
 
-          <div className={s('form-actions')}>
-            <button type="button" className={s('cancel-button')} onClick={onClose}>
+          <div className="form-actions">
+            {isEditMode && (
+              <button
+                type="button"
+                className="delete-button"
+                onClick={handleDelete}
+              >
+                Supprimer
+              </button>
+            )}
+            <button type="button" className="cancel-button" onClick={onClose}>
               Annuler
             </button>
             <button
@@ -125,7 +170,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDa
               className={s('submit-button')}
               disabled={!isStartDateValid || !isEndDateValid}
             >
-              {isEditing ? 'Mettre à jour' : 'Enregistrer'}
+              {isEditMode ? 'Enregistrer les modifications' : 'Enregistrer'}
             </button>
           </div>
         </form>

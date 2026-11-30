@@ -1,0 +1,50 @@
+{
+  "seq": 473,
+  "received_at": "2026-11-29T00:24:11.149422+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "3G60wCBip",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "limit": 15,
+      "offset": 255
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "      {showPeriodModal && (",
+        "        <PeriodTracker",
+        "          onClose={() => {",
+        "            setShowPeriodModal(false);",
+        "            setEditingPeriod(null);",
+        "          }}",
+        "          onSubmit={(periodData) => {",
+        "            if (periodData.action === 'delete') {",
+        "              deletePeriod(periodData.id);",
+        "            } else if (editingPeriod) {",
+        "              updatePeriod(editingPeriod.id, periodData);",
+        "            } else {",
+        "              addPeriod(periodData);",
+        "            }",
+        "            setShowPeriodModal(false);",
+        ""
+      ],
+      "file_size_bytes": 10370,
+      "lines_read": 15,
+      "next_offset": 270,
+      "offset": 255,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "returned_bytes": 506,
+      "total_lines": 293,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

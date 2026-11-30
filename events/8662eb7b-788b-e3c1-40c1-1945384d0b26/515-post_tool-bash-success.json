@@ -1,0 +1,54 @@
+{
+  "seq": 515,
+  "received_at": "2026-11-30T10:07:30.830642+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "zwRGBUxAu",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && mkdir -p events && cp -r /tmp/events_backup/8662eb7b-788b-e3c1-40c1-1945384d0b26 events/ && git status"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && mkdir -p events && cp -r /tmp/events_backup/8662eb7b-788b-e3c1-40c1-1945384d0b26 events/ && git status",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "On branch main",
+        "Your branch and 'origin/main' have diverged,",
+        "and have 30 and 3 different commits each, respectively.",
+        "  (use \"git pull\" to merge the remote branch into yours)",
+        "",
+        "Changes not staged for commit:",
+        "  (use \"git add <file>...\" to update what will be committed)",
+        "  (use \"git restore <file>...\" to discard changes in working directory)",
+        "\tmodified:   events/8662eb7b-788b-e3c1-40c1-1945384d0b26/004-pre_tool-bash.json",
+        "\tmodified:   events/8662eb7b-788b-e3c1-40c1-1945384d0b26/007-post_tool-bash-success.json",
+        "",
+        "Untracked files:",
+        "  (use \"git add <file>...\" to include in what will be committed)",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/001-post_tool-bash-success.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/002-pre_tool-bash.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/003-post_tool-bash-success.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/005-post_tool-bash-success.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/006-pre_tool-bash.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/008-pre_tool-bash.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/513-post_tool-bash-success.json",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/514-pre_tool-bash.json",
+        "",
+        "no changes added to commit (use \"git add\" and/or \"git commit -a\")",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

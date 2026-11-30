@@ -34,6 +34,7 @@ function Calendar() {
   const [showPeriodModal, setShowPeriodModal] = useState(false);
   const [editingPeriod, setEditingPeriod] = useState(null);
   const [showSymptomModal, setShowSymptomModal] = useState(false);
+  const [editingPeriod, setEditingPeriod] = useState(null);
 
   // Grille du mois affichée : semaines de 7 cases (null = case vide)
   const weeks = useMemo(() => {
@@ -225,25 +226,29 @@ function Calendar() {
             <div className={s('day-section')}>
               <h4>Période menstruelle</h4>
               {selectedPeriods.map((period) => (
-                <div key={period.id} className={s('period-detail')}>
-                  <div className={s('period-detail-info')}>
-                    <p>Début : {formatShortDate(period.startDate)}</p>
-                    {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}
-                  </div>
-                  <div className={s('period-actions')}>
+                <div key={period.id} className="period-detail">
+                  <p>Début : {formatShortDate(period.startDate)}</p>
+                  {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}
+                  <p>Flux : {period.flowLevel}</p>
+                  <div className="period-actions">
                     <button
-                      className={s('icon-button edit')}
-                      onClick={() => openEditPeriodModal(period)}
-                      title="Modifier cette période"
+                      className="edit-button"
+                      onClick={() => {
+                        setEditingPeriod(period);
+                        setShowPeriodModal(true);
+                      }}
                     >
-                      ✏️
+                      Modifier
                     </button>
                     <button
-                      className={s('icon-button delete')}
-                      onClick={() => handleDeletePeriod(period.id)}
-                      title="Supprimer cette période"
+                      className="delete-button"
+                      onClick={() => {
+                        if (window.confirm('Voulez-vous vraiment supprimer cette période ?')) {
+                          deletePeriod(period.id);
+                        }
+                      }}
                     >
-                      🗑️
+                      Supprimer
                     </button>
                   </div>
                 </div>
@@ -289,11 +294,24 @@ function Calendar() {
 
       {showPeriodModal && (
         <PeriodTracker
-          onClose={closePeriodModal}
-          onSubmit={handleSubmitPeriod}
+          onClose={() => {
+            setShowPeriodModal(false);
+            setEditingPeriod(null);
+          }}
+          onSubmit={(periodData) => {
+            if (periodData.action === 'delete') {
+              deletePeriod(periodData.id);
+            } else if (editingPeriod) {
+              updatePeriod(editingPeriod.id, periodData);
+            } else {
+              addPeriod(periodData);
+            }
+            setShowPeriodModal(false);
+            setEditingPeriod(null);
+          }}
           existingPeriods={cycleData.periods}
-          initialStartDate={editingPeriod ? null : selectedDate ? toLocalISODate(selectedDate) : null}
-          initialData={editingPeriod}
+          initialPeriod={editingPeriod}
+          initialStartDate={!editingPeriod && selectedDate ? toLocalISODate(selectedDate) : null}
         />
       )}
 

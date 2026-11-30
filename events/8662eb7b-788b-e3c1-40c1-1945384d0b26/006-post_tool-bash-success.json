@@ -1,0 +1,48 @@
+{
+  "seq": 6,
+  "received_at": "2026-11-28T23:27:05.818151+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "IHooaZIfz",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && ls -la"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && ls -la",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "total 132",
+        "drwxr-xr-x  8 debian debian  4096 Nov 29 00:25 .",
+        "drwxr-xr-x  3 debian debian  4096 Nov 29 00:24 ..",
+        "-rw-r--r--  1 debian debian  1152 Nov 29 00:24 AGENTS.md",
+        "drwxr-xr-x  4 debian debian  4096 Nov 29 00:26 events",
+        "drwxr-xr-x  8 debian debian  4096 Nov 29 00:25 .git",
+        "-rw-r--r--  1 debian debian   215 Nov 29 00:24 .gitignore",
+        "-rw-r--r--  1 debian debian   590 Nov 29 00:24 index.html",
+        "drwxr-xr-x 44 debian debian  4096 Nov 29 00:25 node_modules",
+        "-rw-r--r--  1 debian debian   445 Nov 29 00:24 package.json",
+        "-rw-r--r--  1 debian debian 59562 Nov 29 00:25 package-lock.json",
+        "-rw-r--r--  1 debian debian  8369 Nov 29 00:24 PLANNING.md",
+        "drwxr-xr-x  2 debian debian  4096 Nov 29 00:24 public",
+        "-rw-r--r--  1 debian debian  4989 Nov 29 00:24 README.md",
+        "drwxr-xr-x  8 debian debian  4096 Nov 29 00:24 src",
+        "drwxr-xr-x  3 debian debian  4096 Nov 29 00:24 .vibe",
+        "-rw-r--r--  1 debian debian   133 Nov 29 00:24 vite.config.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

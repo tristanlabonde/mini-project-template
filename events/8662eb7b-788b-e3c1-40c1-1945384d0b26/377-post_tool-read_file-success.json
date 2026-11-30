@@ -1,0 +1,45 @@
+{
+  "seq": 377,
+  "received_at": "2026-11-29T00:09:22.460813+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "zwgNhOooQ",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx",
+      "limit": 10,
+      "offset": 167
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "                  <div className=\"form-group\">",
+        "                    <label>Dernière période enregistrée</label>",
+        "                    <p className=\"read-only-value\">",
+        "                      {formatDate(cycleData.settings.lastPeriodStart, {",
+        "                        year: 'numeric',",
+        "                        month: 'long',",
+        "                        day: 'numeric',",
+        "                      })}",
+        "                    </p>",
+        "                  </div>",
+        ""
+      ],
+      "file_size_bytes": 13578,
+      "lines_read": 10,
+      "next_offset": 177,
+      "offset": 167,
+      "path": "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx",
+      "returned_bytes": 434,
+      "total_lines": 364,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

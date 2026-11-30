@@ -1,0 +1,61 @@
+{
+  "seq": 264,
+  "received_at": "2026-11-28T23:56:11.481740+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "jFX8yEnTw",
+    "tool_input": {
+      "timeout": 120,
+      "command": "find /home/debian/miniproj/mini-project-template -type f -name \"*.md\" -o -name \"*.json\" -o -name \"*.toml\" -o -name \"*.yaml\" -o -name \"*.yml\" | head -30"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "find /home/debian/miniproj/mini-project-template -type f -name \"*.md\" -o -name \"*.json\" -o -name \"*.toml\" -o -name \"*.yaml\" -o -name \"*.yml\" | head -30",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "/home/debian/miniproj/mini-project-template/package.json",
+        "/home/debian/miniproj/mini-project-template/dist/manifest.json",
+        "/home/debian/miniproj/mini-project-template/AGENTS.md",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/237-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/008-pre_tool-read_file.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/145-post_agent.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/051-pre_tool-read_file.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/151-post_tool-read_file-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/136-post_tool-edit-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/084-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/203-post_tool-write_file-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/213-post_tool-write_file-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/021-pre_tool-read_file.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/094-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/093-pre_tool-bash.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/059-pre_tool-bash.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/172-pre_tool-edit.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/123-pre_tool-bash.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/242-pre_tool-bash.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/002-pre_tool-read_file.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/143-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/060-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/260-post_tool-read_file-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/140-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/220-pre_tool-write_file.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/038-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/187-post_tool-bash-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/057-pre_tool-write_file.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/161-post_tool-edit-success.json",
+        "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/053-pre_tool-write_file.json",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

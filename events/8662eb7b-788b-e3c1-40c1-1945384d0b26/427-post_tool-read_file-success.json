@@ -1,0 +1,50 @@
+{
+  "seq": 427,
+  "received_at": "2026-11-29T00:16:12.721789+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "EhFxsGg3J",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/002-pre_tool-read_file.json"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "{",
+        "  \"seq\": 2,",
+        "  \"received_at\": \"2026-11-28T23:27:05.389496+00:00\",",
+        "  \"hook_event_name\": \"pre_tool\",",
+        "  \"event\": {",
+        "    \"session_id\": \"8662eb7b-788b-e3c1-40c1-1945384d0b26\",",
+        "    \"transcript_path\": \"/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26\",",
+        "    \"cwd\": \"/home/debian/miniproj/mini-project-template\",",
+        "    \"parent_session_id\": null,",
+        "    \"hook_event_name\": \"pre_tool\",",
+        "    \"tool_name\": \"file_system.read_file\",",
+        "    \"tool_call_id\": \"KgnjfpXxS\",",
+        "    \"tool_input\": {",
+        "      \"file_path\": \"/home/debian/miniproj/mini-project-template/README.md\"",
+        "    }",
+        "  }",
+        "}",
+        ""
+      ],
+      "file_size_bytes": 580,
+      "lines_read": 17,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/home/debian/miniproj/mini-project-template/events/8662eb7b-788b-e3c1-40c1-1945384d0b26/002-pre_tool-read_file.json",
+      "returned_bytes": 580,
+      "total_lines": 17,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "seq": 88,
+  "received_at": "2026-11-28T23:32:58.992539+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "npxivWmml",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/cli/mycycle.js",
+      "limit": 50,
+      "offset": 750
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "      cmdExport(data, filePath, commandArgs, commandOptions);",
+        "      break;",
+        "    case 'import':",
+        "      cmdImport(data, filePath, commandArgs, commandOptions);",
+        "      break;",
+        "    case 'settings':",
+        "      cmdSettings(data, filePath, commandArgs, commandOptions);",
+        "      break;",
+        "    case 'clear':",
+        "      cmdClear(data, filePath, commandArgs, commandOptions);",
+        "      break;",
+        "    default:",
+        "      console.error(`Commande inconnue : ${command}`);",
+        "      console.log('Tapez \"node cli/mycycle.js --help\" pour voir les commandes disponibles.');",
+        "      exit(1);",
+        "  }",
+        "}",
+        "",
+        "main().catch((error) => {",
+        "  console.error('Erreur inattendue :', error.message);",
+        "  exit(1);",
+        "});",
+        ""
+      ],
+      "file_size_bytes": 26148,
+      "lines_read": 22,
+      "next_offset": null,
+      "offset": 750,
+      "path": "/home/debian/miniproj/mini-project-template/cli/mycycle.js",
+      "returned_bytes": 639,
+      "total_lines": 772,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

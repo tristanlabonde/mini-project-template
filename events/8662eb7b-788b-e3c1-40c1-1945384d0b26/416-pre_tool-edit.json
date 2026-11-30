@@ -1,0 +1,41 @@
+{
+  "seq": 416,
+  "received_at": "2026-11-29T00:14:20.738073+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "XjbtRk7Vt",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Stats/Stats.jsx",
+      "old_string": [
+        "            return (",
+        "              <div key={phase} className=\"phase-bar\" style={{ '--phase-color': info.color }}>",
+        "                <div className=\"phase-info\">",
+        "                  <span className=\"phase-name\">{info.name}</span>",
+        "                  <span className=\"phase-percentage\">{percentage}%</span>",
+        "                </div>",
+        "                <div",
+        "                  className=\"phase-bar-visual\"",
+        "                  style={{ width: `${percentage}%`, backgroundColor: info.color }}",
+        "                ></div>",
+        "              </div>",
+        "            );"
+      ],
+      "new_string": [
+        "            return (",
+        "              <div key={phase} className=\"phase-card\" style={{ '--phase-color': info.color }}>",
+        "                <div className=\"phase-info\">",
+        "                  <span className=\"phase-name\">{info.name}</span>",
+        "                  <span className=\"phase-percentage\">{percentage}%</span>",
+        "                </div>",
+        "              </div>",
+        "            );"
+      ]
+    }
+  }
+}

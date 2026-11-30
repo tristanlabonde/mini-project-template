@@ -1,0 +1,18 @@
+{
+  "seq": 267,
+  "received_at": "2026-11-28T23:56:13.914229+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "pn6qhQkNc",
+    "tool_input": {
+      "timeout": 120,
+      "command": "find /home/debian/miniproj/mini-project-template -type f \\( -name \"*.ts\" -o -name \"*.tsx\" -o -name \"*.js\" -o -name \"*.jsx\" \\) | grep -v node_modules | grep -v dist | head -40"
+    }
+  }
+}

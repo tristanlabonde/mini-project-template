@@ -1,0 +1,60 @@
+{
+  "seq": 420,
+  "received_at": "2026-11-29T00:14:55.639866+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "iolblRKrq",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && git status"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && git status",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "On branch main",
+        "Your branch is ahead of 'origin/main' by 14 commits.",
+        "  (use \"git push\" to publish your local commits)",
+        "",
+        "Changes not staged for commit:",
+        "  (use \"git add <file>...\" to update what will be committed)",
+        "  (use \"git restore <file>...\" to discard changes in working directory)",
+        "\tmodified:   src/components/CyclePhase/CyclePhase.css",
+        "\tmodified:   src/components/Modal/Modal.css",
+        "\tmodified:   src/components/PeriodTracker/PeriodTracker.css",
+        "\tmodified:   src/components/Predictions/Predictions.css",
+        "\tmodified:   src/components/Predictions/Predictions.jsx",
+        "\tmodified:   src/components/QuickSymptom/QuickSymptom.css",
+        "\tmodified:   src/pages/Calendar/Calendar.css",
+        "\tmodified:   src/pages/Dashboard/Dashboard.css",
+        "\tmodified:   src/pages/Dashboard/Dashboard.jsx",
+        "\tmodified:   src/pages/Settings/Settings.css",
+        "\tmodified:   src/pages/Stats/Stats.css",
+        "\tmodified:   src/pages/Stats/Stats.jsx",
+        "\tmodified:   src/pages/Symptoms/Symptoms.css",
+        "\tmodified:   src/pages/Symptoms/Symptoms.jsx",
+        "\tmodified:   src/styles/global.css",
+        "\tmodified:   src/utils/dates.js",
+        "",
+        "Untracked files:",
+        "  (use \"git add <file>...\" to include in what will be committed)",
+        "\tevents/8662eb7b-788b-e3c1-40c1-1945384d0b26/",
+        "",
+        "no changes added to commit (use \"git add\" and/or \"git commit -a\")",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

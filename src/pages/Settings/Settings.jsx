@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useCycle } from '../../context/CycleContext';
+import { useTheme } from '../../context/ThemeContext';
 import { DEFAULT_SETTINGS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import styles from './Settings.module.css';
@@ -19,7 +20,15 @@ const SECTIONS = [
 
 function Settings() {
   const { cycleData, updateData, updateSettings, resetData } = useCycle();
+  const theme = useTheme();
   const [activeSection, setActiveSection] = useState('profile');
+  
+  // Synchroniser le darkMode du CycleContext avec le ThemeContext
+  useEffect(() => {
+    if (cycleData.settings.darkMode !== theme.isDark) {
+      updateSettings({ darkMode: theme.isDark });
+    }
+  }, [theme.isDark, cycleData.settings.darkMode, updateSettings]);
 
   const handleResetData = () => {
     if (
@@ -249,8 +258,8 @@ function Settings() {
                   <label className={s('switch')}>
                     <input
                       type="checkbox"
-                      checked={cycleData.settings.darkMode}
-                      onChange={(e) => updateSettings({ darkMode: e.target.checked })}
+                      checked={theme.isDark}
+                      onChange={(e) => theme.toggleTheme()}
                     />
                     <span className={s('slider')}></span>
                   </label>

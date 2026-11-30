@@ -144,13 +144,13 @@ function Symptoms() {
               const category = SYMPTOM_CATEGORY_BY_ID[categoryId];
 
               return (
-                <div key={symptom.id} className={s('symptom-card')}>
-                  <div className={s('symptom-date')}>
-                    <span className={s('date-main')}>
-                      {formatDate(symptom.date, { month: 'short', day: 'numeric' })}
+                <div key={symptom.id} className="symptom-card">
+                  <div className="symptom-date">
+                    <span className="date-main">
+                      {formatDate(symptom.date, { month: 'short', day: 'numeric', weekday: undefined, year: undefined })}
                     </span>
-                    <span className={s('date-full')}>
-                      {formatDate(symptom.date, { weekday: 'long' })}
+                    <span className="date-full">
+                      {new Date(symptom.date).toLocaleDateString('fr-FR', { weekday: 'long' })}
                     </span>
                   </div>
 

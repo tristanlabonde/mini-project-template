@@ -102,15 +102,11 @@ function Stats() {
             const percentage = Math.round((count / cycleLength) * 100);
 
             return (
-              <div key={phase} className={s('phase-bar')} style={{ '--phase-color': info.color }}>
-                <div className={s('phase-info')}>
-                  <span className={s('phase-name')}>{info.name}</span>
-                  <span className={s('phase-percentage')}>{percentage}%</span>
+              <div key={phase} className="phase-card" style={{ '--phase-color': info.color }}>
+                <div className="phase-info">
+                  <span className="phase-name">{info.name}</span>
+                  <span className="phase-percentage">{percentage}%</span>
                 </div>
-                <div
-                  className={s('phase-bar-visual')}
-                  style={{ width: `${percentage}%`, backgroundColor: info.color }}
-                ></div>
               </div>
             );
           })}

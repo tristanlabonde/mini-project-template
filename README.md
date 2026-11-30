@@ -1,38 +1,70 @@
-# MyCycle - Application de suivi des menstruations
+# MyCycle - Application de suivi du cycle menstruel
 
-MyCycle est une application web inspirée de Flo, conçue pour vous aider à suivre votre cycle menstruel, enregistrer vos symptômes et obtenir des insights personnalisés sur votre santé.
+MyCycle est une application web **et une CLI Node.js** inspirée de Flo, conçue pour vous aider à suivre votre cycle menstruel, enregistrer vos symptômes et obtenir des insights personnalisés sur votre santé.
 
-> 📋 **Planning du projet** (fonctionnalités priorisées, planning jour par jour jusqu'à la deadline du lundi 30/11) : voir [PLANNING.md](./PLANNING.md).
+> 📋 **Planning du projet** : Voir [PLANNING.md](./PLANNING.md) pour les fonctionnalités détaillées, le planning jour par jour et l'état d'avancement.
 
-## Fonctionnalités
+> 📝 **Rapport de projet** : Voir [report.md](./report.md) pour la réflexion sur le processus de travail.
+
+## 🚀 Fonctionnalités
 
 ### 📅 Suivi du cycle menstruel
-- Enregistrez vos périodes avec la date de début et de fin
-- Suivi du niveau de flux (léger, normal, abondant, spotting)
-- Prédiction des prochaines règles
-- Prédiction de l'ovulation et de la fenêtre fertile
+- ✅ Enregistrez vos périodes avec date de début et de fin
+- ✅ **Bouton rapide** "Mes règles commencent aujourd'hui" dans l'accueil
+- ✅ Suivi du niveau de flux (léger, normal, abondant, spotting)
+- ✅ **Édition et suppression** des périodes existantes
+- ✅ Prédiction des prochaines règles
+- ✅ Prédiction de l'ovulation et de la fenêtre fertile
+- ✅ Compte à rebours "dans X jours"
+- ✅ Jour du cycle (J1 = 1er jour des règles)
+- ✅ Avertissement de chevauchement de périodes
 
 ### 💭 Journal des symptômes
-- Enregistrez vos symptômes physiques et émotionnels
-- Suivi de l'intensité (léger, modéré, sévère)
-- Ajout de notes personnalisées
-- Catégorisation des symptômes
+- ✅ Enregistrez vos symptômes physiques et émotionnels
+- ✅ Suivi de l'intensité (léger, modéré, sévère)
+- ✅ Ajout de notes personnalisées
+- ✅ Catégorisation des symptômes
+- ✅ Filtres par catégorie + recherche textuelle
+- ✅ **Édition et suppression** des symptômes
 
 ### 📊 Statistiques et insights
-- Durée moyenne du cycle
-- Durée moyenne des règles
-- Analyse de la régularité du cycle
-- Statistiques des symptômes par type et par phase
-- Répartition des phases du cycle
-- Historique des cycles
+- ✅ Durée moyenne du cycle et des règles
+- ✅ Analyse de la régularité du cycle
+- ✅ Statistiques des symptômes par type et par phase
+- ✅ Répartition des phases du cycle
+- ✅ Historique des cycles
+- ✅ Insights textuels personnalisés
+
+### 📆 Calendrier
+- ✅ Calendrier mensuel avec codes couleur par phase
+- ✅ Navigation mois précédent/suivant + sélecteur de mois
+- ✅ Bouton "Aujourd'hui" pour revenir à la date actuelle
+- ✅ Détail du jour (période, symptômes, phase)
+- ✅ Ajout rapide période/symptôme depuis le jour sélectionné
+- ✅ Semaine commençant lundi
+
+### ⚙️ Paramètres
+- ✅ Réglage manuel des durées moyennes (cycle, règles)
+- ✅ **Export / Import JSON** des données
+- ✅ Réinitialisation des données (avec confirmation)
+- ✅ Toggle mode sombre (à câbler)
+- ⏳ Onboarding premier lancement
 
 ### 🎨 Interface intuitive
 - Calendrier interactif avec indication des phases
-- Navigation par onglets
-- Design moderne et coloré
-- Adapté aux mobile
+- Navigation par onglets (Accueil, Calendrier, Symptômes, Statistiques, Paramètres)
+- Design moderne avec 5 phases de cycle colorées
+- Actions rapides dans l'accueil
+- Dernière période affichée avec détails
+- Symptômes récents visibles
 
-## Installation
+## 🖥️ Installation (Application Web)
+
+### Prérequis
+- Node.js 18+ (recommandé : 20+)
+- npm ou yarn
+
+### Étapes
 
 1. Clonez ce dépôt :
 ```bash
@@ -45,7 +77,7 @@ cd mycycle
 npm install
 ```
 
-3. Lancez l'application :
+3. Lancez l'application en développement :
 ```bash
 npm run dev
 ```
@@ -55,116 +87,304 @@ npm run dev
 http://localhost:5173
 ```
 
-## Utilisation
-
-### Enregistrer une période
-1. Cliquez sur "Accueil"
-2. Cliquez sur le bouton "Enregistrer règles"
-3. Sélectionnez la date de début et éventuellement la date de fin
-4. Choisissez le niveau de flux
-5. Validez
-
-### Enregistrer un symptôme
-1. Cliquez sur "Accueil" ou "Symptômes"
-2. Cliquez sur "Ajouter symptôme"
-3. Sélectionnez la date, le type de symptôme et l'intensité
-4. Ajoutez des notes si nécessaire
-5. Validez
-
-### Consulter le calendrier
-1. Cliquez sur "Calendrier"
-2. Naviguez entre les mois
-3. Cliquez sur un jour pour voir les détails
-
-### Voir les statistiques
-1. Cliquez sur "Statistiques"
-2. Consultez vos données de cycle et de symptômes
-
-### Personnaliser l'application
-1. Cliquez sur "Paramètres"
-2. Modifiez les paramètres du cycle
-3. Activez/désactivez les notifications
-4. Changez l'apparence
-
-## Utilisation en ligne de commande (CLI / agent)
-
-MyCycle est aussi utilisable **par un agent** via une CLI Node qui partage la même
-logique métier que l'app web (`src/utils/`) :
-
+5. Pour build en production :
 ```bash
-npm run cli -- help                          # liste des commandes
-npm run cli -- today                         # jour du cycle, phase, prédictions du jour
-npm run cli -- predict                       # prochaines règles, ovulation, fenêtre fertile
-npm run cli -- add-period --start 2026-11-24 --end 2026-11-28 --flow medium
-npm run cli -- add-symptom --date 2026-11-27 --type cramps --severity severe --notes "..."
-npm run cli -- list periods                  # ou: list symptoms | list symptom-types
-npm run cli -- stats                         # moyennes, régularité, symptômes fréquents
-npm run cli -- export --out data.json        # export JSON (même format que l'export web)
-npm run cli -- import data.json              # import JSON
-npm run cli -- edit-period <id> --end 2026-11-30
-npm run cli -- delete-period <id> | delete-symptom <id>
-npm run cli -- reset --yes                   # supprime toutes les données
+npm run build
 ```
 
-Options globales : `--file <chemin>` (fichier de données, défaut `~/.mycycle/data.json`)
-et `--json` (sortie JSON brute, pratique pour un agent).
+## 💻 CLI Node.js (Utilisable par un agent)
 
-Le fichier de données de la CLI a **le même format que l'export web**
-(Paramètres > Données) : on peut donc importer l'export du navigateur dans la CLI
-et vice versa.
+La CLI permet d'interagir avec MyCycle **directement depuis un terminal**, en utilisant la même logique métier que l'application web. Parfaite pour les agents ou l'automatisation.
 
-### Skill Vibe pour agent
+### Installation de la CLI
 
-Le projet embarque un skill Vibe dans `.vibe/skills/mycycle/SKILL.md` (référence
-complète des commandes dans `references/commands.md`). Au premier lancement dans
-ce dossier (ou après `/reload`), l'agent dispose du skill **mycycle** : il sait
-alors quelles commandes CLI utiliser pour lire, enregistrer ou prédire des données
-de cycle (`/mycycle` pour l'invoquer manuellement).
+```bash
+# Depuis la racine du projet
+cd /home/debian/miniproj/mini-project-template
 
-## Stockage des données
+# La CLI est déjà incluse, utilisez-la directement :
+node cli/mycycle.js <commande> [options]
+```
 
-Toutes vos données sont stockées localement dans votre navigateur via localStorage. Elles ne sont pas envoyées sur des serveurs externes.
+### Commandes disponibles
 
-### Exporter vos données
-1. Allez dans "Paramètres" > "Données"
-2. Cliquez sur "Exporter les données"
-3. Un fichier JSON sera téléchargé
+| Commande | Description | Exemple |
 
-### Importer vos données
-1. Allez dans "Paramètres" > "Données"
-2. Cliquez sur "Importer les données"
-3. Sélectionnez votre fichier JSON
+| Commande | Description | Exemple |
+|----------|-------------|---------|
+| `today` | Affiche les informations du jour (phase, prédictions, symptômes) | `node cli/mycycle.js today` |
+| `predict` | Affiche les prédictions (prochaines règles, ovulation, fenêtre fertile) | `node cli/mycycle.js predict` |
+| `add-period` | Ajoute une période | `node cli/mycycle.js add-period --start 2026-11-27 --end 2026-12-01 --flow medium` |
+| `add-symptom` | Ajoute un symptôme | `node cli/mycycle.js add-symptom --date 2026-11-29 --type crampes --severity moderate --notes "forces crampes"` |
+| `list` | Liste toutes les périodes et symptômes | `node cli/mycycle.js list` |
+| `list periods` | Liste uniquement les périodes | `node cli/mycycle.js list periods` |
+| `list symptoms` | Liste uniquement les symptômes | `node cli/mycycle.js list symptoms` |
+| `stats` | Affiche les statistiques (durées moyennes, régularité) | `node cli/mycycle.js stats` |
+| `export` | Exporte les données au format JSON | `node cli/mycycle.js export --file ~/mycycle_backup.json` |
+| `import` | Importe des données depuis un fichier JSON | `node cli/mycycle.js import --file ~/mycycle_backup.json` |
 
-### Réinitialiser les données
-1. Allez dans "Paramètres" > "Données"
-2. Cliquez sur "Réinitialiser les données"
-3. Confirmez la suppression
+### Options globales
 
-## Technologie
+| Option | Description | Valeur par défaut |
+|--------|-------------|-------------------|
+| `--file, -f` | Chemin vers le fichier de données JSON | `~/.mycycle/data.json` |
+| `--help, -h` | Affiche l'aide | - |
+| `--version, -v` | Affiche la version | - |
 
+### Exemples complets
+
+```bash
+# Ajouter une période qui commence aujourd'hui
+node cli/mycycle.js add-period --start $(date +%Y-%m-%d)
+
+# Ajouter un symptôme avec sévérité élevée
+node cli/mycycle.js add-symptom --date 2026-11-29 --type migraines --severity severe
+
+# Exporter les données vers un fichier personnalisé
+node cli/mycycle.js export --file /tmp/mycycle_data.json
+
+# Importer des données depuis un export web
+node cli/mycycle.js import --file ~/Téléchargements/mycycle_export.json
+
+# Voir les informations du jour
+node cli/mycycle.js today
+
+# Voir toutes les statistiques
+node cli/mycycle.js stats
+```
+
+### Stockage CLI
+
+La CLI stocke les données dans un fichier JSON local (par défaut : `~/.mycycle/data.json`). **Ce fichier utilise le même format que l'export web**, ce qui permet :
+- D'exporter depuis l'app web et d'importer dans la CLI
+- D'exporter depuis la CLI et d'importer dans l'app web
+- D'avoir une interchangeabilité totale entre les deux interfaces
+
+## 🎯 Utilisation de l'application Web
+
+### Accueil (Dashboard)
+- **Actions rapides** : 3 boutons pour un accès rapide
+  - 🩸 **Mes règles commencent aujourd'hui** - Crée une période commençant à la date du jour
+  - 📅 **Enregistrer une période** - Ouvre la modale pour ajouter/modifier/supprimer une période
+  - 💭 **Ajouter un symptôme** - Ouvre la modale pour ajouter un symptôme
+- **Phase du jour** : Affiche la phase actuelle du cycle (Menstruation, Folliculaire, Ovulation, Lutéale, Pré-menstruel)
+- **Prédictions** : Affiche les dates prévues pour les prochaines règles, ovulation et fenêtre fertile
+- **Dernière période** : Affiche la période la plus récente avec sa durée
+- **Symptômes récents** : Affiche les 3 derniers symptômes enregistrés
+
+### Calendrier
+- Navigation mois par mois avec flèches ou sélecteur
+- Bouton "Aujourd'hui" pour revenir à la date actuelle
+- Codes couleur pour chaque phase du cycle
+- Cliquez sur un jour pour voir ses détails (périodes, symptômes, phase)
+- Ajout rapide d'une période ou d'un symptôme depuis un jour sélectionné
+
+### Symptômes
+- Liste complète de tous vos symptômes
+- Filtres par catégorie (physique, émotionnel, autres)
+- Recherche textuelle
+- Tri par date
+- Ajout, édition et suppression de symptômes
+
+### Statistiques
+- Durée moyenne du cycle et des règles
+- Régularité du cycle
+- Répartition des phases du cycle
+- Historique des cycles (graphique)
+- Top symptômes par phase
+- Insights personnalisés
+
+### Paramètres
+- **Paramètres du cycle** : Durées moyennes (cycle, règles) pour améliorer les prédictions
+- **Données** : Export JSON, Import JSON, Réinitialisation
+- **Apparence** : Toggle mode sombre (en développement)
+
+## 🤖 Skill Vibe pour les agents
+
+Une **Skill Vibe** est disponible dans `skills/mycycle/SKILL.md` pour permettre à un agent Mistral Vibe d'utiliser la CLI MyCycle.
+
+### À quoi ça sert ?
+
+La skill explique à l'agent :
+- Quand utiliser la CLI MyCycle
+- Comment utiliser chaque commande
+- Quels paramètres fournir
+- Comment interpréter les résultats
+- Les bonnes pratiques (fichier de données, format des dates, etc.)
+
+### Utilisation par un agent
+
+L'agent peut :
+```
+- Lire les données de cycle de l'utilisateur via la CLI
+- Ajouter des périodes ou symptômes pour l'utilisateur
+- Exporter/importer des données
+- Faire des prédictions
+- Générer des statistiques
+```
+
+### Structure de la skill
+
+La skill contient :
+- **Contexte** : Présentation du projet et de la CLI
+- **Capacités** : Liste des commandes disponibles avec descriptions
+- **Instructions** : Comment et quand utiliser chaque commande
+- **Exemples** : Cas d'usage concrets
+- **Bonnes pratiques** : Gestion des données, formats, erreurs
+
+### Activation
+
+Pour qu'un agent utilise cette skill, placez le dossier `skills/mycycle/` dans le projet et référencez-le dans le `AGENTS.md` ou trustez le dossier.
+
+## 💾 Stockage des données
+
+### Application Web
+Toutes vos données sont stockées **localement** dans votre navigateur via `localStorage`. Elles ne sont **pas envoyées sur des serveurs externes**.
+
+### CLI
+La CLI stocke les données dans un fichier JSON local (par défaut : `~/.mycycle/data.json`).
+
+### Format des données
+Les deux interfaces (web et CLI) utilisent le **même format JSON** :
+
+```json
+{
+  "periods": [
+    {
+      "id": "uuid",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-01",
+      "flowLevel": "medium"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "uuid",
+      "date": "2026-11-29",
+      "type": "crampes",
+      "severity": "moderate",
+      "notes": "forces crampes"
+    }
+  ],
+  "settings": {
+    "avgCycleLength": 28,
+    "avgPeriodLength": 5,
+    "theme": "light"
+  }
+}
+```
+
+### Interopérabilité
+✅ **Export web → Import CLI** : Possible
+✅ **Export CLI → Import web** : Possible
+✅ **Même schéma de données** : Garanti
+
+### Gestion des données
+
+#### Application Web
+1. **Exporter** : "Paramètres" > "Données" > "Exporter les données"
+2. **Importer** : "Paramètres" > "Données" > "Importer les données"
+3. **Réinitialiser** : "Paramètres" > "Données" > "Réinitialiser les données" (avec confirmation)
+
+#### CLI
+```bash
+# Exporter
+node cli/mycycle.js export --file ~/backup.json
+
+# Importer
+node cli/mycycle.js import --file ~/backup.json
+
+# Utiliser un fichier personnalisé
+node cli/mycycle.js today --file /custom/path/data.json
+```
+
+## 🛠️ Technologie
+
+### Application Web
 - **Framework**: React 18
 - **Routing**: React Router DOM 6
 - **Build**: Vite
 - **État global**: Context API (`CycleContext`) + localStorage
-- **Styling**: CSS Modules (`.module.css` co-localisé avec chaque composant, scoping automatique) + `styles/global.css` (variables, reset, typographie de base) + `styles/ui.css` (modales/formulaires communs)
+- **Styling**: CSS classique co-localisé avec chaque composant
+- **Gestion d'état**: Hooks personnalisés (`useCycle`)
 
-## Structure du projet
+### CLI
+- **Runtime**: Node.js 18+ (ESM)
+- **Format**: Script unique `cli/mycycle.js`
+- **Dépendances**: Aucune (utilise les utils du projet)
+- **Stockage**: Fichier JSON local
+
+### Développement
+- **Linter**: ESLint (configuration par défaut)
+- **Tests**: Node.js `--test` (tests unitaires)
+- **Package Manager**: npm
+
+## 📁 Structure du projet
 
 ```
 mycycle/
-├── public/            # Fichiers statiques (manifest, icônes)
+├── cli/                     # CLI Node.js
+│   └── mycycle.js           # Point d'entrée CLI avec toutes les commandes
+│
+├── skills/                  # Skills pour agents (Vibe)
+│   └── mycycle/
+│       └── SKILL.md         # Documentation pour utiliser la CLI
+│
+├── public/                  # Fichiers statiques
+│   ├── manifest.json        # Manifest PWA
+│   └── icons/               # Icônes de l'application
+│
 ├── src/
-│   ├── constants/     # Constantes métier (phases, symptômes, flux, sévérités)
-│   ├── context/       # CycleContext : état global + persistance localStorage
-│   ├── utils/         # Logique pure : dates.js et cycle.js (calculs, prédictions)
-│   ├── components/    # Composants réutilisables (Navbar, modales, cartes...)
-│   │   └── <Nom>/     #   chaque composant avec son CSS co-localisé
-│   ├── pages/         # Pages routées (Dashboard, Calendar, Symptoms, Stats, Settings)
-│   │   └── <Nom>/     #   chaque page avec son CSS co-localisé
-│   ├── styles/        # global.css : variables CSS, reset, styles de base
-│   ├── App.jsx        # Provider + routes
-│   └── main.jsx       # Point d'entrée
-├── .gitignore
+│   ├── constants/           # Constantes métier
+│   │   ├── cycle.js         # PHASE_INFO, SYMPTOM_BY_ID, FLOW_LABELS, SEVERITY_LABELS
+│   │   └── colors.js        # Palette de couleurs par phase
+│   │
+│   ├── context/             # État global
+│   │   └── CycleContext.jsx # Fournisseur de contexte + persistance localStorage
+│   │
+│   ├── utils/               # Logique pure (partagée web + CLI)
+│   │   ├── dates.js         # Formatage, manipulation de dates
+│   │   ├── cycle.js         # Calculs cycle, prédictions, statistiques
+│   │   └── storage.js       # Gestion localStorage
+│   │
+│   ├── components/          # Composants réutilisables
+│   │   ├── Navbar/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Navbar.css
+│   │   ├── Calendar/
+│   │   │   ├── Calendar.jsx
+│   │   │   └── Calendar.css
+│   │   ├── CyclePhase/
+│   │   ├── PeriodTracker/
+│   │   ├── Predictions/
+│   │   ├── QuickSymptom/
+│   │   ├── SymptomCard/
+│   │   └── Stats/
+│   │
+│   ├── pages/               # Pages routées
+│   │   ├── Dashboard/
+│   │   │   ├── Dashboard.jsx  # Accueil avec actions rapides
+│   │   │   └── Dashboard.css
+│   │   ├── CalendarPage/
+│   │   ├── SymptomsPage/
+│   │   ├── StatsPage/
+│   │   └── SettingsPage/
+│   │
+│   ├── styles/              # Styles globaux
+│   │   └── global.css       # Variables CSS, reset, styles de base
+│   │
+│   ├── App.jsx              # Provider + routes (React Router)
+│   └── main.jsx             # Point d'entrée (render)
+│
+├── .vibe/                   # Configuration Vibe (hooks)
+│   └── hooks/
+│       ├── hooks.toml       # Configuration des hooks
+│       └── log_event.py     # Script de logging des événements
+│
+├── events/                  # Logs des événements Vibe (à commiter)
+│
+├── PLANNING.md              # Planning détaillé du projet
+├── report.md                # Rapport de projet (à créer)
 ├── package.json
 ├── vite.config.js
 └── README.md
@@ -172,20 +392,168 @@ mycycle/
 
 ### Règles d'organisation
 
-- **Une seule source de vérité** : toute la logique de calcul du cycle (phases,
-  prédictions, statistiques) vit dans `src/utils/cycle.js` et n'est jamais
-  copiée dans les composants.
-- **Pas de prop drilling** : les pages lisent l'état via le hook `useCycle()`.
-- **Les fonctions utilitaires sont pures** : elles ne modifient jamais leurs
-  arguments.
-- **CSS Modules** : chaque composant/page a son `X.module.css` co-localisé —
-  les classes sont scopées automatiquement (plus de collisions de noms entre
-  composants). Seuls `styles/global.css` (thème/typo) et `styles/ui.css`
-  (modales/formulaires communs) restent globaux.
+- **Une seule source de vérité** : Toute la logique de calcul du cycle (phases, prédictions, statistiques) vit dans `src/utils/cycle.js` et **n'est jamais copiée** dans les composants ou la CLI.
+- **Pas de prop drilling** : Les pages lisent l'état via le hook `useCycle()`.
+- **Fonctions utilitaires pures** : Elles ne modifient jamais leurs arguments.
+- **CSS co-localisé** : Chaque composant/page importe son propre fichier CSS situé dans son dossier.
+- **Partage web/CLI** : `src/utils/` est importé directement par la CLI (ESM Node.js).
+- **Commits fréquents** : 1 commit par fonctionnalité/fix (objectif : ~50 commits).
 
-## Contribution
+### Architecture technique clé
 
-Les contributions sont les bienvenues ! N'hésitez pas à proposer des améliorations ou à signaler des bugs.
+```
+┌─────────────────┐     ┌─────────────────┐
+│   Application    │     │       CLI       │
+│      Web         │     │    Node.js       │
+└────────┬────────┘     └────────┬────────┘
+         │                        │
+         ▼                        ▼
+┌─────────────────────────────────────────────┐
+│         src/utils/ (partagé)                │
+│  - dates.js (manipulation de dates)          │
+│  - cycle.js (logique métier pure)           │
+│  - storage.js (persistance)                 │
+└─────────────────────────────────────────────┘
+         │                        │
+         ▼                        ▼
+┌─────────────────┐     ┌─────────────────┐
+│  localStorage    │     │   Fichier JSON   │
+│  (navigateur)    │     │   (CLI)          │
+└─────────────────┘     └─────────────────┘
+```
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues ! N'hésitez pas à :
+- Proposer des améliorations
+- Signaler des bugs
+- Ajouter de nouvelles fonctionnalités
+- Améliorer la documentation
+
+### Comment contribuer
+1. Forkez le dépôt
+2. Créez une branche pour votre fonctionnalité (`git checkout -b feature/nom-fonctionnalité`)
+3. Commitez vos changements (`git commit -m 'feat: description'`)
+4. Poussez vers votre fork
+5. Ouvrez une Pull Request
+
+## 📋 Livrables du projet
+
+### ✅ Déjà livrés
+- [x] Application web fonctionnelle (MVP)
+- [x] CLI Node.js complète avec 8 commandes
+- [x] Skill Vibe pour les agents
+- [x] Bouton "Mes règles commencent aujourd'hui"
+- [x] Édition/suppression de périodes et symptômes
+- [x] Prédictions (règles, ovulation, fenêtre fertile)
+- [x] Statistiques complètes
+- [x] Calendrier interactif
+
+### 🔄 En cours / À finaliser
+- [ ] Tests unitaires (`node --test`)
+- [ ] report.md (réflexion processus)
+- [ ] Atteindre ~50 commits
+- [ ] Mode sombre fonctionnel
+- [ ] Onboarding premier lancement
+- [ ] Température basale + humeur quotidienne
+- [ ] Export CSV
+- [ ] Notifications navigateur
+
+### 📅 Deadline
+**Lundi 30 novembre 2026** - Tous les livrables doivent être prêts
+
+## 🎯 Roadmap rapide
+
+### J-3 (Jeudi 27) - Fondations agent + finitions P0 web
+- ✅ Refactorisation
+- ✅ CLI complète
+- ✅ Bouton "règles commencent aujourd'hui"
+- ✅ Édition/suppression période
+
+### J-2 (Vendredi 28) - Qualité + skill
+- **Tests unitaires** (priorité)
+- **Mise à jour README** (en cours)
+- Export CSV
+- Onboarding
+
+### J-1 (Samedi 29) - Polissage
+- Mode sombre
+- Température + humeur
+- Notifications
+- Revue UX complète
+
+### J0 (Dimanche 30) - Livrables finaux
+- **report.md** (obligatoire)
+- Vérification finale (build, CLI, tests)
+- Commit final + push
+
+## 🤖 Exemple : Workflow agent avec MyCycle
+
+Un agent peut utiliser la CLI pour aider un utilisateur :
+
+```
+Utilisateur : "J'ai commencé mes règles aujourd'hui"
+
+Agent :
+1. Exécute : node cli/mycycle.js add-period --start $(date +%Y-%m-%d)
+2. Réponse : "Période enregistrée pour aujourd'hui"
+
+Utilisateur : "Quand seront mes prochaines règles ?"
+
+Agent :
+1. Exécute : node cli/mycycle.js predict
+2. Parse le résultat
+3. Réponse : "Tes prochaines règles sont prévues pour le 28 décembre 2026 (dans 29 jours)"
+
+Utilisateur : "Quelle est ma durée de cycle moyenne ?"
+
+Agent :
+1. Exécute : node cli/mycycle.js stats
+2. Parse le résultat
+3. Réponse : "Ta durée de cycle moyenne est de 28 jours"
+```
+
+## 📄 Fichiers importants
+
+| Fichier | Description |
+|---------|-------------|
+| `PLANNING.md` | Planning détaillé, backlog, stratégie |
+| `report.md` | Rapport de projet (à créer) |
+| `cli/mycycle.js` | CLI complète |
+| `skills/mycycle/SKILL.md` | Documentation pour agents |
+| `src/utils/cycle.js` | Logique métier principale |
+| `src/utils/dates.js` | Gestion des dates |
+| `src/context/CycleContext.jsx` | État global + persistance |
+
+## 🔧 Commandes utiles
+
+```bash
+# Développement
+npm run dev          # Lance le serveur de développement
+npm run build        # Build pour production
+npm run preview      # Preview du build
+
+# CLI
+node cli/mycycle.js --help    # Aide complète
+node cli/mycycle.js today     # Info du jour
+node cli/mycycle.js stats     # Statistiques
+
+# Tests (à créer)
+npm test                     # Lance les tests unitaires
+node --test src/utils/*.test.js
+```
+
+## 📝 Conventions de commit
+
+Format : `type[scope]: description`
+
+Types : `feat`, `fix`, `refactor`, `docs`, `style`, `test`, `chore`
+
+Exemples :
+- `feat[cli]: add-period command`
+- `fix[ui]: navbar positioning`
+- `docs[readme]: add CLI section`
+- `test[utils]: add cycle.js tests`
 
 ## Licence
 
@@ -194,3 +562,7 @@ Ce projet est sous licence MIT.
 ## Auteur
 
 Créé avec ❤️ pour vous aider à mieux comprendre votre cycle menstruel.
+
+---
+
+*Projet réalisé dans le cadre d'un mini-projet avec Mistral Vibe*

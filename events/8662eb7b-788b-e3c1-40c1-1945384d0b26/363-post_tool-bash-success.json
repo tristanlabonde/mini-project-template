@@ -1,0 +1,45 @@
+{
+  "seq": 363,
+  "received_at": "2026-11-29T00:06:28.900580+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "VA6oQ0oxC",
+    "tool_input": {
+      "timeout": 120,
+      "command": "grep -rn \"formatDate\" /home/debian/miniproj/mini-project-template/src/pages/ /home/debian/miniproj/mini-project-template/src/components/ 2>/dev/null | head -30"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "grep -rn \"formatDate\" /home/debian/miniproj/mini-project-template/src/pages/ /home/debian/miniproj/mini-project-template/src/components/ 2>/dev/null | head -30",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx:4:import { formatDate, toLocalISODate } from '../../utils/dates.js';",
+        "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx:38:            {formatDate(new Date(), {",
+        "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx:76:              <span className=\"period-date\">{formatDate(lastPeriod.startDate)}</span>",
+        "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx:118:                  {formatDate(symptom.date, { month: 'short', day: 'numeric' })}",
+        "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx:5:  formatDate,",
+        "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx:167:              {formatDate(selectedDate, {",
+        "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx:5:import { formatDate, toLocalISODate } from '../../utils/dates.js';",
+        "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx:171:                      {formatDate(cycleData.settings.lastPeriodStart, {",
+        "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.jsx:9:import { formatDate, toLocalISODate } from '../../utils/dates.js';",
+        "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.jsx:146:                      {formatDate(symptom.date, { month: 'short', day: 'numeric', weekday: undefined, year: undefined })}",
+        "/home/debian/miniproj/mini-project-template/src/components/PeriodTracker/PeriodTracker.jsx:3:import { formatDate, toLocalISODate } from '../../utils/dates.js';",
+        "/home/debian/miniproj/mini-project-template/src/components/Predictions/Predictions.jsx:2:import { formatDate, formatShortDate, startOfDay, daysBetween } from '../../utils/dates.js';",
+        "/home/debian/miniproj/mini-project-template/src/components/Predictions/Predictions.jsx:36:              {formatDate(nextPeriod, {",
+        "/home/debian/miniproj/mini-project-template/src/components/Predictions/Predictions.jsx:51:              {formatDate(ovulation, {",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

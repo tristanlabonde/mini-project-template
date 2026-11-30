@@ -1,0 +1,73 @@
+{
+  "seq": 175,
+  "received_at": "2026-11-28T23:42:23.789661+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "KWPGmurXA",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "new_string": [
+        "          {selectedIsPeriod && (",
+        "            <div className=\"day-section\">",
+        "              <h4>Période menstruelle</h4>",
+        "              {selectedPeriods.map((period) => (",
+        "                <div key={period.id} className=\"period-detail\">",
+        "                  <p>Début : {formatShortDate(period.startDate)}</p>",
+        "                  {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}",
+        "                  <p>Flux : {period.flowLevel}</p>",
+        "                  <div className=\"period-actions\">",
+        "                    <button",
+        "                      className=\"edit-button\"",
+        "                      onClick={() => {",
+        "                        setEditingPeriod(period);",
+        "                        setShowPeriodModal(true);",
+        "                      }}",
+        "                    >",
+        "                      Modifier",
+        "                    </button>",
+        "                    <button",
+        "                      className=\"delete-button\"",
+        "                      onClick={() => {",
+        "                        if (window.confirm('Voulez-vous vraiment supprimer cette période ?')) {",
+        "                          deletePeriod(period.id);",
+        "                        }",
+        "                      }}",
+        "                    >",
+        "                      Supprimer",
+        "                    </button>",
+        "                  </div>",
+        "                </div>",
+        "              ))}",
+        "            </div>",
+        "          )}"
+      ],
+      "old_string": [
+        "          {selectedIsPeriod && (",
+        "            <div className=\"day-section\">",
+        "              <h4>Période menstruelle</h4>",
+        "              {selectedPeriods.map((period) => (",
+        "                <div key={period.id} className=\"period-detail\">",
+        "                  <p>Début : {formatShortDate(period.startDate)}</p>",
+        "                  {period.endDate && <p>Fin : {formatShortDate(period.endDate)}</p>}",
+        "                </div>",
+        "              ))}",
+        "            </div>",
+        "          )}"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "lines_changed": 33,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

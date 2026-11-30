@@ -1,52 +1,55 @@
+/* Stats Page Styles */
+
 .stats-page {
-  padding: 20px;
-  max-width: 800px;
+  padding: var(--spacing-lg);
+  max-width: var(--max-width);
   margin: 0 auto;
+  width: 100%;
 }
 
 .stats-header {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .stats-header h1 {
-  font-size: 24px;
+  font-size: var(--font-size-2xl);
   color: var(--text-primary);
-  margin-bottom: 4px;
+  margin-bottom: var(--spacing-xs);
 }
 
 .stats-header p {
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: var(--font-size);
 }
 
 .stats-overview {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .stats-overview h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-md);
   color: var(--text-primary);
 }
 
 .overview-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px;
+  gap: var(--spacing-md);
 }
 
 .overview-card {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: var(--spacing-md);
   background-color: var(--surface-color);
-  padding: 20px;
-  border-radius: 16px;
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow);
 }
 
 .card-icon {
-  font-size: 24px;
+  font-size: var(--font-size-xl);
 }
 
 .cycle-icon {
@@ -71,77 +74,83 @@
 }
 
 .card-label {
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   color: var(--text-secondary);
 }
 
 .card-value {
-  font-size: 20px;
-  font-weight: bold;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
   color: var(--text-primary);
 }
 
 .phase-distribution {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .phase-distribution h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-md);
   color: var(--text-primary);
 }
 
 .phase-chart {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  background-color: var(--surface-color);
-  padding: 16px;
-  border-radius: 12px;
-  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-md);
 }
 
-.phase-bar {
+.phase-card {
+  background-color: var(--surface-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow);
   position: relative;
+  overflow: hidden;
+}
+
+.phase-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--phase-color, var(--primary-color));
 }
 
 .phase-info {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 4px;
+  align-items: center;
 }
 
 .phase-name {
-  font-size: 14px;
+  font-size: var(--font-size);
   color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
 }
 
 .phase-percentage {
-  font-size: 14px;
-  color: var(--text-secondary);
-}
-
-.phase-bar-visual {
-  height: 8px;
-  background: var(--phase-color);
-  border-radius: 4px;
-  transition: width 0.5s ease;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
 }
 
 .symptoms-stats {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .symptoms-stats h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-md);
   color: var(--text-primary);
 }
 
 .symptoms-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-  gap: 12px;
+  gap: var(--spacing-md);
 }
 
 .symptom-stat-card {
@@ -150,8 +159,8 @@
   align-items: center;
   justify-content: center;
   background-color: var(--surface-color);
-  padding: 16px;
-  border-radius: 12px;
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow);
 }
 
@@ -166,20 +175,20 @@
 }
 
 .stat-number {
-  font-size: 24px;
-  font-weight: bold;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
 }
 
 .stat-label {
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   text-align: center;
-  margin-top: 4px;
+  margin-top: var(--spacing-xs);
 }
 
 .stat-percentage {
-  font-size: 11px;
+  font-size: var(--font-size-xs);
   color: var(--text-secondary);
-  margin-top: 4px;
+  margin-top: var(--spacing-xs);
 }
 
 .symptom-stat-card.total .stat-label,
@@ -188,19 +197,19 @@
 }
 
 .symptoms-by-phase {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .symptoms-by-phase h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-md);
   color: var(--text-primary);
 }
 
 .phase-symptoms-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 12px;
+  gap: var(--spacing-md);
 }
 
 .phase-symptom-card {
@@ -208,8 +217,8 @@
   flex-direction: column;
   align-items: center;
   background-color: var(--surface-color);
-  padding: 16px;
-  border-radius: 12px;
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow);
   position: relative;
   overflow: hidden;
@@ -222,114 +231,147 @@
   left: 0;
   width: 100%;
   height: 4px;
-  background: var(--phase-color);
+  background: var(--phase-color, var(--primary-color));
 }
 
 .phase-symptom-header {
-  margin-bottom: 8px;
+  margin-bottom: var(--spacing-sm);
 }
 
 .phase-symptom-name {
-  font-size: 14px;
+  font-size: var(--font-size);
   color: var(--text-primary);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 
 .phase-symptom-count {
-  font-size: 24px;
-  font-weight: bold;
-  color: var(--phase-color);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
 }
 
 .phase-symptom-label {
-  font-size: 12px;
+  font-size: var(--font-size-sm);
   color: var(--text-secondary);
 }
 
 .cycle-history {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .cycle-history h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-md);
   color: var(--text-primary);
 }
 
 .cycle-history-chart {
   display: flex;
   align-items: flex-end;
-  gap: 8px;
-  height: 150px;
-  padding: 16px;
+  gap: var(--spacing-sm);
+  height: 200px;
+  padding: var(--spacing-lg);
   background-color: var(--surface-color);
-  border-radius: 12px;
+  border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow);
 }
 
 .cycle-interval {
   flex: 1;
   background: linear-gradient(180deg, var(--primary-color) 0%, var(--primary-dark) 100%);
-  border-radius: 4px 4px 0 0;
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
   position: relative;
   display: flex;
   align-items: flex-end;
   justify-content: center;
+  min-height: 20px;
 }
 
 .interval-value {
   position: absolute;
-  bottom: -25px;
-  font-size: 12px;
+  bottom: -28px;
+  font-size: var(--font-size-xs);
   color: var(--text-secondary);
+  white-space: nowrap;
 }
 
 .cycle-history-labels {
   display: flex;
   justify-content: space-between;
-  margin-top: 20px;
+  margin-top: var(--spacing-xl);
 }
 
 .interval-label {
   flex: 1;
   text-align: center;
-  font-size: 12px;
+  font-size: var(--font-size-xs);
   color: var(--text-secondary);
 }
 
 .insights {
-  margin-bottom: 24px;
+  margin-bottom: var(--spacing-xl);
 }
 
 .insights h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-md);
   color: var(--text-primary);
 }
 
 .insights-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: var(--spacing-md);
 }
 
 .insight-card {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: var(--spacing-md);
   background-color: var(--surface-color);
-  padding: 16px;
-  border-radius: 12px;
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow);
 }
 
 .insight-icon {
-  font-size: 20px;
+  font-size: var(--font-size-xl);
 }
 
 .insight-text {
-  font-size: 14px;
+  font-size: var(--font-size);
   color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .stats-page {
+    padding: var(--spacing-md);
+  }
+  
+  .overview-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .cycle-history-chart {
+    height: 150px;
+    padding: var(--spacing-md);
+  }
+  
+  .interval-value {
+    bottom: -24px;
+    font-size: var(--font-size-xs);
+  }
+  
+  .cycle-history-labels {
+    margin-top: var(--spacing-lg);
+    flex-wrap: wrap;
+  }
+  
+  .interval-label {
+    font-size: var(--font-size-xs);
+  }
 }
 
 /* Fix cartes overview : le label tient dans la carte */

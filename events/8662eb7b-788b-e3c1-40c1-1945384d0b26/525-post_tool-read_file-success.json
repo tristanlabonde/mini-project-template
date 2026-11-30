@@ -1,0 +1,61 @@
+{
+  "seq": 525,
+  "received_at": "2026-11-30T10:11:32.384254+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/8662eb7b-788b-e3c1-40c1-1945384d0b26",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "saE8plOBd",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/package.json"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "{",
+        "  \"name\": \"mycycle\",",
+        "  \"private\": true,",
+        "  \"version\": \"1.0.0\",",
+        "  \"type\": \"module\",",
+        "  \"scripts\": {",
+        "    \"dev\": \"vite\",",
+        "    \"build\": \"vite build\",",
+        "    \"preview\": \"vite preview\",",
+        "<<<<<<< HEAD",
+        "    \"mycycle\": \"node cli/mycycle.js\",",
+        "    \"test\": \"node --test src/utils/*.test.js\",",
+        "=======",
+        ">>>>>>> origin/main",
+        "    \"cli\": \"node cli/mycycle.js\"",
+        "  },",
+        "  \"dependencies\": {",
+        "    \"react\": \"^18.2.0\",",
+        "    \"react-dom\": \"^18.2.0\",",
+        "    \"react-router-dom\": \"^6.20.0\"",
+        "  },",
+        "  \"devDependencies\": {",
+        "    \"@types/react\": \"^18.2.0\",",
+        "    \"@types/react-dom\": \"^18.2.0\",",
+        "    \"@vitejs/plugin-react\": \"^4.2.0\",",
+        "    \"vite\": \"^5.0.0\"",
+        "  }",
+        "}",
+        ""
+      ],
+      "file_size_bytes": 605,
+      "lines_read": 28,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/home/debian/miniproj/mini-project-template/package.json",
+      "returned_bytes": 605,
+      "total_lines": 28,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 0
+  }
+}

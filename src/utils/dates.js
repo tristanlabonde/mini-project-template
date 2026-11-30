@@ -14,17 +14,15 @@ export function daysBetween(a, b) {
   return Math.floor((startOfDay(b) - startOfDay(a)) / (1000 * 60 * 60 * 24));
 }
 
-/** Formate une date en français (ex: "lundi 3 novembre 2025"). */
+/** Formate une date en français.
+ * Exemples:
+ *   formatDate(date, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) => "lundi 3 novembre 2025"
+ *   formatDate(date, { month: 'short', day: 'numeric' }) => "03 nov."
+ *   formatDate(date) => utilise le format par défaut du navigateur
+ */
 export function formatDate(date, options = {}) {
   if (!date) return '';
-  const defaultOptions = {
-    weekday: 'long',
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    ...options,
-  };
-  return new Date(date).toLocaleDateString('fr-FR', defaultOptions);
+  return new Date(date).toLocaleDateString('fr-FR', options);
 }
 
 /** Formate une date en format court (ex: "3 nov."). */
