@@ -56,6 +56,13 @@ export function CycleProvider({ children }) {
     }
   }, [cycleData, loaded]);
 
+  // Appliquer le thème sombre/clair sur <html> (F4)
+  useEffect(() => {
+    document.documentElement.dataset.theme = cycleData.settings.darkMode
+      ? 'dark'
+      : 'light';
+  }, [cycleData.settings.darkMode]);
+
   /** Remplace tout ou partie des données (accepte un objet ou une fonction). */
   const updateData = useCallback((updater) => {
     setCycleData((prev) =>

@@ -209,7 +209,7 @@
 }
 
 .period-detail, .symptom-detail {
-  background-color: white;
+  background-color: var(--background-color);
   border-radius: 8px;
   padding: 12px;
   margin-bottom: 8px;
@@ -318,7 +318,7 @@
 }
 
 .month-picker {
-  background-color: white;
+  background-color: var(--background-color);
   border-radius: 16px;
   padding: 20px;
   max-width: 300px;

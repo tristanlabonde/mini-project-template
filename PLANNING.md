@@ -78,7 +78,7 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | F1 | Réglage manuel durées moyennes (cycle, règles) | P0 | ✅ |
 | F2 | Export / import JSON | P0 | ✅ |
 | F3 | Réinitialisation des données (avec confirmation) | P0 | ✅ |
-| F4 | Mode sombre réellement appliqué — le toggle est stocké mais **jamais appliqué** (pas de `data-theme`) | P1 | 🔴 |
+| F4 | Mode sombre câblé : `data-theme` sur `<html>` via le provider + bloc `[data-theme='dark']` dans global.css (variables uniquement) + plus aucune couleur en dur (`white` → variables) | P1 | ✅ |
 | F5 | Onboarding premier lancement (configurer son cycle) | P1 | 🔴 |
 | F6 | Notifications navigateur (rappel règles/ovulation) via Notification API | P2 | 🟡 |
 | F7 | Données 100 % locales, mention vie privée | P0 | ✅ (README) |
@@ -112,7 +112,7 @@ CSS Modules + typographie de base globale — les classes globales se télescopa
 ex: `.phase-info` dans CyclePhase et Stats)
 1. ~~**A2** édition/suppression de période dans l'UI~~ ✅ (4ba5953 + 6ad47c6)
 2. ~~**A4** bouton rapide « Règles commencées aujourd'hui »~~ ✅ (4ba5953)
-3. **F4** mode sombre câblé (`data-theme="dark"` sur `<html>` + variables CSS sombres)
+3. ~~**F4** mode sombre câblé~~ ✅ (vérifié par screenshot dark)
 4. **H1** tests unitaires `node --test` (`tests/*.test.js`) + script `npm test`
 - commit à chaque étape
 
