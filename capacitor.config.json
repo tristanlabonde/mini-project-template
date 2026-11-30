@@ -1,0 +1,16 @@
+{
+  "appId": "com.mycycle.app",
+  "appName": "MyCycle",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#ffffff",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config",
+      "iconColor": "#ff6b9d"
+    }
+  }
+}

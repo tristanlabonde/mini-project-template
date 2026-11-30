@@ -1,0 +1,13 @@
+{
+  "seq": 2,
+  "received_at": "2026-11-30T08:17:29.793067+00:00",
+  "hook_event_name": "session_end",
+  "event": {
+    "hook_event_name": "session_end",
+    "session_id": "03bb218b-ce0b-0f16-06a6-73e160e8cc79",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/03bb218b-ce0b-0f16-06a6-73e160e8cc79",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "reason": "other"
+  }
+}

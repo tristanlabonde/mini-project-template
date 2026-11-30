@@ -1,0 +1,40 @@
+{
+  "seq": 769,
+  "received_at": "2026-11-30T13:24:45.661261+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "VAjg5ovze",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/android && export ANDROID_HOME=$HOME/android-sdk && export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 && ./gradlew assembleDebug --console=plain 2>&1 | tail -4 ; ls -la app/build/outputs/apk/debug/ 2>/dev/null || echo \"PAS D'APK\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/android && export ANDROID_HOME=$HOME/android-sdk && export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 && ./gradlew assembleDebug --console=plain 2>&1 | tail -4 ; ls -la app/build/outputs/apk/debug/ 2>/dev/null || echo \"PAS D'APK\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "> Task :capacitor-local-notifications:assembleDebug",
+        "",
+        "BUILD SUCCESSFUL in 1m 28s",
+        "108 actionable tasks: 108 executed",
+        "total 3796",
+        "drwxrwxr-x 2 tcollemiche tcollemiche    4096 nov.  30 14:24 .",
+        "drwxrwxr-x 3 tcollemiche tcollemiche    4096 nov.  30 14:24 ..",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche 3869573 nov.  30 14:24 app-debug.apk",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche     365 nov.  30 14:24 output-metadata.json",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 90423
+  }
+}

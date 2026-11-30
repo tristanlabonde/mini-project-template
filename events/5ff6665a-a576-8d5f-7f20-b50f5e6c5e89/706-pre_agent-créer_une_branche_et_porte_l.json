@@ -1,0 +1,15 @@
+{
+  "seq": 706,
+  "received_at": "2026-11-30T13:13:44.600377+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-d1241a01664f6a4f80a68026c5e04ac2",
+    "prompt": "créer une branche et porte l'application sur android, tu peux utiliser Electron ou autre si tu penses qu'un autre outil est mieux"
+  }
+}

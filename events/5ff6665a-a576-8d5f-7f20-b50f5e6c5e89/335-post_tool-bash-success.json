@@ -1,0 +1,39 @@
+{
+  "seq": 335,
+  "received_at": "2026-11-30T08:41:34.319151+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "eCTNrRMM7",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /tmp/shots && for p in calendar symptoms stats settings; do firefox --headless --profile /tmp/ffprofile --screenshot /tmp/shots/$p-mobile.png --window-size=390,844 \"http://localhost:5173/$p\" 2>/dev/null | tail -1; done; ls -la /tmp/shots/"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /tmp/shots && for p in calendar symptoms stats settings; do firefox --headless --profile /tmp/ffprofile --screenshot /tmp/shots/$p-mobile.png --window-size=390,844 \"http://localhost:5173/$p\" 2>/dev/null | tail -1; done; ls -la /tmp/shots/",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "total 340",
+        "drwxrwxr-x  2 tcollemiche tcollemiche  4096 nov.  30 09:41 .",
+        "drwxrwxrwt 24 root        root        24576 nov.  30 09:41 ..",
+        "-rw-rw-r--  1 tcollemiche tcollemiche 54319 nov.  30 09:41 calendar-mobile.png",
+        "-rw-rw-r--  1 tcollemiche tcollemiche 52678 nov.  30 09:40 dash-mobile.png",
+        "-rw-rw-r--  1 tcollemiche tcollemiche 50855 nov.  30 09:41 settings-mobile.png",
+        "-rw-rw-r--  1 tcollemiche tcollemiche 56992 nov.  30 09:41 stats-mobile.png",
+        "-rw-rw-r--  1 tcollemiche tcollemiche 77815 nov.  30 09:41 symptoms-mobile.png",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 8730
+  }
+}

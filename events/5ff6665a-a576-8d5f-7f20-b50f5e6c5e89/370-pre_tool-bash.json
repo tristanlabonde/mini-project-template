@@ -1,0 +1,18 @@
+{
+  "seq": 370,
+  "received_at": "2026-11-30T08:45:23.954552+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "QFTghRBqx",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src && grep -rl \"const s = (str)\" components pages | xargs sed -i \"s/.map((c) => (UI_GLOBAL.has(c) ? c : styles\\[c\\])).join(' ');/.map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');/\" && grep -rn \"const s = \" components pages | head -3 && echo \"=== blocs ===\" && sed -n '108,120p' components/QuickSymptom/QuickSymptom.jsx && echo \"---\" && sed -n '174,190p' pages/Calendar/Calendar.jsx"
+    }
+  }
+}

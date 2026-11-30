@@ -1,0 +1,31 @@
+{
+  "seq": 492,
+  "received_at": "2026-11-30T10:14:17.530861+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "Yt5ZRSYNP",
+    "tool_input": {
+      "file_path": "/tmp/shots/dark2-cal.png"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": "Image file (image/png, 18629 bytes).",
+      "file_size_bytes": 18629,
+      "lines_read": 0,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/tmp/shots/dark2-cal.png",
+      "returned_bytes": 0,
+      "total_lines": null,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 2088
+  }
+}

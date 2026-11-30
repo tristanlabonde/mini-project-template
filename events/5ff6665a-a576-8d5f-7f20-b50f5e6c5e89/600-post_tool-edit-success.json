@@ -1,0 +1,27 @@
+{
+  "seq": 600,
+  "received_at": "2026-11-30T11:03:16.922058+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "aaOmRcve2",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "new_string": "| H2 | README à jour (install, CLI, structure) + ce PLANNING.md | P0 | ✅ |",
+      "old_string": "| H2 | README à jour (install, CLI, structure) + ce PLANNING.md | P0 | 🔴 |"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "lines_changed": 1,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 256
+  }
+}

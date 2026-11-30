@@ -1,0 +1,35 @@
+{
+  "seq": 245,
+  "received_at": "2026-11-30T08:20:19.365309+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "ntSKJ6lkk",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "old_string": [
+        "| H1 | Tests unitaires `node --test` sur `utils/cycle.js` + `utils/dates.js` | P1 | 🔴 |",
+        "| H2 | README à jour (install, CLI, structure) + ce PLANNING.md | P0 | 🔴 |",
+        "| H3 | `report.md` : réflexion sur le processus (agent, facilités, difficultés) | P0 | 🔴 (obligatoire) |",
+        "| H4 | ~50 commits (rythme : commit à chaque fonctionnalité) | P0 | 🔴 (6 actuellement) |",
+        "| H5 | Accessibilité de base (labels, contrastes, focus clavier) | P1 | 🟠 |",
+        "| H6 | Responsive desktop soigné (navbar top, grilles) | P1 | 🟠 |",
+        "| H7 | PWA installable (icône propre, manifest complet) | P2 | 🟡 |"
+      ],
+      "new_string": [
+        "| H1 | Tests unitaires `node --test` sur `utils/cycle.js` + `utils/dates.js` + `utils/storage.js` | P1 | 🔴 (pas de dossier tests/) |",
+        "| H2 | README à jour (install, CLI, skill, structure) + ce PLANNING.md | P0 | ✅ |",
+        "| H3 | `report.md` : réflexion sur le processus (agent, facilités, difficultés) | P0 | 🔴 (obligatoire, pas fait) |",
+        "| H4 | ~50 commits (rythme : commit à chaque fonctionnalité) | P0 | 🔴 (10 actuellement) |",
+        "| H5 | Accessibilité de base (labels, contrastes, focus clavier) | P1 | 🟠 |",
+        "| H6 | Responsive desktop soigné — media queries présents dans 4 fichiers CSS, à vérifier/compléter | P1 | 🟠 partiel |",
+        "| H7 | PWA installable — manifest ✅, icône par défaut (vite.svg) à remplacer | P2 | 🟡 partiel |"
+      ]
+    }
+  }
+}

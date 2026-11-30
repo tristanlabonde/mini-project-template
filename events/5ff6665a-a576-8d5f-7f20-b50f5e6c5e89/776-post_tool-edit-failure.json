@@ -1,0 +1,53 @@
+{
+  "seq": 776,
+  "received_at": "2026-11-30T13:25:11.999091+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "Hn5NPLtv5",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "new_string": [
+        "## 📱 Version Android (branche `android-capacitor`)",
+        "",
+        "L'application est portée sur Android avec **Capacitor 6** (WebView native + API",
+        "natives) :",
+        "",
+        "```bash",
+        "npm install                 # inclut @capacitor/core, /android, /local-notifications",
+        "npm run build               # build web -> dist/",
+        "npx cap sync android        # copie dist/ dans android/app/src/main/assets/public",
+        "cd android && ./gradlew assembleDebug   # -> app/build/outputs/apk/debug/app-debug.apk",
+        "```",
+        "",
+        "- **Notifications natives** : `@capacitor/local-notifications` — rappels planifiés",
+        "  (veille des règles prévues, jour d'ovulation) à l'heure choisie dans les réglages",
+        "  (`src/utils/notifications.js`, planificateur dans `App.jsx`). En web, fallback",
+        "  sur la Notification API du navigateur (test uniquement, pas de planification).",
+        "- **Appareil** : `appId com.mycycle.app`, minSdk 22, targetSdk 34, safe-area",
+        "  (encoches) gérée en CSS (`env(safe-area-inset-bottom)`).",
+        "- Ouvrir dans Android Studio : `npx cap open android`. Compiler une release :",
+        "  `./gradlew assembleRelease` (nécessite une clé de signature).",
+        "",
+        "## Stockage des données"
+      ],
+      "old_string": "## Stockage des données"
+    },
+    "tool_status": "failure",
+    "tool_output": null,
+    "tool_output_text": [
+      "old_string not found in /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md; the closest match (91% similar) starts at line 239:",
+      "## 💾 Stockage des données"
+    ],
+    "tool_error": [
+      "old_string not found in /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md; the closest match (91% similar) starts at line 239:",
+      "## 💾 Stockage des données"
+    ],
+    "duration_ms": 369
+  }
+}

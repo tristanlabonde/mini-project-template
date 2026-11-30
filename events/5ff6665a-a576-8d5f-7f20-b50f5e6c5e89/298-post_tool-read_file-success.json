@@ -1,0 +1,60 @@
+{
+  "seq": 298,
+  "received_at": "2026-11-30T08:24:16.974609+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "30Fw86ypB",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Calendar/Calendar.css",
+      "limit": 25,
+      "offset": 205
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "  font-size: 16px;",
+        "  color: var(--text-primary);",
+        "  margin-bottom: 8px;",
+        "}",
+        "",
+        ".period-detail, .symptom-detail {",
+        "  background-color: white;",
+        "  border-radius: 8px;",
+        "  padding: 12px;",
+        "  margin-bottom: 8px;",
+        "  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);",
+        "}",
+        "",
+        ".period-detail p {",
+        "  margin: 4px 0;",
+        "  color: var(--text-primary);",
+        "}",
+        "",
+        ".symptom-info {",
+        "  display: flex;",
+        "  justify-content: space-between;",
+        "  align-items: center;",
+        "  margin-bottom: 4px;",
+        "}",
+        "",
+        ""
+      ],
+      "file_size_bytes": 5660,
+      "lines_read": 25,
+      "next_offset": 230,
+      "offset": 205,
+      "path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Calendar/Calendar.css",
+      "returned_bytes": 427,
+      "total_lines": 319,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 22
+  }
+}

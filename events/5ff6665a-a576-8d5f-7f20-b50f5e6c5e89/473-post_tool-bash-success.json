@@ -1,0 +1,40 @@
+{
+  "seq": 473,
+  "received_at": "2026-11-30T10:04:03.938090+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Gfa2Ac2BD",
+    "tool_input": {
+      "timeout": 120,
+      "command": "curl -s \"http://localhost:5173/src/styles/global.css\" | grep -n \"data-theme\" | head -5 ; echo \"---\" ; grep -n \"calendar-day\" /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Calendar/Calendar.module.css"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "curl -s \"http://localhost:5173/src/styles/global.css\" | grep -n \"data-theme\" | head -5 ; echo \"---\" ; grep -n \"calendar-day\" /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Calendar/Calendar.module.css",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "3:const __vite__css = \"/* ============================================================\\n   Styles globaux : reset, variables CSS (design tokens), base\\n   ============================================================ */\\n\\n* {\\n  margin: 0;\\n  padding: 0;\\n  box-sizing: border-box;\\n}\\n\\n:root {\\n  --primary-color: #ff6b9d;\\n  --primary-dark: #e85a8a;\\n  --secondary-color: #9b59b6;\\n  --accent-color: #3498db;\\n  --background-color: #fff;\\n  --surface-color: #f8f9fa;\\n  --text-primary: #2c3e50;\\n  --text-secondary: #7f8c8d;\\n  --text-light: #ecf0f1;\\n  --border-color: #e0e0e0;\\n  --success-color: #2ecc71;\\n  --warning-color: #f39c12;\\n  --error-color: #e74c3c;\\n  --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);\\n  --border-radius: 12px;\\n  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;\\n}\\n\\n/* Thème sombre : on ne redéfinit que les variables, tout le reste s'adapte */\\n[data-theme='dark'] {\\n  --background-color: #14161c;\\n  --surface-color: #1f232e;\\n  --text-primary: #eceff4;\\n  --text-secondary: #9aa3b2;\\n  --text-light: #14161c;\\n  --border-color: #333a48;\\n  --shadow: 0 2px 10px rgba(0, 0, 0, 0.45);\\n}\\n\\n[data-theme='dark'] body {\\n  background-color: var(--background-color);\\n}\\n\\nhtml,\\nbody {\\n  height: 100%;\\n  font-family: var(--font-family);\\n  background-color: var(--background-color);\\n  color: var(--text-primary);\\n  line-height: 1.5;\\n}\\n\\n/* ============================================================\\n   Typographie de base — le reset (*) supprime les marges et\\n   line-height par défaut des titres/paragraphes : on les\\n   restaure ici, une fois pour toutes, pour éviter les textes\\n   collés/chevauchés dans tous les composants.\\n   ============================================================ */\\n\\nh1,\\nh2,\\nh3,\\nh4,\\nh5,\\nh6 {\\n  line-height: 1.3;\\n  font-weight: 600;\\n  color: var(--text-primary);\\n  margin: 0 0 0.5em;\\n}\\n\\nh1 {\\n  font-size: 1.5rem;\\n}\\n\\nh2 {\\n  font-size: 1.25rem;\\n}\\n\\nh3 {\\n  font-size: 1.1rem;\\n}\\n\\nh4 {\\n  font-size: 1rem;\\n}\\n\\np {\\n  line-height: 1.6;\\n  margin: 0 0 0.75em;\\n}\\n\\nul,\\nol {\\n  margin: 0 0 0.75em;\\n  padding-left: 1.25rem;\\n}\\n\\n/* Pas d'espace parasite en bas des conteneurs */\\n:where(h1, h2, h3, h4, h5, h6, p, ul, ol):last-child {\\n  margin-bottom: 0;\\n}\\n\\n/* Rythme vertical uniforme des blocs de page */\\n.app-content section,\\n.app-content > div > header {\\n  margin-bottom: 24px;\\n}\\n\\n.app-content section:last-child,\\n.app-content > div > header:last-child {\\n  margin-bottom: 0;\\n}\\n\\n/* Layout de l'application */\\n.app {\\n  display: flex;\\n  flex-direction: column;\\n  min-height: 100vh;\\n  background-color: var(--background-color);\\n}\\n\\n.app-content {\\n  flex: 1;\\n  padding: 0 0 80px;\\n}\\n\\n@media (min-width: 768px) {\\n  .app-content {\\n    padding-bottom: 0;\\n  }\\n}\\n\\n/* Scrollbar */\\n::-webkit-scrollbar {\\n  width: 8px;\\n}\\n\\n::-webkit-scrollbar-track {\\n  background: var(--surface-color);\\n}\\n\\n::-webkit-scrollbar-thumb {\\n  background: var(--primary-color);\\n  border-radius: 4px;\\n}\\n\\n::-webkit-scrollbar-thumb:hover {\\n  background: var(--primary-dark);\\n}\\n\\n/* Éléments de formulaire communs */\\nbutton {\\n  font-family: var(--font-family);\\n  cursor: pointer;\\n  border: none;\\n  outline: none;\\n  transition: all 0.3s ease;\\n}\\n\\nbutton:disabled {\\n  opacity: 0.6;\\n  cursor: not-allowed;\\n}\\n\\ninput,\\ntextarea,\\nselect {\\n  font-family: var(--font-family);\\n  padding: 12px 16px;\\n  border: 1px solid var(--border-color);\\n  border-radius: 8px;\\n  background-color: var(--surface-color);\\n  color: var(--text-primary);\\n  transition: border-color 0.3s ease;\\n}\\n\\ninput:focus,\\ntextarea:focus,\\nselect:focus {\\n  outline: none;\\n  border-color: var(--primary-color);\\n}\\n\\ntextarea {\\n  resize: vertical;\\n}\\n\\na {\\n  text-decoration: none;\\n  color: inherit;\\n}\\n\"",
+        "---",
+        "93:.calendar-day {",
+        "109:.calendar-day:hover {",
+        "113:.calendar-day.empty {",
+        "118:.calendar-day.selected {",
+        "123:.calendar-day.today {",
+        "127:.calendar-day.period {",
+        "131:.calendar-day.has-symptom {",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 9361
+  }
+}

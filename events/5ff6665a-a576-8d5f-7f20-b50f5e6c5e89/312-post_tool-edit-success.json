@@ -1,0 +1,41 @@
+{
+  "seq": 312,
+  "received_at": "2026-11-30T08:25:05.944095+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "uD0nAgCfd",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "new_string": [
+        "Reste aujourd'hui (finitions core web) :",
+        "1. ~~**A2** édition/suppression de période dans l'UI~~ ✅ (4ba5953 + 6ad47c6)",
+        "2. ~~**A4** bouton rapide « Règles commencées aujourd'hui »~~ ✅ (4ba5953)",
+        "3. **F4** mode sombre câblé (`data-theme=\"dark\"` sur `<html>` + variables CSS sombres)",
+        "4. **H1** tests unitaires `node --test` (`tests/*.test.js`) + script `npm test`",
+        "- commit à chaque étape"
+      ],
+      "old_string": [
+        "Reste aujourd'hui (finitions core web) :",
+        "1. **A2** édition/suppression de période dans l'UI (historique éditable ✏️/🗑️)",
+        "2. **A4** bouton rapide « Règles commencées aujourd'hui » (1 clic sur le dashboard)",
+        "3. **F4** mode sombre câblé (`data-theme=\"dark\"` sur `<html>` + variables CSS sombres)",
+        "4. **H1** tests unitaires `node --test` (`tests/*.test.js`) + script `npm test`",
+        "- commit à chaque étape"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "lines_changed": 6,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 67
+  }
+}

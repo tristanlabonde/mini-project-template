@@ -26,3 +26,12 @@ Thumbs.db
 
 # Cache
 .cache/
+
+# Android / Capacitor (on commit le projet natif, pas les outputs de build)
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/captured_images/
+*.apk
+*.apks

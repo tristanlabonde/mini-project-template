@@ -1,0 +1,31 @@
+{
+  "seq": 538,
+  "received_at": "2026-11-30T10:36:37.379795+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "OURoeEm2E",
+    "tool_input": {
+      "file_path": "/tmp/shots/merge-dash.png"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": "Image file (image/png, 50586 bytes).",
+      "file_size_bytes": 50586,
+      "lines_read": 0,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/tmp/shots/merge-dash.png",
+      "returned_bytes": 0,
+      "total_lines": null,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 14705
+  }
+}

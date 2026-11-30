@@ -1,0 +1,32 @@
+{
+  "seq": 588,
+  "received_at": "2026-11-30T11:03:16.250730+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "HlZdJTtTH",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/PLANNING.md",
+      "old_string": [
+        "**Date de rédaction** : jeudi 27 novembre 2026",
+        "**Deadline du sujet** : lundi 30 novembre 2026 (J0)",
+        "**État actuel** : 27 fichiers de code dans `src/`, 6 commits. MVP web fonctionnel",
+        "(suivi des périodes, symptômes, calendrier, prédictions, stats, paramètres)."
+      ],
+      "new_string": [
+        "**Date de rédaction** : jeudi 27 novembre 2026",
+        "**Deadline du sujet** : lundi 30 novembre 2026 (J0)",
+        "**État actuel (post-merge, lun 30/11 ~11h45)** : merge avec le travail du binôme fait",
+        "(architecture retenue : CSS globaux + design system `global.css` + `ThemeContext` +",
+        "composant `Modal` + 44 tests + CLI enrichie + skill). Build ✓, 44/44 tests ✓,",
+        "CLI testée ✓, visuels re-vérifiés par screenshots (collisions de classes scopées).",
+        "Il reste surtout `report.md` (H3, obligatoire)."
+      ]
+    }
+  }
+}

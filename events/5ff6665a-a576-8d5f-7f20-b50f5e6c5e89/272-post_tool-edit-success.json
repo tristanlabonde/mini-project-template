@@ -1,0 +1,51 @@
+{
+  "seq": 272,
+  "received_at": "2026-11-30T08:22:21.753425+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "PUW74Bvyg",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/components/PeriodTracker/PeriodTracker.jsx",
+      "new_string": [
+        "/**",
+        " * Modale d'enregistrement / édition d'une période menstruelle.",
+        " * - mode ajout : onSubmit reçoit { startDate, endDate, flowLevel }",
+        " * - mode édition : passer `initialData` = la période existante ; le titre et le",
+        " *   bouton s'adaptent, et le chevauchement exclut la période éditée.",
+        " */",
+        "function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDate = null, initialData = null }) {",
+        "  const [startDate, setStartDate] = useState(",
+        "    initialData?.startDate || initialStartDate || toLocalISODate(new Date())",
+        "  );",
+        "  const [endDate, setEndDate] = useState(initialData?.endDate || '');",
+        "  const [flowLevel, setFlowLevel] = useState(initialData?.flowLevel || 'medium');",
+        "",
+        "  const isEditing = Boolean(initialData);"
+      ],
+      "old_string": [
+        "/**",
+        " * Modale d'enregistrement d'une période menstruelle.",
+        " * onSubmit reçoit { startDate, endDate, flowLevel } (dates au format 'YYYY-MM-DD').",
+        " */",
+        "function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialStartDate = null }) {",
+        "  const [startDate, setStartDate] = useState(initialStartDate || toLocalISODate(new Date()));",
+        "  const [endDate, setEndDate] = useState('');",
+        "  const [flowLevel, setFlowLevel] = useState('medium');"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/components/PeriodTracker/PeriodTracker.jsx",
+      "lines_changed": 14,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 290
+  }
+}

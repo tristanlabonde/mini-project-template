@@ -168,3 +168,9 @@
 [data-theme="dark"] .nav-item.active {
   color: var(--primary-light);
 }
+
+/* Safe area : encoches et barre système Android/iOS */
+.navbar {
+  height: calc(var(--navbar-height, 64px) + env(safe-area-inset-bottom, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

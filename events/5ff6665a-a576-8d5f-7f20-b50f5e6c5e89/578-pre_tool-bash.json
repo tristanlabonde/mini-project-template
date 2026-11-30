@@ -1,0 +1,18 @@
+{
+  "seq": 578,
+  "received_at": "2026-11-30T11:02:14.079980+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "mnQTNokXc",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git worktree remove /tmp/remote-check --force 2>/dev/null; npm test 2>&1 | grep -E \"^# (pass|fail)\" && rm -f /tmp/final.json && npm run cli -- add-period --start 2026-11-25 --file /tmp/final.json > /dev/null 2>&1 && npm run cli -- add-symptom --date 2026-11-27 --type cramps --severity severe --file /tmp/final.json > /dev/null 2>&1 && npm run cli -- today --file /tmp/final.json 2>/dev/null | head -8 && echo \"=== planning actuel (version remote) ===\" && head -30 PLANNING.md"
+    }
+  }
+}

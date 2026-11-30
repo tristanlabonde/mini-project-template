@@ -1,0 +1,41 @@
+{
+  "seq": 291,
+  "received_at": "2026-11-30T08:24:12.130251+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "XUGwPXJGq",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Calendar/Calendar.jsx",
+      "old_string": [
+        "      {showPeriodModal && (",
+        "        <PeriodTracker",
+        "          onClose={() => setShowPeriodModal(false)}",
+        "          onSubmit={(period) => {",
+        "            addPeriod(period);",
+        "            setShowPeriodModal(false);",
+        "          }}",
+        "          existingPeriods={cycleData.periods}",
+        "          initialStartDate={selectedDate ? toLocalISODate(selectedDate) : null}",
+        "        />",
+        "      )}"
+      ],
+      "new_string": [
+        "      {showPeriodModal && (",
+        "        <PeriodTracker",
+        "          onClose={closePeriodModal}",
+        "          onSubmit={handleSubmitPeriod}",
+        "          existingPeriods={cycleData.periods}",
+        "          initialStartDate={editingPeriod ? null : selectedDate ? toLocalISODate(selectedDate) : null}",
+        "          initialData={editingPeriod}",
+        "        />",
+        "      )}"
+      ]
+    }
+  }
+}

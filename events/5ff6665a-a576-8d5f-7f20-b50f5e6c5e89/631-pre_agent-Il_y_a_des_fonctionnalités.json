@@ -1,0 +1,15 @@
+{
+  "seq": 631,
+  "received_at": "2026-11-30T13:00:44.462012+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-b9aa21c0dc06d563c54edfc8711e3074",
+    "prompt": "Il y a des fonctionnalités mineures non implémentées telles que le changement de couleur principale et la taille de la police. Implémentes celles-ci et les autres fonctionnalités pas en core implémentées si tu en trouves d'autres. Soit sûr de l'implémentation fonctionelle et visuelle de chacune."
+  }
+}

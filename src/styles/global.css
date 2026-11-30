@@ -685,3 +685,13 @@ textarea {
   --font-size-2xl: 28px;
   --font-size-3xl: 33px;
 }
+
+/* Safe area : encoches et barre système Android/iOS */
+.navbar {
+  height: calc(var(--navbar-height, 64px) + env(safe-area-inset-bottom, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.app-content {
+  padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+}

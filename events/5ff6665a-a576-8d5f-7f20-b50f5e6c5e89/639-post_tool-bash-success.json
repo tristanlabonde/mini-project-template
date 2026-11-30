@@ -1,0 +1,57 @@
+{
+  "seq": 639,
+  "received_at": "2026-11-30T13:01:58.427280+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "UDTgSKzBS",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src && grep -n \"defaultChecked\\|defaultValue\\|useTheme\\|darkMode\\|primaryColor\\|fontSize\\|onChange\" pages/Settings/Settings.jsx | head -30 && echo \"=== sections ===\" && grep -n \"activeSection ===\" pages/Settings/Settings.jsx"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src && grep -n \"defaultChecked\\|defaultValue\\|useTheme\\|darkMode\\|primaryColor\\|fontSize\\|onChange\" pages/Settings/Settings.jsx | head -30 && echo \"=== sections ===\" && grep -n \"activeSection ===\" pages/Settings/Settings.jsx",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "3:import { useTheme } from '../../context/ThemeContext';",
+        "19:  const theme = useTheme();",
+        "22:  // Synchroniser le darkMode du CycleContext avec le ThemeContext",
+        "24:    if (cycleData.settings.darkMode !== theme.isDark) {",
+        "25:      updateSettings({ darkMode: theme.isDark });",
+        "27:  }, [theme.isDark, cycleData.settings.darkMode, updateSettings]);",
+        "136:                    onChange={(e) =>",
+        "154:                    onChange={(e) =>",
+        "193:                      onChange={(e) =>",
+        "205:                      <input type=\"checkbox\" defaultChecked />",
+        "213:                      <input type=\"checkbox\" defaultChecked />",
+        "221:                      <input type=\"checkbox\" defaultChecked />",
+        "229:                  <select defaultValue=\"09:00\">",
+        "258:                      onChange={(e) => theme.toggleTheme()}",
+        "271:                          name=\"primaryColor\"",
+        "273:                          defaultChecked={i === 0}",
+        "283:                  <select defaultValue=\"normal\">",
+        "310:                    onChange={importData}",
+        "=== sections ===",
+        "85:                className={activeSection === section.id ? 'active' : ''}",
+        "95:          {activeSection === 'profile' && (",
+        "127:          {activeSection === 'cycle' && (",
+        "183:          {activeSection === 'notifications' && (",
+        "248:          {activeSection === 'appearance' && (",
+        "293:          {activeSection === 'data' && (",
+        "328:          {activeSection === 'about' && (",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 75
+  }
+}

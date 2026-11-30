@@ -236,6 +236,27 @@ La skill contient :
 
 Pour qu'un agent utilise cette skill, placez le dossier `skills/mycycle/` dans le projet et référencez-le dans le `AGENTS.md` ou trustez le dossier.
 
+## 📱 Version Android (branche `android-capacitor`)
+
+L'application est portée sur Android avec **Capacitor 6** (WebView native + API
+natives) :
+
+```bash
+npm install                 # inclut @capacitor/core, /android, /local-notifications
+npm run build               # build web -> dist/
+npx cap sync android        # copie dist/ dans android/app/src/main/assets/public
+cd android && ./gradlew assembleDebug   # -> app/build/outputs/apk/debug/app-debug.apk
+```
+
+- **Notifications natives** : `@capacitor/local-notifications` — rappels planifiés
+  (veille des règles prévues, jour d'ovulation) à l'heure choisie dans les réglages
+  (`src/utils/notifications.js`, planificateur dans `App.jsx`). En web, fallback
+  sur la Notification API du navigateur (test uniquement, pas de planification).
+- **Appareil** : `appId com.mycycle.app`, minSdk 22, targetSdk 34, safe-area
+  (encoches) gérée en CSS (`env(safe-area-inset-bottom)`).
+- Ouvrir dans Android Studio : `npx cap open android`. Compiler une release :
+  `./gradlew assembleRelease` (nécessite une clé de signature).
+
 ## 💾 Stockage des données
 
 ### Application Web

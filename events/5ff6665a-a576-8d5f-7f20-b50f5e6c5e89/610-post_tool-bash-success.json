@@ -1,0 +1,40 @@
+{
+  "seq": 610,
+  "received_at": "2026-11-30T11:05:22.953895+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "RHKbI3VFV",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git push origin main 2>&1 | tail -5 && echo \"=== vérif ===\" && git log --oneline origin/main -1 && git status -sb | head -2"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git push origin main 2>&1 | tail -5 && echo \"=== vérif ===\" && git log --oneline origin/main -1 && git status -sb | head -2",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "astuce: Updates were rejected because the remote contains work that you do not",
+        "astuce: have locally. This is usually caused by another repository pushing to",
+        "astuce: the same ref. If you want to integrate the remote changes, use",
+        "astuce: 'git pull' before pushing again.",
+        "astuce: See the 'Note about fast-forwards' in 'git push --help' for details.",
+        "=== vérif ===",
+        "8da52c5 chore[events]: sync all event logs",
+        "## main...origin/main [devant 10]",
+        "?? events/03bb218b-ce0b-0f16-06a6-73e160e8cc79/",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 4833
+  }
+}

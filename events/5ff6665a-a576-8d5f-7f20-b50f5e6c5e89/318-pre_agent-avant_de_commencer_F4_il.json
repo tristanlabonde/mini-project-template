@@ -1,0 +1,15 @@
+{
+  "seq": 318,
+  "received_at": "2026-11-30T08:36:46.675313+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-217f8ab146d5ab43804328e44c2b30ca",
+    "prompt": "avant de commencer F4, il faudrait refaire un peu le visuel de l'application, il y a des bugs visuels, par exemple, sur la page d'accueil Menstruation et Jours de règles se chevauchent presque. Autre exemple, les actions rapides sotn chevauchés par \"actions rapides\" et \"derniere période\". Vérifie d'où viennent ces problèmes et règle les de manière générale, c'est-a-dire si le problème vient de quelque chose qui gère aussi d'autres textes autre part règle le problème pour tout ces textes là"
+  }
+}

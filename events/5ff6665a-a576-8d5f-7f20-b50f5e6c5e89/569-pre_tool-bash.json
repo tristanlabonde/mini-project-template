@@ -1,0 +1,18 @@
+{
+  "seq": 569,
+  "received_at": "2026-11-30T10:43:54.398491+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "C7FFg9rsK",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src && sed -n '280,296p' pages/Dashboard/Dashboard.css && echo \"=== Symptoms stat-label + media ===\" && sed -n '42,56p' pages/Symptoms/Symptoms.css && sed -n '288,300p' pages/Symptoms/Symptoms.css"
+    }
+  }
+}

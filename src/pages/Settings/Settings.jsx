@@ -4,6 +4,12 @@ import { useTheme } from '../../context/ThemeContext';
 import { DEFAULT_SETTINGS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import { periodsToCsv, symptomsToCsv, downloadCsv } from '../../utils/csv.js';
+import {
+  requestNotificationPermission,
+  sendTestNotification,
+  getPermissionLabel,
+  isNativePlatform,
+} from '../../utils/notifications.js';
 import './Settings.css';
 
 const SECTIONS = [
@@ -19,6 +25,12 @@ function Settings() {
   const { cycleData, updateData, updateSettings, resetData } = useCycle();
   const theme = useTheme();
   const [activeSection, setActiveSection] = useState('profile');
+  const [permissionLabel, setPermissionLabel] = useState('…');
+
+  // Charger l'état de la permission de notification à l'ouverture des réglages
+  useEffect(() => {
+    getPermissionLabel().then(setPermissionLabel);
+  }, [activeSection]);
   
   // Synchroniser le darkMode du CycleContext avec le ThemeContext
   useEffect(() => {
@@ -38,29 +50,25 @@ function Settings() {
     });
   };
 
-  // Activer les notifications : demande la permission navigateur si besoin
+  // Activer les notifications : demande la permission (navigateur ou Android)
   const handleToggleNotifications = async (e) => {
     const enabled = e.target.checked;
     updateSettings({ notificationsEnabled: enabled });
-    if (enabled && 'Notification' in window && Notification.permission === 'default') {
-      await Notification.requestPermission();
+    if (enabled) {
+      const granted = await requestNotificationPermission();
+      setPermissionLabel(granted ? 'accordée' : 'refusée');
+      if (!granted) {
+        alert('Permission refusée : activez les notifications dans les réglages du système.');
+      }
     }
   };
 
-  // Envoie une notification de test (vérifie que tout fonctionne)
-  const testNotification = () => {
-    if (!('Notification' in window)) {
-      alert('Les notifications ne sont pas supportées par ce navigateur.');
-      return;
+  // Envoie une notification de test (web ou native Android)
+  const testNotification = async () => {
+    const ok = await sendTestNotification();
+    if (!ok) {
+      alert("Impossible d'envoyer la notification : permission refusée ou non supportée.");
     }
-    if (Notification.permission !== 'granted') {
-      alert('Permission refusée : activez les notifications dans les réglages du navigateur.');
-      return;
-    }
-    new Notification('MyCycle 🔔', {
-      body: 'Ceci est une notification de test — tout fonctionne !',
-      icon: '/vite.svg',
-    });
   };
 
   const handleResetData = () => {
@@ -302,9 +310,8 @@ function Settings() {
                     </div>
 
                     <p className="note">
-                      {typeof Notification !== 'undefined'
-                        ? `Permission navigateur : ${Notification.permission}`
-                        : "Les notifications ne sont pas supportées par ce navigateur."}
+                      Permission de notification : {permissionLabel}
+                      {isNativePlatform() ? ' (Android)' : ' (navigateur)'}
                     </p>
                   </>
                 )}

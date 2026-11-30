@@ -1,0 +1,18 @@
+{
+  "seq": 686,
+  "received_at": "2026-11-30T13:08:03.321215+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "C4a5W7dkO",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i \"s/  primaryColor: PRIMARY_COLORS\\[0\\].value,/  primaryColor: '#9b59b6',/; s/  fontSize: 'normal',/  fontSize: 'large',/\" src/constants/cycle.js && sleep 2 && rm -rf /tmp/ffc && mkdir -p /tmp/ffc && firefox --headless --profile /tmp/ffc --screenshot /tmp/shots/custom-dash.png --window-size=390,844 \"http://localhost:5173/\" 2>/dev/null; firefox --headless --profile /tmp/ffc --screenshot /tmp/shots/custom-settings.png --window-size=390,844 \"http://localhost:5173/settings\" 2>/dev/null; sed -i \"s/  primaryColor: '#9b59b6',/  primaryColor: PRIMARY_COLORS[0].value,/; s/  fontSize: 'large',/  fontSize: 'normal',/\" src/constants/cycle.js && grep -n -A3 \"DEFAULT_APPEARANCE\" src/constants/cycle.js | head -5 && ls -la /tmp/shots/custom-*"
+    }
+  }
+}

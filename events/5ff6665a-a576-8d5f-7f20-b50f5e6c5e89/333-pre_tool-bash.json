@@ -1,0 +1,18 @@
+{
+  "seq": 333,
+  "received_at": "2026-11-30T08:41:25.347416+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "eCTNrRMM7",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /tmp/shots && for p in calendar symptoms stats settings; do firefox --headless --profile /tmp/ffprofile --screenshot /tmp/shots/$p-mobile.png --window-size=390,844 \"http://localhost:5173/$p\" 2>/dev/null | tail -1; done; ls -la /tmp/shots/"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "seq": 456,
+  "received_at": "2026-11-30T10:02:15.773151+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "XUULxFNO4",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i 's/  darkMode: false,/  darkMode: true,/' src/constants/cycle.js && sleep 2 && rm -rf /tmp/ffdark && firefox --headless --profile /tmp/ffdark --screenshot /tmp/shots/dark-dash.png --window-size=390,844 \"http://localhost:5173/\" 2>&1 | tail -1 ; ls -la /tmp/shots/dark-dash.png 2>/dev/null || echo \"ECHEC\"; sed -i 's/  darkMode: true,/  darkMode: false,/' src/constants/cycle.js && grep -n \"darkMode\" src/constants/cycle.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i 's/  darkMode: false,/  darkMode: true,/' src/constants/cycle.js && sleep 2 && rm -rf /tmp/ffdark && firefox --headless --profile /tmp/ffdark --screenshot /tmp/shots/dark-dash.png --window-size=390,844 \"http://localhost:5173/\" 2>&1 | tail -1 ; ls -la /tmp/shots/dark-dash.png 2>/dev/null || echo \"ECHEC\"; sed -i 's/  darkMode: true,/  darkMode: false,/' src/constants/cycle.js && grep -n \"darkMode\" src/constants/cycle.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "Could not find profile folder.",
+        "ECHEC",
+        "141:  darkMode: false,",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 76356
+  }
+}

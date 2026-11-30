@@ -1,0 +1,38 @@
+{
+  "seq": 751,
+  "received_at": "2026-11-30T13:21:24.525356+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "2930Iralr",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/android && export ANDROID_HOME=/usr/lib/android-sdk && export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 && ./gradlew assembleDebug --console=plain 2>&1 | tail -6 ; ls -la app/build/outputs/apk/debug/ 2>/dev/null || echo \"PAS D'APK\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/android && export ANDROID_HOME=/usr/lib/android-sdk && export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 && ./gradlew assembleDebug --console=plain 2>&1 | tail -6 ; ls -la app/build/outputs/apk/debug/ 2>/dev/null || echo \"PAS D'APK\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "> Run with --stacktrace option to get the stack trace.",
+        "> Run with --info or --debug option to get more log output.",
+        "> Run with --scan to get full insights.",
+        "> Get more help at https://help.gradle.org.",
+        "",
+        "BUILD FAILED in 45s",
+        "PAS D'APK",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 48007
+  }
+}

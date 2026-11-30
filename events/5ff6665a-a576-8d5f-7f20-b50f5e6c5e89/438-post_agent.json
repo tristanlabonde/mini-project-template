@@ -1,0 +1,41 @@
+{
+  "seq": 438,
+  "received_at": "2026-11-30T09:22:41.339208+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-217f8ab146d5ab43804328e44c2b30ca",
+    "response_text": [
+      "Bugs visuels corrigés à la racine, vérifiés par **screenshots avant/après** (Firefox headless), committé (`00d07f0` + `3c6891f`, **17 commits**, build ✓).",
+      "",
+      "## Cause racine (générale, comme demandé)",
+      "",
+      "Les CSS étaient **globaux**, donc les noms de classes se télescopaient entre composants :",
+      "- `.phase-info` et `.phase-bar` existaient dans `CyclePhase.css` **et** `Stats.css` → le `display:flex; space-between` de Stats s'appliquait à la carte de phase du dashboard = ton chevauchement « Menstruation »/« Jours de règles »",
+      "- `.stat-card` dans Dashboard **et** Symptoms, `.severity-*` dans 3 fichiers, les styles de modale dans `Dashboard.css` mais utilisés par les 2 modales…",
+      "- + le reset `* { margin: 0 }` supprimait la typographie par défaut (line-height/marges des titres) sans la restaurer globalement",
+      "",
+      "## La fix générale",
+      "",
+      "| Couche | Changement |",
+      "|---|---|",
+      "| **CSS Modules** | les 10 CSS composants/pages → `X.module.css`, scoping automatique par Vite (plus aucune collision possible, c'était d'ailleurs annoncé dans le README) |",
+      "| `styles/ui.css` (global) | styles communs extraits : modale (overlay/content/header/close) + formulaires (form-group, boutons submit/cancel…) |",
+      "| `styles/global.css` | **typographie de base** : `line-height: 1.3` sur h1–h6, `1.6` sur p, marges par défaut restaurées, `:last-child` sans marge, + **rythme vertical uniforme des sections** (24px) |",
+      "| Fix ciblés | `stat-card` (min-width/centrage), `action-button` (min-height + texte centré qui wrappe), `phase-info` (flex:1 min-width:0), `day-details-header` (flex-wrap + badge nowrap), `card-content` |",
+      "",
+      "Résultat sur les screenshots : dashboard propre (boutons en grille 2 col, textes empilés), barres de phases aux bonnes largeurs (18 %/36 %/4 %), badge de phase sur une ligne, cartes stat qui tiennent leur contenu.",
+      "",
+      "## ▶️ Suite du planning : **F4** (mode sombre câblé)",
+      "",
+      "Le toggle existe dans les Settings mais `darkMode` n'est jamais appliqué. Maintenant que `global.css` centralise les variables, c'est simple : un `useEffect` qui pose `data-theme=\"dark\"` sur `<html>` + un bloc `[data-theme='dark'] { --background-color: …; … }`.",
+      "",
+      "**On fait F4 maintenant ?**"
+    ]
+  }
+}

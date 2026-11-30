@@ -1,0 +1,32 @@
+{
+  "seq": 587,
+  "received_at": "2026-11-30T11:02:52.265562+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Zj6MawVxz",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i '25s/🔴/✅ (edit/delete dans le calendrier)/; 27s/🔴/✅ (bouton 1-clic accueil)/; 81s/🔴 (toggle existe, pas câblé)/✅ (ThemeContext + data-theme)/; 97s/🔴/✅ (44 tests, npm test)/; 98s/🔴/✅/; 100s/🔴 (6 actuellement)/🟠/' PLANNING.md && sed -i '5,7c\\**État actuel (post-merge, lundi 30/11 ~11h45)** : merge avec le travail du binôme fait (architecture retenue : CSS globaux + design system `global.css` + `ThemeContext` + composant `Modal` + 44 tests + CLI enrichie + skill). Build ✓, 44/44 tests ✓, CLI testée ✓, visuels re-vérifiés par screenshots (collisions de classes scopees). Il reste surtout `report.md` (H3, obligatoire).' PLANNING.md && sed -n '1,12p' PLANNING.md && grep -n \"| A2 \\|| A4 \\|| F4 \\|| H1 \\|| H4 \" PLANNING.md"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i '25s/🔴/✅ (edit/delete dans le calendrier)/; 27s/🔴/✅ (bouton 1-clic accueil)/; 81s/🔴 (toggle existe, pas câblé)/✅ (ThemeContext + data-theme)/; 97s/🔴/✅ (44 tests, npm test)/; 98s/🔴/✅/; 100s/🔴 (6 actuellement)/🟠/' PLANNING.md && sed -i '5,7c\\**État actuel (post-merge, lundi 30/11 ~11h45)** : merge avec le travail du binôme fait (architecture retenue : CSS globaux + design system `global.css` + `ThemeContext` + composant `Modal` + 44 tests + CLI enrichie + skill). Build ✓, 44/44 tests ✓, CLI testée ✓, visuels re-vérifiés par screenshots (collisions de classes scopees). Il reste surtout `report.md` (H3, obligatoire).' PLANNING.md && sed -n '1,12p' PLANNING.md && grep -n \"| A2 \\|| A4 \\|| F4 \\|| H1 \\|| H4 \" PLANNING.md",
+      "returncode": 1,
+      "stderr": [
+        "sed: -e expression n°1, caractère 20: option inconnue pour « s »",
+        ""
+      ],
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3292
+  }
+}

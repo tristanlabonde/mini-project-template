@@ -1,0 +1,15 @@
+{
+  "seq": 503,
+  "received_at": "2026-11-30T10:17:19.241054+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-003ae75f57cea4265d88b375cc744e54",
+    "prompt": "tu dois pouvoir pull de gros changements, fait le et analyse ce qui a été fait, test tout et met a jour le planning en fonction de ce qui a été fait et ce qui marche, il y aura surement un merge a faire, fait bien attention a ce qu'il soit correct"
+  }
+}

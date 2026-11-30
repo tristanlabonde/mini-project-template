@@ -1,0 +1,46 @@
+{
+  "seq": 446,
+  "received_at": "2026-11-30T09:50:03.257992+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "Q2hvyjIbR",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/context/CycleContext.jsx",
+      "old_string": [
+        "  // Sauvegarder à chaque changement (après le chargement initial)",
+        "  useEffect(() => {",
+        "    if (!loaded) return;",
+        "    try {",
+        "      localStorage.setItem(STORAGE_KEY, JSON.stringify(cycleData));",
+        "    } catch (error) {",
+        "      console.error('Erreur lors de la sauvegarde des données:', error);",
+        "    }",
+        "  }, [cycleData, loaded]);"
+      ],
+      "new_string": [
+        "  // Sauvegarder à chaque changement (après le chargement initial)",
+        "  useEffect(() => {",
+        "    if (!loaded) return;",
+        "    try {",
+        "      localStorage.setItem(STORAGE_KEY, JSON.stringify(cycleData));",
+        "    } catch (error) {",
+        "      console.error('Erreur lors de la sauvegarde des données:', error);",
+        "    }",
+        "  }, [cycleData, loaded]);",
+        "",
+        "  // Appliquer le thème sombre/clair sur <html> (F4)",
+        "  useEffect(() => {",
+        "    document.documentElement.dataset.theme = cycleData.settings.darkMode",
+        "      ? 'dark'",
+        "      : 'light';",
+        "  }, [cycleData.settings.darkMode]);"
+      ]
+    }
+  }
+}
