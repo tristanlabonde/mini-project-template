@@ -22,9 +22,9 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | # | Fonctionnalité | Priorité | Statut |
 |---|---|---|---|
 | A1 | Enregistrer une période (début, fin, niveau de flux) | P0 | ✅ |
-| A2 | Modifier / supprimer une période existante (UI d'édition) — `updatePeriod`/`deletePeriod` existent dans le context mais ne sont **jamais appelés** dans l'UI | P0 | 🔴 |
+| A2 | Modifier / supprimer une période existante (UI d'édition) : historique éditable sur le Dashboard + ✏️/🗑️ dans le détail du jour du Calendrier, `PeriodTracker` en mode édition | P0 | ✅ |
 | A3 | Avertissement de chevauchement de périodes | P1 | ✅ |
-| A4 | Bouton rapide « Mes règles commencent aujourd'hui » (1 clic, sans modal) | P1 | 🔴 |
+| A4 | Bouton rapide « Règles commencées aujourd'hui » (1 clic, désactivé si déjà noté) | P1 | ✅ |
 | A5 | Historique des périodes trié, avec durée | P1 | ✅ (partiel : tri OK, édition = A2) |
 | A6 | Flux renseigné jour par jour (et pas seulement par période) | P2 | ⚪ |
 | A7 | Périodes prévues vs réelles (comparaison prédiction/réalité) | P2 | ⚪ |
@@ -108,8 +108,8 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 
 ### Jeudi 27 (J-3) — ✅ fait : refacto propre, G1 CLI, G2 skill, H2 README/PLANNING
 Reste aujourd'hui (finitions core web) :
-1. **A2** édition/suppression de période dans l'UI (historique éditable ✏️/🗑️)
-2. **A4** bouton rapide « Règles commencées aujourd'hui » (1 clic sur le dashboard)
+1. ~~**A2** édition/suppression de période dans l'UI~~ ✅ (4ba5953 + 6ad47c6)
+2. ~~**A4** bouton rapide « Règles commencées aujourd'hui »~~ ✅ (4ba5953)
 3. **F4** mode sombre câblé (`data-theme="dark"` sur `<html>` + variables CSS sombres)
 4. **H1** tests unitaires `node --test` (`tests/*.test.js`) + script `npm test`
 - commit à chaque étape
