@@ -2,11 +2,7 @@ import React, { useMemo } from 'react';
 import { useCycle } from '../../context/CycleContext';
 import { CYCLE_PHASES, PHASE_INFO, SYMPTOM_BY_ID } from '../../constants/cycle.js';
 import { getPhaseForCycleDay, getPhaseForDate } from '../../utils/cycle.js';
-import styles from './Stats.module.css';
-// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
-const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
-const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
-
+import './Stats.css';
 
 function Stats() {
   const { cycleData, cycleStats, symptomStats } = useCycle();
@@ -36,20 +32,20 @@ function Stats() {
   const cycleLength = cycleStats.averageCycleLength || 28;
 
   return (
-    <div className={s('stats-page')}>
-      <header className={s('stats-header')}>
+    <div className="stats-page">
+      <header className="stats-header">
         <h1>Statistiques</h1>
         <p>Analyse de votre cycle menstruel</p>
       </header>
 
-      <section className={s('stats-overview')}>
+      <section className="stats-overview">
         <h2>Aperçu du cycle</h2>
-        <div className={s('overview-cards')}>
-          <div className={s('overview-card')}>
-            <div className={s('card-icon cycle-icon')}>📅</div>
-            <div className={s('card-content')}>
-              <span className={s('card-label')}>Durée moyenne du cycle</span>
-              <span className={s('card-value')}>
+        <div className="overview-cards">
+          <div className="overview-card">
+            <div className="card-icon cycle-icon">📅</div>
+            <div className="card-content">
+              <span className="card-label">Durée moyenne du cycle</span>
+              <span className="card-value">
                 {cycleStats.averageCycleLength
                   ? `${cycleStats.averageCycleLength} jours`
                   : 'N/A'}
@@ -57,11 +53,11 @@ function Stats() {
             </div>
           </div>
 
-          <div className={s('overview-card')}>
-            <div className={s('card-icon period-icon')}>🩸</div>
-            <div className={s('card-content')}>
-              <span className={s('card-label')}>Durée moyenne des règles</span>
-              <span className={s('card-value')}>
+          <div className="overview-card">
+            <div className="card-icon period-icon">🩸</div>
+            <div className="card-content">
+              <span className="card-label">Durée moyenne des règles</span>
+              <span className="card-value">
                 {cycleStats.averagePeriodLength
                   ? `${cycleStats.averagePeriodLength} jours`
                   : 'N/A'}
@@ -69,33 +65,33 @@ function Stats() {
             </div>
           </div>
 
-          <div className={s('overview-card')}>
-            <div className={s('card-icon regularity-icon')}>
+          <div className="overview-card">
+            <div className="card-icon regularity-icon">
               {cycleStats.regularity === 'Régulier'
                 ? '✅'
                 : cycleStats.regularity === 'Légèrement irrégulier'
                 ? '⚠️'
                 : '❌'}
             </div>
-            <div className={s('card-content')}>
-              <span className={s('card-label')}>Régularité</span>
-              <span className={s('card-value')}>{cycleStats.regularity || 'N/A'}</span>
+            <div className="card-content">
+              <span className="card-label">Régularité</span>
+              <span className="card-value">{cycleStats.regularity || 'N/A'}</span>
             </div>
           </div>
 
-          <div className={s('overview-card')}>
-            <div className={s('card-icon total-icon')}>📊</div>
-            <div className={s('card-content')}>
-              <span className={s('card-label')}>Périodes enregistrées</span>
-              <span className={s('card-value')}>{cycleData.periods.length}</span>
+          <div className="overview-card">
+            <div className="card-icon total-icon">📊</div>
+            <div className="card-content">
+              <span className="card-label">Périodes enregistrées</span>
+              <span className="card-value">{cycleData.periods.length}</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section className={s('phase-distribution')}>
+      <section className="phase-distribution">
         <h2>Répartition des phases du cycle</h2>
-        <div className={s('phase-chart')}>
+        <div className="phase-chart">
           {Object.values(CYCLE_PHASES).map((phase) => {
             const info = PHASE_INFO[phase];
             const count = phaseDistribution[phase] || 0;
@@ -113,39 +109,39 @@ function Stats() {
         </div>
       </section>
 
-      <section className={s('symptoms-stats')}>
+      <section className="symptoms-stats">
         <h2>Statistiques des symptômes</h2>
-        <div className={s('symptoms-grid')}>
-          <div className={s('symptom-stat-card total')}>
-            <span className={s('stat-number')}>{symptomStats.total}</span>
-            <span className={s('stat-label')}>Total des symptômes</span>
+        <div className="symptoms-grid">
+          <div className="symptom-stat-card total">
+            <span className="stat-number">{symptomStats.total}</span>
+            <span className="stat-label">Total des symptômes</span>
           </div>
 
           {symptomStats.mostCommon.map((item) => {
             const percentage = Math.round((item.count / symptomStats.total) * 100);
             return (
-              <div key={item.type} className={s('symptom-stat-card')}>
-                <span className={s('stat-number')}>{item.count}</span>
-                <span className={s('stat-label')}>
+              <div key={item.type} className="symptom-stat-card">
+                <span className="stat-number">{item.count}</span>
+                <span className="stat-label">
                   {SYMPTOM_BY_ID[item.type]?.name || item.type}
                 </span>
-                <span className={s('stat-percentage')}>{percentage}%</span>
+                <span className="stat-percentage">{percentage}%</span>
               </div>
             );
           })}
 
           {symptomStats.mostCommon.length < 4 &&
             Array.from({ length: 4 - symptomStats.mostCommon.length }).map((_, i) => (
-              <div key={`empty-${i}`} className={s('symptom-stat-card empty')}>
-                <span className={s('stat-label')}>Aucun</span>
+              <div key={`empty-${i}`} className="symptom-stat-card empty">
+                <span className="stat-label">Aucun</span>
               </div>
             ))}
         </div>
       </section>
 
-      <section className={s('symptoms-by-phase')}>
+      <section className="symptoms-by-phase">
         <h2>Symptômes par phase du cycle</h2>
-        <div className={s('phase-symptoms-grid')}>
+        <div className="phase-symptoms-grid">
           {Object.values(CYCLE_PHASES).map((phase) => {
             const info = PHASE_INFO[phase];
             const count = symptomsByPhase[phase] || 0;
@@ -153,14 +149,14 @@ function Stats() {
             return (
               <div
                 key={phase}
-                className={s('phase-symptom-card')}
+                className="phase-symptom-card"
                 style={{ '--phase-color': info.color }}
               >
-                <div className={s('phase-symptom-header')}>
-                  <span className={s('phase-symptom-name')}>{info.name}</span>
+                <div className="phase-symptom-header">
+                  <span className="phase-symptom-name">{info.name}</span>
                 </div>
-                <span className={s('phase-symptom-count')}>{count}</span>
-                <span className={s('phase-symptom-label')}>symptômes</span>
+                <span className="phase-symptom-count">{count}</span>
+                <span className="phase-symptom-label">symptômes</span>
               </div>
             );
           })}
@@ -168,22 +164,22 @@ function Stats() {
       </section>
 
       {cycleStats.intervals.length > 1 && (
-        <section className={s('cycle-history')}>
+        <section className="cycle-history">
           <h2>Historique des cycles</h2>
-          <div className={s('cycle-history-chart')}>
+          <div className="cycle-history-chart">
             {cycleStats.intervals.map((interval, index) => (
               <div
                 key={index}
-                className={s('cycle-interval')}
+                className="cycle-interval"
                 style={{ height: `${interval * 2}px` }}
               >
-                <span className={s('interval-value')}>{interval}j</span>
+                <span className="interval-value">{interval}j</span>
               </div>
             ))}
           </div>
-          <div className={s('cycle-history-labels')}>
+          <div className="cycle-history-labels">
             {cycleStats.intervals.map((_, index) => (
-              <span key={index} className={s('interval-label')}>
+              <span key={index} className="interval-label">
                 Cycle {index + 1}
               </span>
             ))}
@@ -191,57 +187,57 @@ function Stats() {
         </section>
       )}
 
-      <section className={s('insights')}>
+      <section className="insights">
         <h2>Insights</h2>
-        <div className={s('insights-list')}>
+        <div className="insights-list">
           {cycleStats.regularity === 'Régulier' && (
-            <div className={s('insight-card')}>
-              <span className={s('insight-icon')}>✅</span>
-              <span className={s('insight-text')}>
+            <div className="insight-card">
+              <span className="insight-icon">✅</span>
+              <span className="insight-text">
                 Votre cycle est régulier, ce qui est excellent pour la planification
               </span>
             </div>
           )}
           {cycleStats.regularity && cycleStats.regularity !== 'Régulier' && (
-            <div className={s('insight-card')}>
-              <span className={s('insight-icon')}>ℹ️</span>
-              <span className={s('insight-text')}>
+            <div className="insight-card">
+              <span className="insight-icon">ℹ️</span>
+              <span className="insight-text">
                 Votre cycle est irrégulier. Cela peut être normal, mais vous pouvez
                 consulter un professionnel de santé si cela vous préoccupe
               </span>
             </div>
           )}
           {cycleStats.averageCycleLength && cycleStats.averageCycleLength < 21 && (
-            <div className={s('insight-card')}>
-              <span className={s('insight-icon')}>ℹ️</span>
-              <span className={s('insight-text')}>
+            <div className="insight-card">
+              <span className="insight-icon">ℹ️</span>
+              <span className="insight-text">
                 Votre cycle est court (moins de 21 jours). Cela peut indiquer une
                 ovulation précoce
               </span>
             </div>
           )}
           {cycleStats.averageCycleLength && cycleStats.averageCycleLength > 35 && (
-            <div className={s('insight-card')}>
-              <span className={s('insight-icon')}>ℹ️</span>
-              <span className={s('insight-text')}>
+            <div className="insight-card">
+              <span className="insight-icon">ℹ️</span>
+              <span className="insight-text">
                 Votre cycle est long (plus de 35 jours). Cela peut être normal, mais
                 vous pouvez en parler à votre médecin
               </span>
             </div>
           )}
           {symptomStats.total === 0 && (
-            <div className={s('insight-card')}>
-              <span className={s('insight-icon')}>💡</span>
-              <span className={s('insight-text')}>
+            <div className="insight-card">
+              <span className="insight-icon">💡</span>
+              <span className="insight-text">
                 Commencez à enregistrer vos symptômes pour obtenir des insights plus
                 personnalisés
               </span>
             </div>
           )}
           {symptomStats.total > 0 && (
-            <div className={s('insight-card')}>
-              <span className={s('insight-icon')}>📊</span>
-              <span className={s('insight-text')}>
+            <div className="insight-card">
+              <span className="insight-icon">📊</span>
+              <span className="insight-text">
                 Vous avez enregistré {symptomStats.total} symptômes, ce qui vous aide à
                 mieux comprendre votre corps
               </span>

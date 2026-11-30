@@ -8,11 +8,7 @@ import {
 } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import QuickSymptom from '../../components/QuickSymptom/QuickSymptom';
-import styles from './Symptoms.module.css';
-// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
-const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
-const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
-
+import './Symptoms.css';
 
 const CATEGORY_COLORS = {
   physical: '#3498db',
@@ -78,27 +74,27 @@ function Symptoms() {
   };
 
   return (
-    <div className={s('symptoms-page')}>
-      <header className={s('symptoms-header')}>
+    <div className="symptoms-page">
+      <header className="symptoms-header">
         <h1>Journal des symptômes</h1>
         <p>Enregistrez vos symptômes pour mieux comprendre votre cycle</p>
       </header>
 
-      <div className={s('symptoms-stats')}>
-        <div className={s('stat-card')}>
-          <span className={s('stat-value')}>{symptomStats.total}</span>
-          <span className={s('stat-label')}>Symptômes totaux</span>
+      <div className="symptoms-stats">
+        <div className="stat-card">
+          <span className="stat-value">{symptomStats.total}</span>
+          <span className="stat-label">Symptômes totaux</span>
         </div>
         {SYMPTOM_CATEGORIES.map((cat) => (
-          <div key={cat.id} className={s('stat-card')}>
-            <span className={s('stat-value')}>{countByCategory(cat.id)}</span>
-            <span className={s('stat-label')}>{cat.name}</span>
+          <div key={cat.id} className="stat-card">
+            <span className="stat-value">{countByCategory(cat.id)}</span>
+            <span className="stat-label">{cat.name}</span>
           </div>
         ))}
       </div>
 
-      <div className={s('symptoms-controls')}>
-        <div className={s('category-filter')}>
+      <div className="symptoms-controls">
+        <div className="category-filter">
           <button
             className={selectedCategory === 'all' ? 'active' : ''}
             onClick={() => setSelectedCategory('all')}
@@ -116,7 +112,7 @@ function Symptoms() {
           ))}
         </div>
 
-        <div className={s('search-bar')}>
+        <div className="search-bar">
           <input
             type="text"
             placeholder="Rechercher un symptôme..."
@@ -126,19 +122,19 @@ function Symptoms() {
           <span>🔍</span>
         </div>
 
-        <button className={s('add-symptom-button')} onClick={openAddModal}>
+        <button className="add-symptom-button" onClick={openAddModal}>
           + Ajouter un symptôme
         </button>
       </div>
 
-      <div className={s('symptoms-list')}>
+      <div className="symptoms-list">
         {filteredSymptoms.length === 0 ? (
-          <div className={s('empty-state')}>
+          <div className="empty-state">
             <p>Aucun symptôme enregistré</p>
             <p>Commencez à enregistrer vos symptômes pour suivre votre cycle</p>
           </div>
         ) : (
-          <div className={s('symptoms-timeline')}>
+          <div className="symptoms-timeline">
             {filteredSymptoms.map((symptom) => {
               const categoryId = getCategoryId(symptom.type);
               const category = SYMPTOM_CATEGORY_BY_ID[categoryId];
@@ -154,33 +150,33 @@ function Symptoms() {
                     </span>
                   </div>
 
-                  <div className={s('symptom-content')}>
+                  <div className="symptom-content">
                     <div
-                      className={s('symptom-category')}
+                      className="symptom-category"
                       style={{ backgroundColor: CATEGORY_COLORS[categoryId] }}
                     >
                       {category?.name}
                     </div>
-                    <h3 className={s('symptom-type')}>
+                    <h3 className="symptom-type">
                       {SYMPTOM_BY_ID[symptom.type]?.name || symptom.type}
                     </h3>
-                    <div className={s('symptom-meta')}>
-                      <span className={`${s('severity-badge')} ${styles[`severity-${symptom.severity}`] || ''}`}>
+                    <div className="symptom-meta">
+                      <span className={`severity-badge severity-${symptom.severity}`}>
                         {SEVERITY_LABELS[symptom.severity] || symptom.severity}
                       </span>
                     </div>
-                    {symptom.notes && <p className={s('symptom-notes')}>{symptom.notes}</p>}
+                    {symptom.notes && <p className="symptom-notes">{symptom.notes}</p>}
                   </div>
 
-                  <div className={s('symptom-actions')}>
+                  <div className="symptom-actions">
                     <button
-                      className={s('action-button edit')}
+                      className="action-button edit"
                       onClick={() => openEditModal(symptom)}
                     >
                       ✏️
                     </button>
                     <button
-                      className={s('action-button delete')}
+                      className="action-button delete"
                       onClick={() => handleDelete(symptom.id)}
                     >
                       🗑️

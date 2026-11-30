@@ -38,7 +38,7 @@
   overflow: hidden;
 }
 
-.phase-bar {
+.cycle-phase .phase-bar {
   height: 100%;
   background-color: var(--phase-color, var(--primary-color));
   border-radius: var(--border-radius-full);

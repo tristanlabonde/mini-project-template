@@ -2,15 +2,18 @@
 
 **Date de rédaction** : jeudi 27 novembre 2026
 **Deadline du sujet** : lundi 30 novembre 2026 (J0)
-**Dernière mise à jour** : jeudi 27/11 ~10h — bilan : 10 commits, 32 fichiers de code
-(src + cli + skill), CLI ✅, skill ✅, README/PLANNING ✅.
+**État actuel (post-merge, lun 30/11 ~11h45)** : merge avec le travail du binôme fait
+(architecture retenue : CSS globaux + design system `global.css` + `ThemeContext` +
+composant `Modal` + 44 tests + CLI enrichie + skill). Build ✓, 44/44 tests ✓,
+CLI testée ✓, visuels re-vérifiés par screenshots (collisions de classes scopées).
+Il reste surtout `report.md` (H3, obligatoire).
 
 ## Contraintes du sujet (rappel)
 
-- ~20 fichiers de code (✓ atteint : 32), ~50 commits (10 actuellement → commit à chaque étape)
-- Application **au moins partiellement utilisable par un agent** → ✅ CLI + skill faits
-- Fichier `report.md` avec réflexion sur le processus de travail → **reste à faire**
-- README à jour avec le plan → ✅
+- ~20 fichiers de code (✓ atteint), ~50 commits (à accélérer : commit à chaque étape)
+- Application **au moins partiellement utilisable par un agent** → CLI Node obligatoire
+- Fichier `report.md` avec réflexion sur le processus de travail
+- README à jour avec le plan
 
 ---
 
@@ -22,9 +25,9 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | # | Fonctionnalité | Priorité | Statut |
 |---|---|---|---|
 | A1 | Enregistrer une période (début, fin, niveau de flux) | P0 | ✅ |
-| A2 | Modifier / supprimer une période existante (UI d'édition) : historique éditable sur le Dashboard + ✏️/🗑️ dans le détail du jour du Calendrier, `PeriodTracker` en mode édition | P0 | ✅ |
+| A2 | Modifier / supprimer une période existante (UI d'édition) | P0 | ✅ (edit/delete dans le détail du jour, calendrier) |
 | A3 | Avertissement de chevauchement de périodes | P1 | ✅ |
-| A4 | Bouton rapide « Règles commencées aujourd'hui » (1 clic, désactivé si déjà noté) | P1 | ✅ |
+| A4 | Bouton rapide « Mes règles commencent aujourd'hui » | P1 | ✅ (bouton 1-clic accueil) |
 | A5 | Historique des périodes trié, avec durée | P1 | ✅ (partiel : tri OK, édition = A2) |
 | A6 | Flux renseigné jour par jour (et pas seulement par période) | P2 | ⚪ |
 | A7 | Périodes prévues vs réelles (comparaison prédiction/réalité) | P2 | ⚪ |
@@ -69,7 +72,7 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | E3 | Symptômes les plus fréquents + par phase | P1 | ✅ |
 | E4 | Historique des cycles (barres) | P1 | ✅ |
 | E5 | Insights textuels personnalisés | P1 | ✅ |
-| E6 | Corrélation symptômes ↔ phase — compte par phase ✅, **top symptômes de chaque phase** reste à faire | P1 | 🟠 partiel |
+| E6 | Corrélation symptômes ↔ phase (top symptômes de chaque phase) | P1 | 🔴 |
 | E7 | Export des stats en CSV / PDF | P2 | 🟡 |
 
 ### F. Paramètres, données & vie privée
@@ -78,7 +81,7 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 | F1 | Réglage manuel durées moyennes (cycle, règles) | P0 | ✅ |
 | F2 | Export / import JSON | P0 | ✅ |
 | F3 | Réinitialisation des données (avec confirmation) | P0 | ✅ |
-| F4 | Mode sombre câblé : `data-theme` sur `<html>` via le provider + bloc `[data-theme='dark']` dans global.css (variables uniquement) + plus aucune couleur en dur (`white` → variables) | P1 | ✅ |
+| F4 | Mode sombre réellement appliqué (thème CSS) | P1 | ✅ (ThemeContext + `data-theme` sur `<html>`) |
 | F5 | Onboarding premier lancement (configurer son cycle) | P1 | 🔴 |
 | F6 | Notifications navigateur (rappel règles/ovulation) via Notification API | P2 | 🟡 |
 | F7 | Données 100 % locales, mention vie privée | P0 | ✅ (README) |
@@ -94,45 +97,48 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 ### H. Qualité & livrables
 | # | Fonctionnalité | Priorité | Statut |
 |---|---|---|---|
-| H1 | Tests unitaires `node --test` sur `utils/cycle.js` + `utils/dates.js` + `utils/storage.js` | P1 | 🔴 (pas de dossier tests/) |
-| H2 | README à jour (install, CLI, skill, structure) + ce PLANNING.md | P0 | ✅ |
-| H3 | `report.md` : réflexion sur le processus (agent, facilités, difficultés) | P0 | 🔴 (obligatoire, pas fait) |
-| H4 | ~50 commits (rythme : commit à chaque fonctionnalité) | P0 | 🔴 (10 actuellement) |
+| H1 | Tests unitaires `node --test` sur `utils/cycle.js` + `utils/dates.js` | P1 | ✅ (44 tests dans `src/utils/cycle.test.js`, `npm test`) |
+| H2 | README à jour (install, CLI, structure) + ce PLANNING.md | P0 | ✅ |
+| H3 | `report.md` : réflexion sur le processus (agent, facilités, difficultés) | P0 | 🔴 (obligatoire) |
+| H4 | ~50 commits (rythme : commit à chaque fonctionnalité) | P0 | 🟠 (merge effectué, compteur à vérifier après push) |
 | H5 | Accessibilité de base (labels, contrastes, focus clavier) | P1 | 🟠 |
-| H6 | Responsive desktop soigné — media queries présents dans 4 fichiers CSS, à vérifier/compléter | P1 | 🟠 partiel |
-| H7 | PWA installable — manifest ✅, icône par défaut (vite.svg) à remplacer | P2 | 🟡 partiel |
+| H6 | Responsive desktop soigné (navbar top, grilles) | P1 | 🟠 |
+| H7 | PWA installable (icône propre, manifest complet) | P2 | 🟡 |
 
 ---
 
 ## 2. Planning jour par jour
 
-### Jeudi 27 (J-3) — ✅ fait : refacto propre, G1 CLI, G2 skill, H2 README/PLANNING,
-✅ A2/A4 (édition périodes + bouton 1-clic), ✅ fix visuels majeurs (passage aux
-CSS Modules + typographie de base globale — les classes globales se télescopaient,
-ex: `.phase-info` dans CyclePhase et Stats)
-1. ~~**A2** édition/suppression de période dans l'UI~~ ✅ (4ba5953 + 6ad47c6)
-2. ~~**A4** bouton rapide « Règles commencées aujourd'hui »~~ ✅ (4ba5953)
-3. ~~**F4** mode sombre câblé~~ ✅ (vérifié par screenshot dark)
-4. **H1** tests unitaires `node --test` (`tests/*.test.js`) + script `npm test`
-- commit à chaque étape
+### Jeudi 27 (J-3) — Fondations « agent » + finitions P0 web
+- Matin : ✅ refactorisation propre (faite)
+- Après-midi :
+  - **G1 CLI** `cli/mycycle.js` (commande par commande, testée à la main)
+  - **A2** édition/suppression de période dans l'UI (calendrier + dashboard)
+  - **A4** bouton « règles commencent aujourd'hui »
+  - **F4** mode sombre câblé (`data-theme` sur `<html>` + variables CSS)
+  - commit à chaque étape
 
-### Vendredi 28 (J-2) — Stats + UX
-- **E6** top symptômes de chaque phase (page Stats)
-- **F5** onboarding 1er lancement (longueur cycle, longueur règles, 1re période)
-- **H5/H6** accessibilité (labels, focus) + responsive desktop
-- **B5** température basale + humeur quotidienne (si temps)
+### Vendredi 28 (J-2) — Qualité + skill
+- **H1** tests unitaires des utils (`node --test`), script `npm test`
+- **G2** skill Vibe `skills/mycycle/SKILL.md` + test « l'agent utilise la CLI »
+- **E6** top symptômes par phase dans les stats
+- **B5** (si temps) température basale + humeur quotidienne
+- **F5** onboarding 1er lancement (si temps)
+- **H5/H6** accessibilité + responsive desktop
+- commits fréquents
 
 ### Samedi 29 (J-1) — Polissage
-- **F6** notifications navigateur (si temps, sinon documenté dans README)
+- **F6** notifications navigateur (si temps, sinon documenté)
 - **E7** export CSV (si temps)
-- **H7** icône PWA propre (SVG)
-- Revue UX de bout en bout + `npm run build` + test manuel de chaque page
-- Vérification CLI + skill (`/reload` puis test du skill mycycle)
+- **H7** icône PWA propre
+- Revue complète de l'UX (parcours utilisateur de bout en bout)
+- `npm run build` + test manuel de toutes les pages
+- Mise à jour README (section CLI + skill + plan)
 
 ### Dimanche 30 (J0) — Livrables
-- **H3** rédaction de `report.md` (obligatoire : processus, choix, facilités/difficultés, apport de l'agent)
-- Vérification finale : `npm run build`, `npm test`, commandes CLI, parcours web
-- Commit final (+ push si le remote est configuré)
+- **H3** rédaction de `report.md` (processus, choix techniques, difficultés, ce que l'agent a apporté)
+- Vérification finale : build, CLI, tests, parcours web
+- Commit final + push
 
 ---
 

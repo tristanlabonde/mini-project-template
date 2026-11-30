@@ -1,11 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { FLOW_LEVELS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
-import styles from './PeriodTracker.module.css';
-// Helper : className -> classes du CSS module (les classes UI globales restent telles quelles)
-const UI_GLOBAL = new Set(["modal-overlay","modal-content","modal-header","close-button","form-group","form-actions","cancel-button","submit-button","error-message","warning-message"]);
-const s = (str) => str.split(/\s+/).filter(Boolean).map((c) => (UI_GLOBAL.has(c) ? c : styles[c])).filter(Boolean).join(' ');
-
+import './PeriodTracker.css';
 
 /**
  * Modale d'enregistrement/édition d'une période menstruelle.
@@ -87,9 +83,9 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
   };
 
   const renderDateField = (id, value, setValue, label) => (
-    <div className={s('form-group')}>
+    <div className="form-group">
       <label htmlFor={id}>{label}</label>
-      <div className={s('date-input-container')}>
+      <div className="date-input-container">
         <input
           type="date"
           id={id}
@@ -106,7 +102,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
         />
       </div>
       {id === 'endDate' && endDate && !isEndDateValid && (
-        <p className={s('error-message')}>La date de fin doit être après la date de début</p>
+        <p className="error-message">La date de fin doit être après la date de début</p>
       )}
     </div>
   );
@@ -121,17 +117,17 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
           </button>
         </header>
 
-        <form onSubmit={handleSubmit} className={s('period-form')}>
+        <form onSubmit={handleSubmit} className="period-form">
           {renderDateField('startDate', startDate, setStartDate, 'Date de début *')}
           {renderDateField('endDate', endDate, setEndDate, 'Date de fin (optionnelle)')}
 
-          <div className={s('form-group')}>
+          <div className="form-group">
             <label>Niveau de flux</label>
-            <div className={s('flow-level-options')}>
+            <div className="flow-level-options">
               {FLOW_LEVELS.map((flow) => (
                 <label
                   key={flow.id}
-                  className={s(`flow-option ${flowLevel === flow.id ? 'selected' : ''}`)}
+                  className={`flow-option ${flowLevel === flow.id ? 'selected' : ''}`}
                 >
                   <input
                     type="radio"
@@ -140,14 +136,14 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
                     checked={flowLevel === flow.id}
                     onChange={() => setFlowLevel(flow.id)}
                   />
-                  <span className={s('flow-label')}>{flow.label}</span>
+                  <span className="flow-label">{flow.label}</span>
                 </label>
               ))}
             </div>
           </div>
 
           {hasOverlap() && (
-            <div className={s('warning-message')}>
+            <div className="warning-message">
               ⚠️ Attention : cette période chevauche une période existante
             </div>
           )}
@@ -167,7 +163,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
             </button>
             <button
               type="submit"
-              className={s('submit-button')}
+              className="submit-button"
               disabled={!isStartDateValid || !isEndDateValid}
             >
               {isEditMode ? 'Enregistrer les modifications' : 'Enregistrer'}

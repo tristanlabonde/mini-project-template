@@ -307,12 +307,3 @@
     font-size: var(--font-size);
   }
 }
-
-/* Fix débordement des cartes stat */
-.stat-card {
-  min-width: 0;
-}
-
-.stat-label {
-  line-height: 1.3;
-}
