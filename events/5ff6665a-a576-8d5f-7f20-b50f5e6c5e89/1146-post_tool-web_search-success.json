@@ -1,0 +1,122 @@
+{
+  "seq": 1146,
+  "received_at": "2026-12-07T15:18:44.341359+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:1",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:nhs.uk conditions ovulation fertile window"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "CJckr6vQ": {
+        "can_open": true,
+        "date": null,
+        "description": "We cannot provide a description for this page right now",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [],
+        "source": "brave",
+        "title": "",
+        "url": "https://www.nhs.uk/common-health-questions/pregnancy/when-am-i-most-fertile-during-my-cycle"
+      },
+      "E5JJAfZA": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Women who have a regular, 28-day cycle are likely to be fertile around day 14 of their menstrual cycle</strong>, but this won&#x27;t apply to women whose cycles are…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.nhs.uk/static/nhsuk/img/default-social-image.a74435697f45.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "Ovulation is the release of an egg from the ovaries. A woman is born with all her eggs. Once she starts her periods, 1 egg develops and is released during each menstrual cycle. Pregnancy happens if a man's sperm meet and fertilise the egg.",
+          "It's difficult to pinpoint exactly when ovulation happens, but in most women it happens around 10 to 16 days before the next period. Women who have a regular, 28-day cycle are likely to be fertile around day 14 of their menstrual cycle, but this won't apply to women whose cycles are shorter or longer.",
+          "It’s possible (although not very likely) to get pregnant soon after your period finishes if you ovulate early or have a short menstrual cycle. It’s also possible to get pregnant if you have sex without penetration (the penis entering your vagina). Pregnancy can happen if sperm comes into contact with your vagina if, for example: ... The risk of getting pregnant in this way is very low, but it can happen. Find out more about fertility awareness (natural family planning)",
+          "Occasionally, more than 1 egg is released during ovulation. If more than 1 egg is fertilised it can lead to a multiple pregnancy, such as twins."
+        ],
+        "source": "brave",
+        "title": "Periods and fertility in the menstrual cycle - NHS",
+        "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/"
+      },
+      "GsoTMuN7": {
+        "can_open": true,
+        "date": null,
+        "description": "…at the time of ovulation (when an egg is released from your ovaries), which <strong>usually occurs 12 to 14 days before your next period starts</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.nhs.uk/static/nhsuk/img/default-social-image.a74435697f45.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "You're most fertile at the time of ovulation (when an egg is released from your ovaries), which usually occurs 12 to 14 days before your next period starts.",
+          "This means it may be possible to get pregnant soon after your period finishes if you ovulate early, especially if you have a naturally short menstrual cycle.",
+          "But there are times in your menstrual cycle when you're at your most fertile, and this is when you're most likely to conceive."
+        ],
+        "source": "brave",
+        "title": "Can I get pregnant just after my period has finished? - NHS",
+        "url": "https://www.nhs.uk/common-health-questions/pregnancy/can-i-get-pregnant-just-after-my-period-has-finished/"
+      },
+      "UHRhyPUv": {
+        "can_open": true,
+        "date": null,
+        "description": "The time in the cycle when it is possible to get pregnant is limited and is called the ‘<strong>fertile window</strong>’.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/1NBU6OsmL_Add6_9NX1giErICUqAo8O62NBFsqpJ5go/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTZlNTU0YmYx/NzBiMzBlYTczZmEx/MjAwZjgwOTFkYjMw/ODY5NmE0MTg1YjFl/YWRjYzkyZmMyZDY4/Nzc5MDU4MC93d3cu/bGVlZHN0aC5uaHMu/dWsv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.leedsth.nhs.uk/wp-content/uploads/2025/10/Fig-1-flipped.jpg"
+        },
+        "rank": 1,
+        "snippets": [
+          "Clomiphene Citrate: An anti-oestrogen oral medication used to help ovulation. Diabetes: A condition of abnormally high blood sugar levels related to ineffective insulin · Eggs: A woman’s lifetime supply of eggs is present in the ovary at birth. They reduce in number and quality with time. They pass on the half of the genetic instructions to the embryo/baby. Endometrium: The lining of the womb. Fertilisation: Fertilisation is when the genetic material from the egg and sperm combine to create a new and unique cell which may go on to develop into an embryo and then a baby.",
+          "Sperm meet the egg in the Fallopian tube where fertilisation happens. The embryo travels into the womb to implant 5-7 days later. An illustration showing the journey made by sperm and egg through the female reproductive system. Once an egg is released (ovulated) it is picked up by the fallopian tube and carried towards the womb.",
+          "It meets the sperm in the tube and fertilisation happens here. The embryo (fertilised egg) then attaches to the endometrium (womb lining). The womb lining grows in response to increasing oestrogen in the body and following ovulation, progesterone helps the embryo to implant and grow into a baby.",
+          "Unfortunately, ovulation induction is unlikely to be very successful in this situation. Is the medical process of stimulating the ovaries to release an egg. It usually involves drugs (either tablets or injections) but can be done during surgery, provided there are no other fertility problems."
+        ],
+        "source": "brave",
+        "title": "Ovulation Induction & Intra-uterine insemination - Leeds Teaching Hospitals NHS Trust",
+        "url": "https://www.leedsth.nhs.uk/patients/resources/ovulation-induction-intra-uterine-insemination/"
+      },
+      "VLMw9Lka": {
+        "can_open": true,
+        "date": null,
+        "description": "This is usually <strong>about 14 days before the start of your next period</strong> but depends on how long your menstrual cycle is.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.nhs.uk/static/nhsuk/img/default-social-image.a74435697f45.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "You're more likely to get pregnant around the time you ovulate (release an egg). This is usually about 14 days before the start of your next period but depends on how long your menstrual cycle is. Find out more about periods and fertility in the menstrual cycle",
+          "you or your partner (if you have one) live with a condition – for example epilepsy, diabetes, sickle cell disease or HIV · you or your partner take prescribed or over-the-counter medicine, or any herbal remedies · you or your partner have a fertility issue, such as endometriosis or low sperm count",
+          "If tests find a fertility issue, you may be offered medicine, surgery, IVF (in vitro fertilisation) or intrauterine insemination (IUI) depending on the cause.",
+          "If you have any worries about getting pregnant – for example, if you've had treatment for cancer or you have a health condition – talk to your GP about planning a pregnancy."
+        ],
+        "source": "brave",
+        "title": "Trying to get pregnant - Pregnancy",
+        "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/trying-to-get-pregnant/"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 5530
+  }
+}

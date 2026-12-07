@@ -1,0 +1,122 @@
+{
+  "seq": 1153,
+  "received_at": "2026-12-07T15:18:47.969603+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:6",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:santepubliquefrance.fr règles cycle menstruel"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "9rOWj334": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Les indicateurs de fertilité peuvent être quantifiés du côté féminin</strong> (réserve ovarienne, cycle · menstruel, paramètres hormonaux…), masculin",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "ou d’un cycle menstruel chez un couple n’utilisant · pas de contraception, et dont la valeur est généra- lement de 20 à 25% [6]. L’infécondité involontaire · doit être distinguée de l’infécondité, qui mélange · les couples ayant choisi leur infécondité et ceux ·"
+        ],
+        "source": "brave",
+        "title": "87 BEH 7-8-9 / 21 février 2012 Introduction",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/rdd/document/35022_10468-ps.pdf"
+      },
+      "AnvwMS7m": {
+        "can_open": true,
+        "date": null,
+        "description": "Ainsi, les recommandations présentes sur les notices d’utilisation des tampons doivent être respectées : <strong>les tampons ne doivent être utilisés qu’en période menstruelle</strong> et changés…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/YRTpX8AoP2TAuM-cBbwjTcQMLxh3zneI9xJi2ehROPE/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjcyYTA3NTU2/OTJjZTVjMTMzZGQ1/NmMwYTA5NDhjMDc4/ODFkNmNlZjdlYmYw/NDA5YTc5OThiNWM1/NWYxY2IxOC9iZWgu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "Les jeunes filles utilisaient des marques différentes de tampons, avec des types (avec ou sans applicateur) et des pouvoirs absorbants différents. Trois cas (A, C et D) utilisaient des tampons d’absorption super/super+. Le même niveau d’absorption était utilisé tout au long du cycle menstruel chez les cas A et B.",
+          "Une mauvaise utilisation des tampons a été décrite : le tampon était porté la nuit (soit une durée d’utilisation supérieure à huit heures) par 4 cas et utilisé avant la date attendue des règles pour un cas. L’ensemble des cas présentait un risque accru de récidive impliquant d’éviter l’utilisation de tampons vaginaux. Le risque de développer un CTS d’origine menstruelle est le plus souvent associé au mésusage des tampons périodiques.",
+          "Le délai médian entre le début des règles et la survenue des premiers signes cliniques était de 2 jours (étendue 2-4 jours). Tableau 2 : Synthèse des caractéristiques des cas de choc toxique staphylococcique menstruel, Pays de la Loire (France), épisodes de 2013 et 2016",
+          "Les jeunes filles ont jugé que les niveaux d’absorption des tampons utilisés étaient en adéquation avec leur flux menstruel. Pour 4 cas, un tampon était porté la nuit, soit une durée d’utilisation en continu supérieure à 8 heures. Pour 1 cas, il avait été mis en place la nuit précédant la date attendue des règles."
+        ],
+        "source": "brave",
+        "title": "Signalement de cas groupés de syndromes de choc toxique ...",
+        "url": "https://beh.santepubliquefrance.fr/beh/2018/2/2018_2_1.html"
+      },
+      "Bv6TI7Er": {
+        "can_open": true,
+        "date": null,
+        "description": "Ça n’est pas de la saleté, ni un nettoyage du corps. Avoir ses règles, ça veut dire que tu peux être enceinte · En général, <strong>elles arrivent tous les 23 à 42 jours</strong>. <strong>On appelle cela un cycle</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/TdN0dhflZzIxCDp6BtY1iALiCfSG5FKSpftLsh87PD0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzFlZDgyZTc3/MWE0YTI4YzI0Yjdi/OTM1ZDI4ZjkyZGMz/ZWY0YmFkNTMxMGUz/MDJhNGIwZjBkYzE4/Y2QzYzEyMS9pbnBl/cy5zYW50ZXB1Ymxp/cXVlZnJhbmNlLmZy/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "C’est le signe que les règles démarrent. Au début, les cycles,",
+          "évoluent au fil de ton cycle. En revanche, si elles changent de · couleur à un moment ou se mettent à sentir mauvais, ça peut · être le signe d’un problème de santé. Tu peux en discuter ... Ça n’est pas de la saleté, ni un nettoyage du corps. Avoir ses règles, ça veut dire que tu peux être enceinte",
+          "premières règles.",
+          "si tu as besoin de mentionner que tu as tes règles,"
+        ],
+        "source": "brave",
+        "title": "PRIME ON .fr Questions d’ados 11-14 ans",
+        "url": "https://inpes.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006332.pdf"
+      },
+      "w1NaOd4r": {
+        "can_open": true,
+        "date": null,
+        "description": "Avoir ses règles, ça veut dire que tu peux être enceinte si tu as une relation sexuelle sans contraception. En général, elles <strong>arrivent tous les 23 à 42 jours</strong>. <strong>On appelle cela un cycle</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "Leur texture et leur couleur évoluent au fil de ton cycle. En revanche, si elles changent de couleur à un moment ou se mettent à sentir mauvais, ça peut être le signe d’un problème de santé. Tu peux en discuter avec un-e médecin ou un-e sage-femme. ... Les règles, ou menstruations, on a l’impression que c’est du sang qui coule par le vagin.",
+          "En réalité, c’est une partie de la paroi de l’utérus qui se détache pour se renouveler. Ça n’est pas de la saleté, ni un nettoyage du corps. Avoir ses règles, ça veut dire que tu peux être enceinte si tu as une relation sexuelle sans contraception. En général, elles arrivent tous les 23 à 42 jours. On appelle cela un cycle.",
+          "Souvent, les règles arrivent entre 11 et 14 ans. Ça peut être plus tôt ou plus tard. Tu commenceras par avoir des pertes blanches. Puis, un jour, elles deviendront marron. C’est le signe que les règles démarrent. Au début, les cycles, et donc les règles, ne sont pas très réguliers.",
+          "Pourquoi on a honte de dire qu’on a ses règles ? Où avoir des protections menstruelles gratuites ?"
+        ],
+        "source": "brave",
+        "title": "Brochure Questions d'ados 11-14 ans",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006332.pdf"
+      },
+      "zU03NAab": {
+        "can_open": true,
+        "date": null,
+        "description": "troubles du <strong>cycle menstruel</strong> · (irrégularité voire arrêt des <strong>règles</strong>) Entraîne des maux de têtes, des douleurs au ventre, de la · nervosité et une prise de poids · chez plus d’une femme sur…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "• Cycle menstruel : période qui va du 1er jour · des règles à la veille du 1er jour des règles · suivantes. Le cycle dure en moyenne 28 jours, mais sa durée varie d’une femme à l’autre. • Glaire cervicale : liquide visqueux sécrété · par les cellules du col de l’utérus."
+        ],
+        "source": "brave",
+        "title": "Découvrez tous les modes de contraception",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006532.pdf"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 9061
+  }
+}

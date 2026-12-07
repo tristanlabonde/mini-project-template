@@ -1,0 +1,62 @@
+{
+  "seq": 1107,
+  "received_at": "2026-12-07T15:13:53.788569+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "auYnS3SGQ",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ss -tlnp 2>/dev/null | grep -E \"LISTEN\" | head -20; echo \"---routes---\"; grep -n \"path=\" src/App.jsx src/main.jsx 2>/dev/null | head; grep -rn \"createBrowserRouter\\|BrowserRouter\\|HashRouter\\|Route path\" src/ | grep -v node_modules | head"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ss -tlnp 2>/dev/null | grep -E \"LISTEN\" | head -20; echo \"---routes---\"; grep -n \"path=\" src/App.jsx src/main.jsx 2>/dev/null | head; grep -rn \"createBrowserRouter\\|BrowserRouter\\|HashRouter\\|Route path\" src/ | grep -v node_modules | head",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "LISTEN 0      4096         0.0.0.0:30001      0.0.0.0:*                                    ",
+        "LISTEN 0      4096         0.0.0.0:30000      0.0.0.0:*                                    ",
+        "LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*                                    ",
+        "LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*                                    ",
+        "LISTEN 0      511        127.0.0.1:5173       0.0.0.0:*    users:((\"node\",pid=57775,fd=28))",
+        "LISTEN 0      200        127.0.0.1:5432       0.0.0.0:*                                    ",
+        "LISTEN 0      4096       127.0.0.1:631        0.0.0.0:*                                    ",
+        "LISTEN 0      511        127.0.0.1:45085      0.0.0.0:*    users:((\"code\",pid=25436,fd=52))",
+        "LISTEN 0      4096         0.0.0.0:8002       0.0.0.0:*                                    ",
+        "LISTEN 0      4096         0.0.0.0:8001       0.0.0.0:*                                    ",
+        "LISTEN 0      4096         0.0.0.0:8000       0.0.0.0:*                                    ",
+        "LISTEN 0      4096       127.0.0.1:45413      0.0.0.0:*                                    ",
+        "LISTEN 0      511                *:80               *:*                                    ",
+        "LISTEN 0      4096           [::1]:631           [::]:*                                    ",
+        "LISTEN 0      4096            [::]:8002          [::]:*                                    ",
+        "LISTEN 0      4096            [::]:8001          [::]:*                                    ",
+        "LISTEN 0      4096            [::]:8000          [::]:*                                    ",
+        "---routes---",
+        "src/App.jsx:46:                <Route path=\"/\" element={<Dashboard />} />",
+        "src/App.jsx:47:                <Route path=\"/calendar\" element={<Calendar />} />",
+        "src/App.jsx:48:                <Route path=\"/symptoms\" element={<Symptoms />} />",
+        "src/App.jsx:49:                <Route path=\"/stats\" element={<Stats />} />",
+        "src/App.jsx:50:                <Route path=\"/settings\" element={<Settings />} />",
+        "src/App.jsx:51:                <Route path=\"*\" element={<Navigate to=\"/\" replace />} />",
+        "src/App.jsx:2:import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';",
+        "src/App.jsx:46:                <Route path=\"/\" element={<Dashboard />} />",
+        "src/App.jsx:47:                <Route path=\"/calendar\" element={<Calendar />} />",
+        "src/App.jsx:48:                <Route path=\"/symptoms\" element={<Symptoms />} />",
+        "src/App.jsx:49:                <Route path=\"/stats\" element={<Stats />} />",
+        "src/App.jsx:50:                <Route path=\"/settings\" element={<Settings />} />",
+        "src/App.jsx:51:                <Route path=\"*\" element={<Navigate to=\"/\" replace />} />",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 2544
+  }
+}

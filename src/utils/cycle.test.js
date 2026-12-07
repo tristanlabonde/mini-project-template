@@ -589,4 +589,49 @@ describe('cycle.js - Durées effectives', () => {
   });
 });
 
+// =============================================================================
+// Tests pour les sources médicales des constantes (sourcing du contenu éducatif)
+// =============================================================================
+
+describe('constantes — sourcing du contenu éducatif', () => {
+  const { PHASE_INFO, HEALTH_SOURCES, PREDICTION_NOTE, SOURCES } = constantsModule;
+
+  it('chaque phase du cycle possède au moins une source nommée en https', () => {
+    for (const phase of Object.values(CYCLE_PHASES)) {
+      const info = PHASE_INFO[phase];
+      ok(info, `PHASE_INFO manquant pour la phase ${phase}`);
+      ok(Array.isArray(info.sources) && info.sources.length > 0, `phase ${phase} sans source`);
+      for (const s of info.sources) {
+        ok(typeof s.name === 'string' && s.name.length > 0, `source sans nom pour ${phase}`);
+        ok(/^https:\/\/[^\s]+$/.test(s.url), `URL invalide pour ${phase}: ${s.url}`);
+      }
+    }
+  });
+
+  it('HEALTH_SOURCES contient des entrées complètes (nom, url https, desc)', () => {
+    ok(HEALTH_SOURCES.length >= 3, 'HEALTH_SOURCES devrait contenir au moins 3 sources');
+    for (const s of HEALTH_SOURCES) {
+      ok(s.name && s.desc, 'source incomplète dans HEALTH_SOURCES');
+      ok(/^https:\/\/[^\s]+$/.test(s.url), `URL invalide: ${s.url}`);
+    }
+  });
+
+  it('PREDICTION_NOTE a un texte explicatif et une source valide', () => {
+    ok(PREDICTION_NOTE.text.length > 20, 'PREDICTION_NOTE.text trop court');
+    ok(/^https:\/\/[^\s]+$/.test(PREDICTION_NOTE.source.url), 'PREDICTION_NOTE.source invalide');
+  });
+
+  it('toutes les sources utilisées sont déclarées dans SOURCES', () => {
+    const knownUrls = new Set(Object.values(SOURCES).map((s) => s.url));
+    const used = [
+      ...Object.values(PHASE_INFO).flatMap((p) => p.sources),
+      ...HEALTH_SOURCES,
+      PREDICTION_NOTE.source,
+    ];
+    for (const s of used) {
+      ok(knownUrls.has(s.url), `source non déclarée dans SOURCES: ${s.url}`);
+    }
+  });
+});
+
 console.log('\n Tous les tests sont passes !');

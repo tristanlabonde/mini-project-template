@@ -1,0 +1,147 @@
+{
+  "seq": 1171,
+  "received_at": "2026-12-07T15:19:55.089555+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:72:X4BbKjBny:0:tool:0",
+    "tool_input": {
+      "limit": 6,
+      "query": "site:ameli.fr cycle menstruel règles \"cycle menstruel\" page主题信息"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "BJRooivw": {
+        "can_open": true,
+        "date": null,
+        "description": "Le <strong>cycle menstruel</strong> est composé de 2 phases séparées par l’ovulation.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "Les ménométrorragies résultent de l’association de saignements anormaux pendant les règles et en dehors. Le cycle menstruel est composé de 2 phases séparées par l’ovulation.",
+          "Entre la puberté et la ménopause des saignements génitaux normaux surviennent de façon cyclique : ce sont les règles. Les saignements anormaux sont appelés différemment selon leur période de survenue (ménorragies et métrorragies).",
+          "Le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'œstrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et s’élimine. Ce sont les règles qui signent le début du cycle suivant.",
+          "Les saignements peuvent survenir en dehors de de la période attendue des règles ou après la ménopause : ce sont les métrorragies."
+        ],
+        "source": "brave",
+        "title": "Qu’est-ce qu’un saignement gynécologique anormal en dehors de la grossesse ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/saignements-gynecologiques-anormaux/saignements-gynecologiques-anormaux-definition"
+      },
+      "GqRhBzv0": {
+        "can_open": true,
+        "date": null,
+        "description": "Pendant sa période dite d&#x27;activité génitale, de la puberté à la ménopause, chaque femme présente <strong>des cycles menstruels au</strong> cours desquels la…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "À sa naissance, chaque bébé-fille naît avec un stock limité de follicules ovariens. Pendant sa période dite d'activité génitale, de la puberté à la ménopause, chaque femme présente des cycles menstruels au cours desquels la fécondation est possible.",
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation.",
+          "Si l’ovule n’est pas fécondé, le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'estrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et est éliminée. Ce sont les règles qui signent le début du cycle suivant.",
+          "La ménopause est la période de la vie d'une femme marquée par l'arrêt de l'ovulation et la disparition des règles. Bouffées de chaleur, fatigue, irritabilité, troubles du sommeil... font partie des multiples symptômes qui apparaissent à la ménopause."
+        ],
+        "source": "brave",
+        "title": "Ménopause : définition, symptômes et diagnostic | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/menopause/symptomes-diagnostic"
+      },
+      "IGjKyqpi": {
+        "can_open": true,
+        "date": null,
+        "description": "Chaque mois, au cours du <strong>cycle menstruel</strong>, la muqueuse s’épaissit, pour accueillir un ovule fécondé.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "Les règles sont un écoulement sanguin provenant de la muqueuse (paroi interne) de l’utérus. Chaque mois, au cours du cycle menstruel, la muqueuse s’épaissit, pour accueillir un ovule fécondé. Ce phénomène naturel prépare une éventuelle grossesse.",
+          "Cependant, s’il n’y pas eu fécondation d’un ovule par un spermatozoïde, la couche superficielle de la muqueuse utérine se détache et est éliminée par le vagin : ce sont les règles. Le cycle menstruel est composé de 2 phases séparées par l’ovulation.",
+          "Les règles peuvent en effet apparaître en avance ou être au contraire très espacées. Cela n’a rien d’inquiétant ; en un à deux ans, les cycles menstruels vont devenir réguliers.",
+          "En général, l’intervalle entre les règles est de 21 à 35 jours. Cependant, les premiers cycles menstruels sont souvent irréguliers."
+        ],
+        "source": "brave",
+        "title": "Informations et conseils sur les règles ou menstruations | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles"
+      },
+      "ZNsUK6Sx": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Les règles marquent le début du cycle menstruel</strong>. Celui-ci est composé de 2 phases séparées par l’ovulation.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "En savoir plus sur les cycles menstruels, les phases et l’ovulation · En présence d’un retard de règles ou en cas d’absence de règles, la démarche à adopter dépend de votre situation personnelle.",
+          "Les règles marquent le début du cycle menstruel.",
+          "Si vous avez décidé d’allaiter votre bébé, le retour de couches, c’est-à-dire le retour des règles, est reporté à la fin de l‘allaitement. Il est donc normal que vous n’ayez pas vos règles pendant l’allaitement. En effet, la tétée du bébé entraîne la production d’une hormone chez la mère : la prolactine.",
+          "Ensuite vos règles s’arrêtent définitivement. La ménopause est un phénomène naturel. Elle survient lorsque les ovaires leur sécrétion hormonale (estrogènes et progestérone) et leur production d’ovules. Les troubles climatériques s'atténuent ou persistent."
+        ],
+        "source": "brave",
+        "title": "Qu’est-ce qu’une aménorrhée et quand faut-il s’inquiéter de l’absence de règles ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/retard-absence-de-regles-ou-amenorrhee/amenorrhee-regles-retard-absence"
+      },
+      "bsufCCcy": {
+        "can_open": true,
+        "date": null,
+        "description": "La durée d’un <strong>cycle</strong>, en moyenne de 28 jours, varie selon les femmes de 23 à 35 jours.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 4,
+        "snippets": [
+          "Les méthodes de contraception, qu’elles soient hormonales, mécaniques ou naturelles, agissent sur le cycle menstruel de la femme afin d'empêcher la survenue d'une grossesse.",
+          "Les variations sur la durée du cycle se situent au cours de cette phase. L’ovulation est provoquée par une augmentation du taux d’hormone lutéinisante (pic de LH), sous l’action des œstrogènes, entraînant la rupture du follicule et la libération de l’ovule mature qui se déplace dans les trompes de Fallope jusqu’à l’utérus. La phase lutéale est la période située entre l’ovulation et l’apparition des règles.",
+          "Le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'œstrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et s’élimine. Ce sont les règles qui signent le début du cycle suivant.",
+          "quels sont les effets de la contraception hormonale sur les règles : règles moins douloureuses sous pilule estroprogestative, disparition des règles ou petits saignements (spotting) sous pilule progestative."
+        ],
+        "source": "brave",
+        "title": "Comment bien choisir sa contraception ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception/choisir-mode-contraception"
+      },
+      "syNYaIko": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Le cycle menstruel est composé de 2 phases séparées par l’ovulation</strong>. La phase folliculaire prépare à l’ovulation.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 5,
+        "snippets": [
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation. La phase folliculaire prépare à l’ovulation. Dans un cycle normal de 28 jours, elle débute après les règles et dure environ 10 jours. Au cours de cette phase, l’hormone folliculo-stimulante (FSH), fabriquée par l’hypophyse, stimule les follicules ovariens pour qu’ils produisent un ovule mature.",
+          "La phase lutéale est la période située entre l’ovulation et l’apparition des règles et peut aller de 12 à 14 jours. Après l’ovulation, le follicule transformé en corps jaune produit de la progestérone qui contribue à renforcer la muqueuse utérine en vue de la nidation. En cas de SOPK, le taux des hormones LH et FSH est anormal au cours du cycle. Le taux de base de LH est plus haut que celui de FSH. Il n’augmente pas en milieu du cycle et ne déclenche pas d'ovulation. Le cycle menstruel est donc perturbé."
+        ],
+        "source": "brave",
+        "title": "Comprendre le syndrome des ovaires polykystiques ou syndrome métabolique, ovarien et polyendocrinien | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/comprendre"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 4380
+  }
+}

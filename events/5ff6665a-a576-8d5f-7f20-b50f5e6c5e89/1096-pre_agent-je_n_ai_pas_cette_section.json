@@ -1,0 +1,16 @@
+{
+  "seq": 1096,
+  "received_at": "2026-12-07T15:13:12.049571+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-81c9834128e3238186a047c2fd54fcfe",
+    "input_kind": "user",
+    "prompt": "je n'ai pas cette section quand je vais sur le site"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "seq": 1118,
+  "received_at": "2026-12-07T15:14:30.472453+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-81c9834128e3238186a047c2fd54fcfe",
+    "response_text": [
+      "La section **est bien là** — je viens d’en prendre une capture d’écran en allant directement sur `http://localhost:5173/stats` (sauvegardée dans `devlog/screenshots/2026-12-07T15-14-16-stats-education-check.png`) : les 5 cartes de phases, le bloc « Sources fiables » et le disclaimer s’affichent correctement, même avec zéro donnée enregistrée (la section n’est derrière aucune condition).",
+      "",
+      "Donc le souci vient de ce que ton navigateur affiche, pas du code. Les causes possibles :",
+      "",
+      "| Cause | Solution |",
+      "|---|---|",
+      "| **Cache navigateur** (le plus probable — page ouverte avant la maj) | `Ctrl + Maj + R` (ou `Cmd + Maj + R` sur Mac) sur la page Stats, ou ouvre en **navigation privée** `http://localhost:5173/stats` |",
+      "| Mauvaise URL | L’app en dev tourne uniquement sur **`http://localhost:5173/stats`** (le port 80 ne sert que la page Apache par défaut, il n’y a pas d’autre serveur) |",
+      "| Tu regardais l’**APK Android** installée avant la feature | Il faut `npm run build && npx cap sync android` puis réinstaller l’APK |",
+      "| Tu ouvrais `dist/index.html` en `file://` avec un vieux build | Refaire `npm run build` et passer par le dev server plutôt |",
+      "",
+      "Deux précisions utiles :",
+      "- La section se trouve **en bas de la page Statistiques**, après « Répartition des phases du cycle » — il faut scroller (sur mobile : onglet **Statistiques** 📊 dans la barre du bas).",
+      "- Le dev server Vite tourne bien et sert le code à jour (vérifié : le fichier `Stats.jsx` servi contient la section).",
+      "",
+      "Essaie `http://localhost:5173/stats` + `Ctrl+Maj+R` et dis-moi si tu la vois. Si non, dis-moi **l’URL exacte** que tu ouvres et sur quel appareil (PC, téléphone, émulateur), comme ça je creuse autrement."
+    ]
+  }
+}

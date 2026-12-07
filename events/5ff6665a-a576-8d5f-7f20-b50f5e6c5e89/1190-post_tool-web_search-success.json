@@ -1,0 +1,123 @@
+{
+  "seq": 1190,
+  "received_at": "2026-12-07T15:20:38.053649+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:74:z0KAF81wN:0:tool:2",
+    "tool_input": {
+      "limit": 5,
+      "query": "onsexprime.fr règles cycle menstruel site officiel santé publique france"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "HxNlBNbr": {
+        "can_open": true,
+        "date": null,
+        "description": "On appelle « <strong>cycle menstruel</strong> » la période qui commence le premier jour de tes <strong>règles</strong> et qui se finit le jour avant les règles suivantes.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "Lorsque tu as tes règles, il est conseillé de mettre des protections menstruelles afin de récupérer les pertes de sang, comme des serviettes, des tampons, des coupes ou des culottes menstruelles. Ces protections sont à changer régulièrement pour limiter les risques d’infection. Tu peux t’en procurer à la pharmacie, en supermarché et sur internet. Pas toujours. Si ça ne fait pas longtemps que tu as tes règles, ça peut être normal. Tu peux faire un test de grossesse (acheté en pharmacie ou remis gratuitement dans un centre de santé sexuelle).",
+          "Mais les tampons ne sont pas les seules protections : tu peux aussi utiliser des serviettes hygiéniques (réutilisables ou pas), une coupe menstruelle, ou encore des culottes menstruelles. Ce qui compte, c’est ton confort ! C’est le premier jour de tes règles. On appelle « cycle menstruel » la période qui commence le premier jour de tes règles et qui se finit le jour avant les règles suivantes.",
+          "Le cycle menstruel dure en moyenne 28 jours (entre 23 et 42 jours).",
+          "En revanche, leur disparition avant 50 ans peut vouloir dire quelque chose : cela peut être le signe d’une grossesse, d’une infection ou d’un autre problème de santé. Il est donc nécessaire d’aller voir un-e médecin pour savoir si cette absence de règles est normale et se rassurer. C’est la nature, les cycles varient d’une personne à l’autre."
+        ],
+        "source": "brave",
+        "title": "Règles et pertes blanches",
+        "url": "https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html"
+      },
+      "Pn8t0RqN": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>OnSEXprime</strong>.fr est un site du programme « Santé sexuelle » de <strong>Santé publique France</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "Santé publique France remercie aussi tous ceux qui ont contribué et contribueront à faire évoluer ce projet de site Internet, qu’ils fassent partie des organismes institutionnels, des associations d’information et de prévention ou encore qu’ils soient les anonymes dont les récits d’expérience et les questions posées ont inspiré les outils et les textes proposés sur le site.",
+          "Les contenus du site ont été rédigés au sein de Santé publique France.",
+          "Elle leur permet également d’acquérir des connaissances, attitudes et compétences pour maintenir une bonne santé sexuelle tout au long de leur vie et prévenir le VIH et le SIDA, les infections sexuellement transmissibles (IST), les grossesses non désirées, la violence basée sur le genre et les inégalités entre les sexes. Pour proposer un contenu adapté aux différentes phases de l’adolescence, onSEXprime.fr s’appuie sur les référentiels internationaux et les plans de santé publique français, notamment :"
+        ],
+        "source": "brave",
+        "title": "Page présentant la démarche du site onsexprime.fr et ses référentiels | Onsexprime",
+        "url": "https://www.onsexprime.fr/pages-reglementaires/notre-demarche"
+      },
+      "RYuhDy2F": {
+        "can_open": true,
+        "date": null,
+        "description": "Première fois, puberté, relations amoureuses, protection, <strong>le site Onsexprime est dédié à la sexualité des jeunes</strong> et tout ce qui l&#x27;entoure, à travers des outils pédagogiques (vidéos,...",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "OnSEXprime est le dispositif de marketing social en santé sexuelle de Santé publique France à destination des adolescents.",
+          "Le déploiement du dispositif OnSEXprime s’inscrit dans plusieurs plans d’action nationaux :"
+        ],
+        "source": "brave",
+        "title": "L’éducation à la sexualité | Santé publique France",
+        "url": "https://www.santepubliquefrance.fr/determinants-de-sante/sante-sexuelle/articles/l-education-a-la-sexualite"
+      },
+      "T9ggjeXD": {
+        "can_open": true,
+        "date": null,
+        "description": "On appelle « <strong>cycle menstruel</strong> » la période qui commence le premier jour de tes <strong>règles</strong> et qui se finit le jour avant les règles suivantes.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "Chaque mois, tu as tes règles. Elles sont liées au fait d’être enceinte ou non, alors mieux vaut comprendre comment ça marche. Comment fonctionne ton cycle ? Est-ce que tu peux tomber enceinte pendant tes règles ? Et si tu es un garçon, tu peux lire aussi pour t’informer !",
+          "Elles sont liées au fait d’être enceinte ou non, mais comment ça marche ? Comment fonctionne ton cycle ? Est-ce que tu peux tomber enceinte pendant tes règles ?",
+          "C’est le premier jour de tes règles. On appelle « cycle menstruel » la période qui commence le premier jour de tes règles et qui se finit le jour avant les règles suivantes.",
+          "Le cycle menstruel dure en moyenne 28 jours (entre 23 et 42 jours)."
+        ],
+        "source": "brave",
+        "title": "Comment ça marche les règles ? | Onsexprime",
+        "url": "https://www.onsexprime.fr/Tous-les-programmes/Sexo-tuto/SEXO-TUTO-EPISODE-7-LES-REGLES"
+      },
+      "c6esFJ1P": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Le dispositif onSEXprime apporte une information fiable et adaptée aux adolescents sur les sujets très larges de la sexualité, avec un site Internet</strong>, des comptes sur les…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "Le dispositif onSEXprime apporte une information fiable et adaptée aux adolescents sur les sujets très larges de la sexualité, avec un site Internet, des comptes sur les réseaux sociaux, des brochures. Ses contenus, sous forme d'articles, mais aussi de vidéos et de podcasts, ont fait l'objet d'une refonte en 2022, et une attention particulière a été portée aux attentes des internautes ciblés.",
+          "La Santé en action, 2024, n° 465, p."
+        ],
+        "source": "brave",
+        "title": "OnSEXprime : un site pour les adolescents, dédié à l’éducation à la sexualité | Santé publique France",
+        "url": "https://www.santepubliquefrance.fr/sante-sexuelle/article/onsexprime-un-site-pour-les-adolescents-dedie-a-leducation-a-la-sexualite"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 12294
+  }
+}

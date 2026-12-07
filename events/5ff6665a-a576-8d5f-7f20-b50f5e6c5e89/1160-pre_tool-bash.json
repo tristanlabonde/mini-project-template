@@ -1,0 +1,32 @@
+{
+  "seq": 1160,
+  "received_at": "2026-12-07T15:19:36.289118+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "GnCQZNmgm",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "for u in \\",
+        " \"https://www.nhs.uk/conditions/periods/\" \\",
+        " \"https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/\" \\",
+        " \"https://www.nhs.uk/conditions/pre-menstrual-syndrome/\" \\",
+        " \"https://www.nhs.uk/common-health-questions/pregnancy/when-am-i-most-fertile-during-my-cycle\" \\",
+        " \"https://www.nhs.uk/conditions/ovulation/\" \\",
+        " \"https://www.msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/biologie-de-l'appareil-g%C3%A9nital-f%C3%A9minin/le-cycle-menstruel\" \\",
+        " \"https://www.ameli.fr/assure/sante/themes/regles-feminines\" \\",
+        " \"https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles\" \\",
+        " \"https://www.ameli.fr/assure/sante/themes/regles-douloureuses/douleurs-regles\" \\",
+        " \"https://www.inserm.fr/dossier-sante/sante-reproductive\" \\",
+        " \"https://www.santepubliquefrance.fr/\" \\",
+        " ; do code=$(curl -s -o /dev/null -w \"%{http_code}\" -L --max-time 15 -A \"Mozilla/5.0\" \"$u\"); echo \"$code  $u\"; done"
+      ]
+    }
+  }
+}

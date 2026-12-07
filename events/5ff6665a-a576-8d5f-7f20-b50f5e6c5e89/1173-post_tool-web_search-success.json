@@ -1,0 +1,148 @@
+{
+  "seq": 1173,
+  "received_at": "2026-12-07T15:19:56.012259+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:72:X4BbKjBny:0:tool:1",
+    "tool_input": {
+      "limit": 6,
+      "query": "site:ameli.fr \"cycle menstruel\" assure sante themes"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "VfTpWIaO": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Tampon, coupe menstruelle, serviette hygiénique, culotte de règles, protège-slip</strong>… Le point sur ces protections périodiques et le risque de choc toxique.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 4,
+        "snippets": [
+          "À compter du 1er octobre 2026, les culottes et coupes périodiques réutilisables achetées en pharmacie peuvent, pour certaines personnes, être prises en charge par l’Assurance Maladie. Cette mesure vise à lutter contre la précarité menstruelle et à encourager l’usage de protections durables. ... La prise en charge s’applique à 2 types de protections réutilisables qui doivent être obligatoirement achetées en pharmacie, avec des prix limites de vente : ... Seules les protections référencées par le ministère de la Santé sont prises en charge.",
+          "Il existe plusieurs caisses d'Assurance Maladie pour le code postal que vous avez saisi. Veuillez choisir votre caisse parmi les propositions ci-dessous. Les pages d'ameli seront enrichies des informations de votre caisse : ... Tampon, coupe menstruelle, serviette hygiénique, culotte de règles, protège-slip…",
+          "Institut national de la santé et de la recherche médicale. Faudrait pas s’en tamponner : C’est quoi le choc toxique ? Site internet : Inserm. Paris ; 2020 [consulté le 20 novembre 2025] Centre national de la recherche scientifique. Choc toxique menstruel : respecter les instructions d'usage des tampons pour limiter le risque.",
+          "Les essais ont révélé la présence de substances chimiques dans les tampons, les coupes menstruelles, les serviettes hygiéniques et/ou les protège-slips mais sans dépassement des seuils sanitaires. L’Anses n'a pas mis en évidence de risque lié à la présence de ces substances."
+        ],
+        "source": "brave",
+        "title": "Protections périodiques et risque de choc toxique lors des règles | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/regles-et-protections-intimes/protections-periodiques-et-risque-de-choc-toxique-lors-des-regles"
+      },
+      "gCTiIy0a": {
+        "can_open": true,
+        "date": null,
+        "description": "Pendant sa période dite d&#x27;activité génitale, de la puberté à la ménopause, chaque femme <strong>présente des cycles menstruels</strong> au cours desquels la…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 5,
+        "snippets": [
+          "Le médecin explique à sa patiente comment assurer sa contraception jusqu'à confirmation de la ménopause. Lire l'article Quelle contraception à l'approche de la ménopause ? Pour une approche plus sereine de la santé des la femme, consulter les pages de la BD : Voyage en gynécologie - La ménopause",
+          "À sa naissance, chaque bébé-fille naît avec un stock limité de follicules ovariens. Pendant sa période dite d'activité génitale, de la puberté à la ménopause, chaque femme présente des cycles menstruels au cours desquels la fécondation est possible.",
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation.",
+          "Il existe plusieurs caisses d'Assurance Maladie pour le code postal que vous avez saisi."
+        ],
+        "source": "brave",
+        "title": "Ménopause : définition, symptômes et diagnostic | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/menopause/symptomes-diagnostic"
+      },
+      "iJNY3pql": {
+        "can_open": true,
+        "date": null,
+        "description": "Elle est normale en cas de grossesse, allaitement et lors de la ménopause. <strong>Elles surviennent tous les 28 jours en moyenne (entre 26 et 31 jours)</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "Les règles marquent le début du cycle menstruel.",
+          "En savoir plus sur les cycles menstruels, les phases et l’ovulation",
+          "Il existe plusieurs caisses d'Assurance Maladie pour le code postal que vous avez saisi.",
+          "Haute Autorité de santé. Syndrome de Turner. PNDS 2021. Site internet : Haute Autorité de santé."
+        ],
+        "source": "brave",
+        "title": "Qu’est-ce qu’une aménorrhée et quand faut-il s’inquiéter de l’absence de règles ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/retard-absence-de-regles-ou-amenorrhee/amenorrhee-regles-retard-absence"
+      },
+      "jWtmmRl4": {
+        "can_open": true,
+        "date": null,
+        "description": "La durée d’un <strong>cycle</strong>, en moyenne de 28 jours, varie selon les femmes de 23 à 35 jours.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "Elle est, le plus souvent, assurée par la femme et le choix de la méthode dépend de son mode de vie et de sa santé. La prescription est réalisée par un médecin ou une sage-femme. La contraception masculine est peu développée et repose sur deux méthodes : le préservatif externe masculin et la vasectomie. ... Les méthodes de contraception, qu’elles soient hormonales, mécaniques ou naturelles, agissent sur le cycle menstruel de la femme afin d'empêcher la survenue d'une grossesse.",
+          "La contraception permet d'éviter une grossesse non désirée. Les méthodes de contraception sont expliquées par un médecin ou une sage-femme.",
+          "Avant toute prescription, le professionnel de santé s’assure, par un entretien et un examen clinique et gynécologique avec frottis du col de l'utérus à partir de 25 ans, qu’il n’existe pas de contre-indication au moyen de contraception choisi.",
+          "Ils sont pris en charge par l’Assurance Maladie à 100 % sans prescription médicale jusqu'à 26 ans ; les actes du médecin ou de la sage-femme donnant lieu à la pose, au changement ou au retrait d'un contraceptif ; certains examens de biologie médicale liés à la contraception (glycémie à jeun, cholestérol total et triglycérides), une fois par an. À noter : la consultation de santé sexuelle, de contraception et de prévention des maladies sexuellement transmissibles est accessible à toute personne de moins de 26 ans."
+        ],
+        "source": "brave",
+        "title": "Comment bien choisir sa contraception ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception/choisir-mode-contraception"
+      },
+      "l1WdjGN0": {
+        "can_open": true,
+        "date": null,
+        "description": "En général, <strong>l’intervalle entre les règles est de 21 à 35 jours</strong>. Cependant, les premiers cycles menstruels sont souvent irréguliers.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "À compter du 1er octobre 2026, les culottes et coupes périodiques réutilisables achetées en pharmacie peuvent, pour certaines personnes, être prises en charge par l’Assurance Maladie. Cette mesure vise à lutter contre la précarité menstruelle et à encourager l’usage de protections durables.",
+          "Les règles sont un écoulement sanguin provenant de la muqueuse (paroi interne) de l’utérus. Chaque mois, au cours du cycle menstruel, la muqueuse s’épaissit, pour accueillir un ovule fécondé. Ce phénomène naturel prépare une éventuelle grossesse.",
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation."
+        ],
+        "source": "brave",
+        "title": "Informations et conseils sur les règles ou menstruations | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles"
+      },
+      "m1ib7c0a": {
+        "can_open": true,
+        "date": null,
+        "description": "Elles nécessitent d&#x27;identifier les phases de fertilité maximale et <strong>supposent que les cycles menstruels de la femme soient réguliers</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "Ces méthodes consistent à éviter d’avoir des rapports sexuels non protégés pendant les jours fertiles qui précèdent ou suivent l'ovulation. Elles nécessitent d'identifier les phases de fertilité maximale et supposent que les cycles menstruels de la femme soient réguliers.",
+          "Les méthodes naturelles n'ont pas recours à des moyens médicaux intervenant sur le cycle menstruel ou l'appareil génital.",
+          "Elles sont déconseillées à l'approche de la ménopause ou chez les adolescentes dont les cycles sont irréguliers. Ces méthodes naturelles ne protègent pas contre les infections sexuellement transmissibles (IST). Voici une liste de bandes dessinées, pour comprendre et prendre soin de votre santé.",
+          "Attention : si le nombre de tétées diminue, la contraception n’est plus assurée. Pour en savoir plus, lire l'article La contraception après un accouchement · Ce sont des méthodes moins efficaces que la pilule, les stérilets ou les préservatifs, avec un risque élevé d’échec en pratique. Elles s’adressent à des femmes connaissant bien leur cycle, maîtrisant l’utilisation de la méthode et acceptant de s’exposer à un risque de grossesse."
+        ],
+        "source": "brave",
+        "title": "Les méthodes naturelles de contraception | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception/methodes-naturelles-contraception"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 5213
+  }
+}

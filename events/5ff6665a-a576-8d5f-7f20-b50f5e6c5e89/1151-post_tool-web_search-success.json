@@ -1,0 +1,128 @@
+{
+  "seq": 1151,
+  "received_at": "2026-12-07T15:18:46.723682+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:4",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:ameli.fr cycle menstruel règles informations santé"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "0dchoZqz": {
+        "can_open": true,
+        "date": null,
+        "description": "Ce phénomène naturel prépare une éventuelle grossesse. Le cycle menstruel est composé de 2 phases séparées <strong>par l’ovulation</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "Les règles sont un écoulement sanguin provenant de la muqueuse (paroi interne) de l’utérus. Chaque mois, au cours du cycle menstruel, la muqueuse s’épaissit, pour accueillir un ovule fécondé. Ce phénomène naturel prépare une éventuelle grossesse.",
+          "Cependant, s’il n’y pas eu fécondation d’un ovule par un spermatozoïde, la couche superficielle de la muqueuse utérine se détache et est éliminée par le vagin : ce sont les règles. Le cycle menstruel est composé de 2 phases séparées par l’ovulation.",
+          "Les règles peuvent en effet apparaître en avance ou être au contraire très espacées. Cela n’a rien d’inquiétant ; en un à deux ans, les cycles menstruels vont devenir réguliers.",
+          "En général, l’intervalle entre les règles est de 21 à 35 jours. Cependant, les premiers cycles menstruels sont souvent irréguliers."
+        ],
+        "source": "brave",
+        "title": "Informations et conseils sur les règles ou menstruations | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles"
+      },
+      "0oWC4h4l": {
+        "can_open": true,
+        "date": null,
+        "description": "Entre la puberté et la ménopause, <strong>des saignements génitaux normaux surviennent de façon cyclique : ce sont les règles</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "Les pages d'ameli seront alors enrichies des informations locales de votre caisse (contacts, événements régionaux, etc.) ... La santé des femmes est un sujet qui englobe de nombreuses étapes de la vie, de la puberté à la ménopause, avec des changements hormonaux. Des règles douloureuses à la contraception, en passant par le désir d'enfant, chaque femme est confrontée à des questions médicales importantes.",
+          "Ces derniers ne changent pas de volume au cours du cycle menstruel et ne disparaissent pas spontanément. Les kystes de l'ovaire sont le plus souvent bénins. Douleurs pelviennes d’un seul côté du corps, donnant l’impression d’une pesanteur, saignement génital survenant en dehors des règles), envie fréquente d’uriner, constipation : et si c’était un kyste de l’ovaire ?",
+          "Entre la puberté et la ménopause, des saignements génitaux normaux surviennent de façon cyclique : ce sont les règles. Ils sont anormaux s’ils surviennent en dehors des règles (métrorragies) ou si les règles sont anormalement longues et/ou abondantes (ménorragies). Vous pouvez vous Informer sur les saignements gynécologiques anormaux en dehors de la grossesse.",
+          "Enfin, le dépistage et la prévention jouent un rôle essentiel dans la détection précoce des cancers (sein, col de l'utérus), dans la prévention des infections sexuellement transmissibles et dans le maintien d’une bonne santé. ... La vie hormonale de la femme commence à la puberté. C’est une période de bouleversements hormonaux. Les cycles hormonaux se mettent en place. Pour éviter une grossesse non désirée, il est important d’aborder avec votre médecin la contraception, et informez-vous également sur la contraception d'urgence."
+        ],
+        "source": "brave",
+        "title": "Santé des femmes | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/sante-femme"
+      },
+      "J6fBoGfr": {
+        "can_open": true,
+        "date": null,
+        "description": "Pendant sa période dite d&#x27;activité génitale, de la puberté à la ménopause, <strong>chaque femme présente des cycles menstruels au cours desquels la fécondation</strong>…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 4,
+        "snippets": [
+          "À sa naissance, chaque bébé-fille naît avec un stock limité de follicules ovariens. Pendant sa période dite d'activité génitale, de la puberté à la ménopause, chaque femme présente des cycles menstruels au cours desquels la fécondation est possible.",
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation.",
+          "Si l’ovule n’est pas fécondé, le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'estrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et est éliminée. Ce sont les règles qui signent le début du cycle suivant.",
+          "Les pages d'ameli seront enrichies des informations de votre caisse : ... La ménopause est la période de la vie d'une femme marquée par l'arrêt de l'ovulation et la disparition des règles. Bouffées de chaleur, fatigue, irritabilité, troubles du sommeil..."
+        ],
+        "source": "brave",
+        "title": "Ménopause : définition, symptômes et diagnostic | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/menopause/symptomes-diagnostic"
+      },
+      "PhwtV5TE": {
+        "can_open": true,
+        "date": null,
+        "description": "Elles sont donc sensibles aux hormones ovariennes (œstrogènes) et <strong>à chaque cycle menstruel, elles se développent et saignent</strong> ; ...",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "Les douleurs lors des règles sont appelées dysménorrhée. C'est un problème fréquent qui retentit sur la qualité de vie.",
+          "La dysménorrhée est le terme médical donné aux douleurs abdominopelviennes qui précèdent ou accompagnent les règles ou douleurs menstruelles. Ces douleurs durent en général un ou trois jours. Elles commencent avec les saignements et sont maximales lorsque le saignement est le plus important. Elles peuvent être déjà ressenties un peu avant les règles et parfois se prolonger un peu après elles. Elles sont cycliques et reviennent à chaque menstruation.",
+          "Au cours des règles ou juste après, surviennent une fièvre importante, des douleurs abdominales, des troubles digestifs (vomissements, diarrhée), un malaise et des douleurs musculaires. Le traitement est urgent. Pour en savoir plus, consulter l'article « Protections intimes et risque de choc toxique lors des règles » · Les douleurs menstruelles (liées aux règles) peuvent :",
+          "Les douleurs lors des règles sont la première cause d'absentéisme scolaire de l'adolescente et d'absentéisme professionnel de la femme jeune. Dans la majorité des cas, les douleurs menstruelles (lors des règles) s’atténuent ou disparaissent spontanément au bout de quelques années ou à la suite d'une première grossesse."
+        ],
+        "source": "brave",
+        "title": "Douleurs pendant les règles ou dysménorrhée : quelles sont les causes ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/regles-douloureuses/douleurs-regles"
+      },
+      "lIHeBGIY": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Elles surviennent tous les 28 jours en moyenne (entre 26 et 31 jours)</strong>. L’aménorrhée ou absence de règles (menstruations) chez une femme en âge…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "En savoir plus sur les cycles menstruels, les phases et l’ovulation · En présence d’un retard de règles ou en cas d’absence de règles, la démarche à adopter dépend de votre situation personnelle.",
+          "Les règles marquent le début du cycle menstruel.",
+          "Si les règles ne sont pas encore apparues à l’âge de 16 ans ou si elles sont interrompues pendant plus de 3 mois, consultez votre médecin. Il en recherchera la cause car cette situation est le symptôme d’un dysfonctionnement de l’organisme. Société française d’endocrinologie. Aménorrhée. Site internet : Société française d’endocrinologie. Paris ; 2022 [consulté le 30 mars 2026] Haute Autorité de santé.",
+          "Les pages d'ameli seront enrichies des informations de votre caisse : ... L’aménorrhée est l’absence de règles (aussi appelées menstruations) chez une femme en âge d’être réglée. Elle est normale en cas de grossesse, allaitement et lors de la ménopause."
+        ],
+        "source": "brave",
+        "title": "Qu’est-ce qu’une aménorrhée et quand faut-il s’inquiéter de l’absence de règles ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/retard-absence-de-regles-ou-amenorrhee/amenorrhee-regles-retard-absence"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 7876
+  }
+}

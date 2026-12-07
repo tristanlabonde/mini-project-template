@@ -1,0 +1,127 @@
+{
+  "seq": 1191,
+  "received_at": "2026-12-07T15:20:39.382862+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:74:z0KAF81wN:0:tool:3",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:ameli.fr \"cycle menstruel\" ovulation période fertile méthodes naturelles"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "2D70d1sY": {
+        "can_open": true,
+        "date": null,
+        "description": "Chaque mois, au cours du <strong>cycle menstruel</strong>, la muqueuse s’épaissit, pour accueillir un ovule fécondé.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "Les règles sont un écoulement sanguin provenant de la muqueuse (paroi interne) de l’utérus. Chaque mois, au cours du cycle menstruel, la muqueuse s’épaissit, pour accueillir un ovule fécondé. Ce phénomène naturel prépare une éventuelle grossesse.",
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation. La phase folliculaire prépare à l’ovulation. Au cours de cette phase, l’hormone folliculo-stimulante (FSH), fabriquée par l’hypophyse, stimule les follicules ovariens pour qu’ils produisent un ovule mature.",
+          "Les variations sur la durée du cycle se situent au cours de cette phase. L’ovulation est provoquée par une augmentation du taux d’hormone lutéinisante (pic de LH), sous l’action des œstrogènes, entraînant la rupture du follicule et la libération de l’ovule mature qui se déplace dans les trompes de Fallope jusqu’à l’utérus. La phase lutéale est la période située entre l’ovulation et l’apparition des règles.",
+          "Si l’ovule n’est pas fécondé, il ne s’implante pas dans l'utérus. Le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'œstrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et s’élimine. Ce sont les règles qui signent le début du cycle suivant."
+        ],
+        "source": "brave",
+        "title": "Informations et conseils sur les règles ou menstruations | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles"
+      },
+      "HHD0wale": {
+        "can_open": true,
+        "date": null,
+        "description": "Les <strong>méthodes naturelles</strong> de contraception consistent à éviter les rapports sexuels fécondants en <strong>période d’ovulation</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "Elles nécessitent d'identifier les phases de fertilité maximale et supposent que les cycles menstruels de la femme soient réguliers. Elle nécessite la prise de la température corporelle chaque matin au lever de manière à identifier la légère élévation de température qui a lieu à partir de l’ovulation (0,2 à O,5 °C). Les rapports sexuels vaginaux ne sont possibles qu'après cette période d'élévation thermique.",
+          "Les méthodes naturelles de contraception n'utilisent aucun moyen médical et consistent à éviter les rapports sexuels fécondants en période d’ovulation. Elles reposent sur l'abstinence périodique et le retrait. Elles ont un taux d'échec considéré comme élevé. Après l'accouchement et en cas d'allaitement exclusif, la méthode MAMA est possible sous certaines conditions. ... Les méthodes naturelles n'ont pas recours à des moyens médicaux intervenant sur le cycle menstruel ou l'appareil génital.",
+          "Elle s'appuie sur l’observation de l’aspect de la glaire cervicale qui varie en fonction des périodes du cycle : au moment de l'ovulation, la glaire est abondante, fluide et filante, permettant le passage des spermatozoïdes. Les rapports sexuels vaginaux sont évités jusqu'à 4 jours après l'apparition de cette glaire fluide et filante. Le deux méthodes précédentes peuvent être associées pour une meilleure efficacité. Elle consiste à éviter les rapports sexuels durant la période de fertilité, pour les femmes ayant des cycles très réguliers."
+        ],
+        "source": "brave",
+        "title": "Les méthodes naturelles de contraception | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception/methodes-naturelles-contraception"
+      },
+      "V0rZzPSH": {
+        "can_open": true,
+        "date": null,
+        "description": "Les méthodes de contraception, qu’elles soient hormonales, mécaniques ou naturelles, <strong>agissent sur le cycle menstruel</strong> de la femme afin d&#x27;empêcher la…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli/images/logo_am_1200x630.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "Les méthodes de contraception, qu’elles soient hormonales, mécaniques ou naturelles, agissent sur le cycle menstruel de la femme afin d'empêcher la survenue d'une grossesse. Il est composé de 2 phases séparées par l’ovulation.",
+          "Les éventuelles variations de la durée du cycle ont lieu, le plus fréquemment, au cours de la phase folliculaire. La durée de la phase lutéale, plus constante, est généralement comprise entre 12 et 16 jours. La durée de vie d’un ovule est de 24 heures et celle des spermatozoïdes de trois à cinq jours. Ainsi, la période de fécondité, en dehors de toute contraception, se situe dans les quelques jours précédant l’ovulation et jusqu’à 24 heures après. Selon sa méthode, la contraception intervient différemment pour verrouiller la fécondité.",
+          "Les variations sur la durée du cycle se situent au cours de cette phase. L’ovulation est provoquée par une augmentation du taux d’hormone lutéinisante (pic de LH), sous l’action des œstrogènes, entraînant la rupture du follicule et la libération de l’ovule mature qui se déplace dans les trompes de Fallope jusqu’à l’utérus. La phase lutéale est la période située entre l’ovulation et l’apparition des règles.",
+          "Si l’ovule n’est pas fécondé, il ne s’implante pas dans l'utérus. Le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'œstrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et s’élimine. Ce sont les règles qui signent le début du cycle suivant."
+        ],
+        "source": "brave",
+        "title": "Comment choisir sa contraception ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/index.php/assure/sante/themes/contraception/choisir-mode-contraception"
+      },
+      "Vv6rp9uo": {
+        "can_open": true,
+        "date": null,
+        "description": "Ainsi la <strong>période</strong> de fécondité se situe dans les quelques jours précédant l&#x27;<strong>ovulation</strong> et jusqu&#x27;à 24 heures après.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 4,
+        "snippets": [
+          "Ce cycle menstruel se répète jusqu’à la ménopause qui survient généralement vers 50 ans. Même chez les femmes dont le cycle est régulier, la date d’ovulation ne peut pas se calculer précisément. En effet, il existe des variations de la durée de la première phase ou phase folliculaire et donc du moment de l'ovulation. La durée de vie d'un ovule est de 24 heures et celle des spermatozoïdes de 3 à 5 jours. Ainsi la période de fécondité se situe dans les quelques jours précédant l'ovulation et jusqu'à 24 heures après.",
+          "Le corps des femmes est réglé selon un cycle menstruel dont la durée est en moyenne de 28 jours mais peut varier de 23 à 35 jours. Ce cycle est composé de 2 phases séparées par l’ovulation :",
+          "Si un rapport sexuel a lieu dans les heures ou les jours qui entourent l'ovulation, les risques de fécondation et donc de grossesse sont plus élevés. Seule une contraception efficace permet d’éviter une éventuelle grossesse. ... La contraception hormonale d'urgence se présente sous la forme d’un seul comprimé à prendre à n'importe quel moment du cycle, si possible dans les douze heures après le rapport à risque et au plus tard :",
+          "il n'est pas recommandé d'utiliser la pilule du lendemain deux fois dans le même cycle, c'est-à-dire entre deux périodes de règles ;"
+        ],
+        "source": "brave",
+        "title": "Quelles méthodes de contraception d'urgence ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception-urgence/comprendre-contraception-urgence"
+      },
+      "iZz09cos": {
+        "can_open": true,
+        "date": null,
+        "description": "Les <strong>méthodes</strong> de contraception, qu’elles soient hormonales, mécaniques ou naturelles, agissent sur le <strong>cycle menstruel</strong> de la femme afin d&#x27;empêcher la…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "Les méthodes de contraception, qu’elles soient hormonales, mécaniques ou naturelles, agissent sur le cycle menstruel de la femme afin d'empêcher la survenue d'une grossesse. Il est composé de 2 phases séparées par l’ovulation.",
+          "Les éventuelles variations de la durée du cycle ont lieu, le plus fréquemment, au cours de la phase folliculaire. La durée de la phase lutéale, plus constante, est généralement comprise entre 12 et 16 jours. La durée de vie d’un ovule est de 24 heures et celle des spermatozoïdes de trois à cinq jours. Ainsi, la période de fécondité, en dehors de toute contraception, se situe dans les quelques jours précédant l’ovulation et jusqu’à 24 heures après. Selon sa méthode, la contraception intervient différemment pour verrouiller la fécondité.",
+          "Les variations sur la durée du cycle se situent au cours de cette phase. L’ovulation est provoquée par une augmentation du taux d’hormone lutéinisante (pic de LH), sous l’action des œstrogènes, entraînant la rupture du follicule et la libération de l’ovule mature qui se déplace dans les trompes de Fallope jusqu’à l’utérus. La phase lutéale est la période située entre l’ovulation et l’apparition des règles.",
+          "Si l’ovule n’est pas fécondé, il ne s’implante pas dans l'utérus. Le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'œstrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et s’élimine. Ce sont les règles qui signent le début du cycle suivant."
+        ],
+        "source": "brave",
+        "title": "Comment bien choisir sa contraception ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception/choisir-mode-contraception"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 13590
+  }
+}

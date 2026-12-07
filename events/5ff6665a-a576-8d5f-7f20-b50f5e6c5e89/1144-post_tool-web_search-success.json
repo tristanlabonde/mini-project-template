@@ -1,0 +1,117 @@
+{
+  "seq": 1144,
+  "received_at": "2026-12-07T15:18:43.271342+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:0",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:nhs.uk conditions periods menstrual cycle phases"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "HdyXnq2e": {
+        "can_open": true,
+        "date": null,
+        "description": "A period is made up of blood and the womb lining. <strong>The first day of a woman&#x27;s period is day 1 of the menstrual cycle</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.nhs.uk/static/nhsuk/img/default-social-image.a74435697f45.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "Read more about starting periods. To understand the menstrual cycle, it helps to know about the reproductive organs inside a woman's body.",
+          "In the second half of the cycle, the hormone progesterone helps the womb to prepare for implantation of a developing embryo. The egg travels down the fallopian tubes. If pregnancy does not occur, levels of oestrogen and progesterone fall. The womb lining comes away and leaves the body as a period (the menstrual flow).",
+          "It's difficult to pinpoint exactly when ovulation happens, but in most women it happens around 10 to 16 days before the next period. Women who have a regular, 28-day cycle are likely to be fertile around day 14 of their menstrual cycle, but this won't apply to women whose cycles are shorter or longer.",
+          "The menstrual cycle is the time from the first day of a woman's period to the day before her next period."
+        ],
+        "source": "brave",
+        "title": "Periods and fertility in the menstrual cycle - NHS",
+        "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/"
+      },
+      "WIVUWmt8": {
+        "can_open": true,
+        "date": null,
+        "description": "3. <strong>Ovulation: About</strong> · halfway through the · cycle, one egg is · released from the · ovary. This is when a",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/_9Pch68MjP5ysSdqCW89LzIs0pD1qS41XXDQL8S3vJw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvN2RlMDE1Y2Jl/Y2MwNjBlODZlNDYy/OGMxNWMxNDIxOWE4/ZDk3OWMwMDc5OTI1/ZGVkNTA1OTA4NTc5/MGMxYWI2MS93d3cu/d2NoYy5uaHMudWsv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [],
+        "source": "brave",
+        "title": "Periods",
+        "url": "https://www.wchc.nhs.uk/wp-content/uploads/2026/06/Periods-for-website.pdf"
+      },
+      "bNyX7l5R": {
+        "can_open": true,
+        "date": null,
+        "description": "A <strong>period</strong> is the part of the <strong>menstrual cycle</strong> when a woman bleeds from her vagina for a few days.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.nhs.uk/static/nhsuk/img/default-social-image.a74435697f45.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "This means your fertile time extends back earlier in your cycle. You can calculate when your period will start and your peak ovulation times using an online period calendar. You cannot get pregnant if you do not ovulate. Some hormonal methods of contraception, such as the combined contraceptive pill, contraceptive patch and contraceptive injection, work by preventing ovulation. Read more about periods and fertility in the menstrual cycle, infertility, contraception and trying to get pregnant.",
+          "Menstrual cups collect the blood rather than absorb it. Unlike tampons and most pads, which are thrown away after they've been used, you can wash menstrual cups and use them again. Period underwear are pants made from absorbent fabric. They soak up blood in the same way as pads, and have a layer to prevent leaks.",
+          "Menstrual cups are an alternative to pads and tampons."
+        ],
+        "source": "brave",
+        "title": "Periods - NHS",
+        "url": "https://www.nhs.uk/conditions/periods/"
+      },
+      "fKdqCtGG": {
+        "can_open": true,
+        "date": null,
+        "description": "A <strong>period</strong> is the part of the <strong>menstrual cycle</strong> when a woman bleeds from her vagina for a few days.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/aFbM_ahgb67Xc6mALTBS3zmGt38Q-lv_y0D7bw1-2sA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjdhYTZhY2Ex/ZjBhNWNkZWZjMWY5/OWMyMzg4YWIzNmQx/ZDk1YTk1Mjc3YzA0/M2Y5NmM0MTc2Y2Ni/OTRmNzllYS8xMTEu/d2FsZXMubmhzLnVr/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://111.wales.nhs.uk/assets/images/logoen.png"
+        },
+        "rank": 3,
+        "snippets": [],
+        "source": "brave",
+        "title": "NHS 111 Wales - Health A-Z : Periods",
+        "url": "https://111.wales.nhs.uk/encyclopaedia/p/article/periods"
+      },
+      "xuBJ6fzf": {
+        "can_open": true,
+        "date": null,
+        "description": "Who has a period? <strong>Menstrual Phase: This is when bleeding happens, usually lasting 3 to 7 days</strong>. It marks the start of the cycle.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/_9Pch68MjP5ysSdqCW89LzIs0pD1qS41XXDQL8S3vJw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvN2RlMDE1Y2Jl/Y2MwNjBlODZlNDYy/OGMxNWMxNDIxOWE4/ZDk3OWMwMDc5OTI1/ZGVkNTA1OTA4NTc5/MGMxYWI2MS93d3cu/d2NoYy5uaHMudWsv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://wchc.mixd.co.uk/wp-content/uploads/2025/07/TheMenstrualCycleGraphic-1024x574.jpg"
+        },
+        "rank": 1,
+        "snippets": [
+          "Roughly each month, the body goes through a natural cycle driven by hormones to prepare for a possible pregnancy. The first day of a menstrual cycle is the first day of a period, and the last day is the last day before the next period. ... Menstrual Phase: This is when bleeding happens, usually lasting 3 to 7 days.",
+          "If the egg isn’t fertilized, hormone levels drop, leading to the next menstrual phase.​ · Cycles between 21 to 35 days are typically considered regular, and most people bleed between 2 to 7 days each cycle. The colour of blood can range from pink to red to brown. Most people start their period between age 8 to 16, and will continue to get their period until menopause.",
+          "A period, also called menstruation, is part of the menstrual cycle when blood and other cells from the lining of the uterus come out of the vagina roughly once a month for 2 to 7 days.",
+          "It is also possible to get period swimwear meaning you can go swimming on your period without having to insert anything. Menstrual cups, or period cups, are small containers made from medical grade silicone that are inserted into the vagina using the fingers to collect the blood before it leaves the body, rather than absorbing it."
+        ],
+        "source": "brave",
+        "title": "Periods - Wirral Community Health and Care NHS Foundation Trust",
+        "url": "https://www.wchc.nhs.uk/services/lets-talk/young-people/relationships-and-sex-education-rse/periods/"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 4543
+  }
+}

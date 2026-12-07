@@ -1,5 +1,6 @@
 import React from 'react';
 import { formatDate, formatShortDate, startOfDay, daysBetween } from '../../utils/dates.js';
+import { PREDICTION_NOTE } from '../../constants/cycle.js';
 import './Predictions.css';
 
 function Predictions({ predictions }) {
@@ -69,6 +70,16 @@ function Predictions({ predictions }) {
           </div>
         )}
       </div>
+      <p className="predictions-note">
+        ℹ️ {PREDICTION_NOTE.text}{' '}
+        <a
+          href={PREDICTION_NOTE.source.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Source : {PREDICTION_NOTE.source.name}
+        </a>
+      </p>
     </section>
   );
 }

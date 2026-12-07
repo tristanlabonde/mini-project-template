@@ -74,6 +74,22 @@
   display: none;
 }
 
+.predictions-note {
+  margin: var(--spacing-md) 0 0;
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.predictions-note a {
+  color: var(--primary-color);
+  font-weight: var(--font-weight-semibold);
+}
+
+.predictions-note a:hover {
+  text-decoration: underline;
+}
+
 @media (min-width: 768px) {
   .prediction-cards {
     grid-template-columns: repeat(3, 1fr);

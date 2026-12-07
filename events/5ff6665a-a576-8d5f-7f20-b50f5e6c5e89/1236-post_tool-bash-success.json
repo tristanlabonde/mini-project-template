@@ -1,0 +1,41 @@
+{
+  "seq": 1236,
+  "received_at": "2026-12-07T15:23:14.305794+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "vWeLdnYXK",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | tail -6 && npm run build 2>&1 | tail -4"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | tail -6 && npm run build 2>&1 | tail -4",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "# pass 93",
+        "# fail 0",
+        "# cancelled 0",
+        "# skipped 0",
+        "# todo 0",
+        "# duration_ms 6663.115121",
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mindex-DHzh1WBi.css  \u001b[39m\u001b[1m\u001b[2m 57.41 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  8.11 kB\u001b[22m",
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mweb-B4coZHDy.js     \u001b[39m\u001b[1m\u001b[2m  3.44 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  1.10 kB\u001b[22m",
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-CaHPtoHN.js   \u001b[39m\u001b[1m\u001b[2m232.38 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip: 73.37 kB\u001b[22m",
+        "\u001b[32m✓ built in 1.76s\u001b[39m",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 11858
+  }
+}

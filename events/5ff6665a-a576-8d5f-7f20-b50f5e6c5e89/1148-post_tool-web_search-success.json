@@ -1,0 +1,111 @@
+{
+  "seq": 1148,
+  "received_at": "2026-12-07T15:18:44.981579+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:2",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:nhs.uk pre-menstrual syndrome PMT"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "CWk0rZav": {
+        "can_open": true,
+        "date": null,
+        "description": "4. <strong>Premenstrual disorder due to non-ovulatory</strong> · ovarian activity (rare) The symptoms result from ovarian activity other than those of ovulation. The cause of",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/EADqdUvK7I1FD4Up0NnDTSHWgJiHwjim2wbVukBgwiY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzNhMjM2NjE0/OTA2OTk2ZWYxOTlj/NzY5YjIxMTZhOGFj/YzhmNTRlZTNmZWU5/NDJjYTViYzdkZTk2/ZTMxZjIzYS9wcmlt/YXJ5Y2FyZS5ub3J0/aGVhc3Rsb25kb24u/aWNiLm5ocy51ay8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "There are > 200 reported premenstrual symptoms.",
+          "their character. There are, however, some symptoms that typify premenstrual disorders.",
+          "Managing PMS RCOG leaflet [https://www.rcog.org.uk/en/patients/patient-leaﬂets/managing-premenstrual-syndrome-pms/]"
+        ],
+        "source": "brave",
+        "title": "Premenstrual Syndrome | North East London",
+        "url": "https://primarycare.northeastlondon.icb.nhs.uk/wp-content/uploads/2024/03/Premenstrual-Syndrome.pdf"
+      },
+      "F6uVRSKv": {
+        "can_open": true,
+        "date": null,
+        "description": "Each woman&#x27;s symptoms are different and can vary from month to month, but most women have PMS (<strong>premenstrual syndrome</strong>) at some point.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/sbeLWhDvwmc3o4EeM0aOIeyhXFc42EeImiz0qEfhiIQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTQyNjBhZmI3/NDg5N2MzMjE3MjQ5/NjkzNGFjZTg0NWQ5/ZTAyNWI3OWRjNDAy/ZDhjMGM0ZjI4Y2Jh/Njg2MzkzZi93d3cu/bmhzLnVrLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.nhs.uk/static/nhsuk/img/default-social-image.a74435697f45.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "PMS (premenstrual syndrome) is the name for the symptoms women can experience in the weeks before their period. It can affect anyone who has periods.",
+          "There are things you can try to help ease your PMS (premenstrual syndrome) symptoms.",
+          "If you have PMS (premenstrual syndrome), a GP may recommend other treatments as well as making lifestyle changes."
+        ],
+        "source": "brave",
+        "title": "PMS (premenstrual syndrome) - NHS",
+        "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+      },
+      "LzQljxnO": {
+        "can_open": true,
+        "date": null,
+        "description": "Almost anything! · What causes PMS? · The menstrual cycle · organ effect · Effect on serotonin levels",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/f7OsiaabhyODPSwlfsCjbx1cSG6QTlH3dbu5YTgoIGo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGE5ZjJmNTBl/NDY2NmJjMjg0MGFl/NzIxYTk0ZWM1NmI2/MmZkYzk4NWYwMWQx/YjY0ZjZjOTJlMjMz/Mjg5YmQ1ZC93d3cu/ZWxmdC5uaHMudWsv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [],
+        "source": "brave",
+        "title": "PMS / PMDD The menstrual cycle and its effects on mental illness",
+        "url": "https://www.elft.nhs.uk/sites/default/files/2025-11/foi_da6334_-_appendix_1_-_final_combined_redacted.pdf"
+      },
+      "a5fLVo4r": {
+        "can_open": true,
+        "date": null,
+        "description": "We have moved to a new website address: https://www.blackpoolteachinghospitals.nhs.uk/. You should be redirected automatically.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/EqdbfgSUupyKa4cy41wDI_QItESkX_YOkwt1Eo7WE0M/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWY0OGZlODRh/OGU5YzZkOWIxMzQ1/OWE4ODJjN2Q4ZTI0/NGZjZDRjZmE4OTQy/MWNiOWQ4NTc3ODYz/ODkxNDE2Mi93d3cu/YmZ3aC5uaHMudWsv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [],
+        "source": "brave",
+        "title": "Managing premenstrual syndrome (PMS)",
+        "url": "https://www.bfwh.nhs.uk/wp-content/uploads/2015/08/managing-premenstrual-syndrome-pms.pdf"
+      },
+      "dOV3surS": {
+        "can_open": true,
+        "date": null,
+        "description": "1 = Mild: <strong>Swollen extremities</strong>; 1; 3 = Severe: 2; 3; week before: ⃝; week after: ⃝; other: ⃝ · PREMENSTRUAL SYNDROME QUESTIONNAIRE · Date: _______________________ Age: ____________ Height…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/2347I8ZGy1Gsc1isHYx05FeYBwCAOeZL_natJ3EYuqc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjA4ZjBkZjI1/OTdhM2UzM2ZiMDUw/MjE1MTEzNGZkYTFk/ZDJjMDdkNjRhNDUy/YWFjYzBiMjBlMmU2/ZWNjZDRiNi9iZXN0/LmJhcm5zbGV5Y2Nn/Lm5ocy51ay8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [],
+        "source": "brave",
+        "title": "PREMENSTRUAL SYNDROME QUESTIONNAIRE Full patient name:",
+        "url": "https://best.barnsleyccg.nhs.uk/media/wujpt4ke/premenstrual-syndrome-questionnaire.pdf"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 6199
+  }
+}

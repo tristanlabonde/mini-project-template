@@ -1,0 +1,126 @@
+{
+  "seq": 1152,
+  "received_at": "2026-12-07T15:18:47.452559+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:5",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:inserm.fr dossier santé reproductive"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "5WcVrLju": {
+        "can_open": true,
+        "date": null,
+        "description": "La recherche « Contexte des Sexualité en France » à pour objectif d’étudier la vie affective et sexuelle et les pratiques de prévention des personnes…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/_3r0_-Nd-HEuU5AiUQWm_hIOEFdlq_jw99uep0QzJCA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTVlNzJlOGM5/NDg3Y2Q1MWY5ZjA2/OWViYTYzY2QxYzQx/NGJhNTBmMTU3N2Fl/Zjc5OTIxYzU2MWMx/N2ZiNjNiMS9jc2Yu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "La recherche « Contexte des Sexualité en France » à pour objectif d’étudier la vie affective et sexuelle et les pratiques de prévention des personnes âgées de 15 à 89 ans en France. Elle est portée par l’Inserm (Institut National de la Santé et de la Recherche médicale) en partenariat avec Santé Publique France, et reçoit le soutien de l’ANRS-Maladies infectieuses émergeantes qui en est le promoteur.",
+          "Ces évolutions concordent avec les estimations nationales des interruptions volontaires de grossesse (IVG) fondées sur les données du système national des données de santé (SNDS), qui évaluent un taux annuel passant de 13,9 IVG pour 1 000 femmes en 2016 à 16,8 pour 1 000 femmes en 2023. ... Self-care for sexual and reproductive health: results from the french 2023 national survey on sexuality and sexual health",
+          "En 2023, parmi les femmes de 18-49 ans concernées (c’est à dire les femmes ayant eu des rapports hétérosexuels dans l’année, non enceintes, non stériles et qui ne souhaitent pas être enceinte), la couverture contraceptive reste stable depuis 2016 (c’est à dire depuis la dernière enquête du Baromètre Santé qui posait des questions sur le sujet), mais 9,0 % des femmes déclarent n’utiliser aucune méthode de contraception."
+        ],
+        "source": "brave",
+        "title": "Santé reproductive - Contexte des sexualités en France",
+        "url": "https://csf.inserm.fr/resultats/sante-reproductive/"
+      },
+      "fk8Nfiq8": {
+        "can_open": true,
+        "date": null,
+        "description": "Au sommaire du numéro de novembre 2021, découvrez le dossier <strong>Santé gynécologique : La fin des tabous</strong> ?",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "Au sommaire du numéro de novembre 2021, découvrez le dossier Santé gynécologique : La fin des tabous ? Nous disposons aujourd’hui de connaissances fournies sur la reproduction. Grâce à elles, les femmes ont accès à un large éventail de traitements et de technologies qui leur permettent d’avoir des enfants, même quand elles rencontrent des problèmes de fertilité ou présentent une grossesse à risque.",
+          "Au sommaire du numéro de novembre 2021, découvrez le dossier Santé gynécologique : La fin des tabous ? Bimestriel d’information, le magazine de l’Inserm (Institut national de la santé et de la recherche médicale.) illustre les découvertes, débats et questions d’une recherche biomédicale en constant mouvement. Nous disposons aujourd’hui de connaissances fournies sur la reproduction.",
+          "Grâce à elles, les femmes ont accès à un large éventail de traitements et de technologies qui leur permettent d’avoir des enfants, même quand elles rencontrent des problèmes de fertilité ou présentent une grossesse à risque. À l’inverse, les troubles rencontrés par les femmes sans lien direct avec l’enfantement sont largement méconnus, voire ignorés, surtout quand ils concernent les douleurs gynécologiques ou la santé mentale."
+        ],
+        "source": "brave",
+        "title": "Santé gynécologique : La fin des tabous ? · Inserm",
+        "url": "https://www.inserm.fr/magazine/inserm-le-magazine-n51/"
+      },
+      "hOzUkC8a": {
+        "can_open": true,
+        "date": null,
+        "description": "Pour aller plus loin: <strong>Infertilité – dossier de l’Assurance maladie</strong> · En France, environ un couple sur huit consulte en raison de difficultés à…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "En France, environ un couple sur huit consulte en raison de difficultés à concevoir un enfant. Dans trois quarts des cas, l’infertilité est d’origine masculine, féminine, ou elle associe les deux sexes. Dans 10 à 25% elle n'est pas attribuable à un défaut spécifique d’un des deux partenaires.",
+          "Syndrome des ovaires polykystiques (SOPK) – dossier d’information ... Les troubles de la fertilité : État des connaissances et pistes pour la recherche – rapport (2012, PDF, 1,9 Mo) Reproduction et environnement – expertise collective (2011)",
+          "Ils utilisent également les données de grandes cohortes de patients destinées à étudier les effets de l’environnement sur la santé. Ces travaux sont complexes à mener en raison de la nécessité de prendre en compte les multi-expositions des individus à l’ensemble des agents environnementaux (pollution atmosphérique, perturbateurs endocriniens, prises de médicaments, ondes électromagnétiques…). Des indicateurs biologiques de la reproduction (qualité du sperme, taux d’hormones LH, FSH, hormones sexuelles) ont été intégrés à la Stratégie nationale de biosurveillance instaurée par le Grenelle de l’Environnement et le Plan national Santé Environnement 2.",
+          "Dossier réalisé en collaboration avec Daniel Vaiman (unité Inserm (Institut national de la santé et de la recherche médicale.) 1016, Institut Cochin, Paris), Luc Multigner (unité Inserm 1085, Irset, Rennes) et Nadine Binart (unité Inserm 1185, Faculté de médecine Paris sud, Le Kremlin-Bicêtre)"
+        ],
+        "source": "brave",
+        "title": "Infertilité · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/infertilite/"
+      },
+      "nmMn3BDL": {
+        "can_open": true,
+        "date": null,
+        "description": "Pour aller plus loin: <strong>Reproduction humaine et environnement – dossier Santé publique France</strong> (Institut de veille sanitaire)",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "Dossier réalisé en collaboration avec Michael Grynberg, gynécologue-obstétricien, maître de conférence, praticien hospitalier – service de Médecine de la reproduction, Hôpital Jean Verdier, Bondy / Université Paris XIII / Unité Inserm (Institut national de la santé et de la recherche médicale.)",
+          "Fertilité : Nos générations futures en danger ? – dossier du magazine Science&Santé n°36 (mai/juin 2017) Reproduction et environnement – expertise collective (2011)",
+          "Reproduction humaine et environnement – dossier Santé publique France (Institut de veille sanitaire)",
+          "L’assistance médicale à la procréation (AMP), ou procréation médicalement assistée (PMA), consiste à manipuler un ovule et/ou un spermatozoïde pour favoriser l’obtention d’une grossesse. Elle permet de palier certaines difficultés à concevoir, sans nécessairement traiter la cause de l’infertilité."
+        ],
+        "source": "brave",
+        "title": "Assistance médicale à la procréation (AMP) · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/assistance-medicale-procreation-amp/"
+      },
+      "ufB6NYAL": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Dossier préparé en collaboration avec Samir Hamamah, responsable de l’unité de biologie de la reproduction du CHU de Montpellier</strong> (unité Inserm…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "Dossier préparé en collaboration avec Samir Hamamah, responsable de l’unité de biologie de la reproduction du CHU de Montpellier (unité Inserm (Institut national de la santé et de la recherche médicale.) 1203, Développement embryonnaire précoce humain et pluripotence (Capacité à donner tous les types cellulaires.), Montpellier), Nathalie Bajos, directrice de recherche à l’IRIS (Institut de recherche interdisciplinaire sur les enjeux sociaux – Sciences sociales, politique, santé – unité Inserm 997) et Mireille le Guen, démographe à l’Institut national d’études démographiques.",
+          "En France, plus de 7 femmes sur 10 en âge de procréer, et leurs partenaires masculins, sont concernés par la contraception, c’est-à-dire par l'utilisation de moyens pour réduire le risque de grossesse non souhaitée. Différentes méthodes sont aujourd’hui à leur disposition.",
+          "Elles recueillent les données de suivi du cycle menstruel – dates des règles, température, aspect de sa glaire cervicale, symptômes liés au cycle, douleurs – ainsi que parfois des informations complémentaires de type humeurs, libido et rapports sexuels, état de santé, sommeil, poids, alimentation...",
+          "Plus elle est administrée rapidement et plus elle est efficace. Elle est accessible gratuitement aux mineures, sans ordonnance médicale, en pharmacie, à l’infirmerie scolaire, dans les centres de santé sexuelle et dans les Centres gratuits d’information, de dépistage et de diagnostic (CeGIDD)."
+        ],
+        "source": "brave",
+        "title": "Contraception · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/contraception/"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 8581
+  }
+}

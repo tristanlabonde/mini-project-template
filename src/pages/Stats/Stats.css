@@ -425,6 +425,24 @@
   color: var(--text-primary);
 }
 
+.phase-education-sources {
+  margin: var(--spacing-sm) 0 0;
+  padding-top: var(--spacing-sm);
+  border-top: 1px dashed var(--border-color);
+  font-size: var(--font-size-xs, 0.75rem);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.phase-education-sources a {
+  color: var(--primary-color);
+  font-weight: var(--font-weight-semibold);
+}
+
+.phase-education-sources a:hover {
+  text-decoration: underline;
+}
+
 .health-sources {
   background-color: var(--surface-color);
   border-radius: var(--border-radius-lg);

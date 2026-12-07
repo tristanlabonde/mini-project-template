@@ -1,0 +1,149 @@
+{
+  "seq": 1175,
+  "received_at": "2026-12-07T15:19:57.295139+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:72:X4BbKjBny:0:tool:2",
+    "tool_input": {
+      "limit": 6,
+      "query": "site:inserm.fr \"cycle menstruel\" dossier ou page"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "0tNMtVVb": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Au début d’un cycle menstruel, l’hypothalamus stimule la production de l’hormone folliculostimulante</strong> (FSH (Hormone folliculostimulante.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://cdn.inserm.fr/wp-content/uploads/media/entity_images/inserm-menopause-ima.jpg"
+        },
+        "rank": 1,
+        "snippets": [
+          "Si la ménopause n’est pas une maladie, la carence en œstrogènes qui lui est associée peut se manifester par des symptômes qui affectent parfois la qualité de vie des femmes. C’est aussi une période où des pathologies potentiellement graves (fractures ostéoporotiques, maladies cardiovasculaires...) peuvent survenir en raison de ces changements…",
+          "À la naissance, les ovaires contiennent un stock d’environ un million d’ovocytes (ou ovules), qui chute naturellement à 600 000 ou 700 000 lorsque débute la puberté. Ensuite, leur nombre diminue régulièrement à chaque cycle menstruel.",
+          "En France, les médecins prescrivent une association d’estradiol, préférentiellement par voie cutanée, avec de la progestérone micronisée ou de la dydrogestérone, son dérivé. Les progestatifs (Hormone dont l’action sur l’organisme est similaire à celle de la progestérone, l’hormone féminine sécrétée pendant la seconde phase du cycle menstruel et la grossesse.) sont inutiles chez les femmes auxquelles on a retiré l’utérus.",
+          "Au cœur des organes : Le cycle ovarien – animation pédagogique – 4 min 13 – vidéo extraite de la plateforme pédagogique Corpus (2014) Par ailleurs, certains traitements médicaux (radiothérapie, chimiothérapie...) ou chirurgicaux peuvent induire une ménopause, soit parce qu’ils altèrent les mécanismes hormonaux qui régissent la fonction ovarienne, soit parce que les ovaires ont été retirés ou leur fonctionnement altéré : on parle alors de ménopause iatrogène (Effet indésirable d’un médicament ou d’un acte médical, sans mauvais usage thérapeutique.) ou médicalement induite."
+        ],
+        "source": "brave",
+        "title": "Ménopause · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/menopause/"
+      },
+      "6SR6zRJK": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Au début du cycle menstruel</strong>, 5 à 10 petits follicules d’environ 5 à 9 mm sont prêts à entrer en croissance au niveau de chaque ovaire.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://cdn.inserm.fr/wp-content/uploads/canva-ovairefollicules-ima.jpg"
+        },
+        "rank": 5,
+        "snippets": [
+          "Le syndrome des ovaires polykystiques (SOPK), renommé syndrome ovarien métabolique polyendocrinien (SOMP) en mai 2026, est la maladie hormonale la plus fréquente chez les femmes en âge de procréer. Il peut entraîner des troubles de la fertilité et de la pilosité (hirsutisme), ainsi que des complications métaboliques comme le diabète…",
+          "une hyperandrogénie clinique ou biologique, en l’absence d’une autre maladie qui entraîne des troubles du cycle et/ou une hypersécrétion d’androgènes (comme une maladie génétique surrénalienne ou des tumeurs ovariennes ou surrénaliennes), des ovaires « dystrophiques » à l’échographie. Au début du cycle menstruel, 5 à 10 petits follicules d’environ 5 à 9 mm sont prêts à entrer en croissance au niveau de chaque ovaire.",
+          "Trouble de l’ovulation : la rareté ou l’absence d’ovulations (dysovulation ou anovulation) se traduit par des cycles irréguliers plus longs que la normale (35 à 40 jours), voire par l’absence totale de règles (aménorrhée). Ces troubles provoquent une infertilité chez environ la moitié des femmes qui présentent un SOPK.",
+          "Un seul d’entre eux, le « follicule dominant », parviendra au terme de sa maturation et produira un ovocyte fécondable (en savoir plus sur le déroulement du cycle ovarien – vidéo, 4 min). Dans le SOPK, la maturation folliculaire est bloquée (sans doute par l’excès de l’hormone anti-Müllerienne, ou AMH, produite par les petits follicules en croissance) et les follicules immatures s’accumulent (car ils ont une durée de vie plus longue), sans follicule dominant : une échographie pelvienne montre de nombreux petits follicules (au moins 20 follicules de diamètre inférieurs à 9 mm) et/ou un volume ovarien important (supérieur à 10 ml), sans présence de kyste, ni de follicule dominant."
+        ],
+        "source": "brave",
+        "title": "Syndrome des ovaires polykystiques (SOPK)/Syndrome ovarien métabolique polyendocrinien (SOMP) · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/syndrome-ovaires-polykystiques-sopk/"
+      },
+      "T2fKTdqt": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>La probabilité de survenue d’une grossesse au cours d’un mois ou d’un cycle menstruel</strong>, chez un couple n’utilisant pas de contraception, est de l’ordre…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://cdn.inserm.fr/wp-content/uploads/inserm-infertilite-iau.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "En France, environ un couple sur huit consulte en raison de difficultés à concevoir un enfant. Dans trois quarts des cas, l’infertilité est d’origine masculine, féminine, ou elle associe les deux sexes. Dans 10 à 25% elle n'est pas attribuable à un défaut spécifique d’un des deux partenaires.",
+          "La probabilité de survenue d’une grossesse au cours d’un mois ou d’un cycle menstruel, chez un couple n’utilisant pas de contraception, est de l’ordre de 20 à 25%. On parle d’infertilité en cas d’absence de grossesse malgré des rapports sexuels non protégés pendant une période d’au moins 12 mois.",
+          "Elle est détectée par des examens biologiques ou échographiques permettant un comptage folliculaire. Ovocyte dans son follicule un jour avant l’ovulation. ©Inserm/Alain Thébault · L’insuffisance ovarienne prématurée se définit par une perte folliculaire anormalement importante associée à l’absence de cycle menstruel, avec une ménopause précoce survenant avant l’âge de 40 ans.",
+          "Pour en savoir plus la régulation du cycle ovarien (animation pédagogique – 3 min) La fertilité chez la femme dépend ainsi de plusieurs facteurs : un nombre suffisant de follicules ovariens contenant des ovocytes de bonne qualité ... Chez l’homme, la production de gamètes, ou spermatogenèse (Processus de formation des spermatozoïdes.), débute à la puberté."
+        ],
+        "source": "brave",
+        "title": "Infertilité · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/infertilite/"
+      },
+      "VXY1q9rU": {
+        "can_open": true,
+        "date": null,
+        "description": "Ces méthodes visent à <strong>identifier la période du cycle menstruel au cours de laquelle la femme est fertile</strong>, et de s’abstenir alors d’avoir des rapports…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://cdn.inserm.fr/wp-content/uploads/canva-contraception-iau.jpg"
+        },
+        "rank": 2,
+        "snippets": [
+          "Différents moyens de contraception destinés aux femmes se fondent sur l’administration d’hormones qui vont bloquer l’ovulation, densifier la glaire cervicale pour empêcher le passage des spermatozoïdes dans l’utérus et/ou amincir l’endomètre (Muqueuse interne de l’utérus.) pour empêcher l’implantation d’un ovule fécondé. Certains délivrent une hormone de la famille des progestatifs (Hormone dont l’action sur l’organisme est similaire à celle de la progestérone, l’hormone féminine sécrétée pendant la seconde phase du cycle menstruel et la grossesse.)",
+          "Elle consiste alors à allaiter complètement ou quasi-complètement son enfant : les tétées ne doivent pas être espacées de plus de quatre à six heures, même la nuit. Cette méthode est efficace à 99,1 % en condition optimale, à 98 % dans la pratique. Ces méthodes visent à identifier la période du cycle menstruel au cours de laquelle la femme est fertile, et de s’abstenir alors d’avoir des rapports sexuels.",
+          "Des applications de suivi menstruel, gratuites ou payantes, encouragent les femmes à recourir à l’abstinence périodique. Elles rencontrent un succès grandissant. Elles recueillent les données de suivi du cycle menstruel – dates des règles, température, aspect de sa glaire cervicale, symptômes liés au cycle, douleurs – ainsi que parfois des informations complémentaires de type humeurs, libido et rapports sexuels, état de santé, sommeil, poids, alimentation...",
+          "Par ailleurs, les contraceptions hormonales sont contre-indiquées après un cancer du sein ou de l’endomètre. On privilégie alors notamment l’utilisation d’un DIU au cuivre. La pilule régule artificiellement le cycle menstruel."
+        ],
+        "source": "brave",
+        "title": "Contraception · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/contraception/"
+      },
+      "uh2ju0gK": {
+        "can_open": true,
+        "date": null,
+        "description": "…utérin : elles vont donc proliférer, saigner à chaque <strong>cycle menstruel</strong> et des cicatrices fibreuses vont peu à peu se développer autour des lésions.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "L’endométriose est une maladie gynécologique qui concerne environ une femme sur dix en âge de procréer. Elle est liée à la présence de tissu semblable à la muqueuse utérine en dehors de l’utérus. Différents organes peuvent être touchés. La maladie peut provoquer des douleurs parfois invalidantes, notamment au moment des…",
+          "L’endométriose peut induire des douleurs et/ou une infertilité. Le symptôme majeur est une douleur pelvienne récurrente et parfois très aiguë, notamment au moment des règles. Ce caractère cyclique est évocateur du « fonctionnement » de la maladie. Les lésions d’endométriose sont en effet sensibles aux hormones féminines et se comportent comme du tissu utérin : elles vont donc proliférer, saigner à chaque cycle menstruel et des cicatrices fibreuses vont peu à peu se développer autour des lésions.",
+          "En première intention, un traitement hormonal destiné à supprimer les règles (contraceptifs œstroprogestatifs monophasiques en continu, progestatifs (Hormone dont l’action sur l’organisme est similaire à celle de la progestérone, l’hormone féminine sécrétée pendant la seconde phase du cycle menstruel et la grossesse.), danazol ou analogues de la GnRH) est proposé aux patientes.",
+          "Celles-ci peuvent s’implanter et générer des « foyers endométriaux », provoquant une réaction inflammatoire et des lésions. Le risque de développer la maladie est d’ailleurs plus élevé chez les femmes les plus « exposées » aux menstruations, en raison de règles précoces (avant 12 ans), de cycles menstruels courts ou encore de règles abondantes."
+        ],
+        "source": "brave",
+        "title": "Endométriose · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/Endometriose/"
+      },
+      "wJxUgDFf": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Un cycle ovulatoire classique, ou cycle menstruel, chez l’humain dure en moyenne 29,3 jours</strong>, avec des variations de durée d’une personne…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ENp59xybEU3-pSMmmO1AXxHWlTmZqYqUrGrNz8upVxI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDg2YWNhZDdh/OTRlYTFlYWRlYTcw/YmY4NmJhMWQyMWZi/M2ZjZmNmZjNiMGUx/YzNkYjQxYTA2NGZi/ODBhZTg5Zi9wcmVz/c2UuaW5zZXJtLmZy/Lw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://presse.inserm.fr/wp-content/uploads/2024/04/AdobeStock_495544870-848x565.jpeg"
+        },
+        "rank": 4,
+        "snippets": [
+          "De par leur rythme cyclique et de durées similaires, un lien entre cycle menstruel et cycle lunaire a souvent été supposé, sans que la science ne soit jusqu’à présent parvenue à fournir de preuves solides. Afin de mieux comprendre l’origine de la régularité rythmique du cycle menstruel, une équipe de recherche internationale associant l’Inserm, le CNRS et l’Université Claude Bernard Lyon 1, a comparé un grand nombre de données de cycles, récoltées dans des études européennes et nord-américaines.",
+          "Ses résultats montrent que le cycle menstruel serait finement régulé par une horloge interne, elle-même influencée de manière occasionnelle par le cycle lunaire. Ces travaux à paraître dans Science Advances plaident pour l’intérêt d’étudier davantage ce lien potentiel sur des jeux de données de plus grande ampleur, afin d’identifier un éventuel intérêt de la chronobiologie dans le traitement des troubles de la fertilité. Un cycle ovulatoire classique, ou cycle menstruel, chez l’humain dure en moyenne 29,3 jours, avec des variations de durée d’une personne menstruée à une autre et d’un cycle à l’autre chez une même personne.",
+          "Dans un premier temps les chercheuses et chercheurs ont examiné la stabilité d’un cycle menstruel à l’autre au niveau individuel, en comparant la durée de cycles successifs. Ils ont ainsi observé une stabilité globale de la durée moyenne du cycle de chaque participante, alors même que sur un ensemble de cycles successifs, certains duraient en fait plus ou moins longtemps que son cycle « standard ».",
+          "« Confirmer l’existence d’une horloge interne coordonnant le cycle menstruel, ainsi que les mécanismes impliqués dans sa synchronisation, pourrait permettre d’appliquer des approches de médecine dite « circadienne », personnalisée – déjà utilisée en cancérologie et pour le traitement des troubles du sommeil ou de la dépression, par exemple – à des problématiques comme les troubles de l’ovulation et de la fertilité », conclut Claude Gronfier."
+        ],
+        "source": "brave",
+        "title": "Régularité du cycle menstruel : une horloge biologique modulée par la lune ? - Salle de presse de l'Inserm",
+        "url": "https://presse.inserm.fr/regularite-du-cycle-menstruel-une-horloge-biologique-modulee-par-la-lune/68294/"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 6374
+  }
+}

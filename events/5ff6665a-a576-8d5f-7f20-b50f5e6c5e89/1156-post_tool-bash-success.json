@@ -1,0 +1,29 @@
+{
+  "seq": 1156,
+  "received_at": "2026-12-07T15:18:54.512232+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "TuFGfMFMK",
+    "tool_input": {
+      "timeout": 120,
+      "command": "F=/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/tool-results/run_typescript-aFQyLFNKl-031ce680d068d94e.json; jq -r '.[] | \"### \" + .query, (.value // {} | to_entries[] | .value.url + \"  -- \" + .value.title)' $F 2>/dev/null | head -60"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "F=/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/tool-results/run_typescript-aFQyLFNKl-031ce680d068d94e.json; jq -r '.[] | \"### \" + .query, (.value // {} | to_entries[] | .value.url + \"  -- \" + .value.title)' $F 2>/dev/null | head -60",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1847
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "seq": 1231,
+  "received_at": "2026-12-07T15:22:50.703759+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "qG7HJGUfM",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"\\-\\-font-size-xs\\|--border-color\" src/styles/global.css | head -4; echo \"---tail test---\"; tail -20 src/utils/cycle.test.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"\\-\\-font-size-xs\\|--border-color\" src/styles/global.css | head -4; echo \"---tail test---\"; tail -20 src/utils/cycle.test.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "23:  --border-color: #e0e0e0;",
+        "55:  --font-size-xs: 12px;",
+        "100:  --border-color: #34495e;",
+        "209:  border: 1px solid var(--border-color);",
+        "---tail test---",
+        "  it('getEffectivePeriodLength retourne la duree moyenne mesurée', () => {",
+        "    const result = getEffectivePeriodLength(cycleData);",
+        "    strictEqual(result, 5);",
+        "  });",
+        "",
+        "  it('getEffectiveCycleLength utilise les parametres si aucune mesure', () => {",
+        "    const emptyCycleData = {",
+        "      periods: [],",
+        "      settings: {",
+        "        averageCycleLength: 30,",
+        "        averagePeriodLength: 6,",
+        "      },",
+        "    };",
+        "    ",
+        "    const result = getEffectiveCycleLength(emptyCycleData);",
+        "    strictEqual(result, 30);",
+        "  });",
+        "});",
+        "",
+        "console.log('\\n Tous les tests sont passes !');",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 61
+  }
+}

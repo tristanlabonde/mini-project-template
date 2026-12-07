@@ -1,0 +1,119 @@
+{
+  "seq": 1188,
+  "received_at": "2026-12-07T15:20:36.744600+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:74:z0KAF81wN:0:tool:1",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:msdmanuals.com/fr syndrome prémenstruel SPM page"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "A4g1NaZq": {
+        "can_open": true,
+        "date": null,
+        "description": "Physiques <strong>Perception des battements cardiaques (palpitations) Maux de dos Ballonnements Douleur et tension mammaires Variations de l’appétit et désir</strong>…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/manual/seo/promotional_share_msd.jpg"
+        },
+        "rank": 3,
+        "snippets": [],
+        "source": "brave",
+        "title": "Table: Symptômes pouvant survenir dans le cadre du syndrome prémenstruel (SPM)-Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/multimedia/table/sympt%C3%B4mes-pouvant-survenir-dans-le-cadre-du-syndrome-pr%C3%A9menstruel-spm"
+      },
+      "BMstIHgv": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Syndrome prémenstruel (SPM)</strong> · Symptômes physiques et psychologiques qui apparaissent avant le début des règles",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/8MlGBXiKuo6Fw57Oql0fNEJJyy5xqsZwlmyM7_HH3QI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2Y2OWJjZjM5/YzMxOTk1MWZhMGRj/NDcyZDFjZTI5MDRh/ZGNlYjQwMDk2NTdk/NmVkZWU4ZGU4MDhh/MDc1NTU4Yi9tc2Rt/YW51YWxzLmNvbS8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.msdmanuals.com/fr/accueil/multimedia/image/changements-pendant-le-cycle-menstruel"
+        },
+        "rank": 4,
+        "snippets": [
+          "Syndrome prémenstruel (SPM) Les règles irrégulières ou absentes et les saignements vaginaux anormaux ont de nombreuses causes. Chez les femmes en âge de procréer, la grossesse est la cause la plus fréquente."
+        ],
+        "source": "brave",
+        "title": "Présentation des troubles du cycle menstruel - Santé de la femme - Manuels MSD pour le grand public",
+        "url": "https://msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/troubles-menstruels-et-anomalies-du-saignement-vaginal/pr%C3%A9sentation-des-troubles-menstruels"
+      },
+      "jTqdySVG": {
+        "can_open": true,
+        "date": null,
+        "description": "Le <strong>syndrome prémenstruel</strong> (<strong>SPM</strong>) regroupe un ensemble de symptômes physiques et psychologiques qui débutent quelques jours avant la période…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/manual/seo/promotional_share_msd.jpg"
+        },
+        "rank": 0,
+        "snippets": [
+          "Le syndrome prémenstruel (SPM) regroupe un ensemble de symptômes physiques et psychologiques qui débutent quelques jours avant la période menstruelle et prend généralement fin quelques heures après le premier jour des règles.",
+          "Néanmoins, les cliniciens peuvent distinguer le syndrome prémenstruel et le trouble dysphorique prémenstruel des troubles de l’humeur en se basant sur des facteurs comme la durée des symptômes. Si les symptômes disparaissent rapidement après le début de la menstruation, ils sont probablement dus au SPM ou au trouble dysphorique prémenstruel.",
+          "Le trouble dysphorique prémenstruel est une forme de SPM dans lequel les symptômes sont si graves qu’ils peuvent perturber le travail, les activités sociales ou les relations avec l’entourage. ... Les symptômes les plus fréquents du SPM comprennent l’irritabilité, l’anxiété, la dépression, une sensation de plénitude des seins et des douleurs mammaires, et des céphalées.",
+          "Au cours du SPM, d’autres troubles éventuellement présents peuvent s’aggraver. À savoir : ... Maladies du tissu conjonctif, telles que le lupus érythémateux systémique (LES, ou lupus) ou la polyarthrite rhumatoïde, avec des poussées · Troubles respiratoires, tels que des allergies et un encombrement du nez et des voies respiratoires ... Dans le trouble dysphorique prémenstruel, les symptômes prémenstruels sont si sévères et gênants qu’ils interfèrent avec le travail, les activités sociales ou les relations avec l’entourage."
+        ],
+        "source": "brave",
+        "title": "Syndrome prémenstruel (SPM) - Santé de la femme - Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/troubles-menstruels-et-saignements-ut%C3%A9rins-anormaux/syndrome-pr%C3%A9menstruel-spm"
+      },
+      "wJKFCwqU": {
+        "can_open": true,
+        "date": null,
+        "description": "Le <strong>syndrome prémenstruel</strong> est un trouble récurrent qui survient pendant la phase lutéale du cycle menstruel, caractérisé par une…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/manual/seo/promotional_share_msd.jpg"
+        },
+        "rank": 2,
+        "snippets": [
+          "Le syndrome prémenstruel est un trouble récurrent qui survient pendant la phase lutéale du cycle menstruel, caractérisé par une irritabilité, une anxiété, une labilité émotionnelle, une dépression, des œdèmes, des douleurs mammaires et des céphalées, se produisant pendant les 5 jours précédant les règles et finissant généralement quelques heures après le début des menstruations.",
+          "Le trouble dysphorique prémenstruel (TDPM) est une forme grave de syndrome prémenstruel. Le diagnostic est clinique, souvent basé sur l'enregistrement quotidien prospectif des symptômes par la patiente pendant 2 cycles menstruels.",
+          "Le syndrome prémenstruel est observé chez environ 13 à 18% des femmes en âge de procréer aux États-Unis; environ 2 à 6% ont une forme sévère de syndrome prémenstruel appelée trouble dysphorique prémenstruel (1).",
+          "La carence en sérotonine est supposée contribuer parce que les femmes qui sont les plus touchées par le syndrome prémenstruel ont des taux de sérotonine inférieurs et parce que les inhibiteurs sélectifs de la recapture de la sérotonine (qui augmentent la sérotonine) soulagent parfois les symptômes du syndrome prémenstruel."
+        ],
+        "source": "brave",
+        "title": "Syndrome prémenstruel - Gynécologie et obstétrique - Édition professionnelle du Manuel MSD",
+        "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/troubles-menstruels/syndrome-pr%C3%A9menstruel"
+      },
+      "xHAWrPQf": {
+        "can_open": true,
+        "date": null,
+        "description": "Le <strong>syndrome prémenstruel</strong> (<strong>SPM</strong>) désigne l’ensemble des symptômes physiques et mentaux qui surviennent avant les règles.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/manual/seo/promotional_share_msd.jpg"
+        },
+        "rank": 1,
+        "snippets": [
+          "Il arrive que certaines femmes présentent un SPM plus sévère qui perturbe leur vie quotidienne ; on parle alors de trouble dysphorique prémenstruel · Être active, éviter certains aliments et certaines boissons et, parfois, prendre des médicaments peut permettre de soulager les symptômes · Le SPM est en partie dû aux variations normales des taux de certaines hormones féminines dans l’organisme, telles que les œstrogènes et la progestérone.",
+          "Si le SPM est suffisamment intense pour perturber votre vie quotidienne, vous pourriez présenter une forme sévère de SPM appelée trouble dysphorique prémenstruel.",
+          "En cas de symptômes de SPM sévères ou de trouble dysphorique prémenstruel, les médecins peuvent vous prescrire :"
+        ],
+        "source": "brave",
+        "title": "Les faits en bref:Syndrome prémenstruel (SPM) - Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-probl%C3%A8mes-de-sant%C3%A9-de-la-femme/troubles-menstruels-et-anomalies-du-saignement-vaginal/syndrome-pr%C3%A9menstruel-spm"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 11068
+  }
+}

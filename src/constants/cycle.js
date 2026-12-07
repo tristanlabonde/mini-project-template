@@ -12,7 +12,55 @@ export const CYCLE_PHASES = {
   PREMENSTRUAL: 'prémenstruelle',
 };
 
-// Métadonnées d'affichage d'une phase (nom, couleur, icône, description)
+// ============================================================
+// Sources médicales fiables — URLs publiques vérifiées (HTTP 200).
+// Réutilisées par PHASE_INFO (champ `sources`), HEALTH_SOURCES
+// et PREDICTION_NOTE afin que chaque information affichée soit sourcée.
+// ============================================================
+export const SOURCES = {
+  nhsPeriods: {
+    name: 'NHS — Periods (règles)',
+    url: 'https://www.nhs.uk/conditions/periods/',
+  },
+  nhsCycle: {
+    name: 'NHS — Periods and fertility in the menstrual cycle',
+    url: 'https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/',
+  },
+  nhsFertile: {
+    name: 'NHS — Quand suis-je la plus fertile pendant mon cycle ?',
+    url: 'https://www.nhs.uk/common-health-questions/pregnancy/when-am-i-most-fertile-during-my-cycle',
+  },
+  nhsPms: {
+    name: 'NHS — Pre-menstrual syndrome (syndrome prémenstruel)',
+    url: 'https://www.nhs.uk/conditions/pre-menstrual-syndrome/',
+  },
+  msdCycle: {
+    name: 'Manuel MSD (grand public) — Le cycle menstruel',
+    url: 'https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-probl%C3%A8mes-de-sant%C3%A9-de-la-femme/biologie-de-l-appareil-g%C3%A9nital-f%C3%A9minin/le-cycle-menstruel',
+  },
+  msdPms: {
+    name: 'Manuel MSD (grand public) — Syndrome prémenstruel (SPM)',
+    url: 'https://www.msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/troubles-menstruels-et-saignements-ut%C3%A9rins-anormaux/syndrome-pr%C3%A9menstruel-spm',
+  },
+  ameliRegles: {
+    name: 'Ameli.fr — Informations et conseils sur les règles',
+    url: 'https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles',
+  },
+  ameliDouleurs: {
+    name: 'Ameli.fr — Douleurs pendant les règles (dysménorrhée)',
+    url: 'https://www.ameli.fr/assure/sante/themes/regles-douloureuses/douleurs-regles',
+  },
+  ameliFertilite: {
+    name: 'Ameli.fr — Méthodes naturelles de contraception (fenêtre fertile)',
+    url: 'https://www.ameli.fr/assure/sante/themes/contraception/methodes-naturelles-contraception',
+  },
+  onsexprime: {
+    name: 'Onsexprime.fr (édité par Santé publique France) — Règles et pertes blanches',
+    url: 'https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html',
+  },
+};
+
+// Métadonnées d'affichage d'une phase (nom, couleur, icône, description, sources)
 export const PHASE_INFO = {
   [CYCLE_PHASES.MENSTRUATION]: {
     name: 'Menstruation',
@@ -22,6 +70,7 @@ export const PHASE_INFO = {
     info: "Avoir ses règles est normal et sain : c'est le signe que votre cycle fonctionne. La durée et l'abondance varient beaucoup d'une personne à l'autre (2 à 7 jours en général) — ce qui compte, c'est votre propre normalité.",
     color: '#e74c3c',
     icon: '🩸',
+    sources: [SOURCES.nhsPeriods, SOURCES.ameliRegles, SOURCES.onsexprime],
   },
   [CYCLE_PHASES.FOLLICULAR]: {
     name: 'Phase folliculaire',
@@ -31,6 +80,7 @@ export const PHASE_INFO = {
     info: "Après les règles, les œstrogènes remontent et l'énergie revient souvent. Cette phase dure en moyenne une dizaine de jours, mais sa durée varie naturellement d'un cycle à l'autre.",
     color: '#3498db',
     icon: '🌱',
+    sources: [SOURCES.nhsCycle, SOURCES.msdCycle],
   },
   [CYCLE_PHASES.OVULATION]: {
     name: 'Ovulation',
@@ -40,6 +90,7 @@ export const PHASE_INFO = {
     info: "L'ovulation a lieu une seule fois par cycle, environ 14 jours avant les prochaines règles. La fenêtre fertile s'étend sur plusieurs jours (environ 5 jours avant l'ovulation jusqu'à 1 jour après) car les spermatozoïdes survivent plusieurs jours.",
     color: '#9b59b6',
     icon: '✨',
+    sources: [SOURCES.nhsFertile, SOURCES.nhsCycle, SOURCES.ameliFertilite],
   },
   [CYCLE_PHASES.LUTEAL]: {
     name: 'Phase lutéale',
@@ -49,6 +100,7 @@ export const PHASE_INFO = {
     info: "La phase lutéale dure en général 12 à 14 jours. Des sautes d'humeur ou une fatigue légère peuvent apparaître — c'est hormonal et temporaire.",
     color: '#f39c12',
     icon: '🌙',
+    sources: [SOURCES.msdCycle, SOURCES.nhsCycle],
   },
   [CYCLE_PHASES.PREMENSTRUAL]: {
     name: 'Phase prémenstruelle',
@@ -58,35 +110,39 @@ export const PHASE_INFO = {
     info: "Le syndrome prémenstruel (SPM) est fréquent : irritabilité, fatigue, rétention d'eau… Des règles très douloureuses ou un cycle très irrégulier méritent d'en parler à un professionnel de santé.",
     color: '#e67e22',
     icon: '🌧️',
+    sources: [SOURCES.nhsPms, SOURCES.msdPms, SOURCES.ameliDouleurs],
   },
 };
 
 // Sources fiables pour aller plus loin (affichées dans les statistiques)
+// URLs vérifiées accessibles publiquement — voir SOURCES ci-dessus.
 export const HEALTH_SOURCES = [
   {
-    name: 'Ameli.fr (Assurance Maladie)',
-    url: 'https://www.ameli.fr/assure/sante/themes/regles-feminines',
-    desc: 'Cycle menstruel, règles et suivi — informations officielles françaises.',
+    ...SOURCES.ameliRegles,
+    desc: "Règles, cycle menstruel et conseils — informations officielles de l'Assurance Maladie.",
   },
   {
-    name: 'INSERM — Santé reproductive',
-    url: 'https://www.inserm.fr/dossier-sante/sante-reproductive',
-    desc: 'Recherche publique française sur la santé reproductive.',
+    ...SOURCES.onsexprime,
+    desc: "Site de référence en éducation à la sexualité, édité par Santé publique France.",
   },
   {
-    name: 'NHS — Periods & ovulation (UK)',
-    url: 'https://www.nhs.uk/conditions/periods/',
-    desc: "Guide médical britannique sur les règles, l'ovulation et la fenêtre fertile.",
+    ...SOURCES.nhsCycle,
+    desc: "Guide médical britannique : les phases du cycle, l'ovulation et la fertilité.",
   },
   {
-    name: 'Santé publique France',
-    url: 'https://www.santepubliquefrance.fr/',
-    desc: 'Ressources de santé publique, prévention et repères fiables.',
+    ...SOURCES.msdCycle,
+    desc: 'Manuel médical de référence (version grand public) : le cycle menstruel expliqué en détail.',
   },
 ];
 
 export const MEDICAL_DISCLAIMER =
   "Ces informations sont données à titre éducatif et ne remplacent pas un avis médical. En cas de doute, de douleurs importantes ou de cycle très irrégulier, consultez un médecin, une sage-femme ou un gynécologue.";
+
+// Note affichée sous les prédictions (prochaines règles, ovulation, fenêtre fertile)
+export const PREDICTION_NOTE = {
+  text: 'Estimations calculées à partir de la moyenne de vos cycles enregistrés — chaque cycle peut arriver plus tôt ou plus tard.',
+  source: SOURCES.nhsCycle,
+};
 
 export const FLOW_LEVELS = [
   { id: 'spotting', label: 'Spotting' },

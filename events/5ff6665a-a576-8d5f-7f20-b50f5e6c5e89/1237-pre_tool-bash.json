@@ -1,0 +1,18 @@
+{
+  "seq": 1237,
+  "received_at": "2026-12-07T15:23:48.433865+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "cB2V4IZ2y",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot stats-sources http://localhost:5173/stats 390 3400 2>&1 | tail -2 && node scripts/devlog.js log \"feat[sources]: chaque phase sourcée (SOURCES vérifiées HTTP 200), HEALTH_SOURCES corrigé (2 URLs 404), note sourcée sous les prédictions, 4 nouveaux tests (93/93 OK), build OK\" 2>&1 | tail -1"
+    }
+  }
+}

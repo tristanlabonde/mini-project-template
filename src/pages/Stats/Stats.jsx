@@ -138,6 +138,17 @@ function Stats() {
                   </div>
                 </header>
                 <p className="phase-education-info">{info.info}</p>
+                <footer className="phase-education-sources">
+                  📖 Source{info.sources.length > 1 ? 's' : ''} :{' '}
+                  {info.sources.map((s, i) => (
+                    <span key={s.url}>
+                      {i > 0 ? ', ' : ''}
+                      <a href={s.url} target="_blank" rel="noopener noreferrer">
+                        {s.name}
+                      </a>
+                    </span>
+                  ))}
+                </footer>
               </article>
             );
           })}

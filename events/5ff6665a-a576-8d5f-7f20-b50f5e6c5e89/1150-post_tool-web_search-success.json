@@ -1,0 +1,118 @@
+{
+  "seq": 1150,
+  "received_at": "2026-12-07T15:18:46.343623+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:64:aFQyLFNKl:0:tool:3",
+    "tool_input": {
+      "limit": 5,
+      "query": "MSD Manual grand public cycle menstruel vue d'ensemble msdmanuals.com fr accueil"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "CNr9Hlte": {
+        "can_open": true,
+        "date": null,
+        "description": "Cette figure montre les variations cycliques idéales des gonadotrophines hypophysaires, de l&#x27;œstradiol (E2), de la progestérone (P), et de l&#x27;endomètre…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/professional/images/g/y/n/gyn_menstrual_cycle_pe_fr.gif?sc_lang=fr"
+        },
+        "rank": 3,
+        "snippets": [
+          "Cette figure montre les variations cycliques idéales des gonadotrophines hypophysaires, de l'œstradiol (E2), de la progestérone (P), et de l'endomètre utérin pendant le cycle menstruel normal."
+        ],
+        "source": "brave",
+        "title": "Image:Cycle menstruel normal-Édition professionnelle du Manuel MSD",
+        "url": "https://www.msdmanuals.com/fr/professional/multimedia/image/cycle-menstruel-normal?ruleredirectid=475"
+      },
+      "JiX7iSwb": {
+        "can_open": true,
+        "date": null,
+        "description": "…En savoir plus sur les causes, les symptômes, les diagnostics et les traitements à partir des Manuels MSD, version <strong>pour le</strong> grand public.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.msdmanuals.com/fr/accueil/multimedia/image/changements-pendant-le-cycle-menstruel"
+        },
+        "rank": 2,
+        "snippets": [
+          "Des interactions hormonales complexes contrôlent l’apparition des règles pendant la puberté, la fréquence et la durée des cycles menstruels à l’âge de procréer, et la fin des règles à la ménopause (qui est généralement identifiée comme telle 12 mois après la fin des dernières règles chez une femme).",
+          "Certains troubles en rapport avec les organes reproducteurs, mais pas seulement liés au cycle menstruel, peuvent provoquer les mêmes symptômes que les troubles menstruels."
+        ],
+        "source": "brave",
+        "title": "Présentation des troubles du cycle menstruel - Santé de la femme - Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/troubles-menstruels-et-saignements-ut%C3%A9rins-anormaux/pr%C3%A9sentation-des-troubles-du-cycle-menstruel"
+      },
+      "U8cTbCnC": {
+        "can_open": true,
+        "date": null,
+        "description": "Chez les filles, les <strong>cycles menstruels</strong> commencent à la puberté, vers l’âge de 13 ans, et continuent jusqu’à la ménopause, autour de l’âge…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/manual/seo/promotional_share_msd.jpg"
+        },
+        "rank": 1,
+        "snippets": [
+          "Les règles sont les saignements mensuels qui s’écoulent du vagin au début de chaque cycle menstruel. Pendant les règles, la muqueuse utérine se désintègre et est évacuée dans le flux menstruel. ... La muqueuse utérine se remplit de vaisseaux sanguins et gonfle, afin d’être prête à accueillir un ovule fécondé par les spermatozoïdes d’un homme",
+          "Examen complet: janv. 2026 ParThe Manual's Editorial Staff · Dernière mise à jour: janv. 2026v42964749_fr ... Le cycle menstruel est le processus par lequel passe le système reproducteur de la femme chaque mois, afin que les ovaires libèrent un ovule et qu’une grossesse soit possible.",
+          "Les jours du cycle menstruel sont décomptés du premier jour des règles jusqu’au début des règles suivantes. Le cycle menstruel dure généralement entre 25 et 35 jours, mais sa durée peut varier d’un mois à l’autre.",
+          "Chez les filles, les cycles menstruels commencent à la puberté, vers l’âge de 13 ans, et continuent jusqu’à la ménopause, autour de l’âge de 51 ans"
+        ],
+        "source": "brave",
+        "title": "Les faits en bref:Le cycle menstruel - Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-probl%C3%A8mes-de-sant%C3%A9-de-la-femme/biologie-de-l-appareil-g%C3%A9nital-f%C3%A9minin/le-cycle-menstruel"
+      },
+      "eaiL6YJo": {
+        "can_open": true,
+        "date": null,
+        "description": "Le cycle menstruel se compose de trois phases : <strong>Phase folliculaire (avant la libération de l’ovule)</strong>",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/manual/seo/promotional_share_msd.jpg"
+        },
+        "rank": 0,
+        "snippets": [
+          "Le cycle menstruel est régulé par des hormones : les hormones lutéinisante et folliculo-stimulante, produites par l’hypophyse favorisent l’ovulation et stimulent les ovaires pour créer les œstrogènes et la progestérone. Les œstrogènes et la progestérone stimulent l’utérus et les seins en vue d’une éventuelle fécondation.",
+          "Par définition, le premier jour de saignement des règles est considéré comme le début de chaque cycle menstruel (jour 1). Il se termine le jour précédant les règles suivantes. Les cycles menstruels durent en général entre 24 et 38 jours. Chez la plupart des femmes, les cycles ne font pas exactement 28 jours.",
+          "Normalement, les saignements menstruels durent entre 4 et 8 jours. La perte de sang au cours d’un cycle varie généralement de 6 à 70 ml. Une serviette ou un tampon hygiénique, selon son type, peut contenir jusqu’à 1 once (30 ml) de sang, et une coupe menstruelle jusqu’à 2 onces (60 ml).",
+          "Elles surviennent, en moyenne, tous les mois, sauf pendant la grossesse et après la ménopause. Les règles commencent pendant la puberté (les premières règles sont appelées la ménarche) et s’arrêtent définitivement à la ménopause. (La ménopause est définie comme 1 an après le dernier cycle menstruel.)"
+        ],
+        "source": "brave",
+        "title": "Le cycle menstruel - Santé de la femme - Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/biologie-de-l-appareil-g%C3%A9nital-f%C3%A9minin/le-cycle-menstruel"
+      },
+      "ssLNhDz7": {
+        "can_open": true,
+        "date": null,
+        "description": "honeypot link · skip to main content · Professionnels de la santé · <strong>Grand public</strong> · Le <strong>Manuel</strong> MSDVersion pour le grand public · Changements pendant le…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/rN-aNuSAV8Ft3TRMv6Ga1gfwrPvIq30pUCi0H4yXmoA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDFlZGFhZTll/MWZlODQ2NmMyNWU4/ZmRjZmQxMzYyZmRh/ODNiNGI5MDM5OTU4/YzZkNDk0Yzk1OTEy/ZDAxYWRmYS93d3cu/bXNkbWFudWFscy5j/b20v",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://edge.sitecorecloud.io/mmanual-ssq1ci05/media/home/images/g/y/n/gyn_menstrual_cycle_fr.gif?sc_lang=fr"
+        },
+        "rank": 4,
+        "snippets": [],
+        "source": "brave",
+        "title": "Image:Changements pendant le cycle menstruel-Manuels MSD pour le grand public",
+        "url": "https://www.msdmanuals.com/fr/accueil/multimedia/image/changements-pendant-le-cycle-menstruel?ruleredirectid=475"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 7525
+  }
+}

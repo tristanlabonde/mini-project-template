@@ -1,0 +1,55 @@
+{
+  "seq": 1222,
+  "received_at": "2026-12-07T15:22:36.098610+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "7tJaUGYl1",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/components/Predictions/Predictions.jsx",
+      "old_string": [
+        "        {fertileWindow && (",
+        "          <div className=\"prediction-card fertile-window\">",
+        "            <div className=\"prediction-icon\">💕</div>",
+        "            <div className=\"prediction-info\">",
+        "              <h3>Fenêtre fertile</h3>",
+        "              <p>Du {formatShortDate(fertileWindow.start)}</p>",
+        "              <p>au {formatShortDate(fertileWindow.end)}</p>",
+        "            </div>",
+        "          </div>",
+        "        )}",
+        "      </div>",
+        "    </section>"
+      ],
+      "new_string": [
+        "        {fertileWindow && (",
+        "          <div className=\"prediction-card fertile-window\">",
+        "            <div className=\"prediction-icon\">💕</div>",
+        "            <div className=\"prediction-info\">",
+        "              <h3>Fenêtre fertile</h3>",
+        "              <p>Du {formatShortDate(fertileWindow.start)}</p>",
+        "              <p>au {formatShortDate(fertileWindow.end)}</p>",
+        "            </div>",
+        "          </div>",
+        "        )}",
+        "      </div>",
+        "      <p className=\"predictions-note\">",
+        "        ℹ️ {PREDICTION_NOTE.text}{' '}",
+        "        <a",
+        "          href={PREDICTION_NOTE.source.url}",
+        "          target=\"_blank\"",
+        "          rel=\"noopener noreferrer\"",
+        "        >",
+        "          Source : {PREDICTION_NOTE.source.name}",
+        "        </a>",
+        "      </p>",
+        "    </section>"
+      ]
+    }
+  }
+}

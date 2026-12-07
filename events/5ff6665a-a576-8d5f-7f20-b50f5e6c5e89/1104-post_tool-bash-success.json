@@ -1,0 +1,35 @@
+{
+  "seq": 1104,
+  "received_at": "2026-12-07T15:13:36.175145+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "f9qMcc7EQ",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -rn \"serviceWorker\\|service-worker\\|sw.js\" src/ public/ index.html vite.config.js 2>/dev/null | grep -v node_modules | head; echo \"---\"; ls public/; echo \"---\"; grep -n \"registerSW\\|virtual:pwa\\|VitePWA\" vite.config.js src/main.jsx 2>/dev/null"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -rn \"serviceWorker\\|service-worker\\|sw.js\" src/ public/ index.html vite.config.js 2>/dev/null | grep -v node_modules | head; echo \"---\"; ls public/; echo \"---\"; grep -n \"registerSW\\|virtual:pwa\\|VitePWA\" vite.config.js src/main.jsx 2>/dev/null",
+      "returncode": 1,
+      "stderr": "",
+      "stdout": [
+        "---",
+        "icon.svg",
+        "manifest.json",
+        "---",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1361
+  }
+}

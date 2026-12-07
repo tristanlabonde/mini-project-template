@@ -1,0 +1,61 @@
+{
+  "seq": 1125,
+  "received_at": "2026-12-07T15:18:05.756531+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "yPsg3At4x",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -rn \"PHASE_INFO\\|HEALTH_SOURCES\\|MEDICAL_DISCLAIMER\" src/ cli/ --include=\"*.js\" --include=\"*.jsx\" | grep -v node_modules; echo \"---textes info ailleurs---\"; grep -rln \"ovulation\\|fertile\\|prémenstruel\\|SPM\\|symptôme\" src/pages src/components src/utils --include=\"*.jsx\" --include=\"*.js\" | grep -v test"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -rn \"PHASE_INFO\\|HEALTH_SOURCES\\|MEDICAL_DISCLAIMER\" src/ cli/ --include=\"*.js\" --include=\"*.jsx\" | grep -v node_modules; echo \"---textes info ailleurs---\"; grep -rln \"ovulation\\|fertile\\|prémenstruel\\|SPM\\|symptôme\" src/pages src/components src/utils --include=\"*.jsx\" --include=\"*.js\" | grep -v test",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "src/constants/cycle.js:16:export const PHASE_INFO = {",
+        "src/constants/cycle.js:65:export const HEALTH_SOURCES = [",
+        "src/constants/cycle.js:88:export const MEDICAL_DISCLAIMER =",
+        "src/pages/Stats/Stats.jsx:5:  PHASE_INFO,",
+        "src/pages/Stats/Stats.jsx:7:  HEALTH_SOURCES,",
+        "src/pages/Stats/Stats.jsx:8:  MEDICAL_DISCLAIMER,",
+        "src/pages/Stats/Stats.jsx:102:            const info = PHASE_INFO[phase];",
+        "src/pages/Stats/Stats.jsx:126:            const info = PHASE_INFO[phase];",
+        "src/pages/Stats/Stats.jsx:149:            {HEALTH_SOURCES.map((source) => (",
+        "src/pages/Stats/Stats.jsx:158:          <p className=\"medical-disclaimer\">ℹ️ {MEDICAL_DISCLAIMER}</p>",
+        "src/pages/Stats/Stats.jsx:196:            const info = PHASE_INFO[phase];",
+        "src/pages/Dashboard/Dashboard.jsx:3:import { PHASE_INFO, FLOW_LABELS, SYMPTOM_BY_ID, SEVERITY_LABELS } from '../../constants/cycle.js';",
+        "src/pages/Dashboard/Dashboard.jsx:37:  const phaseInfo = PHASE_INFO[currentPhase];",
+        "src/pages/Calendar/Calendar.jsx:3:import { PHASE_INFO } from '../../constants/cycle.js';",
+        "src/pages/Calendar/Calendar.jsx:74:  const selectedPhaseInfo = selectedPhase ? PHASE_INFO[selectedPhase] : null;",
+        "src/pages/Calendar/Calendar.jsx:139:              const phaseColor = PHASE_INFO[getPhaseForDate(cycleData, day)]?.color;",
+        "src/components/CyclePhase/CyclePhase.jsx:6: * `phase` est l'entrée PHASE_INFO correspondant à la phase courante",
+        "cli/mycycle.js:133:  const info = constants?.PHASE_INFO || {};",
+        "---textes info ailleurs---",
+        "src/pages/Stats/Stats.jsx",
+        "src/pages/Symptoms/Symptoms.jsx",
+        "src/pages/Dashboard/Dashboard.jsx",
+        "src/pages/Settings/Settings.jsx",
+        "src/pages/Calendar/Calendar.jsx",
+        "src/components/Predictions/Predictions.jsx",
+        "src/components/QuickSymptom/QuickSymptom.jsx",
+        "src/utils/notifications.js",
+        "src/utils/storage.js",
+        "src/utils/csv.js",
+        "src/utils/cycle.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 60264
+  }
+}

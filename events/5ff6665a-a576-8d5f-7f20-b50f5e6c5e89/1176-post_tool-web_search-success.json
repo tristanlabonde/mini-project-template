@@ -1,0 +1,137 @@
+{
+  "seq": 1176,
+  "received_at": "2026-12-07T15:19:58.449592+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:72:X4BbKjBny:0:tool:3",
+    "tool_input": {
+      "limit": 6,
+      "query": "site:inserm.fr santé sexuelle reproductive femmes dossier"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "5ioWkR2r": {
+        "can_open": true,
+        "date": null,
+        "description": "Chez les femmes de <strong>30-49 ans concernées, la pilule chute de 5 points</strong> (de 26,9 % en 2016 à 21,7 % en 2023) tandis que le préservatif augmente de 3…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/_3r0_-Nd-HEuU5AiUQWm_hIOEFdlq_jw99uep0QzJCA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTVlNzJlOGM5/NDg3Y2Q1MWY5ZjA2/OWViYTYzY2QxYzQx/NGJhNTBmMTU3N2Fl/Zjc5OTIxYzU2MWMx/N2ZiNjNiMS9jc2Yu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "Ces évolutions concordent avec les estimations nationales des interruptions volontaires de grossesse (IVG) fondées sur les données du système national des données de santé (SNDS), qui évaluent un taux annuel passant de 13,9 IVG pour 1 000 femmes en 2016 à 16,8 pour 1 000 femmes en 2023. ... Self-care for sexual and reproductive health: results from the french 2023 national survey on sexuality and sexual health · An intersectional exploration of sexual lifestyles and health across the life course in France · Premiers résultats de la recherche CSF-2023 dans les Outre-mer · Sexualités et santé sexuelle : Enjeux de santé publique au fil de la vie",
+          "La recherche « Contexte des Sexualité en France » à pour objectif d’étudier la vie affective et sexuelle et les pratiques de prévention des personnes âgées de 15 à 89 ans en France. Elle est portée par l’Inserm (Institut National de la Santé et de la Recherche médicale) en partenariat avec Santé Publique France, et reçoit le soutien de l’ANRS-Maladies infectieuses émergeantes qui en est le promoteur.",
+          "Les résultats de l’enquête CSF-2023 montrent une forte augmentation de l’utilisation d’un moyen de contraception lors du premier rapport sexuel entre le début des années 1960 et le milieu des années 2000, passant de 31,8 % pour les femmes et 23,1 % pour les hommes en 1959-1963, avant la légalisation de la contraception en 1967, à 98,3 % pour les femmes et 97,1 % pour les hommes en 2004-2006.",
+          "Après avoir atteint son maximum, l’utilisation de contraceptifs lors du premier rapport sexuel a diminué pour atteindre 87,2 % chez les femmes et 92,3 % chez les hommes qui ont commencé à avoir des rapports sexuels entre 2019 et 2023."
+        ],
+        "source": "brave",
+        "title": "Santé reproductive - Contexte des sexualités en France",
+        "url": "https://csf.inserm.fr/resultats/sante-reproductive/"
+      },
+      "GEzyS9UU": {
+        "can_open": true,
+        "date": null,
+        "description": "S’inscrivant dans la perspective de l’OMS, nous proposons d’étudier, pour la première fois en France, <strong>la santé sexuelle et reproductive</strong> comme un processus résultant des déterminants…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/fcy66kX4GfRdJ7xJcucIhFkfgnlX4VQYdQvIC0L7A_U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjhkMmQwNzVl/NjY5YzAxZmU5MmUx/MjhlNzc5OTEyZmIx/ZTdmYWYxNzIwZjIz/MWE5YzJlZDlmZTY5/OGNjY2IyYi9hZG1p/bi1lcGlkLXByb2Qy/Lmluc2VybS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 5,
+        "snippets": [],
+        "source": "brave",
+        "title": "Enquête Fécondité – Contraception – Dysfonctions sexuelles / Portail Epidemiologie - France | Health Databases",
+        "url": "https://admin-epid-prod2.inserm.fr/fr/epidemiologie-france/fiches/enquete-fecondite-contraception-dysfonctions-sexuelles"
+      },
+      "GqLulAr7": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Dossier</strong> réalisé par · Il n’y a pas si longtemps, les barboteuses des bébés filles étaient systématiquement",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/kekyMsYowipAPiNJchksRs5DQpN2DHzTy2LDQNTSXu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGU1Y2E5ZTY1/OTY1NWEzZGM3M2Qx/ZmVkNWY1NGZjM2I0/YTNhZjJmMTM3NDU4/YTMxNWEyMGVmN2E3/ZTc3NjllMC9pcHVi/bGkuaW5zZXJtLmZy/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "la prise en charge des femmes, ainsi que sur la · santé sexuelle et reproductive. Si, aujourd’hui, l’accent est mis sur les · femmes, c’est surtout parce que les recherches · biomédicales ont longtemps porté essentiel- lement sur les hommes. D’où le retard ac- cumulé.",
+          "Genre et recherche en santé.",
+          "Genre et santé, attention aux clichés !"
+        ],
+        "source": "brave",
+        "title": "Untitled - iPubli",
+        "url": "https://ipubli.inserm.fr/bitstream/handle/10608/10169/2017_38_24.pdf"
+      },
+      "QPno2aDJ": {
+        "can_open": true,
+        "date": null,
+        "description": "We cannot provide a description for this page right now",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/8URY79Knyc6pe5KYMlZ4tNFgEId00oujgys1sq98NSM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjU4N2M2YThm/ZWY5OTkyZjNmNTZj/OWVhYWIzZjYwMzQ0/MTkzZWQ5YWU2NTc5/ZGYxNjJmZDY1Nzcx/OWE0M2Q0ZC9jZXNw/LTIwMTYudmpmLmlu/c2VybS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [],
+        "source": "brave",
+        "title": "",
+        "url": "https://cesp-2016.vjf.inserm.fr/equipes/sexualite-et-soins"
+      },
+      "XCjhmi5V": {
+        "can_open": true,
+        "date": null,
+        "description": "En France, selon le dernier Baromètre santé, <strong>92 % des femmes en âge de procréer qui ne désirent pas de grossesse utilisent un moyen de contraception</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9ywGKInpf0LjOkl4-6rhy_7UgTAEI9CpIQvAwltQiXo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTFiMGYwOGM3/ZDVhZGEyMzc2NmQ2/ZjdiYThkNzA4ZjU3/NTMxZDk3OGFiZWE0/M2RiZDdjNTRkYmQ3/MTAwODNmYi93d3cu/aW5zZXJtLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://cdn.inserm.fr/wp-content/uploads/canva-contraception-iau.jpg"
+        },
+        "rank": 4,
+        "snippets": [
+          "Dossier préparé en collaboration avec Samir Hamamah, responsable de l’unité de biologie de la reproduction du CHU de Montpellier (unité Inserm (Institut national de la santé et de la recherche médicale.) 1203, Développement embryonnaire précoce humain et pluripotence (Capacité à donner tous les types cellulaires.), Montpellier), Nathalie Bajos, directrice de recherche à l’IRIS (Institut de recherche interdisciplinaire sur les enjeux sociaux – Sciences sociales, politique, santé – unité Inserm 997) et Mireille le Guen, démographe à l’Institut national d’études démographiques.",
+          "En France, selon le dernier Baromètre santé, 92 % des femmes en âge de procréer qui ne désirent pas de grossesse utilisent un moyen de contraception. Si ces méthodes permettent avant tout de réduire le risque de grossesses non désirées, certaines offrent en outre d’autres bénéfices : les préservatifs protègent des infections sexuellement transmissibles, et plusieurs moyens de contraception hormonale ont un impact positif sur les règles douloureuses ou sur certains symptômes d’hyperandrogénie (Excès d’androgènes (hormones masculines comme la testostérone) dans l’organisme.) tels que l’acné.",
+          "Des applications de suivi menstruel, gratuites ou payantes, encouragent les femmes à recourir à l’abstinence périodique. Elles rencontrent un succès grandissant. Elles recueillent les données de suivi du cycle menstruel – dates des règles, température, aspect de sa glaire cervicale, symptômes liés au cycle, douleurs – ainsi que parfois des informations complémentaires de type humeurs, libido et rapports sexuels, état de santé, sommeil, poids, alimentation...",
+          "Données issues du Baromètre santé 2016 Contraception · Pilule : méthode utilisée 33,2 % des femmes concernées par la contraception ... Les travaux en sociologie mettent en avant un schéma stéréotypé et médicalisé de la contraception en France. Le préservatif est très utilisé lors des premiers rapports sexuels, la pilule prend le relai, puis le DIU une fois que le nombre d’enfants souhaités est atteint."
+        ],
+        "source": "brave",
+        "title": "Contraception · Inserm, La science pour la santé",
+        "url": "https://www.inserm.fr/dossier/contraception/"
+      },
+      "nUXIpiVH": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Dossier réalisé</strong> par · Il n’y a pas si longtemps, les barboteuses des bébés filles étaient systématiquement",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/kekyMsYowipAPiNJchksRs5DQpN2DHzTy2LDQNTSXu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGU1Y2E5ZTY1/OTY1NWEzZGM3M2Qx/ZmVkNWY1NGZjM2I0/YTNhZjJmMTM3NDU4/YTMxNWEyMGVmN2E3/ZTc3NjllMC9pcHVi/bGkuaW5zZXJtLmZy/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "la prise en charge des femmes, ainsi que sur la · santé sexuelle et reproductive. Si, aujourd’hui, l’accent est mis sur les · femmes, c’est surtout parce que les recherches · biomédicales ont longtemps porté essentiel- lement sur les hommes. D’où le retard ac- cumulé.",
+          "Genre et recherche en santé.",
+          "Genre et santé, attention aux clichés !"
+        ],
+        "source": "brave",
+        "title": "Grand Angle",
+        "url": "https://ipubli.inserm.fr/bitstream/handle/10608/10169/2017_38_24.pdf?sequence=1&isAllowed=y"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 7494
+  }
+}

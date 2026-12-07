@@ -1,0 +1,48 @@
+{
+  "seq": 1098,
+  "received_at": "2026-12-07T15:13:17.776816+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "G9H3fvwsj",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"Comprendre les phases\" src/pages/Stats/Stats.jsx | head -5; echo \"---\"; grep -c \"Comprendre les phases\" dist/assets/*.js 2>/dev/null; echo \"---\"; curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/ ; echo \" <- port 5173\"; git log --oneline -3; git status --short | head"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"Comprendre les phases\" src/pages/Stats/Stats.jsx | head -5; echo \"---\"; grep -c \"Comprendre les phases\" dist/assets/*.js 2>/dev/null; echo \"---\"; curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/ ; echo \" <- port 5173\"; git log --oneline -3; git status --short | head",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "119:        <h2>Comprendre les phases de votre cycle</h2>",
+        "---",
+        "dist/assets/index-CB9zWY2u.js:1",
+        "dist/assets/web-EJG6pnAw.js:0",
+        "---",
+        "200 <- port 5173",
+        "303f6bc feat[stats]: descriptif des 5 phases + sources fiables + disclaimer medical",
+        "5187a2a chore[clean]: menage - code mort, deps inutiles, icone propre, devlog clean",
+        "f575ee8 fix[skill]: SKILL.md .vibe resynchronise sur la CLI reelle post-merge",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1090-post_tool-bash-success.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1091-post_agent.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1092-notify-turn_completed.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1093-pre_agent-ou_je_trouve_ces_infos_dans_l.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1094-post_agent.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1095-notify-turn_completed.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1096-pre_agent-je_n_ai_pas_cette_section.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/1097-pre_tool-bash.json",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 166
+  }
+}

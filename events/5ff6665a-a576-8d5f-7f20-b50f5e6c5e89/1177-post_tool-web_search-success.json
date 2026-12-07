@@ -1,0 +1,140 @@
+{
+  "seq": 1177,
+  "received_at": "2026-12-07T15:19:59.865097+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:72:X4BbKjBny:0:tool:4",
+    "tool_input": {
+      "limit": 6,
+      "query": "site:santepubliquefrance.fr règles puberté cycle menstruel page (pas pdf)"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "1oqSeEUE": {
+        "can_open": true,
+        "date": null,
+        "description": "Today, an ultra-connected lifestyle is a reality: by 2025, every household in France will have more than ten digital devices.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 5,
+        "snippets": [
+          "Download (pdf - 8.94 MB) Subscribe to the newsletters All numbers"
+        ],
+        "source": "brave",
+        "title": "Home page | Santé publique France",
+        "url": "https://www.santepubliquefrance.fr/en"
+      },
+      "3fFRztuA": {
+        "can_open": true,
+        "date": null,
+        "description": "C’est le signe que les règles démarrent. <strong>Au début, les cycles, et donc les règles, ne sont pas très réguliers</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "Pas besoin de se cacher : si tu as besoin de mentionner que tu as tes règles, vas-y ! En parler aide à lever les tabous autour des règles. Au collège : à l’infirmerie, en vie scolaire, dans les toilettes s’il y a un distributeur, auprès des copines ou d’un-e adulte en qui tu as confiance ; ... Planning familial…). Pourquoi on a honte de dire qu’on a ses règles ? Où avoir des protections menstruelles gratuites ?",
+          "Leur texture et leur couleur évoluent au fil de ton cycle. En revanche, si elles changent de couleur à un moment ou se mettent à sentir mauvais, ça peut être le signe d’un problème de santé. Tu peux en discuter avec un-e médecin ou un-e sage-femme. ... Les règles, ou menstruations, on a l’impression que c’est du sang qui coule par le vagin. En réalité, c’est une partie de la paroi de l’utérus qui se détache pour se renouveler. Ça n’est pas de la saleté, ni un nettoyage du corps.",
+          "Ça peut être plus tôt ou plus tard. Tu commenceras par avoir des pertes blanches. Puis, un jour, elles deviendront marron. C’est le signe que les règles démarrent. Au début, les cycles, et donc les règles, ne sont pas très réguliers.",
+          "Parfois, tu ne seras pas sûr-e de savoir si ta question vaut le coup d’être posée, tu auras du mal à formuler ton problème. Ce n’est pas grave, pose-la quand même ! La personne à qui tu vas parler t’aidera à y voir plus clair. ... À l’adolescence, le corps fait sa révolution ! C’est la puberté."
+        ],
+        "source": "brave",
+        "title": "Brochure Questions d'ados 11-14 ans",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006332.pdf"
+      },
+      "4zpMm2ds": {
+        "can_open": true,
+        "date": null,
+        "description": "First experiences, <strong>puberty</strong>, romantic relationships, and safe sex—the Onsexprime website is dedicated to young people’s sexuality and everything related to it, offering educational...",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "A “campaigns” component: several annual campaigns complement this initiative by promoting key messages on sexual health to this target audience, such as the #GênantOupas, Réso Tuto, Sexo Tuto, Askip, and Ok/Pas OK campaigns.",
+          "This brochure provides an overview of various STIs: symptoms, treatment, prevention, screening, and advice. The last page lists where to get information and where to get tested.",
+          "A 20-page illustrated brochure designed to help teenagers feel more at ease during this visit and encourage open communication with healthcare professionals."
+        ],
+        "source": "brave",
+        "title": "Sex education | Santé publique France",
+        "url": "https://www.santepubliquefrance.fr/en/sexual-health/sex-education"
+      },
+      "Fh2izmVW": {
+        "can_open": true,
+        "date": null,
+        "description": "La <strong>puberté</strong> précoce (PP) pathologique se manifeste par des signes de puberté avant l’âge de huit ans chez les filles et de neuf ans chez les garçons.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/YRTpX8AoP2TAuM-cBbwjTcQMLxh3zneI9xJi2ehROPE/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjcyYTA3NTU2/OTJjZTVjMTMzZGQ1/NmMwYTA5NDhjMDc4/ODFkNmNlZjdlYmYw/NDA5YTc5OThiNWM1/NWYxY2IxOC9iZWgu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "La puberté précoce (PP) pathologique se manifeste par des signes de puberté avant l’âge de huit ans chez les filles et de neuf ans chez les garçons. Elle se traduit chez les filles par le développement des seins et des caractères sexuels secondaires puis par la survenue des règles et, chez les garçons, par l’augmentation du volume des testicules puis par la survenue de la mue vocale et le développement de la pilosité pubienne.",
+          "Rigou, J. Le Moal et coll.). Pour le premier indicateur, les résultats tendent à montrer une altération temporelle de la fertilité masculine ; pour la puberté précoce, les travaux poursuivis ont permis de produire en 2016, pour la première fois, des données d’incidence nationale de cette pathologie.",
+          "Les indi-cateurs-clés retenus sont : incidence du cancer de la prostate, du sein, sex-ratio à la naissance, incidence de l’endométriose et des fibromes utérins, composantes du syndrome de dysgénésie testiculaire (qualité du sperme, incidence du cancer du testicule, des cryptorchidies et hypospadias), incidence de la puberté précoce, niveaux biologiques des hormones reproductives.",
+          "Introduction – La puberté précoce est suspectée d’être favorisée par une exposition aux perturbateurs endo-criniens (PE) et son incidence a été retenue, par un panel de scientifiques au niveau international, comme étant un indicateur-clé à surveiller."
+        ],
+        "source": "brave",
+        "title": "Santé reproductive et perturbateurs endocriniens / Reproductive health and endocrine disruptors",
+        "url": "https://beh.santepubliquefrance.fr/beh/2018/22-23/pdf/2018_22-23.pdf"
+      },
+      "Pms4CZzQ": {
+        "can_open": true,
+        "date": null,
+        "description": "Les indicateurs de fertilité peuvent être quantifiés du côté féminin (réserve ovarienne, cycle · ou d’un <strong>cycle menstruel</strong> chez un couple n’utilisant · pas de contraception, et dont la…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [],
+        "source": "brave",
+        "title": "87 BEH 7-8-9 / 21 février 2012 Introduction",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/rdd/document/35022_10468-ps.pdf"
+      },
+      "RM6gerLs": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>C’est le signe que les règles démarrent</strong>. Au début, les cycles, · et donc les règles, ne sont pas très réguliers. Ensuite, on",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/QXbyqTif9-gfnT5BJba4x4IvRaBqw5NJ-I3EbwmHs8U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGM5ZTExM2Zl/MzNhY2QwZjljZWI2/YTE1MDlmMTI1N2Rm/ZDRhZjAzOGIyYTBk/MTRhZjA2Njk1NjMy/MzZmNzc1Mi9pbnZz/LnNhbnRlcHVibGlx/dWVmcmFuY2UuZnIv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "Il n’y a pas de modèle unique et chaque corps va à son · rythme. Ça dépend de tes gènes, de ton environnement, ... La puberté peut s’étaler sur une longue période.",
+          "évoluent au fil de ton cycle. En revanche, si elles changent de · couleur à un moment ou se mettent à sentir mauvais, ça peut · être le signe d’un problème de santé. Tu peux en discuter ... Ça n’est pas de la saleté, ni un nettoyage du corps. Avoir ses règles, ça veut dire que tu peux être enceinte",
+          "pas à demander à la personne qu’elle t’explique plus simplement. Par exemple en disant « tu veux dire que… ? ». \u0007 \u0007Tu peux t’adresser aux psychologues, conseillers conjugaux et · familiaux, infirmiers, médecins, psychologues ou à des associations ... La personne à qui tu vas parler t’aidera à y voir plus clair. ... À l’adolescence, le corps fait sa révolution ! C’est la puberté.",
+          "On appelle cela un cycle. ... Souvent, les règles arrivent entre 11 et 14 ans. Ça peut · être plus tôt ou plus tard. Tu commenceras par avoir des · pertes blanches. Puis, un jour, elles deviendront marron. C’est le signe que les règles démarrent."
+        ],
+        "source": "brave",
+        "title": "PRIME ON .fr Questions d’ados 11-14 ans",
+        "url": "https://invs.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006332.pdf"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 8882
+  }
+}
