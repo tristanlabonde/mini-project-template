@@ -1,0 +1,48 @@
+{
+  "seq": 121,
+  "received_at": "2026-12-07T14:50:34.849389+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "L4pP7RYso",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "let src = require('fs').readFileSync('site/generate.js','utf8');",
+        "src = src.replace('writeFileSync(OUT, html);', 'console.log(\\\"DEBUG typeof html:\\\", typeof html, String(html).length); writeFileSync(OUT, String(html));');",
+        "require('fs').writeFileSync('/tmp/gen-debug.mjs', src);",
+        "\" && node /tmp/gen-debug.mjs 2>&1 | tail -5"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "let src = require('fs').readFileSync('site/generate.js','utf8');",
+        "src = src.replace('writeFileSync(OUT, html);', 'console.log(\\\"DEBUG typeof html:\\\", typeof html, String(html).length); writeFileSync(OUT, String(html));');",
+        "require('fs').writeFileSync('/tmp/gen-debug.mjs', src);",
+        "\" && node /tmp/gen-debug.mjs 2>&1 | tail -5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "    at ModuleJob.run (node:internal/modules/esm/module_job:272:25)",
+        "    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26)",
+        "    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:98:5)",
+        "",
+        "Node.js v23.6.1",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 164
+  }
+}

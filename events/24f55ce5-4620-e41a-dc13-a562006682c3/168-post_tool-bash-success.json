@@ -1,0 +1,35 @@
+{
+  "seq": 168,
+  "received_at": "2026-12-07T14:54:45.265872+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "N3lJcftDH",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && awk 'NR<121 { n=gsub(/`/,\"`\"); if (n>0) print NR\": \"n\" : \"$0 }' site/generate.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && awk 'NR<121 { n=gsub(/`/,\"`\"); if (n>0) print NR\": \"n\" : \"$0 }' site/generate.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "56: 2 :     out.push(`${prefix}${last ? '└── ' : '├── '}${esc(e)}${isDir ? '/' : ''}`);",
+        "83: 2 : const tnum = (k) => { const m = testOut.match(new RegExp(`ℹ ${k} (\\\\d+)`)); return m ? +m[1] : null; };",
+        "88: 2 :   if (existsSync(dir)) for (const f of readdirSync(dir)) if (f.endsWith('.test.js')) testFiles.push(`${d}/${f}`);",
+        "107: 2 :   const c = read(`.vibe/agents/${f}`);",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 67
+  }
+}

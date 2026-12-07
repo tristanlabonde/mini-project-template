@@ -1,0 +1,54 @@
+{
+  "seq": 154,
+  "received_at": "2026-12-07T14:53:22.610629+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "A4HLl8VGN",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && sed -n '100,122p' site/generate.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && sed -n '100,122p' site/generate.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "}",
+        "const done = backlog.filter((b) => b.status.startsWith('✅'));",
+        "const todo = backlog.filter((b) => !b.status.startsWith('✅'));",
+        "",
+        "// ---------- 6. Sous-agents ----------",
+        "const agentsDir = join(ROOT, '.vibe', 'agents');",
+        "const agents = existsSync(agentsDir) ? readdirSync(agentsDir).filter((f) => f.endsWith('.toml')).map((f) => {",
+        "  const c = read(`.vibe/agents/${f}`);",
+        "  const d = c.match(/description\\s*=\\s*\"([^\"]+)\"/);",
+        "  return { file: f, name: f.replace(/\\.toml$/, ''), desc: d ? d[1] : '' };",
+        "}) : [];",
+        "",
+        "// ---------- 7. Rendu HTML ----------",
+        "const statusBadge = (s) => {",
+        "  if (s.startsWith('✅')) return '<span class=\"badge ok\">fait</span>';",
+        "  if (s.startsWith('🔴')) return '<span class=\"badge p0\">P0</span>';",
+        "  if (s.startsWith('🟠')) return '<span class=\"badge p1\">P1</span>';",
+        "  if (s.startsWith('🟡')) return '<span class=\"badge p2\">P2</span>';",
+        "  return '<span class=\"badge p3\">P3</span>';",
+        "};",
+        "",
+        "const html = `<!DOCTYPE html>",
+        "<html lang=\"fr\">",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 12889
+  }
+}

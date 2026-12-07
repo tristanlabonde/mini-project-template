@@ -1,0 +1,39 @@
+{
+  "seq": 136,
+  "received_at": "2026-12-07T14:51:46.578636+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "VdZb8ik9s",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node --check site/generate.js && echo SYNTAX-OK; grep -n '^`;' site/generate.js; sed -n '244,250p' site/generate.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node --check site/generate.js && echo SYNTAX-OK; grep -n '^`;' site/generate.js; sed -n '244,250p' site/generate.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "SYNTAX-OK",
+        "<footer>Site généré automatiquement le ${now.toLocaleString('fr-FR')} par <code>site/generate.js</code> — relancer <code>npm run site</code> pour rafraîchir après chaque changement du projet.</footer>",
+        "</body>",
+        "</html>`;",
+        "",
+        "mkdirSync(SITE_DIR, { recursive: true });",
+        "writeFileSync(OUT, html);",
+        "console.log(`✅ Site généré : ${OUT}`);",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 13856
+  }
+}

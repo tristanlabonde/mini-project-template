@@ -1,0 +1,44 @@
+{
+  "seq": 107,
+  "received_at": "2026-12-07T14:47:49.503288+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "OSUmjaGOV",
+    "tool_input": {
+      "timeout": 120,
+      "command": "which chromium chromium-browser google-chrome firefox 2>/dev/null; ls /home/debian/miniproj/mini-project-template/node_modules/.bin/ 2>/dev/null | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "which chromium chromium-browser google-chrome firefox 2>/dev/null; ls /home/debian/miniproj/mini-project-template/node_modules/.bin/ 2>/dev/null | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "/usr/bin/firefox",
+        "baseline-browser-mapping",
+        "browserslist",
+        "esbuild",
+        "jsesc",
+        "json5",
+        "loose-envify",
+        "nanoid",
+        "parser",
+        "rollup",
+        "semver",
+        "update-browserslist-db",
+        "vite",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 131
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "seq": 17,
+  "received_at": "2026-12-07T14:18:15.896031+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-942d4efb853e92705f785503",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-942d4efb853e92705f785503",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "516hg4Rv7",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && rm -f /tmp/mycycle-test-cli.json /tmp/s1-*.out",
+        "run() { local name=\"$1\"; shift; node cli/mycycle.js --file /tmp/mycycle-test-cli.json \"$@\" --json > /tmp/s1-$name.out 2>/tmp/s1-$name.err; echo \"$name exit=$?\"; }",
+        "run add1 add-period --start 2026-10-02 --end 2026-10-06 --flow heavy",
+        "run add2 add-period --start 2026-10-30 --end 2026-11-03 --flow medium",
+        "run sym1 add-symptom --date 2026-10-03 --type cramps --severity severe --notes \"test comparatif\"",
+        "run today today",
+        "run predict predict",
+        "run stats stats",
+        "run periods list periods",
+        "run symptoms list symptoms",
+        "node cli/mycycle.js --file /tmp/mycycle-test-cli.json export /tmp/s1-export.json; echo \"export exit=$?\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && rm -f /tmp/mycycle-test-cli.json /tmp/s1-*.out",
+        "run() { local name=\"$1\"; shift; node cli/mycycle.js --file /tmp/mycycle-test-cli.json \"$@\" --json > /tmp/s1-$name.out 2>/tmp/s1-$name.err; echo \"$name exit=$?\"; }",
+        "run add1 add-period --start 2026-10-02 --end 2026-10-06 --flow heavy",
+        "run add2 add-period --start 2026-10-30 --end 2026-11-03 --flow medium",
+        "run sym1 add-symptom --date 2026-10-03 --type cramps --severity severe --notes \"test comparatif\"",
+        "run today today",
+        "run predict predict",
+        "run stats stats",
+        "run periods list periods",
+        "run symptoms list symptoms",
+        "node cli/mycycle.js --file /tmp/mycycle-test-cli.json export /tmp/s1-export.json; echo \"export exit=$?\""
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "add1 exit=0",
+        "add2 exit=0",
+        "sym1 exit=0",
+        "today exit=0",
+        "predict exit=0",
+        "stats exit=0",
+        "periods exit=0",
+        "symptoms exit=0",
+        " Donnees exportees vers : /tmp/s1-export.json",
+        "export exit=0",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3457
+  }
+}

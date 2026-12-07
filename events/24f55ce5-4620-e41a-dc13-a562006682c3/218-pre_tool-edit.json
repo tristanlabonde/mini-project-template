@@ -1,0 +1,33 @@
+{
+  "seq": 218,
+  "received_at": "2026-12-07T15:03:22.252039+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "41JZTBboV",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/README.md",
+      "old_string": "## 🤖 Sous-agents de test comparatif CLI ↔ Web (`.vibe/agents/`)",
+      "new_string": [
+        "## 🌐 Site annexe de métadonnées (`npm run site`)",
+        "",
+        "Un petit site statique autonome est généré dans `site/index.html` par `site/generate.js`. Il est **toujours à jour** car tout est analysé en direct à chaque génération :",
+        "",
+        "- 🧪 **Tests** : exécution réelle de `npm test` (pass/fail/suites + fichiers de test)",
+        "- 💻 **CLI** : commandes et options parsées depuis `node cli/mycycle.js --help`",
+        "- 🏗️ **Architecture** : arborescence réelle de `src/` et de la racine",
+        "- 🗓️ **Planning** : backlog de `PLANNING.md` parsé (fonctionnalités faites/à faire avec priorités)",
+        "- 🤖 **Sous-agents** : liste des `.vibe/agents/*.toml` · 🌿 derniers commits git",
+        "",
+        "Régénérer après chaque changement : `npm run site`, puis ouvrir `site/index.html` dans un navigateur.",
+        "",
+        "## 🤖 Sous-agents de test comparatif CLI ↔ Web (`.vibe/agents/`)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "seq": 70,
+  "received_at": "2026-12-07T14:22:55.081395+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "skill.read",
+    "tool_call_id": "W9z8utwy6",
+    "tool_input": {
+      "name": "vibe:vibe"
+    }
+  }
+}

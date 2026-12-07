@@ -1,0 +1,61 @@
+{
+  "seq": 91,
+  "received_at": "2026-12-07T14:36:30.806675+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "WNuu5WhAk",
+    "tool_input": {
+      "timeout": 120,
+      "command": "grep -n \"^#\" /home/debian/miniproj/mini-project-template/README.md | head -30"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "grep -n \"^#\" /home/debian/miniproj/mini-project-template/README.md | head -30",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "1:# MyCycle - Application de suivi du cycle menstruel",
+        "9:## 🚀 Fonctionnalités",
+        "11:### 📅 Suivi du cycle menstruel",
+        "22:### 💭 Journal des symptômes",
+        "30:### 📊 Statistiques et insights",
+        "38:### 📆 Calendrier",
+        "46:### ⚙️ Paramètres",
+        "53:### 🎨 Interface intuitive",
+        "61:## 🖥️ Installation (Application Web)",
+        "63:### Prérequis",
+        "67:### Étapes",
+        "95:## 💻 CLI Node.js (Utilisable par un agent)",
+        "99:### Installation de la CLI",
+        "102:# Depuis la racine du projet",
+        "105:# La CLI est déjà incluse, utilisez-la directement :",
+        "109:### Commandes disponibles",
+        "126:### Options globales",
+        "134:### Exemples complets",
+        "137:# Ajouter une période qui commence aujourd'hui",
+        "140:# Ajouter un symptôme avec sévérité élevée",
+        "143:# Exporter les données vers un fichier personnalisé",
+        "146:# Importer des données depuis un export web",
+        "149:# Voir les informations du jour",
+        "152:# Voir toutes les statistiques",
+        "156:### Stockage CLI",
+        "163:## 🎯 Utilisation de l'application Web",
+        "165:### Accueil (Dashboard)",
+        "175:### Calendrier",
+        "182:### Symptômes",
+        "189:### Statistiques",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 130
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "seq": 74,
+  "received_at": "2026-12-07T14:24:12.057335+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "PqqlEmXT3",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls ~/.vibe/agents/ 2>/dev/null && cat ~/.vibe/agents/*.toml 2>/dev/null | head -60; find / -name \"*.toml\" -path \"*agents*\" -not -path \"*/node_modules/*\" 2>/dev/null | grep -v proc | head"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls ~/.vibe/agents/ 2>/dev/null && cat ~/.vibe/agents/*.toml 2>/dev/null | head -60; find / -name \"*.toml\" -path \"*agents*\" -not -path \"*/node_modules/*\" 2>/dev/null | grep -v proc | head",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 70853
+  }
+}

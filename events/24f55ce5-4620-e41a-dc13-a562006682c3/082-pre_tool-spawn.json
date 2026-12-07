@@ -1,0 +1,19 @@
+{
+  "seq": 82,
+  "received_at": "2026-12-07T14:26:27.462945+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "agents.spawn",
+    "tool_call_id": "typescript:57:KMI6SQ0vL:0:tool:0",
+    "tool_input": {
+      "name": "check-cli-config",
+      "config_name": "testeur-cli",
+      "message": "Test de chargement de la configuration : réponds en une phrase en confirmant ton rôle de testeur CLI et la commande de base que tu utilises."
+    }
+  }
+}

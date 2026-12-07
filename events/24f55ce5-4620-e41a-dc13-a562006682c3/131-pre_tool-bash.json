@@ -1,0 +1,18 @@
+{
+  "seq": 131,
+  "received_at": "2026-12-07T14:51:22.933102+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "CFKT0PC5Z",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && sed -n '121p' site/generate.js | cat -A | head -c 300; echo; awk 'NR>=121 && NR<=250' site/generate.js | grep -c '`'"
+    }
+  }
+}

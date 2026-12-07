@@ -1,0 +1,16 @@
+{
+  "seq": 5,
+  "received_at": "2026-12-07T14:16:11.356286+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-4e56268c9a61b63dd1168ad3e460f61e",
+    "input_kind": "user",
+    "prompt": "créé moi deux sous agents: un aura la responsabilité de tester des scénarios d'utilisation de l'application à travers la CLI, le second devra tester directement via l'interface, le but est de vérifier que les résultats entre les deux sur deux scénarios différents sont identiques"
+  }
+}

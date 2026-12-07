@@ -1,0 +1,48 @@
+{
+  "seq": 183,
+  "received_at": "2026-12-07T14:55:46.725874+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "oCs5nbeIf",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "grep -n 'const html' /tmp/gen6.mjs && sed -n \"$(grep -n 'const html' /tmp/gen6.mjs | cut -d: -f1)p\" /tmp/gen6.mjs | od -c | head -3 && node -e \"",
+        "const src=require('fs').readFileSync('/tmp/gen6.mjs','utf8');",
+        "const i=src.indexOf('const html =');",
+        "console.log(JSON.stringify(src.slice(i, i+40)));",
+        "\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "grep -n 'const html' /tmp/gen6.mjs && sed -n \"$(grep -n 'const html' /tmp/gen6.mjs | cut -d: -f1)p\" /tmp/gen6.mjs | od -c | head -3 && node -e \"",
+        "const src=require('fs').readFileSync('/tmp/gen6.mjs','utf8');",
+        "const i=src.indexOf('const html =');",
+        "console.log(JSON.stringify(src.slice(i, i+40)));",
+        "\""
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "2:const html = `<!DOCTYPE html>",
+        "0000000   c   o   n   s   t       h   t   m   l       =       `   <   !",
+        "0000020   D   O   C   T   Y   P   E       h   t   m   l   >  \\n",
+        "0000036",
+        "\"const html = `<!DOCTYPE html>\\n<html lang\"",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 2410
+  }
+}

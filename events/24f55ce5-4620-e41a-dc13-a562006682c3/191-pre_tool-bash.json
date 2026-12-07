@@ -1,0 +1,18 @@
+{
+  "seq": 191,
+  "received_at": "2026-12-07T14:57:10.135492+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "0GDEuxrHT",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && sed -n '187p;204p;206p;208p;220p;227p;232p;233p;234p' site/generate.js"
+    }
+  }
+}

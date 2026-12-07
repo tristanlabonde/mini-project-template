@@ -1,0 +1,16 @@
+{
+  "seq": 102,
+  "received_at": "2026-12-07T14:47:13.839149+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-514e3a4e42f5935673566b57556e553f",
+    "input_kind": "user",
+    "prompt": "nickel, tu vas me faire un petit site annexe au projet de base qui me montre des métadonnées sur le projet (tests réalisés/à faire), fonctionnement de la cli, architecture, etc. Ce site doit toujours être à jour en analysant le projet"
+  }
+}

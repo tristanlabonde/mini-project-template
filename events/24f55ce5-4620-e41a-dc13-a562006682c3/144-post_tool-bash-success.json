@@ -1,0 +1,66 @@
+{
+  "seq": 144,
+  "received_at": "2026-12-07T14:52:24.895289+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "skvtUWnoR",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && sed -n '121,246p' site/generate.js > /tmp/tpl.txt && node --input-type=module -e \"",
+        "import { readFileSync } from 'node:fs';",
+        "const lines = readFileSync('/tmp/tpl.txt','utf8');",
+        "// extraire et évaluer uniquement l'expression template",
+        "const start = lines.indexOf('\\`');",
+        "const end = lines.lastIndexOf('\\`;');",
+        "const expr = lines.slice(start, end+1);",
+        "const html = eval(expr);",
+        "console.log('eval typeof:', typeof html, String(html).length);",
+        "\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && sed -n '121,246p' site/generate.js > /tmp/tpl.txt && node --input-type=module -e \"",
+        "import { readFileSync } from 'node:fs';",
+        "const lines = readFileSync('/tmp/tpl.txt','utf8');",
+        "// extraire et évaluer uniquement l'expression template",
+        "const start = lines.indexOf('\\`');",
+        "const end = lines.lastIndexOf('\\`;');",
+        "const expr = lines.slice(start, end+1);",
+        "const html = eval(expr);",
+        "console.log('eval typeof:', typeof html, String(html).length);",
+        "\""
+      ],
+      "returncode": 1,
+      "stderr": [
+        "undefined:48",
+        "  <p>🕒 Généré le ${now.toLocaleString('fr-FR')} · 🌿 branche <code>${esc(gitBranch)}</code> · 📦 ${esc(gitCount)} commits</p>",
+        "                    ^",
+        "",
+        "ReferenceError: now is not defined",
+        "    at eval (eval at <anonymous> (file:///home/debian/miniproj/mini-project-template/[eval1]:8:14), <anonymous>:48:21)",
+        "    at file:///home/debian/miniproj/mini-project-template/[eval1]:8:14",
+        "    at ModuleJob.run (node:internal/modules/esm/module_job:272:25)",
+        "    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:239:26)",
+        "    at async ModuleLoader.executeModuleJob (node:internal/modules/esm/loader:235:20)",
+        "    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:98:5)",
+        "",
+        "Node.js v23.6.1",
+        ""
+      ],
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 9404
+  }
+}

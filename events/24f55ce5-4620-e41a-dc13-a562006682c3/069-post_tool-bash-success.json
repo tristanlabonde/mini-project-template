@@ -1,0 +1,42 @@
+{
+  "seq": 69,
+  "received_at": "2026-12-07T14:22:52.363032+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ntLjuegkg",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls -la /home/debian/miniproj/mini-project-template/.vibe/ && find /home/debian/miniproj/mini-project-template/.vibe -maxdepth 2 -type d"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls -la /home/debian/miniproj/mini-project-template/.vibe/ && find /home/debian/miniproj/mini-project-template/.vibe -maxdepth 2 -type d",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "total 20",
+        "drwxr-xr-x  4 debian debian 4096 Nov 30 11:11 .",
+        "drwxr-xr-x 11 debian debian 4096 Dec  7 14:25 ..",
+        "drwxr-xr-x  2 debian debian 4096 Nov 29 00:24 hooks",
+        "-rw-r--r--  1 debian debian 1853 Nov 29 00:24 hooks.toml",
+        "drwxr-xr-x  4 debian debian 4096 Dec  7 14:39 skills",
+        "/home/debian/miniproj/mini-project-template/.vibe",
+        "/home/debian/miniproj/mini-project-template/.vibe/hooks",
+        "/home/debian/miniproj/mini-project-template/.vibe/skills",
+        "/home/debian/miniproj/mini-project-template/.vibe/skills/node-app-development",
+        "/home/debian/miniproj/mini-project-template/.vibe/skills/mycycle",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 107
+  }
+}

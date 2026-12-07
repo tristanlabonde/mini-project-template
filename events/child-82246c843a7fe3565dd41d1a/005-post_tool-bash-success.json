@@ -1,0 +1,45 @@
+{
+  "seq": 5,
+  "received_at": "2026-12-07T14:17:28.735333+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-82246c843a7fe3565dd41d1a",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-82246c843a7fe3565dd41d1a",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "bMot5n74t",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls /home/debian/miniproj/mini-project-template"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls /home/debian/miniproj/mini-project-template",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "AGENTS.md",
+        "cli",
+        "dist",
+        "events",
+        "index.html",
+        "node_modules",
+        "package.json",
+        "package-lock.json",
+        "PLANNING.md",
+        "public",
+        "README.md",
+        "skills",
+        "src",
+        "vite.config.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 265
+  }
+}

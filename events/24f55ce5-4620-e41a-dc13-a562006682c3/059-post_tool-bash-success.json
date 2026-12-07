@@ -1,0 +1,57 @@
+{
+  "seq": 59,
+  "received_at": "2026-12-07T14:21:00.169164+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "8WCueM8XN",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls -la /tmp/rapport-mycycle-cli.json /tmp/mycycle-test-ui-report.json 2>&1; head -c 400 /tmp/rapport-mycycle-cli.json 2>/dev/null; echo; echo ===; head -c 400 /tmp/mycycle-test-ui-report.json 2>/dev/null"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls -la /tmp/rapport-mycycle-cli.json /tmp/mycycle-test-ui-report.json 2>&1; head -c 400 /tmp/rapport-mycycle-cli.json 2>/dev/null; echo; echo ===; head -c 400 /tmp/mycycle-test-ui-report.json 2>/dev/null",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "-rw-r--r-- 1 debian debian 6097 Dec  7 15:19 /tmp/mycycle-test-ui-report.json",
+        "-rw-r--r-- 1 debian debian 8703 Dec  7 15:19 /tmp/rapport-mycycle-cli.json",
+        "{",
+        "  \"scenario1\": {",
+        "    \"scenario\": 1,",
+        "    \"actions_effectuees\": [",
+        "      {",
+        "        \"commande\": \"add-period --start 2026-10-02 --end 2026-10-06 --flow heavy\",",
+        "        \"code_sortie\": 0",
+        "      },",
+        "      {",
+        "        \"commande\": \"add-period --start 2026-10-30 --end 2026-11-03 --flow medium\",",
+        "        \"code_sortie\": 0",
+        "      },",
+        "      {",
+        "        \"commande\": \"add-symptom --date 2026-10-03 --type cramps --severity",
+        "===",
+        "{",
+        "  \"testeur\": \"UI (localStorage shimé + CycleContext replay)\",",
+        "  \"storage_key\": \"mycycle_data\",",
+        "  \"scenarios\": [",
+        "    {",
+        "      \"scenario\": 1,",
+        "      \"actions_effectuees\": [",
+        "        \"ajout période: start=2026-10-02, end=2026-10-06, flow=heavy\",",
+        "        \"ajout période: start=2026-10-30, end=2026-11-03, flow=medium\",",
+        "        \"ajout symptôme: date=2026-10-03, type=cramps, severity=severe, notes=\\\"te"
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3235
+  }
+}

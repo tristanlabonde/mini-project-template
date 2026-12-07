@@ -1,0 +1,36 @@
+{
+  "seq": 177,
+  "received_at": "2026-12-07T14:55:28.633918+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "RGgSQcxDH",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && printf 'const x = 5;\\nconst html = `<!DOCTYPE html>\\\\n<html>${x}</html>`;\\nconsole.log(typeof html, html);\\n' > site/_mini.mjs && cat site/_mini.mjs && node site/_mini.mjs"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && printf 'const x = 5;\\nconst html = `<!DOCTYPE html>\\\\n<html>${x}</html>`;\\nconsole.log(typeof html, html);\\n' > site/_mini.mjs && cat site/_mini.mjs && node site/_mini.mjs",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "const x = 5;",
+        "const html = `<!DOCTYPE html>\\n<html>${x}</html>`;",
+        "console.log(typeof html, html);",
+        "string <!DOCTYPE html>",
+        "<html>5</html>",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 4237
+  }
+}

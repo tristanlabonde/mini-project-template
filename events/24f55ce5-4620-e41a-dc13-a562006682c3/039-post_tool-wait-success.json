@@ -1,0 +1,24 @@
+{
+  "seq": 39,
+  "received_at": "2026-12-07T14:19:55.376905+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "self.wait",
+    "tool_call_id": "FCVKQZMHw",
+    "tool_input": {
+      "timeout_ms": 300000,
+      "deadline_unix_ms": 1796653347352
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "reason": "input_available"
+    },
+    "tool_error": null,
+    "duration_ms": 147491
+  }
+}

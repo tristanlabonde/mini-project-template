@@ -1,0 +1,27 @@
+{
+  "seq": 197,
+  "received_at": "2026-12-07T14:57:26.558125+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "UUqgdagea",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/site/generate.js",
+      "new_string": "  <h2>🤖 Sous-agents de test (.vibe/agents/)</h2>",
+      "old_string": "  <h2>🤖 Sous-agents de test (`.vibe/agents/`)</h2>"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/site/generate.js",
+      "lines_changed": 1,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 68
+  }
+}

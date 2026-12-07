@@ -1,0 +1,46 @@
+{
+  "seq": 96,
+  "received_at": "2026-12-07T14:44:14.441558+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "eQtmpFSL6",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/README.md",
+      "new_string": [
+        "- D'avoir une interchangeabilité totale entre les deux interfaces",
+        "",
+        "## 🤖 Sous-agents de test comparatif CLI ↔ Web (`.vibe/agents/`)",
+        "",
+        "Deux sous-agents Vibe réutilisables sont définis dans `.vibe/agents/` pour vérifier que la CLI et l'interface web produisent des résultats identiques sur les mêmes scénarios :",
+        "",
+        "- **`testeur-cli`** (`.vibe/agents/testeur-cli.toml`) : exécute les scénarios via `node cli/mycycle.js --file <fichier isolé> --json`",
+        "- **`testeur-ui`** (`.vibe/agents/testeur-ui.toml`) : exécute les mêmes scénarios via la couche interface (localStorage shimé + `src/utils/*` + logique `CycleContext`)",
+        "",
+        "Chaque agent retourne un rapport JSON normalisé (champs volatils `id`/`createdAt` retirés) permettant la comparaison champ par champ. Scénarios par défaut intégrés dans leurs instructions ; d'autres scénarios peuvent être fournis dans le message de lancement.",
+        "",
+        "Lancement (depuis une session Vibe, dossier du projet trusté) : spawn avec `config_name = \"testeur-cli\"` / `\"testeur-ui\"`. Les agents projet sont chargés au démarrage de la session : relancer Vibe après ajout/modification d'un fichier `.vibe/agents/*.toml`.",
+        "",
+        "## 🎯 Utilisation de l'application Web"
+      ],
+      "old_string": [
+        "- D'avoir une interchangeabilité totale entre les deux interfaces",
+        "",
+        "## 🎯 Utilisation de l'application Web"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/README.md",
+      "lines_changed": 14,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 72
+  }
+}

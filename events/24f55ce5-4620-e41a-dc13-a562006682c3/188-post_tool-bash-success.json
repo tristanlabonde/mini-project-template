@@ -1,0 +1,80 @@
+{
+  "seq": 188,
+  "received_at": "2026-12-07T14:56:51.934933+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "VoLQZmXcE",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "const src = require('fs').readFileSync('site/generate.js','utf8');",
+        "// scanner simple: suit les états template/expression",
+        "let i = src.indexOf('const html = \\`') + 'const html = '.length;",
+        "let depth = 0; // profondeur de \\${ }",
+        "let line = 121;",
+        "let inTpl = true, tplStart = i;",
+        "const out = [];",
+        "for (; i < src.length; i++) {",
+        "  const c = src[i];",
+        "  if (c === '\\n') line++;",
+        "  if (inTpl) {",
+        "    if (c === '\\\\\\\\') { i++; continue; }",
+        "    if (c === '\\`') { out.push({line, ev:'CLOSE template'}); inTpl = false; break; }",
+        "    if (c === '\\$' && src[i+1] === '{') { depth++; out.push({line, ev:'OPEN expr depth='+depth}); inTpl=false; i++; continue; }",
+        "  } else {",
+        "    if (c === '{') depth++;",
+        "    else if (c === '}') { depth--; if (depth===0){ out.push({line, ev:'CLOSE expr -> back to template'}); inTpl=true; continue; } }",
+        "    else if (c === '\\`') { out.push({line, ev:'OPEN nested template'}); inTpl=true; continue; }",
+        "  }",
+        "}",
+        "console.log(out.slice(0,30).map(o=>o.line+': '+o.ev).join('\\n'));",
+        "\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "const src = require('fs').readFileSync('site/generate.js','utf8');",
+        "// scanner simple: suit les états template/expression",
+        "let i = src.indexOf('const html = \\`') + 'const html = '.length;",
+        "let depth = 0; // profondeur de \\${ }",
+        "let line = 121;",
+        "let inTpl = true, tplStart = i;",
+        "const out = [];",
+        "for (; i < src.length; i++) {",
+        "  const c = src[i];",
+        "  if (c === '\\n') line++;",
+        "  if (inTpl) {",
+        "    if (c === '\\\\\\\\') { i++; continue; }",
+        "    if (c === '\\`') { out.push({line, ev:'CLOSE template'}); inTpl = false; break; }",
+        "    if (c === '\\$' && src[i+1] === '{') { depth++; out.push({line, ev:'OPEN expr depth='+depth}); inTpl=false; i++; continue; }",
+        "  } else {",
+        "    if (c === '{') depth++;",
+        "    else if (c === '}') { depth--; if (depth===0){ out.push({line, ev:'CLOSE expr -> back to template'}); inTpl=true; continue; } }",
+        "    else if (c === '\\`') { out.push({line, ev:'OPEN nested template'}); inTpl=true; continue; }",
+        "  }",
+        "}",
+        "console.log(out.slice(0,30).map(o=>o.line+': '+o.ev).join('\\n'));",
+        "\""
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "121: CLOSE template",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 549
+  }
+}

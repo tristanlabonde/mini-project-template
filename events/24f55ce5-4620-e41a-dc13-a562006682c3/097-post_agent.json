@@ -1,0 +1,30 @@
+{
+  "seq": 97,
+  "received_at": "2026-12-07T14:44:24.854236+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-671989ba4d515acadc63b16b610197d4",
+    "response_text": [
+      "C'est fait. Les deux agents sont maintenant définis comme des fichiers réutilisables :",
+      "",
+      "## Fichiers créés",
+      "",
+      "- `.vibe/agents/testeur-cli.toml` — sous-agent `testeur-cli` : exécute les scénarios via `node cli/mycycle.js --file <fichier isolé> --json`, avec les règles CLI (fichier remis à zéro par scénario, contournement export/import pour éditer/supprimer since la CLI n'a pas de commandes `edit-*`/`delete-*` natives), les 2 scénarios par défaut et le format de rapport JSON normalisé (sans `id`/`createdAt`)",
+      "- `.vibe/agents/testeur-ui.toml` — sous-agent `testeur-ui` : rejoue la couche interface exacte (localStorage shimé + `src/utils/storage.js`/`cycle.js` + logique `CycleContext`), mêmes scénarios, même format de rapport pour comparaison directe",
+      "",
+      "Chaque fichier contient `agent_type = \"subagent\"`, `description`, `display_name`, `enabled_skills = [\"mycycle\"]` et des `instructions` auto-suffisantes (rôle + scénarios par défaut + rapport attendu), valides en TOML (vérifié avec `tomllib`).",
+      "",
+      "## Relance",
+      "",
+      "Dans une **nouvelle session Vibe** (les agents projet sont chargés au démarrage — la session courante ne les voit pas encore, d'où le `subagent_type_not_found` lors du test), il suffit de spawn avec `config_name = \"testeur-cli\"` ou `\"testeur-ui\"`, éventuellement avec d'autres scénarios dans le message de lancement.",
+      "",
+      "J'ai aussi documenté ces agents dans le README (section « Sous-agents de test comparatif CLI ↔ Web »). Aucun commit effectué."
+    ]
+  }
+}

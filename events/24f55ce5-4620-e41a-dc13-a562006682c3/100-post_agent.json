@@ -1,0 +1,29 @@
+{
+  "seq": 100,
+  "received_at": "2026-12-07T14:45:50.790073+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-3b749afbf221eb774cea228e76e523b0",
+    "response_text": [
+      "Tu n'as rien à exécuter toi-même : ce sont des **sous-agents spawnés par le modèle**, pas des commandes shell. Deux façons de les lancer :",
+      "",
+      "**1. En me le demandant dans le chat** (le plus simple) :",
+      "> « Lance testeur-cli et testeur-ui sur les scénarios par défaut et compare les résultats »",
+      "",
+      "Dans une session Vibe lancée dans ce dossier (qui est déjà trusté), je les instancie via `agents.spawn` avec `config_name = \"testeur-cli\"` / `\"testeur-ui\"`, je les attends, puis je compare leurs rapports JSON.",
+      "",
+      "**2. Pour un scénario personnalisé**, précise-le dans ta demande :",
+      "> « Lance testeur-cli et testeur-ui avec ce scénario : ajoute une période du 2026-12-01 au 2026-12-05 flow heavy, puis lis predict et stats »",
+      "",
+      "**Point important** : les fichiers `.vibe/agents/*.toml` sont chargés **au démarrage de la session Vibe**. La session en cours a été ouverte avant leur création, donc ils n'y sont pas encore visibles — il faut **relancer Vibe dans ce dossier** (ou faire `/reload` si ta version le supporte pour les agents) pour que `testeur-cli` et `testeur-ui` apparaissent comme types de sous-agents disponibles.",
+      "",
+      "Tu veux que je les relance maintenant dans la session courante avec les instructions en ligne (sans `config_name`), ou préfères-tu ouvrir une nouvelle session pour tester le chargement depuis les fichiers ?"
+    ]
+  }
+}

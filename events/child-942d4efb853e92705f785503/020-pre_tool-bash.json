@@ -1,0 +1,28 @@
+{
+  "seq": 20,
+  "received_at": "2026-12-07T14:18:28.409835+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-942d4efb853e92705f785503",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-942d4efb853e92705f785503",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "R6KL2lJxn",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && rm -f /tmp/mycycle-test-cli.json /tmp/s2-*.out",
+        "run() { local name=\"$1\"; shift; node cli/mycycle.js --file /tmp/mycycle-test-cli.json \"$@\" --json > /tmp/s2-$name.out 2>/tmp/s2-$name.err; echo \"$name exit=$?\"; }",
+        "run add1 add-period --start 2026-09-14 --end 2026-09-18 --flow light",
+        "run sym1 add-symptom --date 2026-09-15 --type headache --severity mild",
+        "run sym2 add-symptom --date 2026-09-16 --type fatigue --severity medium",
+        "run list0 list periods",
+        "run listsym0 list symptoms",
+        "node cli/mycycle.js --file /tmp/mycycle-test-cli.json export /tmp/s2-before-edit.json >/dev/null; echo \"export exit=$?\"",
+        "cat /tmp/s2-list0.out /tmp/s2-listsym0.out"
+      ]
+    }
+  }
+}

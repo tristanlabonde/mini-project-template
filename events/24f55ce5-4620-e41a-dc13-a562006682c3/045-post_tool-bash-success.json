@@ -1,0 +1,33 @@
+{
+  "seq": 45,
+  "received_at": "2026-12-07T14:20:34.809855+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "HOJV4udQl",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js help 2>&1 | head -60"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js help 2>&1 | head -60",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "Commande inconnue : help",
+        "Tapez \"node cli/mycycle.js --help\" pour voir les commandes disponibles.",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 148
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "seq": 63,
+  "received_at": "2026-12-07T14:21:32.475250+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "pGfSlGxN4",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /tmp && node -e '",
+        "const cli = require(\"/tmp/rapport-mycycle-cli.json\");",
+        "const ui = require(\"/tmp/mycycle-test-ui-report.json\");",
+        "const uiS = { 1: ui.scenarios.find(s=>s.scenario===1), 2: ui.scenarios.find(s=>s.scenario===2) };",
+        "const cS = { 1: cli.scenario1, 2: cli.scenario2 };",
+        "// date locale YYYY-MM-DD (depuis string local ou ISO UTC)",
+        "const pad = (d) => { if (!d) return null; const dt = new Date(d); return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,\"0\")}-${String(dt.getDate()).padStart(2,\"0\")}`; };",
+        "// instant -> date locale pour comparer les prédictions",
+        "const toLocalDay = (d) => pad(d);",
+        "const results = [];",
+        "function cmp(label, a, b) { results.push({ label, identique: JSON.stringify(a)===JSON.stringify(b), cli: a, ui: b }); }",
+        "for (const n of [1,2]) {",
+        "  const c = cS[n], u = uiS[n];",
+        "  const normP = p => ({ start: pad(p.startDate), end: pad(p.endDate), flow: p.flowLevel });",
+        "  const normS = s => ({ date: pad(s.date), type: s.type, severity: s.severity, notes: s.notes ?? \"\" });",
+        "  cmp(`S${n} periods`, (c.periods||c.export_final.periods).map(normP), (u.periods||u.export_final.periods).map(normP));",
+        "  cmp(`S${n} symptoms`, (c.symptoms||c.export_final.symptoms).map(normS), (u.symptoms||u.export_final.symptoms).map(normS));",
+        "  const cs = c.stats.cycle, us = u.stats.cycle;",
+        "  cmp(`S${n} stats.cycle`, {avg:cs.averageCycleLength, len:cs.averagePeriodLength, reg:cs.regularity, int:cs.intervals, lens:cs.periodLengths, next:toLocalDay(cs.nextPeriod)}, {avg:us.averageCycleLength, len:us.averagePeriodLength, reg:us.regularity, int:us.intervals, lens:us.periodLengths, next:toLocalDay(us.nextPeriod)});",
+        "  cmp(`S${n} stats.symptoms`, c.stats.symptoms, u.stats.symptoms);",
+        "  const cp = (c.predict.predictions||c.predict), up = (u.predict.predictions||u.predict);",
+        "  cmp(`S${n} predict (instants -> jours locaux)`, {next:toLocalDay(cp.nextPeriod), ovu:toLocalDay(cp.ovulation), fwS:toLocalDay(cp.fertileWindow.start), fwE:toLocalDay(cp.fertileWindow.end)}, {next:toLocalDay(up.nextPeriod), ovu:toLocalDay(up.ovulation), fwS:toLocalDay(up.fertileWindow.start), fwE:toLocalDay(up.fertileWindow.end)});",
+        "  if (n===1) cmp(\"S1 today\", {day:c.today.cycleDay, phase:c.today.phase}, {day:u.today.cycleDay, phase:u.today.phase});",
+        "}",
+        "let ok = 0;",
+        "for (const r of results) { console.log((r.identique?\"✅\":\"❌\")+\" \"+r.label); if(!r.identique){ console.log(\"  CLI:\",JSON.stringify(r.cli)); console.log(\"  UI :\",JSON.stringify(r.ui)); } else ok++; }",
+        "console.log(`\\n${ok}/${results.length} comparaisons identiques`);",
+        "'"
+      ]
+    }
+  }
+}

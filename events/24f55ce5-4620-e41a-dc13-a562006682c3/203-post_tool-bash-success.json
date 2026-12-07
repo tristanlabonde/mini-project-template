@@ -1,0 +1,36 @@
+{
+  "seq": 203,
+  "received_at": "2026-12-07T14:57:58.405837+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ig37N5vv3",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && mkdir -p .artifacts/screenshots && firefox --headless --screenshot .artifacts/screenshots/site-annexe.png --window-size=1280,3200 file://$PWD/site/index.html 2>&1 | tail -2; ls -la .artifacts/screenshots/"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && mkdir -p .artifacts/screenshots && firefox --headless --screenshot .artifacts/screenshots/site-annexe.png --window-size=1280,3200 file://$PWD/site/index.html 2>&1 | tail -2; ls -la .artifacts/screenshots/",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "*** You are running in headless mode.",
+        "Firefox is already running, but is not responding. To use Firefox, you must first close the existing Firefox process, restart your device, or use a different profile.",
+        "total 8",
+        "drwxr-xr-x 2 debian debian 4096 Dec  7 15:57 .",
+        "drwxr-xr-x 3 debian debian 4096 Dec  7 15:57 ..",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 10393
+  }
+}

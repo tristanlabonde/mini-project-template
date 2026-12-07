@@ -1,0 +1,42 @@
+{
+  "seq": 162,
+  "received_at": "2026-12-07T14:54:04.705537+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "yfWJA2Z36",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && { echo 'const now=new Date(),gitBranch=\"b\",gitCount=\"1\",esc=s=>String(s),pkg={scripts:{dev:1},dependencies:{a:1}},tests={pass:1,total:2,fail:0,suites:1},done=[1],backlog=[1],countFiles=()=>1,agents=[],tree=()=>[\"x\"],cliCommands=[],cliGlobalOpts=[],testFiles=[],gitCommits=[\"c\"],statusBadge=()=>\"\",join=(...a)=>a.join(\"/\"),ROOT=\"/tmp\";'; sed -n '121,246p' site/generate.js; echo 'console.log(\"FULL typeof:\", typeof html, String(html).length);'; } > /tmp/gen3.mjs && node /tmp/gen3.mjs"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && { echo 'const now=new Date(),gitBranch=\"b\",gitCount=\"1\",esc=s=>String(s),pkg={scripts:{dev:1},dependencies:{a:1}},tests={pass:1,total:2,fail:0,suites:1},done=[1],backlog=[1],countFiles=()=>1,agents=[],tree=()=>[\"x\"],cliCommands=[],cliGlobalOpts=[],testFiles=[],gitCommits=[\"c\"],statusBadge=()=>\"\",join=(...a)=>a.join(\"/\"),ROOT=\"/tmp\";'; sed -n '121,246p' site/generate.js; echo 'console.log(\"FULL typeof:\", typeof html, String(html).length);'; } > /tmp/gen3.mjs && node /tmp/gen3.mjs",
+      "returncode": 1,
+      "stderr": [
+        "file:///tmp/gen3.mjs:106",
+        "  <p style=\"color:var(--muted);font-size:.9rem\"><b class=\"ok-text\">${done.length} faites</b> · <b>${todo.length} restantes</b> (issues du backlog parsé en direct)</p>",
+        "                                                                                                    ^",
+        "",
+        "ReferenceError: todo is not defined",
+        "    at file:///tmp/gen3.mjs:106:101",
+        "    at ModuleJob.run (node:internal/modules/esm/module_job:272:25)",
+        "    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26)",
+        "    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:98:5)",
+        "",
+        "Node.js v23.6.1",
+        ""
+      ],
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 13107
+  }
+}

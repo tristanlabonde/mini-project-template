@@ -1,0 +1,52 @@
+{
+  "seq": 89,
+  "received_at": "2026-12-07T14:36:05.064023+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "8cr3mqj4w",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "python3 -c \"",
+        "import tomllib",
+        "for f in ['/home/debian/miniproj/mini-project-template/.vibe/agents/testeur-cli.toml','/home/debian/miniproj/mini-project-template/.vibe/agents/testeur-ui.toml']:",
+        "    with open(f,'rb') as h: d = tomllib.load(h)",
+        "    print(f.split('/')[-1], '->', {k: (v if not isinstance(v,str) or len(v)<60 else v[:57]+'...') for k,v in d.items()})",
+        "    assert d['agent_type']=='subagent' and d['description'] and d['instructions'], 'champ requis manquant'",
+        "print('TOML valide, champs requis présents')",
+        "\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "python3 -c \"",
+        "import tomllib",
+        "for f in ['/home/debian/miniproj/mini-project-template/.vibe/agents/testeur-cli.toml','/home/debian/miniproj/mini-project-template/.vibe/agents/testeur-ui.toml']:",
+        "    with open(f,'rb') as h: d = tomllib.load(h)",
+        "    print(f.split('/')[-1], '->', {k: (v if not isinstance(v,str) or len(v)<60 else v[:57]+'...') for k,v in d.items()})",
+        "    assert d['agent_type']=='subagent' and d['description'] and d['instructions'], 'champ requis manquant'",
+        "print('TOML valide, champs requis présents')",
+        "\""
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "testeur-cli.toml -> {'agent_type': 'subagent', 'display_name': 'Testeur CLI (MyCycle)', 'description': 'Testeur de scénarios MyCycle via la CLI (node cli/mycycle...', 'enabled_skills': ['mycycle'], 'instructions': \"Tu es le TESTEUR CLI de l'application MyCycle (projet : /...\"}",
+        "testeur-ui.toml -> {'agent_type': 'subagent', 'display_name': 'Testeur UI (MyCycle)', 'description': 'Testeur de scénarios MyCycle via la couche interface web ...', 'enabled_skills': ['mycycle'], 'instructions': \"Tu es le TESTEUR UI de l'application MyCycle (projet : /h...\"}",
+        "TOML valide, champs requis présents",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 299
+  }
+}
