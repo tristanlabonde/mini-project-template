@@ -1,0 +1,49 @@
+{
+  "seq": 863,
+  "received_at": "2026-12-07T13:39:45.873839+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "8X5y6ywyg",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/package.json",
+      "new_string": [
+        "  \"scripts\": {",
+        "    \"dev\": \"vite\",",
+        "    \"build\": \"node scripts/withlog.js build vite build\",",
+        "    \"preview\": \"node scripts/withlog.js preview vite preview\",",
+        "    \"mycycle\": \"node scripts/withlog.js cli node cli/mycycle.js\",",
+        "    \"cli\": \"node scripts/withlog.js cli node cli/mycycle.js\",",
+        "    \"test\": \"node scripts/withlog.js tests node --test src/utils/*.test.js\",",
+        "    \"devlog\": \"node scripts/devlog.js\",",
+        "    \"devlog:report\": \"node scripts/devlog.js report\"",
+        "  },"
+      ],
+      "old_string": [
+        "  \"scripts\": {",
+        "    \"dev\": \"vite\",",
+        "    \"build\": \"vite build\",",
+        "    \"preview\": \"vite preview\",",
+        "    \"mycycle\": \"node cli/mycycle.js\",",
+        "    \"cli\": \"node cli/mycycle.js\",",
+        "    \"test\": \"node --test src/utils/*.test.js\",",
+        "    \"devlog\": \"node scripts/devlog.js\",",
+        "    \"devlog:report\": \"node scripts/devlog.js report\"",
+        "  },"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/package.json",
+      "lines_changed": 10,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 41
+  }
+}

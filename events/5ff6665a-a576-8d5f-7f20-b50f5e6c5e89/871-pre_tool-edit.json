@@ -1,0 +1,41 @@
+{
+  "seq": 871,
+  "received_at": "2026-12-07T13:40:07.909918+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "MgxI3S5gN",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "old_string": [
+        "- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)",
+        "- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)",
+        "- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)",
+        "- `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur"
+      ],
+      "new_string": [
+        "- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)",
+        "- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)",
+        "- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)",
+        "- `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur",
+        "",
+        "### Automatisation (indépendante de la mémoire de l'agent)",
+        "",
+        "Le suivi ne dépend pas de l'agent qui pense à logger :",
+        "",
+        "- **`scripts/withlog.js`** wrappe `build` / `test` / `preview` / `cli` dans",
+        "  `package.json` → chaque `npm run build` etc. écrit automatiquement un check",
+        "  dans `devlog/checks/` + une ligne ✅/❌ dans `LOG.md`",
+        "- **Hook Vibe `post_tool`** (`.vibe/hooks/devlog_hook.py`, row `devlog-post-tool`",
+        "  dans `.vibe/hooks.toml`) → chaque commande bash exécutée est logguée dans",
+        "  `LOG.md`, et tout screenshot `firefox --screenshot` est copié automatiquement",
+        "  dans `devlog/screenshots/`"
+      ]
+    }
+  }
+}

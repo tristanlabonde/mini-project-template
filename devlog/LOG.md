@@ -14,3 +14,7 @@ Journal de bord du développement (généré par `scripts/devlog.js`).
 - [2026-12-07T13-36-18] `android-capacitor@cd1a23d` 📸 **screenshot `settings-appearance`** (390×844, http://localhost:5173/settings) — [voir](screenshots/2026-12-07T13-36-16-settings-appearance.png)
 - [2026-12-07T13-36-19] `android-capacitor@cd1a23d` 📸 **screenshot `calendar`** (390×844, http://localhost:5173/calendar) — [voir](screenshots/2026-12-07T13-36-18-calendar.png)
 - [2026-12-07T13-36-24] `android-capacitor@cd1a23d` 📊 **rapport regénéré** — [devlog/index.html](index.html) (3 screenshots, 6 checks)
+- [2026-12-07T13-39-56] `android-capacitor@b65156f` 🪝 auto `bash`: `firefox --headless --profile /tmp/ffhook --screenshot /tmp/shots/hook-test.png --window-size=390,844 http://localhost:5173/`
+- [2026-12-07T13-39-56] `android-capacitor@b65156f` 📸 **auto-screenshot** copié depuis `hook-test.png` — [voir](screenshots/2026-12-07T13-39-56-auto-hook-test.png)
+- [2026-12-07T13-39-56] `android-capacitor@b65156f` ✅ **check auto `build`** `vite build` (exit 0, 2.7s) — [détail](checks/2026-12-07T13-39-56-build.txt)
+- [2026-12-07T13-40-09] `android-capacitor@b65156f` 📊 **rapport regénéré** — [devlog/index.html](index.html) (4 screenshots, 7 checks)

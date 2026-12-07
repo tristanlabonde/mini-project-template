@@ -1,0 +1,36 @@
+{
+  "seq": 869,
+  "received_at": "2026-12-07T13:39:56.382715+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "zaKJise20",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -rf /tmp/ffhook && mkdir -p /tmp/ffhook && firefox --headless --profile /tmp/ffhook --screenshot /tmp/shots/hook-test.png --window-size=390,844 \"http://localhost:5173/\" 2>/dev/null; echo '{\"hook_event_name\":\"post_tool\",\"tool_name\":\"bash\",\"tool_status\":\"success\",\"tool_input\":{\"command\":\"firefox --headless --profile /tmp/ffhook --screenshot /tmp/shots/hook-test.png --window-size=390,844 http://localhost:5173/\"},\"cwd\":\"/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template\",\"session_id\":\"test-hook\"}' | /usr/bin/python3 .vibe/hooks/devlog_hook.py ; echo \"hook exit: $?\" ; ls devlog/screenshots/ | grep auto ; tail -3 devlog/LOG.md"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -rf /tmp/ffhook && mkdir -p /tmp/ffhook && firefox --headless --profile /tmp/ffhook --screenshot /tmp/shots/hook-test.png --window-size=390,844 \"http://localhost:5173/\" 2>/dev/null; echo '{\"hook_event_name\":\"post_tool\",\"tool_name\":\"bash\",\"tool_status\":\"success\",\"tool_input\":{\"command\":\"firefox --headless --profile /tmp/ffhook --screenshot /tmp/shots/hook-test.png --window-size=390,844 http://localhost:5173/\"},\"cwd\":\"/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template\",\"session_id\":\"test-hook\"}' | /usr/bin/python3 .vibe/hooks/devlog_hook.py ; echo \"hook exit: $?\" ; ls devlog/screenshots/ | grep auto ; tail -3 devlog/LOG.md",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "hook exit: 0",
+        "2026-12-07T13-39-56-auto-hook-test.png",
+        "- [2026-12-07T13-36-24] `android-capacitor@cd1a23d` 📊 **rapport regénéré** — [devlog/index.html](index.html) (3 screenshots, 6 checks)",
+        "- [2026-12-07T13-39-56] `android-capacitor@b65156f` 🪝 auto `bash`: `firefox --headless --profile /tmp/ffhook --screenshot /tmp/shots/hook-test.png --window-size=390,844 http://localhost:5173/`",
+        "- [2026-12-07T13-39-56] `android-capacitor@b65156f` 📸 **auto-screenshot** copié depuis `hook-test.png` — [voir](screenshots/2026-12-07T13-39-56-auto-hook-test.png)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 4094
+  }
+}

@@ -55,3 +55,12 @@ type = "session_end"
 command = "python3 .vibe/hooks/log_event.py"
 timeout = 10.0
 description = "Append session_end events to events/<session_id>/NNN-<slug>.json"
+
+# Devlog: alimente devlog/ automatiquement à chaque commande bash
+# (commandes logguées dans devlog/LOG.md, screenshots copiés dans devlog/screenshots/).
+[[hooks]]
+name = "devlog-post-tool"
+type = "post_tool"
+command = "python3 .vibe/hooks/devlog_hook.py"
+timeout = 10.0
+description = "Feed devlog/ automatically from post_tool events (bash commands + screenshots)"

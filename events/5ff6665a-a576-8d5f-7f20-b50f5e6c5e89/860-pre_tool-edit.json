@@ -1,0 +1,42 @@
+{
+  "seq": 860,
+  "received_at": "2026-12-07T13:39:45.694487+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "3IapZ4dpk",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks.toml",
+      "old_string": [
+        "[[hooks]]",
+        "name = \"log-event-session-end\"",
+        "type = \"session_end\"",
+        "command = \"python3 .vibe/hooks/log_event.py\"",
+        "timeout = 10.0",
+        "description = \"Append session_end events to events/<session_id>/NNN-<slug>.json\""
+      ],
+      "new_string": [
+        "[[hooks]]",
+        "name = \"log-event-session-end\"",
+        "type = \"session_end\"",
+        "command = \"python3 .vibe/hooks/log_event.py\"",
+        "timeout = 10.0",
+        "description = \"Append session_end events to events/<session_id>/NNN-<slug>.json\"",
+        "",
+        "# Devlog: alimente devlog/ automatiquement à chaque commande bash",
+        "# (commandes logguées dans devlog/LOG.md, screenshots copiés dans devlog/screenshots/).",
+        "[[hooks]]",
+        "name = \"devlog-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/devlog_hook.py\"",
+        "timeout = 10.0",
+        "description = \"Feed devlog/ automatically from post_tool events (bash commands + screenshots)\""
+      ]
+    }
+  }
+}

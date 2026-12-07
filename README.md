@@ -256,6 +256,18 @@ npm run devlog -- status                         # résumé dans le terminal
 - `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)
 - `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur
 
+### Automatisation (indépendante de la mémoire de l'agent)
+
+Le suivi ne dépend pas de l'agent qui pense à logger :
+
+- **`scripts/withlog.js`** wrappe `build` / `test` / `preview` / `cli` dans
+  `package.json` → chaque `npm run build` etc. écrit automatiquement un check
+  dans `devlog/checks/` + une ligne ✅/❌ dans `LOG.md`
+- **Hook Vibe `post_tool`** (`.vibe/hooks/devlog_hook.py`, row `devlog-post-tool`
+  dans `.vibe/hooks.toml`) → chaque commande bash exécutée est logguée dans
+  `LOG.md`, et tout screenshot `firefox --screenshot` est copié automatiquement
+  dans `devlog/screenshots/`
+
 ## 📱 Version Android (branche `android-capacitor`)
 
 L'application est portée sur Android avec **Capacitor 6** (WebView native + API
