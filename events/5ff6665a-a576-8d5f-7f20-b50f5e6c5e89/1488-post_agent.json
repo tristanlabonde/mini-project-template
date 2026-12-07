@@ -1,0 +1,39 @@
+{
+  "seq": 1488,
+  "received_at": "2026-12-07T16:01:35.179741+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-3c353805cfac511e0e382945501b33cc",
+    "response_text": [
+      "Fait et pushé (`427b961`). La règle de **croisement obligatoire** est maintenant en place à trois niveaux :",
+      "",
+      "## Règle (skill `health-sourcing`)",
+      "Aucun fait de santé citable sans confirmation par **≥ 2 sources de domaines différents**. Procédure : extraire le fait dans une 1ʳᵉ source → retrouver le **même fait** dans une 2ᵉ source d’un autre domaine → enregistrer `verifiedBy` + choisir `citedSource` parmi elles → afficher le croisement dans l’UI → test.",
+      "",
+      "## Dans le code (`src/constants/cycle.js`)",
+      "Chaque phase a maintenant `verifiedBy` (liste des sources ayant confirmé le fait) et `citedSource` (celle dont la citation est affichée, forcément incluse dans `verifiedBy`). Les croisements sont **réels**, faits page par page :",
+      "",
+      "| Fait cité | Croisé par (domaines indépendants) |",
+      "|---|---|",
+      "| Règles = écoulement utérin, très variables | Ameli.fr + nhs.uk + onsexprime.fr |",
+      "| Folliculaire : œstrogènes ↑, ovule, paroi qui s’épaissit | nhs.uk + ameli.fr |",
+      "| Ovulation ≈ 14 j avant les règles | nhs.uk + plannedparenthood.org + womenshealth.gov |",
+      "| Phase lutéale 12–16 j | ameli.fr + nhs.uk |",
+      "| SPM = symptômes avant les règles, fréquent | nhs.uk + onsexprime.fr |",
+      "",
+      "3 nouvelles sources ajoutées (Planned Parenthood, Women’s Health .gov, Onsexprime « règles c’est galère »), toutes URLs vérifiées HTTP 200. Dans l’UI, chaque carte affiche désormais : **« 📖 Citation : X · ✅ fait vérifié par croisement (N sources indépendantes) : … »** avec les liens.",
+      "",
+      "## Automatisation",
+      "- **Hook `source-check`** : compte les domaines des URLs présentes dans chaque édition de `src/`/`cli/` — **< 2 domaines (hors blacklist) → rappel automatique** « RÈGLE DE CROISEMENT… ». Testé : 1 domaine → ⚠️, 2 domaines → silence.",
+      "- **Test** : `verifiedBy.length >= 2` avec au moins 2 domaines distincts, `citedSource ∈ verifiedBy` → **95/95 tests OK**, build OK, vérifié par screenshot (`devlog/screenshots/2026-12-07T16-01-06-stats-crosscheck.png`).",
+      "",
+      "`Ctrl+Maj+R` sur `/stats` pour voir le rendu."
+    ]
+  }
+}

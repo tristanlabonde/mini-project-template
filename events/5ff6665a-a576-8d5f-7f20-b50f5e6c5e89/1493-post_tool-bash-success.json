@@ -1,0 +1,38 @@
+{
+  "seq": 1493,
+  "received_at": "2026-12-07T16:02:30.448673+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "q9EdMeFiF",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git status --short | grep -v \"^?? events/\" | head -20; echo \"--- events non commités: $(git status --short | grep -c '^?? events/') ---\"; git log --oneline -3; git status -sb | head -1; git log origin/android-capacitor..HEAD --oneline 2>/dev/null | head; echo \"--- ahead of origin: $(git rev-list --count origin/android-capacitor..HEAD 2>/dev/null) ---\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git status --short | grep -v \"^?? events/\" | head -20; echo \"--- events non commités: $(git status --short | grep -c '^?? events/') ---\"; git log --oneline -3; git status -sb | head -1; git log origin/android-capacitor..HEAD --oneline 2>/dev/null | head; echo \"--- ahead of origin: $(git rev-list --count origin/android-capacitor..HEAD 2>/dev/null) ---\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        " M devlog/LOG.md",
+        "--- events non commités: 6 ---",
+        "427b961 feat[sources]: croisement obligatoire des faits (≥2 sources de domaines indépendants)",
+        "630305e refactor[sources]: citations verbatim + sources éthiques (blacklist organismes à scandales)",
+        "e16d790 feat[hooks]: skill health-sourcing + hook source-check-post-tool (sourcing auto)",
+        "## android-capacitor...origin/android-capacitor",
+        "--- ahead of origin: 0 ---",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 26185
+  }
+}
