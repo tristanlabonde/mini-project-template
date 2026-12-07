@@ -1,0 +1,73 @@
+{
+  "seq": 1475,
+  "received_at": "2026-12-07T16:00:39.821519+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "6qGgKNyjS",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/skills/health-sourcing/SKILL.md",
+      "new_string": [
+        "## Citations verbatim obligatoires",
+        "",
+        "Les textes éducatifs affichés à l'utilisateur doivent être des **citations tirées",
+        "verbatim des sources**, pas des paraphrases de l'agent :",
+        "",
+        "- champ `quote` de `PHASE_INFO` : citation entre guillemets « … » ;",
+        "- si la source est en anglais et que `quote` est une traduction, remplir aussi",
+        "  `quoteOriginal` avec le **texte original anglais** (affiché sous la traduction) ;",
+        "- ne jamais inventer une citation : la recopier depuis la page de la source",
+        "  (vérifier le texte avec `open_url` / curl avant de la recopier).",
+        "",
+        "## Croisement obligatoire (≥ 2 sources indépendantes)",
+        "",
+        "**Aucun fait de santé ne peut être cité s'il n'est pas confirmé par au moins 2",
+        "sources de domaines différents** (ex. nhs.uk + ameli.fr, ou nhs.uk +",
+        "plannedparenthood.org). Une fois le croisement effectué, on a une liste",
+        "d'informations vérifiées par plusieurs sources fiables, et on cite l'une de ces",
+        "sources sur l'information vérifiée.",
+        "",
+        "Procédure :",
+        "",
+        "1. Extraire le fait exact depuis la 1ʳᵉ source (page lue, texte copié).",
+        "2. Chercher le **même fait** dans une 2ᵉ source d'un **autre domaine**",
+        "   (vérifier la page, pas seulement un extrait de moteur de recherche).",
+        "3. Dans `PHASE_INFO[phase]` : `verifiedBy = [source1, source2, ...]` (≥ 2 domaines",
+        "   distincts) et `citedSource = l'une des sources de verifiedBy` (celle dont la",
+        "   citation `quote` est affichée).",
+        "4. Afficher le croisement dans l'UI (footer « ✅ fait vérifié par croisement (N",
+        "   sources indépendantes) : … »).",
+        "5. Couvrir par un test : `verifiedBy.length >= 2`, au moins 2 domaines distincts,",
+        "   `citedSource ∈ verifiedBy`.",
+        "",
+        "Le hook `source-check-post-tool` compte les domaines des URLs présentes dans",
+        "chaque édition : < 2 domaines = rappel automatique de croisement."
+      ],
+      "old_string": [
+        "## Citations verbatim obligatoires",
+        "",
+        "Les textes éducatifs affichés à l'utilisateur doivent être des **citations tirées",
+        "verbatim des sources**, pas des paraphrases de l'agent :",
+        "",
+        "- champ `quote` de `PHASE_INFO` : citation entre guillemets « … » ;",
+        "- si la source est en anglais et que `quote` est une traduction, remplir aussi",
+        "  `quoteOriginal` avec le **texte original anglais** (affiché sous la traduction) ;",
+        "- ne jamais inventer une citation : la recopier depuis la page de la source",
+        "  (vérifier le texte avec `open_url` / curl avant de la recopier)."
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/skills/health-sourcing/SKILL.md",
+      "lines_changed": 34,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 1313
+  }
+}

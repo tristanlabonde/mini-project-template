@@ -1,0 +1,126 @@
+{
+  "seq": 1408,
+  "received_at": "2026-12-07T15:56:43.837151+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:202:iSTtlJyS4:0:tool:1",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:onsexprime.fr ovulation \"14 jours\" cycle"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "EATphWWp": {
+        "can_open": true,
+        "date": null,
+        "description": "Le saignement des règles provient de l’utérus : <strong>tous les 28 jours environ (un cycle)</strong>, si tu n’es pas enceinte, l’utérus se débarrasse du…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "Un des grands sujets de conversation au collège : les règles ! Tu te poses plein de questions. Comment ça va se passer ?",
+          "Le saignement des règles provient de l’utérus : tous les 28 jours environ (un cycle), si tu n’es pas enceinte, l’utérus se débarrasse du « nid » qu’il avait préparé en vue d’accueillir un éventuel embryon. Le sang évacué sort par le vagin. Il n’est pas sale et n’a pas d’odeur. ... Le plus souvent, les règles arrivent entre 11 et 14 ans, mais ça peut être plus tôt ou plus tard, ça dépend des personnes !",
+          "Les règles, c’est du sang qui coule tous les mois par le vagin. Et c’est normal ! L’utérus se prépare tous les mois à accueillir un ovule fécondé, c’est-à-dire un œuf. Pour cela, la paroi interne de l’utérus, appelée l’endomètre, s’épaissit.",
+          "Si la fécondation de l’ovule n’a pas lieu, la partie superficielle de la paroi est évacuée : ce sont les règles."
+        ],
+        "source": "brave",
+        "title": "SOS premières règles ! | Onsexprime",
+        "url": "https://www.onsexprime.fr/les-corps-et-leurs-changements/c-est-quoi-les-regles/sos-premieres-regles"
+      },
+      "USZQtbGA": {
+        "can_open": true,
+        "date": null,
+        "description": "Mais si tu prends une contraception d’urgence, alors il faut utiliser des préservatifs <strong>jusqu’à tes prochaines règles (14 jours maximum)</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "Pendant 7 jours. Pour éviter une grossesse, utilise des préservatifs pendant les 7 jours qui suivent ton oubli de pilule. Mais si tu prends une contraception d’urgence, alors il faut utiliser des préservatifs jusqu’à tes prochaines règles (14 jours maximum).",
+          "Cela risque d’arriver surtout si tu l’oublies, si tu vomis après l’avoir pris ou si tu la prends avec d’autres médicaments qui la rendent moins efficace. Si tu la prends tous les jours à la même heure, la pilule est un moyen de contraception efficace.",
+          "qu’il n’y a pas de risques de grossesse si tu as eu un rapport dans les 5 derniers jours avant l’oubli ;"
+        ],
+        "source": "brave",
+        "title": "Les réponses aux questions sur la contraception.",
+        "url": "https://www.onsexprime.fr/vos-questions/contraception"
+      },
+      "VgDT6ota": {
+        "can_open": true,
+        "date": null,
+        "description": "Mais si tu prends une contraception d’urgence, alors il faut utiliser des préservatifs <strong>jusqu’à tes prochaines règles (14 jours maximum)</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/cUF3P0fMAwDbDdoGAQFcyh12hH-Ist5WG6m9dN7GQ3o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTRmODExZmM2/YTFmZDY2ZmJkYjUw/YWViMmYzMTEzOTI3/OWEwYjk5MmJkNjY3/ZDAwMGE5ZmU0ODgy/NDE5YjVkNy9vbnNl/eHByaW1lLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "Un changement d’emploi du temps, la tête ailleurs, ou n’importe quelle autre raison… et tu as oublié de prendre ta pilule. C’est grave ? Comment faire ?",
+          "Pendant 7 jours. Pour éviter une grossesse, utilise des préservatifs pendant les 7 jours qui suivent ton oubli de pilule. Mais si tu prends une contraception d’urgence, alors il faut utiliser des préservatifs jusqu’à tes prochaines règles (14 jours maximum).",
+          "Si ça fait moins de 3 heures que tu as oublié ta pilule : prends-la tout de suite et poursuis ton traitement comme d’habitude, à la même heure avec la prochaine pilule. Peut-être que tu en avaleras deux dans la journée. C’est normal.",
+          "Prends la pilule oubliée et continue ta plaquette normalement. Mais attention, tu n’es plus protégée contre les grossesses pendant quelques jours. Si tu as des rapports, utilise un préservatif. En fonction de la marque et du type de ta pilule, suis les instructions de l’outil de questionsexualité.fr."
+        ],
+        "source": "brave",
+        "title": "J’ai oublié de prendre ma pilule, je fais quoi ? | Onsexprime",
+        "url": "https://onsexprime.fr/Sexe-sante/Que-faire-en-cas-d-urgence/J-ai-oublie-ma-pilule"
+      },
+      "h4ETOR6r": {
+        "can_open": true,
+        "date": null,
+        "description": "Chaque mois, ton corps se tient prêt pour une grossesse : tes ovaires libèrent un ovule : c’est l’<strong>ovulation</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "Comment fonctionne ton cycle ? Est-ce que tu peux tomber enceinte pendant tes règles ? Et si tu es un garçon, tu peux lire aussi pour t’informer ! Temps de lecture : 2 min ... À la puberté, tes hormones s’éveillent. Ton corps change. Chaque mois, ton corps se tient prêt pour une grossesse : tes ovaires libèrent un ovule : c’est l’ovulation.",
+          "Il existe des tests d’ovulation en pharmacie ou des méthodes pour « compter » les jours et deviner la date de l’ovulation. Mais ces tests sont faits pour les personnes qui souhaitent être enceintes et veulent augmenter leurs chances. Elle n’est pas assez précise et fiable comme méthode de contraception. ... Article contenant une vidéo.. ... Article contenant une vidéo.. C’est le premier jour de tes règles. On appelle « cycle menstruel » la période qui commence le premier jour de tes règles et qui se finit le jour avant les règles suivantes.",
+          "Elles sont liées au fait d’être enceinte ou non, mais comment ça marche ? Comment fonctionne ton cycle ? Est-ce que tu peux tomber enceinte pendant tes règles ?",
+          "Tu peux même tomber enceinte avant tes premières règles, car tes ovaires auront peut-être libéré un ovule. Heureusement, ton ovule ne va pas se féconder tout seul. Il faut qu’il rencontre des spermatozoïdes, et donc il faut un rapport sexuel. ... Oui ! C’est rare, mais c’est possible. Les spermatozoïdes peuvent survivre cinq jours."
+        ],
+        "source": "brave",
+        "title": "Comment ça marche les règles ? | Onsexprime",
+        "url": "https://www.onsexprime.fr/les-corps-et-leurs-changements/c-est-quoi-les-regles/comment-ca-marche-les-regles"
+      },
+      "kTfoFkz1": {
+        "can_open": true,
+        "date": null,
+        "description": "La testostérone, elle, permet le développement des os, des muscles et de la pilosité. Ces trois hormones régulent aussi le <strong>cycle</strong> menstruel.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "Signaler à ton organisme ce qu’il doit faire pour transformer ton corps d’enfant en corps d’adulte capable d’avoir des enfants (si un jour tu le souhaites !). Les ovaires fabriquent des œstrogènes, de la progestérone et aussi de la testostérone. Ce sont les œstrogènes qui participent au développement de la poitrine et au changement des organes génitaux. La progestérone a un rôle important dans la régulation des règles. La testostérone, elle, permet le développement des os, des muscles et de la pilosité. Ces trois hormones régulent aussi le cycle menstruel.",
+          "Un jour, ces traces ne sont pas blanches, mais brunes, puis rouges. Elles contiennent du sang. Ce sont les premières règles qui s’écoulent de ton ton vagin. Avec le temps, les règles vont revenir environ tous les mois. Au début, le cycle n’est pas toujours régulier.",
+          "À l’adolescence, les lèvres internes s’épaississent. La croissance des lèvres internes ne se fait pas à la même vitesse de chaque côté, ni à la même vitesse que le développement des lèvres externes. Les poils commencent à apparaître, et elles peuvent changer de couleur pendant le cycle."
+        ],
+        "source": "brave",
+        "title": "Puberté : un corps avec un vagin et une vulve - Onsexprime",
+        "url": "https://www.onsexprime.fr/les-corps-et-leurs-changements/qu-est-ce-qu-il-se-passe-a-la-puberte/puberte-la-revolution/puberte-un-corps-avec-un-vagin-et-une-vulve"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 51802
+  }
+}

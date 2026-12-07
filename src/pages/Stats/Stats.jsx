@@ -146,8 +146,17 @@ function Stats() {
                   )}
                 </blockquote>
                 <footer className="phase-education-sources">
-                  📖 Source{info.sources.length > 1 ? 's' : ''} :{' '}
-                  {info.sources.map((s, i) => (
+                  📖 Citation :{' '}
+                  <a
+                    href={info.citedSource.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {info.citedSource.name}
+                  </a>
+                  {' '}· ✅ fait vérifié par croisement ({info.verifiedBy.length}{' '}
+                  source{info.verifiedBy.length > 1 ? 's' : ''} indépendantes) :{' '}
+                  {info.verifiedBy.map((s, i) => (
                     <span key={s.url}>
                       {i > 0 ? ', ' : ''}
                       <a href={s.url} target="_blank" rel="noopener noreferrer">

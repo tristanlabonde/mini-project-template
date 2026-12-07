@@ -1,0 +1,38 @@
+{
+  "seq": 1394,
+  "received_at": "2026-12-07T15:51:54.755692+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-56e1fa1be2fda9d678f405fb3bbf9a41",
+    "response_text": [
+      "Fait et pushé (`630305e`). Récap :",
+      "",
+      "## Descriptions → vraies citations",
+      "Chaque phase de la page **Statistiques** affiche maintenant une **citation verbatim** (bloc italique avec bordure de couleur de phase), extraite réellement des pages des sources — pas une paraphrase de ma part :",
+      "",
+      "| Phase | Citation | Source |",
+      "|---|---|---|",
+      "| Menstruation | « Phénomène naturel, les règles correspondent à un écoulement sanguin venant de l'utérus… » | Ameli.fr (verbatim FR) |",
+      "| Folliculaire | « À chaque cycle, la hausse du taux d'œstrogènes fait que l'ovaire développe et libère un ovule… » | NHS — texte original anglais affiché dessous |",
+      "| Ovulation | « …environ 14 jours avant le début des règles suivantes… » | NHS — texte original anglais affiché dessous |",
+      "| Lutéale | « La durée de la phase lutéale… généralement comprise entre 12 et 16 jours. » | Ameli.fr (verbatim FR) |",
+      "| Prémenstruelle | « Le SPM désigne les symptômes que certaines femmes peuvent ressentir dans les semaines précédant leurs règles… » | NHS — texte original anglais affiché dessous |",
+      "",
+      "Quand la source est anglaise, le **texte original** est affiché sous la traduction (`quoteOriginal`) pour transparence. J’ai fetché chaque page (NHS ×4, Ameli ×3, Onsexprime) et copié les phrases telles quelles.",
+      "",
+      "## Règle « sources éthiques » codée dans les mécanismes automatiques",
+      "- **Manuel MSD retiré** : Merck & Co. = affaire Vioxx (retrait mondial 2004, condamnation ~4,85 Md$ en 2007). Nouvelle constante `BLOCKED_SOURCE_DOMAINS` (`msdmanuals.com`, `merck.com`, `purduepharma.com`) dans `src/constants/cycle.js` = **source unique** de la blacklist.",
+      "- **Hook `source-check`** : il lit `BLOCKED_SOURCE_DOMAINS` et bloque **toute URL** d’un domaine blacklisté (même sans texte médical autour) avec un rappel 🚫 — testé : domaine seul → bloqué, santé+MSD → bloqué, santé+NHS → OK.",
+      "- **Skill `health-sourcing`** : deux nouvelles règles — « sources éthiques » (institutions publiques indépendantes uniquement : NHS, Ameli, Santé publique France, INSERM) et « citations verbatim obligatoires » (jamais de paraphrase, `quoteOriginal` requis si traduction).",
+      "- **Tests** : chaque phase doit avoir une `quote` entre « … », plus de champ `info`/`longDescription`, et aucune URL ne peut venir d’un domaine blacklisté → **94/94 tests OK**, build OK, vérifié par screenshot (`devlog/screenshots/2026-12-07T15-51-33-stats-quotes.png`).",
+      "",
+      "`Ctrl+Maj+R` sur `http://localhost:5173/stats` pour voir le rendu."
+    ]
+  }
+}

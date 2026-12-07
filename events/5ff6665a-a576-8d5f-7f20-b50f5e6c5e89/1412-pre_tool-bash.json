@@ -1,0 +1,18 @@
+{
+  "seq": 1412,
+  "received_at": "2026-12-07T15:56:52.790679+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Gpvbnz9np",
+    "tool_input": {
+      "timeout": 120,
+      "command": "grep -n -i -B2 -A4 \"ovulation\\|14 jours\\|jour 14\" /tmp/src/ameliRegles.md | head -30; echo \"=== onsexprime galère (SPM?) ===\"; grep -n -i -B1 -A3 \"avant les règles\\|humeur\\|irritab\\|mal au ventre\\|SPM\" /tmp/src/onsexprime.md | head -20"
+    }
+  }
+}

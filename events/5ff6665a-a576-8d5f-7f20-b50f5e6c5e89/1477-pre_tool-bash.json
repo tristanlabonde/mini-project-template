@@ -1,0 +1,22 @@
+{
+  "seq": 1477,
+  "received_at": "2026-12-07T16:00:44.839170+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ztpAEIua7",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && echo \"hook OK\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -2 && \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>Ovulation 14 jours avant les règles — source: https://www.nhs.uk/conditions/periods/</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[1 domaine -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>Ovulation 14 jours avant — NHS https://www.nhs.uk/x + Planned Parenthood https://www.plannedparenthood.org/y</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[2 domaines -> exit $?]\""
+      ]
+    }
+  }
+}

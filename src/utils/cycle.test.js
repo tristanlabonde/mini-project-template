@@ -616,6 +616,21 @@ describe('constantes — sourcing du contenu éducatif', () => {
     }
   });
 
+  it('chaque citation est CROISÉE : verifiedBy >= 2 sources de domaines différents, citedSource inclus', () => {
+    const domain = (u) => u.replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0];
+    for (const phase of Object.values(CYCLE_PHASES)) {
+      const info = PHASE_INFO[phase];
+      ok(Array.isArray(info.verifiedBy) && info.verifiedBy.length >= 2, `phase ${phase}: verifiedBy doit contenir au moins 2 sources`);
+      const domains = new Set(info.verifiedBy.map((s) => domain(s.url)));
+      ok(domains.size >= 2, `phase ${phase}: verifiedBy pas assez indépendant (domaines: ${[...domains].join(', ')})`);
+      ok(info.citedSource && info.verifiedBy.some((s) => s.url === info.citedSource.url), `phase ${phase}: citedSource doit être dans verifiedBy`);
+      ok(info.sources.some((s) => s.url === info.citedSource.url), `phase ${phase}: citedSource doit être dans sources`);
+      for (const s of info.verifiedBy) {
+        ok(/^https:\/\/[^\s]+$/.test(s.url), `verifiedBy URL invalide pour ${phase}: ${s.url}`);
+      }
+    }
+  });
+
   it('aucune source ne provient d\'un domaine blacklisté (organismes à scandales)', () => {
     ok(Array.isArray(BLOCKED_SOURCE_DOMAINS) && BLOCKED_SOURCE_DOMAINS.length > 0, 'BLOCKED_SOURCE_DOMAINS vide');
     const urls = [

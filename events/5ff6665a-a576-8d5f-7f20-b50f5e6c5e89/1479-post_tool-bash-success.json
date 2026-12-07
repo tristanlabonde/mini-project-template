@@ -1,0 +1,47 @@
+{
+  "seq": 1479,
+  "received_at": "2026-12-07T16:00:56.170226+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ztpAEIua7",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && echo \"hook OK\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -2 && \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>Ovulation 14 jours avant les règles — source: https://www.nhs.uk/conditions/periods/</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[1 domaine -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>Ovulation 14 jours avant — NHS https://www.nhs.uk/x + Planned Parenthood https://www.plannedparenthood.org/y</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[2 domaines -> exit $?]\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && echo \"hook OK\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -2 && \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>Ovulation 14 jours avant les règles — source: https://www.nhs.uk/conditions/periods/</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[1 domaine -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>Ovulation 14 jours avant — NHS https://www.nhs.uk/x + Planned Parenthood https://www.plannedparenthood.org/y</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[2 domaines -> exit $?]\""
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "hook OK",
+        "# pass 95",
+        "# fail 0",
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-B8Uh6dfi.js   \u001b[39m\u001b[1m\u001b[2m233.37 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip: 73.74 kB\u001b[22m",
+        "\u001b[32m✓ built in 1.51s\u001b[39m",
+        "⚠️ Contenu de santé dans `src/pages/Stats/Stats.jsx` (termes: 14 jours avant, ovulation) avec 1 source(s) (domaines: nhs.uk). RÈGLE DE CROISEMENT (skill `health-sourcing`) : un fait ne peut être cité que s'il est confirmé par AU MOINS 2 sources de domaines différents, hors BLOCKED_SOURCE_DOMAINS, URLs vérifiées HTTP 200. Enregistre-les dans `verifiedBy` (src/constants/cycle.js), cite l'une d'elles via `citedSource`, affiche le croisement dans l'UI et couvre par un test (src/utils/cycle.test.js).",
+        "[1 domaine -> exit 0]",
+        "[2 domaines -> exit 0]",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 11259
+  }
+}

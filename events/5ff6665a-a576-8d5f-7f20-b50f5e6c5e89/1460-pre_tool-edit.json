@@ -1,0 +1,43 @@
+{
+  "seq": 1460,
+  "received_at": "2026-12-07T15:59:23.986578+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "klR4T3OCt",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/constants/cycle.js",
+      "old_string": [
+        "  onsexprime: {",
+        "    name: 'Onsexprime.fr (édité par Santé publique France) — Règles et pertes blanches',",
+        "    url: 'https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html',",
+        "  },",
+        "};"
+      ],
+      "new_string": [
+        "  onsexprime: {",
+        "    name: 'Onsexprime.fr (édité par Santé publique France) — Règles et pertes blanches',",
+        "    url: 'https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html',",
+        "  },",
+        "  onsexprimeGalere: {",
+        "    name: 'Onsexprime.fr — « Les règles c\\u2019est galère » (SPM, signaux avant les règles)',",
+        "    url: 'https://www.onsexprime.fr/les-corps-et-leurs-changements/c-est-quoi-les-regles/les-regles-c-est-galere-je-fais-comment',",
+        "  },",
+        "  ppMenstruation: {",
+        "    name: 'Planned Parenthood — What is menstruation? (ovulation ~14 jours avant les règles)',",
+        "    url: 'https://www.plannedparenthood.org/learn/health-and-wellness/menstruation',",
+        "  },",
+        "  womenshealth: {",
+        "    name: 'Office on Women\\u2019s Health (USA, .gov) — Your menstrual cycle & ovulation',",
+        "    url: 'https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle',",
+        "  },",
+        "};"
+      ]
+    }
+  }
+}

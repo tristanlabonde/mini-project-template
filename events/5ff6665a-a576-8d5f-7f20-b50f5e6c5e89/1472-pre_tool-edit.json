@@ -1,0 +1,26 @@
+{
+  "seq": 1472,
+  "received_at": "2026-12-07T16:00:38.426839+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "QaUPUQNSF",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/skills/health-sourcing/SKILL.md",
+      "old_string": [
+        "- ❌ Inventer un chiffre, une durée ou un pourcentage sans source.",
+        "- ❌ Paraphraser au lieu de citer : le texte affiché doit être une citation verbatim (`quote` + `quoteOriginal` si traduction)."
+      ],
+      "new_string": [
+        "- ❌ Inventer un chiffre, une durée ou un pourcentage sans source.",
+        "- ❌ Citer un fait non croisé : il faut ≥ 2 sources de domaines différents dans `verifiedBy` avant de choisir `citedSource`.",
+        "- ❌ Paraphraser au lieu de citer : le texte affiché doit être une citation verbatim (`quote` + `quoteOriginal` si traduction)."
+      ]
+    }
+  }
+}

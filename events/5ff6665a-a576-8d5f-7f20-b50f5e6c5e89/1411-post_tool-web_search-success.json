@@ -1,0 +1,121 @@
+{
+  "seq": 1411,
+  "received_at": "2026-12-07T15:56:46.673226+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:202:iSTtlJyS4:0:tool:4",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:santepubliquefrance.fr ovulation 14 jours règles cycle"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "2s8pUBgJ": {
+        "can_open": true,
+        "date": null,
+        "description": "des règles à la veille du 1er jour des règles · suivantes. · <strong>Le cycle dure en moyenne 28 jours</strong>, mais sa durée varie d’une femme à l’autre.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "des règles à la veille du 1er jour des règles · suivantes. Le cycle dure en moyenne 28 jours, mais sa durée varie d’une femme à l’autre. • Glaire cervicale : liquide visqueux sécrété · par les cellules du col de l’utérus. En période · d’ovulation, la glaire permet d’aider les ·",
+          "d’urgence et protéger vos rapports pendant quelques jours."
+        ],
+        "source": "brave",
+        "title": "Découvrez tous les modes de contraception",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006532.pdf"
+      },
+      "CMvXkaZM": {
+        "can_open": true,
+        "date": null,
+        "description": "« Donc on n’a pas mis de préservatif… C’est quand l’ovulation ? Ha, <strong>le 14e jour</strong>… La nuit avec Jean c’était il y a 3 jours. Donc 22, 23… mes règles c’est lundi… Donc ça risque rien, si ?",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/TdN0dhflZzIxCDp6BtY1iALiCfSG5FKSpftLsh87PD0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzFlZDgyZTc3/MWE0YTI4YzI0Yjdi/OTM1ZDI4ZjkyZGMz/ZWY0YmFkNTMxMGUz/MDJhNGIwZjBkYzE4/Y2QzYzEyMS9pbnBl/cy5zYW50ZXB1Ymxp/cXVlZnJhbmNlLmZy/Lw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [],
+        "source": "brave",
+        "title": "Spot Absence de contraception",
+        "url": "http://inpes.santepubliquefrance.fr/audio_video/2012/06-contraception/radio/textes/absence-contraception.html"
+      },
+      "EtfdrHOb": {
+        "can_open": true,
+        "date": null,
+        "description": "Souvent, les règles arrivent entre 11 et 14 ans. Ça peut être plus tôt ou plus tard. En général, <strong>elles arrivent tous les 23 à 42 jours</strong>. On appelle cela un cycle.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "En général, elles arrivent tous les 23 à 42 jours. On appelle cela un cycle. ... Tu peux garder une serviette dans ton sac pour avoir une protection la première fois que tu auras tes règles. Tu peux en trouver gratuitement au collège (voir p. 16). Et il n’y a aucune honte à demander à une amie, ou même à une adulte, si elle peut te dépanner. Souvent, les règles arrivent entre 11 et 14 ans.",
+          "La quantité varie en fonction de chaque personne : certaines peuvent en retrouver tous les jours dans leurs sous-vêtements. Ces pertes sont normales. Leur texture et leur couleur évoluent au fil de ton cycle. En revanche, si elles changent de couleur à un moment ou se mettent à sentir mauvais, ça peut être le signe d’un problème de santé. Tu peux en discuter avec un-e médecin ou un-e sage-femme. ... Les règles, ou menstruations, on a l’impression que c’est du sang qui coule par le vagin.",
+          "Puis, un jour, elles deviendront marron. C’est le signe que les règles démarrent. Au début, les cycles, et donc les règles, ne sont pas très réguliers. Ensuite, on apprend à reconnaître les signes propres à chacune : les seins qui gonflent, des crampes dans le bas du ventre, une peau un peu plus grasse… · Ça dépend. Avoir un peu mal en bas du ventre pendant les règles, c’est fréquent.",
+          "L’ouverture entre les lèvres est l’entrée du vagin par où sortent les pertes blanches et les règles. Entre l’entrée · du vagin et le gland du clitoris, il y a le méat urinaire. C’est ... Dans le bas de ton ventre, il y a les ovaires, les trompes de Fallope et l’utérus. Les ovaires, c’est là où sont produits les ovules et certaines hormones."
+        ],
+        "source": "brave",
+        "title": "Brochure Questions d'ados 11-14 ans",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006332.pdf"
+      },
+      "cJn8VhF4": {
+        "can_open": true,
+        "date": null,
+        "description": "En général, elles <strong>arrivent tous les 23 à 42 jours</strong>. On appelle cela un cycle. Souvent, les règles arrivent entre 11 et 14 ans.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/QXbyqTif9-gfnT5BJba4x4IvRaBqw5NJ-I3EbwmHs8U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGM5ZTExM2Zl/MzNhY2QwZjljZWI2/YTE1MDlmMTI1N2Rm/ZDRhZjAzOGIyYTBk/MTRhZjA2Njk1NjMy/MzZmNzc1Mi9pbnZz/LnNhbnRlcHVibGlx/dWVmcmFuY2UuZnIv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "Puis, un jour, elles deviendront marron. C’est le signe que les règles démarrent. Au début, les cycles, et donc les règles, ne sont pas très réguliers. Ensuite, on · apprend à reconnaître les signes propres à chacune : les seins qui gonflent, des crampes dans le bas du ventre, ... Ça dépend. Avoir un peu mal en bas du ventre pendant · les règles, c’est fréquent.",
+          "premières règles. C’est le moment des premières ovulations.",
+          "si tu as besoin de mentionner que tu as tes règles,",
+          "vas-y ! En parler aide à lever les tabous autour des règles."
+        ],
+        "source": "brave",
+        "title": "PRIME ON .fr Questions d’ados 11-14 ans",
+        "url": "https://invs.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006332.pdf"
+      },
+      "fd2g7l1n": {
+        "can_open": true,
+        "date": null,
+        "description": "La période d’incubation est de 10 à 21 jours, avec <strong>une moyenne de 14 jours</strong>. La varicelle est une maladie virale très contagieuse provoquée par un herpès virus (VZV).",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/DXM5Wx-hKhjq_Q_Iiv-IAv0pdRoFxdEHWsBZZmEBFjQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyOGMzMjdk/OGE2NzE1ZWU2YmNl/M2VmYzE5M2IxZDMw/Mjk4MDdlNGFmM2E3/MWQyNGFkNjY1MTMz/YjJkOTBmNS93d3cu/c2FudGVwdWJsaXF1/ZWZyYW5jZS5mci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "La période d’incubation est de 10 à 21 jours, avec une moyenne de 14 jours.",
+          "La guérison de la varicelle est en règle générale spontanée en 10 à 15 jours sur un terrain immunocompétent.",
+          "Les premiers signes cliniques sont donc une fièvre modérée jusqu’à 38°C et une éruption maculopapulaire puis vésiculaire et prurigineuse. Les vésicules sèchent en quelques jours et se transforment en croûte qui tombe au bout d’une semaine. L’éruption peut survenir en plusieurs vagues (1 à 7 jours), des lésions de types différents cohabitent (papule/vésicule/croûte).",
+          "La prophylaxie vaccinale est une vaccination post-exposition (Varilrix® ou Varivax®) dans les 3 jours suivant l’exposition à un patient avec éruption, pour les personnes de 18 ans ou plus, immunocompétentes et sans antécédent de varicelle (ou dont l’histoire est douteuse).Un contrôle sérologique préalable à la vaccination peut (ou doit selon les circonstances) être effectué."
+        ],
+        "source": "brave",
+        "title": "La maladie | Santé publique France",
+        "url": "https://www.santepubliquefrance.fr/varicelle/la-maladie"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 54552
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "seq": 1428,
+  "received_at": "2026-12-07T15:57:30.168558+00:00",
+  "hook_event_name": "notification",
+  "event": {
+    "hook_event_name": "notification",
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "notification_type": "approval_requested",
+    "message": "Vibe needs your approval to run connector_web_search.open_url",
+    "agent_name": "default",
+    "tool_name": "connector_web_search.open_url"
+  }
+}

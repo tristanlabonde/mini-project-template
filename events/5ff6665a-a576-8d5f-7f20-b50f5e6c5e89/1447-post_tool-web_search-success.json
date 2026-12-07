@@ -1,0 +1,127 @@
+{
+  "seq": 1447,
+  "received_at": "2026-12-07T15:58:20.052630+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:218:nIawhE5dC:0:tool:2",
+    "tool_input": {
+      "limit": 5,
+      "query": "womenshealth.gov ovulation \"14 days before your next period\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "7UaguQBE": {
+        "can_open": true,
+        "date": null,
+        "description": "Track your menstrual cycle: Keep track of your cycle on paper or an app for several months. <strong>Most people ovulate 14 days before their</strong>…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/CNrrQ47AWGpz_n5OYJHUWAd6agpKoeGp5kM1J0wDOl8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNjQ3MjMwMDE4/MzFjOWFlMmU3ZGYz/Yzc3ZDYyNDhkNDUy/ZDNkOGFiZTE5NTEx/MTY0Y2FiZDM0MTVm/M2Q1NWE5Ny9teS5j/bGV2ZWxhbmRjbGlu/aWMub3JnLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://assets.clevelandclinic.org/transform/1bc1ff31-3cbc-4976-9ddf-9bc85e0877eb/Cleveland-Clinic-Logo-Web"
+        },
+        "rank": 3,
+        "snippets": [
+          "Ovulation is when your ovary releases an egg. Learn when it happens and what the signs are.",
+          "Ovulation is a phase in your menstrual cycle when your ovary releases an egg. The egg travels down your fallopian tube, where it can be fertilized by sperm. This can start a pregnancy. On average, this happens on day 14 of a 28-day menstrual cycle (remember that day 1 is the first day of your period).",
+          "It takes only a few seconds for your ovary to release the egg. An egg survives about 12 to 24 hours after ovulation before your body reabsorbs it. But signs and symptoms can happen for days before you ovulate. It happens about 14 days after your period begins (if you have a 28-day cycle).",
+          "A “normal” cycle is anything between 21 and 35 days, so this means ovulation is unique to you. In general, it happens about halfway through your cycle. You may find it helpful to track your menstrual cycle using an app on your phone or a calendar. Pinpointing ovulation can be tricky. There are several ways you can track your cycle and estimate when you should ovulate. ... Track your menstrual cycle: Keep track of your cycle on paper or an app for several months. Most people ovulate 14 days before their periods begin."
+        ],
+        "source": "brave",
+        "title": "Ovulation: Calculating, Process, Pain & Other Symptoms",
+        "url": "https://my.clevelandclinic.org/health/articles/23439-ovulation"
+      },
+      "Z9wUnJYD": {
+        "can_open": true,
+        "date": null,
+        "description": "Each woman’s cycle length may be different, and the <strong>time between ovulation and when the next period starts can be anywhere from one week (7 days) to more than 2 weeks (19 days).4</strong>",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9mk3PIUxRbWzgfSyEM4tpB-Ojw1jqjaBrk4mzbxUcu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2Y2Yzg0NzYz/MjgzOGJhY2NiZDgz/MmZjMGM4N2ZlNWU5/YTU3MGI2OWY2ZmFh/NTljNDhlZjQ0YTEy/OGFiZDUxNC93b21l/bnNoZWFsdGguZ292/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "A menstrual cycle begins with the first day of your period, or menstruation [MEN-stroo-AY-shuhn] and starts over again when the next period begins. Throughout a monthly menstrual cycle, your body makes different amounts of chemicals called hormones to prepare for pregnancy.",
+          "Your periods are still “regular” if they usually come every 24 to 38 days.3 This means that the time from the first day of your last period up to the start of your next period is at least 24 days but not more than 38 days. Some women’s periods are so regular that they can predict the day and time that their periods will start. Other women are regular but can only predict the start of their period within a few days. Ovulation is when the ovary releases an egg so it can be fertilized by a sperm in order to make a baby.",
+          "A man’s sperm can live for 3 to 5 days in a woman’s reproductive organs, but a woman’s egg lives for just 12 to 24 hours after ovulation. Each woman’s cycle length may be different, and the time between ovulation and when the next period starts can be anywhere from one week (7 days) to more than 2 weeks (19 days).4",
+          "Talk to your doctor or nurse if you have menstrual cycles that are longer than 38 days or shorter than 24 days, or if you are worried about your menstrual cycle. If your periods are regular, tracking them will help you know when you ovulate, when you are most likely to get pregnant, and when to expect your next period to start."
+        ],
+        "source": "brave",
+        "title": "Your menstrual cycle | Office on Women's Health",
+        "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle"
+      },
+      "ujN8jUpQ": {
+        "can_open": true,
+        "date": null,
+        "description": "Your estimated ovulation date is: <strong>You are most likely to get pregnant if you have sex without birth control a few days before your ovulation date</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9mk3PIUxRbWzgfSyEM4tpB-Ojw1jqjaBrk4mzbxUcu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2Y2Yzg0NzYz/MjgzOGJhY2NiZDgz/MmZjMGM4N2ZlNWU5/YTU3MGI2OWY2ZmFh/NTljNDhlZjQ0YTEy/OGFiZDUxNC93b21l/bnNoZWFsdGguZ292/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "You are most likely to get pregnant if you have sex without birth control a few days before your ovulation date.",
+          "Knowing the days you are most likely to be fertile can increase your chance of getting pregnant. The typical menstrual cycle is 28 days long, but each woman is different. There are about 6 days during each menstrual cycle when you can get pregnant. This is called your fertile window.",
+          "Use the calculator to see which days you are most likely to be fertile.",
+          "Official websites use .gov A .gov website belongs to an official government organization in the United States."
+        ],
+        "source": "brave",
+        "title": "Ovulation calculator | Office on Women's Health",
+        "url": "https://womenshealth.gov/ovulation-calculator"
+      },
+      "wyG7OC5g": {
+        "can_open": true,
+        "date": null,
+        "description": "After ovulation, every woman (unless she has a health problem that affects her periods or becomes pregnant) <strong>will have a period within 14 to 16 days</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9mk3PIUxRbWzgfSyEM4tpB-Ojw1jqjaBrk4mzbxUcu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2Y2Yzg0NzYz/MjgzOGJhY2NiZDgz/MmZjMGM4N2ZlNWU5/YTU3MGI2OWY2ZmFh/NTljNDhlZjQ0YTEy/OGFiZDUxNC93b21l/bnNoZWFsdGguZ292/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "The amount of time before ovulation occurs is different in every woman and even can be different from month to month in the same woman, varying from 13 to 20 days long. Learning about this part of the cycle is important because it is when ovulation and pregnancy can occur. After ovulation, every woman (unless she has a health problem that affects her periods or becomes pregnant) will have a period within 14 to 16 days.",
+          "The rise in temperature doesn't show exactly when the egg is released. But almost all women have ovulated within three days after their temperatures spike. Body temperature stays at the higher level until your period starts.",
+          "Take this new number and count ahead that many days from the first day of your next period. Draw an X through this date on your calendar. The time between the two Xs is your most fertile window. This method always should be used along with other fertility awareness methods, especially if your cycles are not always the same length. Cervical mucus method (also known as the ovulation method) – This involves being aware of the changes in your cervical mucus throughout the month.",
+          "The hormones that control the menstrual cycle also change the kind and amount of mucus you have before and during ovulation. Right after your period, there are usually a few days when there is no mucus present or \"dry days.\" As the egg starts to mature, mucus increases in the vagina, appears at the vaginal opening, and is white or yellow and cloudy and sticky."
+        ],
+        "source": "brave",
+        "title": "Trying to conceive | Office on Women's Health",
+        "url": "https://womenshealth.gov/pregnancy/you-get-pregnant/trying-conceive"
+      },
+      "zgeqHGpa": {
+        "can_open": true,
+        "date": null,
+        "description": "Around Day <strong>14</strong> (in a 28-day cycle), hormones cause the mature follicle to burst and release an egg from the ovary, a process called <strong>ovulation</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/9mk3PIUxRbWzgfSyEM4tpB-Ojw1jqjaBrk4mzbxUcu0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2Y2Yzg0NzYz/MjgzOGJhY2NiZDgz/MmZjMGM4N2ZlNWU5/YTU3MGI2OWY2ZmFh/NTljNDhlZjQ0YTEy/OGFiZDUxNC93b21l/bnNoZWFsdGguZ292/Lw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [
+          "Day 1 starts with the first day of your period. This occurs after hormone levels drop at the end of the previous cycle, signaling blood and tissues lining the uterus (womb) to break down and shed from the body. Bleeding lasts about 5 days. Usually by Day 7, bleeding has stopped. Leading up to this time, hormones cause fluid-filled pockets called follicles to develop on the ovaries. Each follicle contains an egg. Between Day 7 and 14, one follicle will continue to develop and reach maturity.",
+          "Official websites use .gov A .gov website belongs to an official government organization in the United States.",
+          "Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website."
+        ],
+        "source": "brave",
+        "title": "The menstrual cycle | Office on Women's Health",
+        "url": "https://womenshealth.gov/pregnancy/menstrual-cycle"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 5144
+  }
+}

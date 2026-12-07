@@ -49,6 +49,30 @@ verbatim des sources**, pas des paraphrases de l'agent :
 - ne jamais inventer une citation : la recopier depuis la page de la source
   (vérifier le texte avec `open_url` / curl avant de la recopier).
 
+## Croisement obligatoire (≥ 2 sources indépendantes)
+
+**Aucun fait de santé ne peut être cité s'il n'est pas confirmé par au moins 2
+sources de domaines différents** (ex. nhs.uk + ameli.fr, ou nhs.uk +
+plannedparenthood.org). Une fois le croisement effectué, on a une liste
+d'informations vérifiées par plusieurs sources fiables, et on cite l'une de ces
+sources sur l'information vérifiée.
+
+Procédure :
+
+1. Extraire le fait exact depuis la 1ʳᵉ source (page lue, texte copié).
+2. Chercher le **même fait** dans une 2ᵉ source d'un **autre domaine**
+   (vérifier la page, pas seulement un extrait de moteur de recherche).
+3. Dans `PHASE_INFO[phase]` : `verifiedBy = [source1, source2, ...]` (≥ 2 domaines
+   distincts) et `citedSource = l'une des sources de verifiedBy` (celle dont la
+   citation `quote` est affichée).
+4. Afficher le croisement dans l'UI (footer « ✅ fait vérifié par croisement (N
+   sources indépendantes) : … »).
+5. Couvrir par un test : `verifiedBy.length >= 2`, au moins 2 domaines distincts,
+   `citedSource ∈ verifiedBy`.
+
+Le hook `source-check-post-tool` compte les domaines des URLs présentes dans
+chaque édition : < 2 domaines = rappel automatique de croisement.
+
 ## Checklist à chaque ajout / modification de contenu éducatif
 
 1. Identifier l'affirmation factuelle (durée, fenêtre fertile, symptôme, mécanisme hormonal…).
@@ -65,6 +89,7 @@ verbatim des sources**, pas des paraphrases de l'agent :
 ## Anti-patterns interdits
 
 - ❌ Inventer un chiffre, une durée ou un pourcentage sans source.
+- ❌ Citer un fait non croisé : il faut ≥ 2 sources de domaines différents dans `verifiedBy` avant de choisir `citedSource`.
 - ❌ Paraphraser au lieu de citer : le texte affiché doit être une citation verbatim (`quote` + `quoteOriginal` si traduction).
 - ❌ Utiliser un domaine de `BLOCKED_SOURCE_DOMAINS` (organisme à scandale, ex. Merck/Manuel MSD).
 - ❌ Réutiliser une URL sans l'avoir re-vérifiée (les pages changent, des 404 apparaissent).

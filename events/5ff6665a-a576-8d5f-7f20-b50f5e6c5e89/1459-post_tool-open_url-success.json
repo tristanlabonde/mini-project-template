@@ -1,0 +1,28 @@
+{
+  "seq": 1459,
+  "received_at": "2026-12-07T15:59:02.827040+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.open_url",
+    "tool_call_id": "typescript:223:wC8lKUfza:0:tool:1",
+    "tool_input": {
+      "url": "https://www.plannedparenthood.org/blog/when-in-my-menstrual-cycle-am-i-most-likely-to-get-pregnant"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "can_open": false,
+      "content": "This page could not be read: the site does not allow automated access or returned no readable content. Do not retry this URL, and do not try to get this page through mirrors, archives, caches or proxies; if you can't continue your task without this page's content, inform the user it could not be opened.",
+      "date": null,
+      "description": null,
+      "title": null,
+      "url": "https://www.plannedparenthood.org/blog/when-in-my-menstrual-cycle-am-i-most-likely-to-get-pregnant"
+    },
+    "tool_error": null,
+    "duration_ms": 4277
+  }
+}

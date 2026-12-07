@@ -1,0 +1,127 @@
+{
+  "seq": 1406,
+  "received_at": "2026-12-07T15:56:43.194464+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:202:iSTtlJyS4:0:tool:0",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:ameli.fr ovulation \"14 jours\" avant les règles"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "UDgac3hk": {
+        "can_open": true,
+        "date": null,
+        "description": "La phase lutéale est la période située entre l’<strong>ovulation</strong> et l’apparition des <strong>règles</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "Parfois, des douleurs abdominales surviennent, avant ou pendant les jours de règles. ... Les règles sont un écoulement sanguin provenant de la muqueuse (paroi interne) de l’utérus. Chaque mois, au cours du cycle menstruel, la muqueuse s’épaissit, pour accueillir un ovule fécondé.",
+          "Si l’ovule n’est pas fécondé, il ne s’implante pas dans l'utérus. Le corps jaune s'atrophie et le taux de progestérone diminue brutalement dans un contexte de faible production d'œstrogènes. En conséquence, la couche superficielle de la muqueuse utérine se détache et s’élimine. Ce sont les règles qui signent le début du cycle suivant. La durée d’un cycle, en moyenne de 28 jours, varie selon les femmes de 23 à 35 jours.",
+          "Ce phénomène naturel prépare une éventuelle grossesse. Cependant, s’il n’y pas eu fécondation d’un ovule par un spermatozoïde, la couche superficielle de la muqueuse utérine se détache et est éliminée par le vagin : ce sont les règles."
+        ],
+        "source": "brave",
+        "title": "Informations et conseils sur les règles ou menstruations | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles"
+      },
+      "WxWqdh8U": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Vers le 14eme jour du cycle, l&#x27;ovulation se produit libérant un ovule</strong> dans l&#x27;une des deux trompes utérines (trompes de Fallope).",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "Le corps des femmes est réglé selon un cycle menstruel dont la durée est en moyenne de 28 jours mais peut varier de 23 à 35 jours. Ce cycle est composé de 2 phases séparées par l’ovulation : De la fin des règles (ou menstruations) jusqu’à l'ovulation, l'utérus se prépare à accueillir un ovule fécondé. Pour cela, sa paroi interne (muqueuse) s'épaissit. C'est la phase folliculaire. Vers le 14eme jour du cycle, l'ovulation se produit libérant un ovule dans l'une des deux trompes utérines (trompes de Fallope).",
+          "La contraception d’urgence (pilule du lendemain ou pose d'un stérilet en cuivre) est à utiliser dans les 3 à 5 jours après un rapport sexuel non protégé.",
+          "Il est recommandé de mettre en œuvre ces méthodes dans les 5 jours qui suivent ce rapport, mais plus elles sont utilisées tôt, plus elles sont efficaces. Deux méthodes sont possibles et ont un mécanisme d'action différent : Les pilules hormonales contraceptives d’urgence ou « pilules du lendemain» qui permettent de bloquer ou de retarder l’ovulation.",
+          "Même chez les femmes dont le cycle est régulier, la date d’ovulation ne peut pas se calculer précisément. En effet, il existe des variations de la durée de la première phase ou phase folliculaire et donc du moment de l'ovulation. La durée de vie d'un ovule est de 24 heures et celle des spermatozoïdes de 3 à 5 jours."
+        ],
+        "source": "brave",
+        "title": "Quelles méthodes de contraception d'urgence ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/contraception-urgence/comprendre-contraception-urgence"
+      },
+      "Z2hpN8Jb": {
+        "can_open": true,
+        "date": null,
+        "description": "L&#x27;<strong>ovulation</strong> survient en moyenne 15 à 20 <strong>jours</strong> après l&#x27;interruption de la grossesse ; les règles, 28 à 35 jours plus tard.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 4,
+        "snippets": [
+          "Avant cette consultation, il se peut que dès les premiers jours suivant l’IVG, certaines complications apparaissent. Il est alors important de consulter un médecin sans tarder si des symptômes sont présents, tels que fièvre, douleurs abdomino-pelviennes, saignements vaginaux… Selon le résultat de l’examen gynécologique, des examens complémentaires peuvent être demandés par le médecin. L'ovulation survient en moyenne 15 à 20 jours après l'interruption de la grossesse ; les règles, 28 à 35 jours plus tard.",
+          "Ce sérum neutralisera les quelques globules rouges rhésus positif qui peuvent être présents dans votre sang, pour éviter la formation d’agglutinines irrégulières et protéger vos futurs bébés. Une consultation de contrôle est nécessaire après l’IVG. Elle a lieu généralement 14 à 21 jours après l’IVG (qu’elle ait été médicamenteuse ou instrumentale).",
+          "La pilule estroprogestative ou progestative peut être prise le jour même ou le lendemain de l'interruption de grossesse en fonction de la technique utilisée (chirurgicale, médicamenteuse…) Le stérilet au cuivre peut être inséré immédiatement après une IVG. Le préservatif (masculin, féminin) est la seule méthode de contraception efficace contre les infections sexuellement transmissibles (IST), y compris le VIH.",
+          "Cahier des charges pour la réalisation des interruptions volontaires de grossesse par méthode instrumentale hors établissement de santé. Site internet : HAS. Saint-Denis La Plaine (France) ; 2016 [consulté le 25 février 2025] Haute Autorité de santé (HAS). Interruption volontaire de grossesse par méthode médicamenteuse - Mise à jour."
+        ],
+        "source": "brave",
+        "title": "Après une IVG : suivi et contraception | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/devenir-parent/grossesse/ivg/suivi-et-contraception-apres-une-ivg"
+      },
+      "lSpIkO2E": {
+        "can_open": true,
+        "date": null,
+        "description": "La phase lutéale est la période située entre l’ovulation et l’apparition des règles et <strong>peut aller de</strong> 12 à 14 jours.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "Le syndrome des ovaires polykystiques (SOPK) est dû à un dérèglement hormonal, fréquent chez les femmes en âge de procréer. Il est source d'infertilité.",
+          "La phase folliculaire prépare à l’ovulation. Dans un cycle normal de 28 jours, elle débute après les règles et dure environ 10 jours. Au cours de cette phase, l’hormone folliculo-stimulante (FSH), fabriquée par l’hypophyse, stimule les follicules ovariens pour qu’ils produisent un ovule mature.",
+          "Elle est provoquée par une augmentation soudaine et importante du taux d’hormone lutéinisante (LH), sous l’action des œstrogènes, entraînant la rupture du follicule et la libération de l’ovule mature qui se déplace dans les trompes utérines (trompes de Fallope) jusqu’à l’utérus.",
+          "Le cycle menstruel est composé de 2 phases séparées par l’ovulation."
+        ],
+        "source": "brave",
+        "title": "Comprendre le syndrome des ovaires polykystiques ou syndrome métabolique, ovarien et polyendocrinien | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/comprendre"
+      },
+      "yKDc9jtj": {
+        "can_open": true,
+        "date": null,
+        "description": "Elle survient lorsque les ovaires leur sécrétion hormonale (estrogènes et progestérone) et leur production d’<strong>ovules</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "Cette hormone bloque l’ovulation. Cependant, attention au risque de grossesse ! L’allaitement n’a un rôle contraceptif que dans certaines conditions. Vous devez donc vous protéger et adopter un mode de contraception pour ne pas tomber à nouveau enceinte. Avant la ménopause, vous pouvez vivre une période appelée périménopause dont les signes sont les suivants : ... vous ressentez un syndrome prémenstruel (avant les règles) : les seins sont tendus et l'humeur est irritable ;",
+          "Elles surviennent tous les 28 jours en moyenne (entre 26 et 31 jours). Cette régularité indique que l’utérus, les ovaires, l’hypophyse et l’hypothalamus fonctionnent normalement. Les règles marquent le début du cycle menstruel. Celui-ci est composé de 2 phases séparées par l’ovulation.",
+          "En savoir plus sur les cycles menstruels, les phases et l’ovulation · En présence d’un retard de règles ou en cas d’absence de règles, la démarche à adopter dépend de votre situation personnelle. L’absence de règles à la date prévue ou aménorrhée est le premier signe de grossesse.",
+          "Ensuite vos règles s’arrêtent définitivement. La ménopause est un phénomène naturel. Elle survient lorsque les ovaires leur sécrétion hormonale (estrogènes et progestérone) et leur production d’ovules. Les troubles climatériques s'atténuent ou persistent."
+        ],
+        "source": "brave",
+        "title": "Qu’est-ce qu’une aménorrhée et quand faut-il s’inquiéter de l’absence de règles ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/retard-absence-de-regles-ou-amenorrhee/amenorrhee-regles-retard-absence"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 51234
+  }
+}

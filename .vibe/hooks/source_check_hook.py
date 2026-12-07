@@ -143,20 +143,29 @@ def main() -> int:
         if any("constants/cycle.js" in p for p in target) and SOURCE_PATTERN.search(edited_text):
             return 0
 
-        if SOURCE_PATTERN.search(edited_text):
-            return 0  # une source accompagne déjà le contenu édité
+        # RÈGLE DE CROISEMENT : un fait de santé citable doit être confirmé par
+        # au moins 2 sources de domaines différents (hors blacklist).
+        urls = re.findall(r"https?://[^\s'\"<>]+", edited_text)
+        domains = {
+            re.sub(r"^https?://(www\.)?", "", u).split("/")[0].lower()
+            for u in urls
+        } - set(blocked_domains())
+        if len(domains) >= 2:
+            return 0  # fait croisé par ≥2 sources indépendantes
 
         append_log(
-            f"- [{ts()}] `{git_info()}` ⚠️ **Contenu santé non sourcé** dans `{files}` "
-            f"(termes: {', '.join(hits[:5])}) → appliquer le skill `health-sourcing` : "
-            "source vérifiée HTTP 200 dans SOURCES, lien affiché dans l'UI, test ajouté"
+            f"- [{ts()}] `{git_info()}` ⚠️ **Contenu santé insuffisamment croisé** dans `{files}` "
+            f"(termes: {', '.join(hits[:5])} ; domaines vus: {', '.join(sorted(domains)) or 'aucun'}) → "
+            "règle de croisement : ≥2 sources de domaines indépendants (verifiedBy) avant de citer"
         )
         print(
-            f"⚠️ Contenu de santé détecté sans source dans `{files}` (termes: {', '.join(hits[:5])}). "
-            "Charge le skill `health-sourcing` : déclare la source dans SOURCES (src/constants/cycle.js, "
-            "URL vérifiée HTTP 200 avec curl), référence-la depuis le contenu (PHASE_INFO[].sources / "
-            "HEALTH_SOURCES / PREDICTION_NOTE), affiche le lien « Source : … » dans l'UI et ajoute un test "
-            "dans src/utils/cycle.test.js avant de continuer."
+            f"⚠️ Contenu de santé dans `{files}` (termes: {', '.join(hits[:5])}) avec "
+            f"{len(domains)} source(s) (domaines: {', '.join(sorted(domains)) or 'aucune URL'}). "
+            "RÈGLE DE CROISEMENT (skill `health-sourcing`) : un fait ne peut être cité que s'il est "
+            "confirmé par AU MOINS 2 sources de domaines différents, hors BLOCKED_SOURCE_DOMAINS, URLs "
+            "vérifiées HTTP 200. Enregistre-les dans `verifiedBy` (src/constants/cycle.js), cite l'une "
+            "d'elles via `citedSource`, affiche le croisement dans l'UI et couvre par un test "
+            "(src/utils/cycle.test.js)."
         )
     except Exception as exc:
         print(f"source_check_hook: {exc}", file=sys.stderr)

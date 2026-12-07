@@ -1,0 +1,121 @@
+{
+  "seq": 1409,
+  "received_at": "2026-12-07T15:56:44.411460+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:202:iSTtlJyS4:0:tool:2",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:ameli.fr syndrome prémenstruel SPM symptômes avant les règles"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "EJj5OVAk": {
+        "can_open": true,
+        "date": null,
+        "description": "Le syndrome prémenstruel débute quelques jours avant la survenue des règles et associe <strong>un gonflement et des douleurs des seins, un ballonnement</strong>…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 4,
+        "snippets": [
+          "Le syndrome prémenstruel débute quelques jours avant la survenue des règles et associe un gonflement et des douleurs des seins, un ballonnement abdominal, des œdèmes des extrémités et particulièrement des pieds, une irritabilité ou une anxiété, des céphalées."
+        ],
+        "source": "brave",
+        "title": "Varices des jambes : définition et facteurs prédisposants | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/lille-douai/assure/sante/themes/varices-jambes/reconnaitre-varice"
+      },
+      "Lt4BnvH4": {
+        "can_open": true,
+        "date": null,
+        "description": "un syndrome prémenstruel (avant les règles) : <strong>les seins sont tendus, voire douloureux et l&#x27;humeur est irritable</strong> ",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 0,
+        "snippets": [
+          "En dehors des règles qui arrivent plus irrégulièrement avec une alternance de cycles courts et de cycles longs et/ou des règles plus abondantes, la préménopause se manifeste aussi fréquemment par : un syndrome prémenstruel (avant les règles) : les seins sont tendus, voire douloureux et l'humeur est irritable ;",
+          "Avant la ménopause, la femme vit une phase de transition hormonale qui peut durer plusieurs années (c'est la périménopause ou préménopause). Cette période charnière se traduit souvent par des cycles irréguliers et des symptômes désagréables.",
+          "L’Assurance Maladie consacre un épisode de son podcast « 50 % » à la santé gynécologique et hormonale des femmes. Endométriose, périménopause, ménopause : cet épisode explore des sujets qui sont longtemps restés invisibles ou tabous et met en avant les actions menées pour améliorer le repérage, l’information et l’accompagnement des femmes.",
+          "Le vieillissement du fonctionnement des ovaires est progressif, avec pour conséquence, la survenue d'une période charnière : la périménopause (ou préménopause). Les femmes ont encore leurs règles, mais les cycles sont plus irréguliers et les premiers symptômes de ménopause apparaissent (bouffées de chaleur, sueurs, prise de poids, etc.), altérant le confort de vie."
+        ],
+        "source": "brave",
+        "title": "Périménopause (préménopause) : symptômes et contraception | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/menopause/perimenopause-premenopause-symptomes-et-contraception"
+      },
+      "X9NZHTx9": {
+        "can_open": true,
+        "date": null,
+        "description": "…en lien avec cette hyperréactivité bronchique : <strong>toux sèche, respiration sifflante, sensation d’oppression sur la poitrine, difficultés à respirer</strong>,…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "Les variations des taux d’estrogène et de progestérone pendant le cycle menstruel influencent le cours de l’asthme : juste avant les règles, les taux d’œstrogène et de progestérone chutent ce qui augmente l’inflammation des bronches et leur réactivité, et constitue un élément majeur dans le mécanisme de l’asthme. Selon les études, l’asthme prémenstruel (APM) peut concerner autour de 30 % à 40 % des femmes asthmatiques après la puberté : il s’agit de manifestations de l’asthme avant les menstruations.",
+          "La prise en charge de l’asthme prémenstruel est à établir avec son médecin traitant : si quelques jours avant et pendant les règles vous ressentez des signes d’aggravation, il est important d’en parler à votre médecin qui mettra en place une stratégie thérapeutique pour améliorer le contrôle de votre asthme.",
+          "une aggravation des symptômes de l’asthme débutant juste avant les règles puis pendant les règles en lien avec cette hyperréactivité bronchique : toux sèche, respiration sifflante, sensation d’oppression sur la poitrine, difficultés à respirer,… · une baisse significative du débit expiratoire de pointe en prémenstruel (DEP).",
+          "le rôle complexe des hormones sexuelles dans l'asthme et la sévérité de l'asthme prémenstruel ;. la nécessité de surveiller son asthme de façon très attentive à l'approche des règles. Cette période particulière peut être l'occasion d'une variation des symptômes qu'il convient de signaler à son médecin."
+        ],
+        "source": "brave",
+        "title": "Asthme au féminin | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/asthme-adulte/asthme-vivre-maladie/asthme-femme"
+      },
+      "o57SCkxC": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>une sensation de tension dans les seins</strong>  · un ballonnement de l’  · <strong>une nervosité</strong>  · des troubles de l’humeur. On parle de syndrome prémenstruel.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "On parle de syndrome prémenstruel.",
+          "Phénomène naturel, les règles correspondent à un écoulement sanguin venant de l’utérus. Leur durée, leur abondance et leur fréquence peuvent être très variables d’une personne à l’autre. Parfois, des douleurs abdominales surviennent, avant ou pendant les jours de règles."
+        ],
+        "source": "brave",
+        "title": "Informations et conseils sur les règles ou menstruations | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles"
+      },
+      "v3UbivmF": {
+        "can_open": true,
+        "date": null,
+        "description": "…avant leur survenue et associant <strong>un gonflement et des douleurs des seins, un ballonnement abdominal, des œdèmes des extrémités, une</strong>…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/ak4csvVuliLg5KyitkxLE69TgQVp29Hg1SIImqtI7P8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNThkN2ZkMWQ4/ZjIzNThjNWQ5MzVm/YWE3MGUzOTBiZjlm/NzBjNmZjZWI4N2Zk/N2YwODg3ZjVlZTU0/ZGM3YTExNS93d3cu/YW1lbGkuZnIv",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": "https://www.ameli.fr/themes/custom/ameli_v2/libraries/dist/images/logo_am_1200x630.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "Les règles peuvent être précédées d'un syndrome prémenstruel débutant quelques jours avant leur survenue et associant un gonflement et des douleurs des seins, un ballonnement abdominal, des œdèmes des extrémités, une irritabilité ou une anxiété, des céphalées.",
+          "Elles commencent avec les saignements et sont maximales lorsque le saignement est le plus important. Elles peuvent être déjà ressenties un peu avant les règles et parfois se prolonger un peu après elles."
+        ],
+        "source": "brave",
+        "title": "Douleurs pendant les règles ou dysménorrhée : quelles sont les causes ? | ameli.fr | Assuré",
+        "url": "https://www.ameli.fr/assure/sante/themes/regles-douloureuses/douleurs-regles"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 52342
+  }
+}

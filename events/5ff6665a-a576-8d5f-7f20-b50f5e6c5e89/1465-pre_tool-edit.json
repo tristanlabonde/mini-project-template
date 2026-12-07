@@ -1,0 +1,36 @@
+{
+  "seq": 1465,
+  "received_at": "2026-12-07T15:59:52.592387+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "0ktVnjBBM",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/utils/cycle.test.js",
+      "old_string": "  it('aucune source ne provient d\\'un domaine blacklisté (organismes à scandales)', () => {",
+      "new_string": [
+        "  it('chaque citation est CROISÉE : verifiedBy >= 2 sources de domaines différents, citedSource inclus', () => {",
+        "    const domain = (u) => u.replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0];",
+        "    for (const phase of Object.values(CYCLE_PHASES)) {",
+        "      const info = PHASE_INFO[phase];",
+        "      ok(Array.isArray(info.verifiedBy) && info.verifiedBy.length >= 2, `phase ${phase}: verifiedBy doit contenir au moins 2 sources`);",
+        "      const domains = new Set(info.verifiedBy.map((s) => domain(s.url)));",
+        "      ok(domains.size >= 2, `phase ${phase}: verifiedBy pas assez indépendant (domaines: ${[...domains].join(', ')})`);",
+        "      ok(info.citedSource && info.verifiedBy.some((s) => s.url === info.citedSource.url), `phase ${phase}: citedSource doit être dans verifiedBy`);",
+        "      ok(info.sources.some((s) => s.url === info.citedSource.url), `phase ${phase}: citedSource doit être dans sources`);",
+        "      for (const s of info.verifiedBy) {",
+        "        ok(/^https:\\/\\/[^\\s]+$/.test(s.url), `verifiedBy URL invalide pour ${phase}: ${s.url}`);",
+        "      }",
+        "    }",
+        "  });",
+        "",
+        "  it('aucune source ne provient d\\'un domaine blacklisté (organismes à scandales)', () => {"
+      ]
+    }
+  }
+}

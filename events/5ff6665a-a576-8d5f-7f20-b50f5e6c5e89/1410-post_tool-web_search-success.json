@@ -1,0 +1,123 @@
+{
+  "seq": 1410,
+  "received_at": "2026-12-07T15:56:44.998363+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:202:iSTtlJyS4:0:tool:3",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:onsexprime.fr syndrome prémenstruel SPM règles symptômes"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "CrqP5tzX": {
+        "can_open": true,
+        "date": null,
+        "description": "Des seins qui grossissent, des poils qui apparaissent, des <strong>règles douloureuses</strong>, des boutons, une ...",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [],
+        "source": "brave",
+        "title": "Le site d'informations fiables sur la sexualité des jeunes. | Onsexprime",
+        "url": "https://www.onsexprime.fr/"
+      },
+      "P70sLXaU": {
+        "can_open": true,
+        "date": null,
+        "description": "Tu verras très vite les conséquences apparaître avec l’arrivée de tes premières <strong>règles</strong> et des pertes blanches (les pertes vaginales).",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "Tes lèvres externes deviennent plus épaisses, tes lèvres internes grandissent. À l’intérieur aussi, il y a des transformations. Tu verras très vite les conséquences apparaître avec l’arrivée de tes premières règles et des pertes blanches (les pertes vaginales).",
+          "Dans ce cas, il est important que tu consultes un-e médecin ou un-e sage-femme pour vérifier s’il y a un problème. Un jour, ces traces ne sont pas blanches, mais brunes, puis rouges. Elles contiennent du sang. Ce sont les premières règles qui s’écoulent de ton ton vagin.",
+          "Signaler à ton organisme ce qu’il doit faire pour transformer ton corps d’enfant en corps d’adulte capable d’avoir des enfants (si un jour tu le souhaites !). Les ovaires fabriquent des œstrogènes, de la progestérone et aussi de la testostérone. Ce sont les œstrogènes qui participent au développement de la poitrine et au changement des organes génitaux. La progestérone a un rôle important dans la régulation des règles.",
+          "Avec le temps, les règles vont revenir environ tous les mois. Au début, le cycle n’est pas toujours régulier."
+        ],
+        "source": "brave",
+        "title": "Puberté : un corps avec un vagin et une vulve",
+        "url": "https://www.onsexprime.fr/les-corps-et-leurs-changements/qu-est-ce-qu-il-se-passe-a-la-puberte/puberte-la-revolution/puberte-un-corps-avec-un-vagin-et-une-vulve"
+      },
+      "WNQJd5AL": {
+        "can_open": true,
+        "date": null,
+        "description": "…ou de la tristesse… Tous ces <strong>symptômes font partie de ce que l’on appelle le syndrome prémenstruel</strong> et il se manifeste la semaine avant les…",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "Les règles, ce n’est pas « une histoire de filles ». Impliquer tout le monde dans cette affaire aidera aussi à dégommer les tabous persistants. Juste avant leur arrivée, le corps envoie souvent des signaux. Des boutons sur le visage, la poitrine plus sensible, le ventre un peu douloureux, la fatigue et parfois des changements d’humeur ou de la tristesse… Tous ces symptômes font partie de ce que l’on appelle le syndrome prémenstruel et il se manifeste la semaine avant les règles.",
+          "Pendant des siècles, dans de très nombreuses cultures, les règles ont été associées à quelque chose de sale ou de honteux. Mais en réalité, le sang des règles ne sent pas mauvais, il n’est ni sale, ni impur.",
+          "Avoir mal en bas du ventre au moment des règles est fréquent. Pour évacuer la muqueuse, l’utérus se contracte et cela provoque des crampes. Une bouillotte, un cachet de paracétamol, un massage du ventre, un bain chaud… permettent de diminuer ou stopper la douleur.",
+          "À une seule condition : que toi et ton/ta partenaire soyez d’accord. Et n’oubliez pas de vous protéger avec un préservatif féminin ou masculin et un moyen de contraception : on peut tomber enceinte pendant les règles et il y a davantage de risques de transmettre une IST (Infection Sexuellement Transmissible)."
+        ],
+        "source": "brave",
+        "title": "Les règles, c’est galère… Je fais comment ? | Onsexprime",
+        "url": "https://www.onsexprime.fr/les-corps-et-leurs-changements/c-est-quoi-les-regles/les-regles-c-est-galere-je-fais-comment"
+      },
+      "b98oZg9m": {
+        "can_open": true,
+        "date": null,
+        "description": "Elles sont liées au fait d’être enceinte ou non, alors mieux vaut comprendre comment ça marche.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/cUF3P0fMAwDbDdoGAQFcyh12hH-Ist5WG6m9dN7GQ3o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTRmODExZmM2/YTFmZDY2ZmJkYjUw/YWViMmYzMTEzOTI3/OWEwYjk5MmJkNjY3/ZDAwMGE5ZmU0ODgy/NDE5YjVkNy9vbnNl/eHByaW1lLmZyLw",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [
+          "Chaque mois, tu as tes règles. Elles sont liées au fait d’être enceinte ou non, alors mieux vaut comprendre comment ça marche. Comment fonctionne ton cycle ? Est-ce que tu peux tomber enceinte pendant tes règles ? Et si tu es un garçon, tu peux lire aussi pour t’informer !",
+          "Elles sont liées au fait d’être enceinte ou non, mais comment ça marche ? Comment fonctionne ton cycle ? Est-ce que tu peux tomber enceinte pendant tes règles ?",
+          "Quand on est enceinte, les cellules remplies de sang restent dans l’utérus pour nourrir l’œuf. L’utérus ne les éjecte pas. Il n’y a donc pas de règles. L’absence de règles peut indiquer que tu es enceinte. Mais chez les jeunes femmes, les règles sont parfois irrégulières.",
+          "Si tu as eu des rapports sexuels et que tes règles ont plus d’une semaine de retard, tu peux faire un test de grossesse. Ce test est gratuit à l’infirmerie scolaire. Tu peux aussi en avoir gratuitement dans les centres de planification et d’éducation familiale (CPEF) et les centres gratuits d’information, de diagnostic et de dépistage (CeGIDD)."
+        ],
+        "source": "brave",
+        "title": "Comment ça marche les règles ? | Onsexprime",
+        "url": "https://onsexprime.fr/Sexe-anatomy/Le-sexe-des-filles/Comment-bien-vivre-les-regles-au-quotidien"
+      },
+      "kDLo2Z3q": {
+        "can_open": true,
+        "date": null,
+        "description": "Mais souvent, il n’y a rien, sauf un <strong>retard de règles</strong>. Si ça ne fait pas longtemps que tu as tes règles, ça peut être normal.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/LvDaMlqALjn6t19DjVcP7HX0nTHaJ50YI-oZM3Dg7OA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTAzZmQyYjVh/YmFlODJmYTdlMjI4/ODBjYTcxMzc3OGIz/Y2ZjM2FjOGQ3MDY5/OTMwN2MxMGQ5ZjM2/ZjU5MDI0MS93d3cu/b25zZXhwcmltZS5m/ci8",
+          "lang": "fr",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [
+          "Pilule oubliée ? Préservatif qui craque ? Comment savoir si je suis enceinte ? À quel moment faire un test de grossesse ?",
+          "Tous les tests de grossesse ne fonctionnent pas exactement de la même façon. Certains sont efficaces quelques jours avant la date prévue des règles, d’autres ne sont efficaces que quelques jours après la date prévue des règles.",
+          "Si le test est négatif et que tes règles n’arrivent toujours pas, il vaut mieux aussi consulter un médecin ou un gynécologue. Il te fera une ordonnance pour une prise de sang. Comme ça, tu seras vraiment sûre d’être enceinte ou pas.",
+          "Si tes règles arrivent en retard, ou arrivent mais sont différentes de d’habitude (plus courtes, moins abondantes…), et que tu sais que tu as pris un risque, n’hésite pas à faire un test de grossesse : cela te rassurera et si le test est positif, tu pourras réagir rapidement."
+        ],
+        "source": "brave",
+        "title": "Enceinte, pas enceinte ? Comment je peux savoir ? | Onsexprime",
+        "url": "https://www.onsexprime.fr/se-proteger/en-cas-de-probleme-on-fait-quoi/enceinte-pas-enceinte-comment-je-peux-savoir"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 52918
+  }
+}

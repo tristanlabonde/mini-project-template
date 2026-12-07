@@ -1,0 +1,123 @@
+{
+  "seq": 1446,
+  "received_at": "2026-12-07T15:58:18.666752+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:218:nIawhE5dC:0:tool:1",
+    "tool_input": {
+      "limit": 5,
+      "query": "site:acog.org ovulation \"14 days before\" OR \"day 14\" menstrual cycle FAQ"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "80t756Q9": {
+        "can_open": true,
+        "date": null,
+        "description": "…tube. This is called ovulation. <strong>It usually happens about 12 to 14 days before the start of the menstrual period</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/JrVLBEA4Oi0bXV6t7McLUcNAmjmedvg5hpPxp5fHsMQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZWRhM2E2NjRj/YTBhYjVlYzFhNTU5/MWQyYmQ0NTNlNzRm/YTBjNjY1YWE0NDU4/MzBiZWU1Y2IzZGRh/MGMxYTY1NC93d3cu/YWNvZy5vcmcv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://sc-prod.acog.org/-/media/project/acog/acogorg/womens-health/images/featured/birthcontrol_teen-1000x569.jpg?rev=d8b2ae79edf04c7db4cf09321a207971"
+        },
+        "rank": 2,
+        "snippets": [
+          "A female body has two ovaries, one on each side of the uterus. Each month, one of the ovaries releases an egg into a fallopian tube. This is called ovulation. It usually happens about 12 to 14 days before the start of the menstrual period.",
+          "Menstrual Period: The monthly shedding of blood and tissue from the uterus. Also called menstruation. Ovaries: The organs that contain the eggs necessary to get pregnant. Ovaries also make important hormones, such as estrogen, progesterone, and testosterone. Ovulation: The time when an ovary releases an egg.",
+          "Birth control pills, also known as \"the pill,\" are the most popular hormonal method. You have to take the pill every day at the same time each day. There are many types of birth control pills.",
+          "The ring is worn inside the vagina for 21 days and then removed for 7 days. During those 7 days, you have your period."
+        ],
+        "source": "brave",
+        "title": "Birth Control | ACOG",
+        "url": "https://www.acog.org/womens-health/faqs/birth-control"
+      },
+      "QkgC0u4P": {
+        "can_open": true,
+        "date": null,
+        "description": "If your cycle is on the longer side, say 35 days, you ovulate around day 21. <strong>Ovulation typically happens about 14 days before your period starts</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/JrVLBEA4Oi0bXV6t7McLUcNAmjmedvg5hpPxp5fHsMQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZWRhM2E2NjRj/YTBhYjVlYzFhNTU5/MWQyYmQ0NTNlNzRm/YTBjNjY1YWE0NDU4/MzBiZWU1Y2IzZGRh/MGMxYTY1NC93d3cu/YWNvZy5vcmcv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://sc-prod.acog.org/-/media/project/acog/acogorg/womens-health/images/featured/time-sex-to-get-pregnant-1000x569.jpg?rev=7a9854a50dfa4907ae14564e2cbdfc81"
+        },
+        "rank": 0,
+        "snippets": [
+          "A menstrual cycle lasts from the first day of your period to the first day of your next period. So if your period starts on July 1, that’s day 1. From here, determining your most fertile days takes just a little bit of math. If your cycle is normally 21 days long, then you likely ovulate around day 7 (21 minus 14 equals 7).",
+          "A fertility specialist explains how to time sex with ovulation.",
+          "This mucus changes throughout the month and peaks 1 to 2 days before ovulation. At this point in your cycle, you may notice a clear vaginal discharge that feels thin and stretchy. There is no foolproof way to calculate your fertile days. But knowing the pattern of your menstrual cycle and changes in your cervical mucus can give you a pretty good sense of when to have sex.",
+          "If your cycle is on the longer side, say 35 days, you ovulate around day 21. If your cycle ranges between 26 and 28 days long, then ovulation happens between days 12 and 14 in any given cycle."
+        ],
+        "source": "brave",
+        "title": "Trying to Get Pregnant? Here’s When to Have Sex. | ACOG",
+        "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/trying-to-get-pregnant-heres-when-to-have-sex"
+      },
+      "Z1MOqsDh": {
+        "can_open": true,
+        "date": null,
+        "description": "A <strong>menstrual cycle</strong> is defined as the first day of menstrual bleeding of one cycle to the first day of menstrual bleeding of the next cycle.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/JrVLBEA4Oi0bXV6t7McLUcNAmjmedvg5hpPxp5fHsMQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZWRhM2E2NjRj/YTBhYjVlYzFhNTU5/MWQyYmQ0NTNlNzRm/YTBjNjY1YWE0NDU4/MzBiZWU1Y2IzZGRh/MGMxYTY1NC93d3cu/YWNvZy5vcmcv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://sc-prod.acog.org/-/media/project/acog/acogorg/womens-health/images/featured/menstrualcycle-1000x569.png?rev=ebd3cee75d9a4028adaf6d5a9afd1531"
+        },
+        "rank": 3,
+        "snippets": [],
+        "source": "brave",
+        "title": "The Menstrual Cycle: Menstruation, Ovulation, and How Pregnancy Occurs | ACOG",
+        "url": "https://www.acog.org/womens-health/infographics/the-menstrual-cycle"
+      },
+      "ml4Anlyx": {
+        "can_open": true,
+        "date": null,
+        "description": "In an average menstrual cycle of 28 days, <strong>ovulation occurs about 14 days before the start of the next menstrual period</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Qeg1VBdSUtrGUVT5qvVdUX30mA9h8vRHk8X-ENv6PkU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzIzN2NlNjIz/YmEzYzYxYjg0NTcy/Nzk5Njc3ZGVmNGJk/ZWU1NjVlNTA5YmQy/ZjY2NmNiZDJiNTgy/MzE5YTEzNC9hY29n/Lm9yZy8",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://sc-prod.acog.org/-/media/project/acog/acogorg/womens-health/images/featured/calendar.jpg?rev=013cfaaf593746a087020fba72bca73c"
+        },
+        "rank": 1,
+        "snippets": [
+          "Fertility awareness is knowing and recognizing when you can get pregnant during the menstrual cycle.",
+          "A menstrual cycle is defined from the first day of menstrual bleeding (called day 1) of one menstrual period to the first day of menstrual bleeding of the next. An average menstrual cycle lasts 28 days. In a normal menstrual cycle, an ovary releases an egg, a process called ovulation.",
+          "You can become pregnant if you have sex anywhere from 5 days before ovulation until 1 day after ovulation. Your chance of pregnancy is highest when live sperm are present in the fallopian tubes when ovulation occurs. How effective is fertility awareness in preventing pregnancy? When fertility awareness is used to prevent pregnancy, fewer than 1–5 women out of 100 will become pregnant during the first year of perfect use. Perfect use means using the method correctly and consistently throughout the menstrual cycle.",
+          "If you did not notice any cervical mucus today and yesterday (2 dry days in a row), pregnancy is less likely. ... The BBT is your body’s temperature when you are fully at rest. In most women, the body’s normal temperature increases slightly during ovulation (0.5–1°F) and remains high until the end of the menstrual cycle."
+        ],
+        "source": "brave",
+        "title": "Fertility Awareness-Based Methods of Family Planning | ACOG",
+        "url": "https://acog.org/patient-resources/faqs/contraception/fertility-awareness-based-methods-of-family-planning"
+      },
+      "nNyZVbQt": {
+        "can_open": true,
+        "date": null,
+        "description": "A <strong>menstrual cycle</strong> is defined as the first day of menstrual bleeding of one cycle to the first day of menstrual bleeding of the next cycle.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/JrVLBEA4Oi0bXV6t7McLUcNAmjmedvg5hpPxp5fHsMQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZWRhM2E2NjRj/YTBhYjVlYzFhNTU5/MWQyYmQ0NTNlNzRm/YTBjNjY1YWE0NDU4/MzBiZWU1Y2IzZGRh/MGMxYTY1NC93d3cu/YWNvZy5vcmcv",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://sc-prod.acog.org/-/media/project/acog/acogorg/womens-health/images/featured/irregular-dots.jpg?rev=e6f22f4ea2ab4b69aa8fc9614e0b114e"
+        },
+        "rank": 4,
+        "snippets": [
+          "You record your temperature on a chart for two or three menstrual cycles. Charting monthly temperature changes can confirm ovulation but it cannot predict it. Some women also monitor their cervical mucus while charting BBT. Just before ovulation, a woman’s cervical mucus becomes thin, slippery, and stretchy. Cervical mucus monitoring is a natural way to help a woman identify her most fertile days.",
+          "A menstrual cycle is defined as the first day of menstrual bleeding of one cycle to the first day of menstrual bleeding of the next cycle. Obstetrician–Gynecologist (Ob-Gyn): A doctor with special training and education in women’s health. Ovaries: Organs in women that contain the eggs necessary to get pregnant and make important hormones, such as estrogen, progesterone, and testosterone. Ovulation: The time when an ovary releases an egg.",
+          "The most common cause of female infertility is a problem with ovulation. The most common cause of male infertility is a problem with sperm cells and how they function. Other factors that may affect fertility include age, lifestyle, and health conditions. Sometimes no cause of infertility is found. This is called unexplained infertility. ... For healthy couples in their 20s or early 30s, the chance that a woman will become pregnant is about 25 to 30 percent in any single menstrual cycle.",
+          "For a progesterone test, a sample of blood is taken about 1 week before you expect your menstrual period. The level of progesterone is measured. An increased level shows that you have ovulated."
+        ],
+        "source": "brave",
+        "title": "Evaluating Infertility | ACOG",
+        "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 3818
+  }
+}

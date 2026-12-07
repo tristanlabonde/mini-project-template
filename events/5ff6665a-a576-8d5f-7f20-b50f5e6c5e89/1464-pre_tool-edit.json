@@ -1,0 +1,52 @@
+{
+  "seq": 1464,
+  "received_at": "2026-12-07T15:59:52.584518+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "rndWmbKpD",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Stats/Stats.jsx",
+      "old_string": [
+        "                <footer className=\"phase-education-sources\">",
+        "                  📖 Source{info.sources.length > 1 ? 's' : ''} :{' '}",
+        "                  {info.sources.map((s, i) => (",
+        "                    <span key={s.url}>",
+        "                      {i > 0 ? ', ' : ''}",
+        "                      <a href={s.url} target=\"_blank\" rel=\"noopener noreferrer\">",
+        "                        {s.name}",
+        "                      </a>",
+        "                    </span>",
+        "                  ))}",
+        "                </footer>"
+      ],
+      "new_string": [
+        "                <footer className=\"phase-education-sources\">",
+        "                  📖 Citation :{' '}",
+        "                  <a",
+        "                    href={info.citedSource.url}",
+        "                    target=\"_blank\"",
+        "                    rel=\"noopener noreferrer\"",
+        "                  >",
+        "                    {info.citedSource.name}",
+        "                  </a>",
+        "                  {' '}· ✅ fait vérifié par croisement ({info.verifiedBy.length}{' '}",
+        "                  source{info.verifiedBy.length > 1 ? 's' : ''} indépendantes) :{' '}",
+        "                  {info.verifiedBy.map((s, i) => (",
+        "                    <span key={s.url}>",
+        "                      {i > 0 ? ', ' : ''}",
+        "                      <a href={s.url} target=\"_blank\" rel=\"noopener noreferrer\">",
+        "                        {s.name}",
+        "                      </a>",
+        "                    </span>",
+        "                  ))}",
+        "                </footer>"
+      ]
+    }
+  }
+}

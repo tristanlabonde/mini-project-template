@@ -1,0 +1,122 @@
+{
+  "seq": 1445,
+  "received_at": "2026-12-07T15:58:17.325961+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:218:nIawhE5dC:0:tool:0",
+    "tool_input": {
+      "limit": 5,
+      "query": "plannedparenthood.org ovulation \"day 14\" OR \"14 days before\" next period 28-day cycle"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "4g5Sh9n1": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>For a person with a 28-day menstrual cycle, ovulation typically occurs on the 14th day</strong> (day 1 meaning first day of your period).",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/or59j9bwLHZh1ARuv1tcybZ9Ppv8RlqWmktOX35MAzE/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWE1OTIwYjNh/YThjOGNjMjViZmQ4/ZTg1MjU1ZGY1YTMx/NTVhOGUzZWQ2Mjk5/MzMxZjVlMjBmNTU4/NTk4ZDFkNS93d3cu/cGxhbm5lZHBhcmVu/dGhvb2Qub3JnLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.plannedparenthood.org/uploads/filer_public_thumbnails/filer_public/68/c2/68c2be93-2097-4916-a98b-95fe2c04e0b2/adela_ate_updated.png__1200x1200_subsampling-2.png"
+        },
+        "rank": 3,
+        "snippets": [
+          "Ovulation is the process of the ovary releasing an egg. For a person with a 28-day menstrual cycle, ovulation typically occurs on the 14th day (day 1 meaning first day of your period).",
+          "For the most accurate ovulation tracking, it usually takes a minimum of 6-12 months of training and record keeping and professional guidance (like with your Planned Parenthood clinician or your local gynecologist). To track your menstrual cycle and predict your fertility window, download our Spot On app.",
+          "Tags: menstruation, periods, ovulation, late period, pregnant, menstrual cycle, could I be pregnant?, am I pregnant, pregnant and period, ovulate"
+        ],
+        "source": "brave",
+        "title": "What is ovulation and how do I know if I'm ovulating? | Planned Parenthood of Greater Texas, Inc.",
+        "url": "https://www.plannedparenthood.org/planned-parenthood-greater-texas/blog-homepage/blog/what-is-ovulation-and-how-do-i-know-if-im-ovulating"
+      },
+      "BUOKQWGO": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>It happens around day 14 of a 28-day menstrual cycle</strong>. Ovulation is when your ovary releases an egg.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/CNrrQ47AWGpz_n5OYJHUWAd6agpKoeGp5kM1J0wDOl8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNjQ3MjMwMDE4/MzFjOWFlMmU3ZGYz/Yzc3ZDYyNDhkNDUy/ZDNkOGFiZTE5NTEx/MTY0Y2FiZDM0MTVm/M2Q1NWE5Ny9teS5j/bGV2ZWxhbmRjbGlu/aWMub3JnLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://assets.clevelandclinic.org/transform/1bc1ff31-3cbc-4976-9ddf-9bc85e0877eb/Cleveland-Clinic-Logo-Web"
+        },
+        "rank": 4,
+        "snippets": [
+          "Ovulation is when your ovary releases an egg. Learn when it happens and what the signs are.",
+          "Ovulation is a phase in your menstrual cycle when your ovary releases an egg. The egg travels down your fallopian tube, where it can be fertilized by sperm. This can start a pregnancy. On average, this happens on day 14 of a 28-day menstrual cycle (remember that day 1 is the first day of your period).",
+          "It happens about 14 days after your period begins (if you have a 28-day cycle). The exact timing varies because everyone’s cycle length is different. A “normal” cycle is anything between 21 and 35 days, so this means ovulation is unique to you. In general, it happens about halfway through your cycle.",
+          "Ovulation is when your ovary releases an egg. It happens around the 14th day of a 28-day menstrual cycle. But the exact timing can vary."
+        ],
+        "source": "brave",
+        "title": "Ovulation: Calculating, Process, Pain & Other Symptoms",
+        "url": "https://my.clevelandclinic.org/health/articles/23439-ovulation"
+      },
+      "OVMlNhTt": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>It may occur on day 14 of a regular 28-day menstrual cycle</strong> (day one is the first day of bleeding), but most women do not have 28-day cycles.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/or59j9bwLHZh1ARuv1tcybZ9Ppv8RlqWmktOX35MAzE/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWE1OTIwYjNh/YThjOGNjMjViZmQ4/ZTg1MjU1ZGY1YTMx/NTVhOGUzZWQ2Mjk5/MzMxZjVlMjBmNTU4/NTk4ZDFkNS93d3cu/cGxhbm5lZHBhcmVu/dGhvb2Qub3JnLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.plannedparenthood.org/uploads/filer_public_thumbnails/filer_public/f8/d1/f8d1b109-8b5d-43fa-95ea-caadbe4e6fb1/c3_placeholder_4.png__1200x1200_subsampling-2.png"
+        },
+        "rank": 1,
+        "snippets": [
+          "In fact, most young women have irregular cycles (each cycle may be of a different number of days), and women who have regular menstrual cycles may not always ovulate on the same day each month. There are some women who believe they can tell when they’re ovulating, based on a change in discharge or a slight pain in the back, which is called mittelschmerz. However, it’s not advised to try to predict ovulation based only on these symptoms, because they can be caused by factors other than ovulation.",
+          "Some women chart their fertility patterns to predict when they will ovulate, in order to plan or prevent pregnancy. Pregnancy is most likely to occur from having unprotected vaginal intercourse during the six days leading up to and including the day of ovulation."
+        ],
+        "source": "brave",
+        "title": "How do I know if I’m ovulating?",
+        "url": "https://www.plannedparenthood.org/blog/how-do-i-know-if-im-ovulating"
+      },
+      "dfkTph7C": {
+        "can_open": true,
+        "date": null,
+        "description": "If your regular menstrual cycle is 28 days long, <strong>ovulation usually happens around day 14</strong> — the halfway point in your cycle, about 2 weeks before your period.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/or59j9bwLHZh1ARuv1tcybZ9Ppv8RlqWmktOX35MAzE/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWE1OTIwYjNh/YThjOGNjMjViZmQ4/ZTg1MjU1ZGY1YTMx/NTVhOGUzZWQ2Mjk5/MzMxZjVlMjBmNTU4/NTk4ZDFkNS93d3cu/cGxhbm5lZHBhcmVu/dGhvb2Qub3JnLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "Ovulation usually happens about 14 days before your period starts — but everyone’s body is different. You may ovulate earlier or later, depending on the length of your menstrual cycle.",
+          "Your menstrual cycle lasts from the first day of your period to the first day of your next period. A normal cycle can be as short as 21 days or longer than 35. This makes the average 28 days, but tons of people don’t have a 28 day cycle.",
+          "Your egg lives for about 1 day after it’s released from your ovary, and sperm can live in your uterus and fallopian tubes for about 6 days after sex. So you can usually get pregnant for around 6 days of every menstrual cycle: the 5 days before you ovulate, and the day you ovulate. You can also get pregnant a day or so after ovulation, but it's less likely."
+        ],
+        "source": "brave",
+        "title": "What is Menstruation? | Get Facts About Having Your Period",
+        "url": "https://www.plannedparenthood.org/learn/health-and-wellness/menstruation"
+      },
+      "gHnFbslH": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Ovulation usually occurs about 14 days before the start of a woman’s period</strong> — the beginning of her menstrual cycle.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/or59j9bwLHZh1ARuv1tcybZ9Ppv8RlqWmktOX35MAzE/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWE1OTIwYjNh/YThjOGNjMjViZmQ4/ZTg1MjU1ZGY1YTMx/NTVhOGUzZWQ2Mjk5/MzMxZjVlMjBmNTU4/NTk4ZDFkNS93d3cu/cGxhbm5lZHBhcmVu/dGhvb2Qub3JnLw",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://www.plannedparenthood.org/uploads/filer_public_thumbnails/filer_public/7d/5f/7d5fb9bb-8040-47c3-a4ae-2ba58921262d/c3_placeholder_2.png__1200x1200_subsampling-2.png"
+        },
+        "rank": 2,
+        "snippets": [
+          "A woman has a good chance of becoming pregnant from unprotected vaginal intercourse during the six days of her cycle that end in ovulation (the release of an egg). Ovulation usually occurs about 14 days before the start of a woman’s period — the beginning of her menstrual cycle.",
+          "Since ovulation occurs 14 days before the start of a woman’s period — not after the start of her period — it can be difficult to predict."
+        ],
+        "source": "brave",
+        "title": "When in my menstrual cycle am I most likely to get pregnant?",
+        "url": "https://www.plannedparenthood.org/blog/when-in-my-menstrual-cycle-am-i-most-likely-to-get-pregnant"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 2480
+  }
+}

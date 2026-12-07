@@ -50,6 +50,18 @@ export const SOURCES = {
     name: 'Onsexprime.fr (édité par Santé publique France) — Règles et pertes blanches',
     url: 'https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html',
   },
+  onsexprimeGalere: {
+    name: 'Onsexprime.fr — « Les règles c\u2019est galère » (SPM, signaux avant les règles)',
+    url: 'https://www.onsexprime.fr/les-corps-et-leurs-changements/c-est-quoi-les-regles/les-regles-c-est-galere-je-fais-comment',
+  },
+  ppMenstruation: {
+    name: 'Planned Parenthood — What is menstruation? (ovulation ~14 jours avant les règles)',
+    url: 'https://www.plannedparenthood.org/learn/health-and-wellness/menstruation',
+  },
+  womenshealth: {
+    name: 'Office on Women\u2019s Health (USA, .gov) — Your menstrual cycle & ovulation',
+    url: 'https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle',
+  },
 };
 
 // ============================================================
@@ -68,15 +80,22 @@ export const BLOCKED_SOURCE_DOMAINS = [
 ];
 
 // Métadonnées d'affichage d'une phase (nom, couleur, icône, description,
-// citation `quote` tirée verbatim des `sources`, `quoteOriginal` quand la
+// citation `quote` tirée verbatim de `citedSource`, `quoteOriginal` quand la
 // source est en anglais et que `quote` est une traduction fidèle).
+//
+// RÈGLE DE CROISEMENT (obligatoire) : `verifiedBy` liste les sources — au
+// moins 2, de domaines différents — ayant confirmé le même fait. On ne cite
+// (`citedSource`) qu'un fait présent dans `verifiedBy`.
 export const PHASE_INFO = {
   [CYCLE_PHASES.MENSTRUATION]: {
     name: 'Menstruation',
     description: 'Jours de règles',
-    // Citation verbatim — Ameli.fr (voir SOURCES.ameliRegles)
+    // Citation verbatim — Ameli.fr ; fait confirmé aussi par NHS (period =
+    // blood + womb lining, 2-7 days, every 21-35 days) et Onsexprime.
     quote:
       '« Phénomène naturel, les règles correspondent à un écoulement sanguin venant de l\u2019utérus. Leur durée, leur abondance et leur fréquence peuvent être très variables d\u2019une personne à l\u2019autre. »',
+    citedSource: SOURCES.ameliRegles,
+    verifiedBy: [SOURCES.ameliRegles, SOURCES.nhsPeriods, SOURCES.onsexprime],
     color: '#e74c3c',
     icon: '🩸',
     sources: [SOURCES.ameliRegles, SOURCES.nhsPeriods, SOURCES.onsexprime],
@@ -84,11 +103,14 @@ export const PHASE_INFO = {
   [CYCLE_PHASES.FOLLICULAR]: {
     name: 'Phase folliculaire',
     description: "Préparation à l'ovulation",
-    // Traduction fidèle — NHS (voir quoteOriginal)
+    // Traduction fidèle — NHS ; fait confirmé aussi par Ameli (phase
+    // folliculaire : FSH, follicules, œstrogènes, épaississement de la muqueuse).
     quote:
       '« À chaque cycle, la hausse du taux d\u2019œstrogènes fait que l\u2019ovaire développe et libère un ovule (ovulation). La paroi de l\u2019utérus commence aussi à s\u2019épaissir. »',
     quoteOriginal:
       'In each cycle, rising levels of the hormone oestrogen cause the ovary to develop and release an egg (ovulation). The womb lining also starts to thicken.',
+    citedSource: SOURCES.nhsCycle,
+    verifiedBy: [SOURCES.nhsCycle, SOURCES.ameliRegles],
     color: '#3498db',
     icon: '🌱',
     sources: [SOURCES.nhsCycle, SOURCES.ameliRegles],
@@ -96,21 +118,28 @@ export const PHASE_INFO = {
   [CYCLE_PHASES.OVULATION]: {
     name: 'Ovulation',
     description: 'Période fertile',
-    // Traduction fidèle — NHS (voir quoteOriginal)
+    // Traduction fidèle — NHS ; le « ~14 jours avant les règles » est confirmé
+    // aussi par Planned Parenthood ("about 14 days before your period starts")
+    // et ACOG ("about 12 to 14 days before").
     quote:
       '« On est plus susceptible de tomber enceinte autour de l\u2019ovulation (libération d\u2019un ovule). Celle-ci a généralement lieu environ 14 jours avant le début des règles suivantes, mais cela dépend de la durée du cycle menstruel. »',
     quoteOriginal:
       "You're more likely to get pregnant around the time you ovulate (release an egg). This is usually about 14 days before the start of your next period but depends on how long your menstrual cycle is.",
+    citedSource: SOURCES.nhsFertile,
+    verifiedBy: [SOURCES.nhsFertile, SOURCES.ppMenstruation, SOURCES.womenshealth],
     color: '#9b59b6',
     icon: '✨',
-    sources: [SOURCES.nhsFertile, SOURCES.nhsCycle, SOURCES.ameliFertilite],
+    sources: [SOURCES.nhsFertile, SOURCES.nhsCycle, SOURCES.ppMenstruation, SOURCES.womenshealth, SOURCES.ameliFertilite],
   },
   [CYCLE_PHASES.LUTEAL]: {
     name: 'Phase lutéale',
     description: "Après l'ovulation",
-    // Citation verbatim — Ameli.fr (voir SOURCES.ameliRegles)
+    // Citation verbatim — Ameli.fr (12-16 jours) ; NHS confirme aussi
+    // ("around 10 to 16 days" entre ovulation et règles).
     quote:
       '« La durée de la phase lutéale, plus constante, est généralement comprise entre 12 et 16 jours. »',
+    citedSource: SOURCES.ameliRegles,
+    verifiedBy: [SOURCES.ameliRegles, SOURCES.nhsCycle],
     color: '#f39c12',
     icon: '🌙',
     sources: [SOURCES.ameliRegles, SOURCES.nhsCycle],
@@ -118,14 +147,17 @@ export const PHASE_INFO = {
   [CYCLE_PHASES.PREMENSTRUAL]: {
     name: 'Phase prémenstruelle',
     description: 'Avant les règles',
-    // Traduction fidèle — NHS (voir quoteOriginal)
+    // Traduction fidèle — NHS PMS ; Onsexprime confirme aussi (« le syndrome
+    // prémenstruel se manifeste la semaine avant les règles »).
     quote:
       '« Le SPM (syndrome prémenstruel) désigne les symptômes que certaines femmes peuvent ressentir dans les semaines précédant leurs règles. Il peut toucher toute personne ayant ses règles. Les symptômes de chaque femme sont différents et peuvent varier d\u2019un mois à l\u2019autre, mais la plupart des femmes connaissent le SPM à un moment ou à un autre. »',
     quoteOriginal:
       "PMS (premenstrual syndrome) is the name for the symptoms women can experience in the weeks before their period. It can affect anyone who has periods. Each woman's symptoms are different and can vary from month to month, but most women have PMS at some point.",
+    citedSource: SOURCES.nhsPms,
+    verifiedBy: [SOURCES.nhsPms, SOURCES.onsexprimeGalere],
     color: '#e67e22',
     icon: '🌧️',
-    sources: [SOURCES.nhsPms, SOURCES.ameliDouleurs],
+    sources: [SOURCES.nhsPms, SOURCES.onsexprimeGalere, SOURCES.ameliDouleurs],
   },
 };
 
