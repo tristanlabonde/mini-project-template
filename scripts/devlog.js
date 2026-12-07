@@ -192,6 +192,24 @@ function escapeHtml(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+function cleanCmd(keepShots = 15, keepChecks = 20) {
+  const removed = [];
+  for (const [dir, keep] of [
+    [SHOTS, keepShots],
+    [CHECKS, keepChecks],
+  ]) {
+    if (!fs.existsSync(dir)) continue;
+    const files = fs.readdirSync(dir).sort();
+    for (const f of files.slice(0, Math.max(0, files.length - keep))) {
+      fs.unlinkSync(path.join(dir, f));
+      removed.push(path.join(path.basename(dir), f));
+    }
+  }
+  appendLog(`- [${ts()}] \`${gitInfo()}\` 🧹 **clean devlog** : ${removed.length} vieux fichiers supprimés (garde ${keepShots} shots / ${keepChecks} checks)`);
+  console.log(`🧹 clean: ${removed.length} supprimés (garde ${keepShots} screenshots, ${keepChecks} checks)`);
+  if (removed.length) reportCmd();
+}
+
 function statusCmd() {
   const shots = listDir(SHOTS).filter((f) => f.endsWith('.png')).length;
   const checks = listDir(CHECKS).filter((f) => f.endsWith('.txt')).length;
@@ -219,6 +237,9 @@ switch (cmd) {
   case 'report':
     reportCmd();
     break;
+  case 'clean':
+    cleanCmd(Number(args[0]) || 15, Number(args[1]) || 20);
+    break;
   case 'status':
     statusCmd();
     break;
@@ -228,5 +249,6 @@ switch (cmd) {
   node scripts/devlog.js check <name> <commande...>
   node scripts/devlog.js shot <name> <url> [largeur] [hauteur]
   node scripts/devlog.js report
+  node scripts/devlog.js clean [keepShots] [keepChecks]   # purge les vieux fichiers devlog
   node scripts/devlog.js status`);
 }

@@ -1,0 +1,24 @@
+{
+  "seq": 979,
+  "received_at": "2026-12-07T13:53:24.384068+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.write_file",
+    "tool_call_id": "NxsB1iSxL",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/public/icon.svg",
+      "content": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\">",
+        "  <rect width=\"512\" height=\"512\" rx=\"110\" fill=\"#ff6b9d\"/>",
+        "  <path d=\"M256 110c-55 78-98 133-98 198a98 98 0 0 0 196 0c0-65-43-120-98-198z\" fill=\"#ffffff\"/>",
+        "</svg>",
+        ""
+      ]
+    }
+  }
+}

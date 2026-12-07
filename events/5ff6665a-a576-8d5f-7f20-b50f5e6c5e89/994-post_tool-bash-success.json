@@ -1,0 +1,42 @@
+{
+  "seq": 994,
+  "received_at": "2026-12-07T13:53:58.612425+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "BpBJDPDdp",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i 's|\"src\": \"vite.svg\"|\"src\": \"/icon.svg\"|' public/manifest.json && grep -rn \"Modal\" src/ --include=\"*.jsx\" | grep -v \"modal-\" | head -3 ; grep -rn \"styles/modal\" src/ | head -2 ; echo \"=== tests/build ===\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && echo \"=== devlog clean ===\" && node scripts/devlog.js clean 15 20 && node scripts/devlog.js log \"Ménage: supprime Modal/ (code mort, jamais importé) + styles/modal.css orphelin, @types/react* (0 usage), Example*Test.java android, vite.svg -> icon.svg propre. Ajout devlog clean (garde 15 shots/20 checks). 89/89 tests ✅ build ✅\" && node scripts/devlog.js report"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i 's|\"src\": \"vite.svg\"|\"src\": \"/icon.svg\"|' public/manifest.json && grep -rn \"Modal\" src/ --include=\"*.jsx\" | grep -v \"modal-\" | head -3 ; grep -rn \"styles/modal\" src/ | head -2 ; echo \"=== tests/build ===\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && echo \"=== devlog clean ===\" && node scripts/devlog.js clean 15 20 && node scripts/devlog.js log \"Ménage: supprime Modal/ (code mort, jamais importé) + styles/modal.css orphelin, @types/react* (0 usage), Example*Test.java android, vite.svg -> icon.svg propre. Ajout devlog clean (garde 15 shots/20 checks). 89/89 tests ✅ build ✅\" && node scripts/devlog.js report",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "src/pages/Symptoms/Symptoms.jsx:24:  const [showSymptomModal, setShowSymptomModal] = useState(false);",
+        "src/pages/Symptoms/Symptoms.jsx:46:  const openAddModal = () => {",
+        "src/pages/Symptoms/Symptoms.jsx:48:    setShowSymptomModal(true);",
+        "=== tests/build ===",
+        "# pass 89",
+        "# fail 0",
+        "\u001b[32m✓ built in 1.28s\u001b[39m",
+        "=== devlog clean ===",
+        "🧹 clean: 0 supprimés (garde 15 screenshots, 20 checks)",
+        "📝 - [2026-12-07T13-53-58] `android-capacitor@f575ee8` Ménage: supprime Modal/ (code mort, jamais importé) + styles/modal.css orphelin, @types/react* (0 usage), Example*Test.java android, vite.svg -> icon.svg propre. Ajout devlog clean (garde 15 shots/20 checks). 89/89 tests ✅ build ✅",
+        "📊 rapport -> devlog/index.html (9 shots, 13 checks)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 12138
+  }
+}

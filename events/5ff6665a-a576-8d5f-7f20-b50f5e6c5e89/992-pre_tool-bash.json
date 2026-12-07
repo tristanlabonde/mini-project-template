@@ -1,0 +1,18 @@
+{
+  "seq": 992,
+  "received_at": "2026-12-07T13:53:46.391951+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "BpBJDPDdp",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && sed -i 's|\"src\": \"vite.svg\"|\"src\": \"/icon.svg\"|' public/manifest.json && grep -rn \"Modal\" src/ --include=\"*.jsx\" | grep -v \"modal-\" | head -3 ; grep -rn \"styles/modal\" src/ | head -2 ; echo \"=== tests/build ===\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && echo \"=== devlog clean ===\" && node scripts/devlog.js clean 15 20 && node scripts/devlog.js log \"Ménage: supprime Modal/ (code mort, jamais importé) + styles/modal.css orphelin, @types/react* (0 usage), Example*Test.java android, vite.svg -> icon.svg propre. Ajout devlog clean (garde 15 shots/20 checks). 89/89 tests ✅ build ✅\" && node scripts/devlog.js report"
+    }
+  }
+}

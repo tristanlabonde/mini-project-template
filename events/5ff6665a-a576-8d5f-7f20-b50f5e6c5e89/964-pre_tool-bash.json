@@ -1,0 +1,18 @@
+{
+  "seq": 964,
+  "received_at": "2026-12-07T13:52:16.333716+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "IIMaAZ5ON",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== modal.css doublon ? ===\" && grep -rn \"modal.css\" src/ index.html | head -5 && ls -la src/styles/ && echo \"=== fichiers jamais importés dans src ===\" && for f in $(find src -name \"*.js\" -o -name \"*.jsx\" | grep -v test); do base=$(basename $f | sed 's/\\.\\(jsx\\|js\\)$//'); grep -rq \"$base\" src --include=\"*.jsx\" --include=\"*.js\" -l | grep -v \"^$f$\" > /dev/null || echo \"ORPHELIN? $f\"; done 2>/dev/null | head -20"
+    }
+  }
+}

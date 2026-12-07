@@ -1,0 +1,46 @@
+{
+  "seq": 967,
+  "received_at": "2026-12-07T13:52:18.184775+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "yjPSRzQHx",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== deps déclarées ===\" && node -e \"const p=require('./package.json'); console.log('deps:', Object.keys(p.dependencies||{}).join(', ')); console.log('devDeps:', Object.keys(p.devDependencies||{}).join(', '))\" && echo \"=== usage réelle dans src+cli+scripts ===\" && for d in react react-dom react-router-dom @capacitor/core @capacitor/local-notifications @types/react @types/react-dom @vitejs/plugin-react vite @capacitor/cli @capacitor/android; do n=$(grep -rl \"from '$d\\|from \\\"$d\\|require('$d\" src cli scripts vite.config.js 2>/dev/null | wc -l); echo \"$d -> $n fichier(s)\"; done"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== deps déclarées ===\" && node -e \"const p=require('./package.json'); console.log('deps:', Object.keys(p.dependencies||{}).join(', ')); console.log('devDeps:', Object.keys(p.devDependencies||{}).join(', '))\" && echo \"=== usage réelle dans src+cli+scripts ===\" && for d in react react-dom react-router-dom @capacitor/core @capacitor/local-notifications @types/react @types/react-dom @vitejs/plugin-react vite @capacitor/cli @capacitor/android; do n=$(grep -rl \"from '$d\\|from \\\"$d\\|require('$d\" src cli scripts vite.config.js 2>/dev/null | wc -l); echo \"$d -> $n fichier(s)\"; done",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "=== deps déclarées ===",
+        "deps: @capacitor/core, @capacitor/local-notifications, react, react-dom, react-router-dom",
+        "devDeps: @capacitor/android, @capacitor/cli, @types/react, @types/react-dom, @vitejs/plugin-react, vite",
+        "=== usage réelle dans src+cli+scripts ===",
+        "react -> 15 fichier(s)",
+        "react-dom -> 2 fichier(s)",
+        "react-router-dom -> 2 fichier(s)",
+        "@capacitor/core -> 1 fichier(s)",
+        "@capacitor/local-notifications -> 1 fichier(s)",
+        "@types/react -> 0 fichier(s)",
+        "@types/react-dom -> 0 fichier(s)",
+        "@vitejs/plugin-react -> 1 fichier(s)",
+        "vite -> 1 fichier(s)",
+        "@capacitor/cli -> 0 fichier(s)",
+        "@capacitor/android -> 0 fichier(s)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1623
+  }
+}

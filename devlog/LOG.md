@@ -32,3 +32,8 @@ Journal de bord du développement (généré par `scripts/devlog.js`).
 - [2026-12-07T13-49-43] `android-capacitor@402b735` Audit anti-redondance: supprime skills/ racine (doublon du skill Vibe), commands.md resynchronise sur le --help reel de la CLI (10 commandes), devlog_hook ignore les screenshots deja dans devlog/, README anti-redondance (qui fait quoi). 89/89 tests ✅ build ✅
 - [2026-12-07T13-49-44] `android-capacitor@402b735` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 11 checks)
 - [2026-12-07T13-50-49] `android-capacitor@3d78bbd` SKILL.md .vibe resynchronise sur la CLI reelle (suppression edit-period/delete/reset/symptom-types obsolètes, options globales avant commande, --force clear)
+- [2026-12-07T13-53-55] `android-capacitor@f575ee8` ✅ **check auto `tests`** `node --test src/utils/colors.test.js src/utils/csv.test.js src/utils/cycle.test.js cli/mycycle.test.js cli/store.test.js` (exit 0, 5.1s) — [détail](checks/2026-12-07T13-53-55-tests.txt)
+- [2026-12-07T13-53-58] `android-capacitor@f575ee8` ✅ **check auto `build`** `vite build` (exit 0, 1.7s) — [détail](checks/2026-12-07T13-53-58-build.txt)
+- [2026-12-07T13-53-58] `android-capacitor@f575ee8` 🧹 **clean devlog** : 0 vieux fichiers supprimés (garde 15 shots / 20 checks)
+- [2026-12-07T13-53-58] `android-capacitor@f575ee8` Ménage: supprime Modal/ (code mort, jamais importé) + styles/modal.css orphelin, @types/react* (0 usage), Example*Test.java android, vite.svg -> icon.svg propre. Ajout devlog clean (garde 15 shots/20 checks). 89/89 tests ✅ build ✅
+- [2026-12-07T13-53-58] `android-capacitor@f575ee8` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 13 checks)

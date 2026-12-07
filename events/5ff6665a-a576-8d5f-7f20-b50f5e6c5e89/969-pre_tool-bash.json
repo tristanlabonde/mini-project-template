@@ -1,0 +1,18 @@
+{
+  "seq": 969,
+  "received_at": "2026-12-07T13:52:40.322193+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "NH4zCmFYw",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== Modal.css importé ? ===\" && grep -rn \"Modal.css\\|styles/modal\" src/ | head -3 ; echo \"=== vrais orphelins (0 import dans src) ===\" && for f in $(find src -type f \\( -name \"*.js\" -o -name \"*.jsx\" \\) ! -name \"*.test.js\"); do base=$(basename \"$f\" | sed 's/\\.[^.]*$//'); refs=$(grep -rl \"from ['\\\"][^'\\\"]*$base['\\\"]\" src --include=\"*.jsx\" --include=\"*.js\" 2>/dev/null | grep -v \"^$f$\" | wc -l); [ \"$refs\" -eq 0 ] && echo \"ORPHELIN: $f\"; done ; echo \"=== exports utils jamais utilisés ===\" && for fn in $(grep -o \"export function [a-zA-Z]*\" src/utils/*.js src/constants/cycle.js | sed 's/.*export function //' | sort -u); do n=$(grep -rl \"\\b$fn\\b\" src cli scripts --include=\"*.js\" --include=\"*.jsx\" 2>/dev/null | grep -v \"src/utils\\|src/constants\" | wc -l); [ \"$n\" -eq 0 ] && echo \"MORT: $fn\"; done"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seq": 960,
+  "received_at": "2026-12-07T13:51:03.548809+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-c3c5f804f2dfd4b214d31d5fd50b5674",
+    "response_text": [
+      "Audit terminé, nettoyages faits et pushés (`3d78bbd` + `f575ee8`). Voici le rapport :",
+      "",
+      "## 🔍 Redondances trouvées (et corrigées)",
+      "",
+      "| Problème | Correction |",
+      "|---|---|",
+      "| **Skill doublon** : `skills/mycycle/SKILL.md` (722 lignes, racine) vs `.vibe/skills/mycycle/SKILL.md` — Vibe ne découvre que `.vibe/skills/`, la racine était morte | `skills/` racine **supprimé**, `.vibe/skills/mycycle/` = source unique |",
+      "| **Doc CLI obsolète** : `commands.md` et le `SKILL.md` documentaient mon ancienne CLI (`edit-period`, `delete-*`, `reset --yes`, `list symptom-types`) qui n'existe plus après le merge | `commands.md` **réécrit** sur les 10 vraies commandes du `--help` ; `SKILL.md` **corrigé** (options globales avant la commande, `--force clear`, catalogue symptômes → `src/constants/cycle.js`, codes de sortie vérifiés 0/1) — un agent qui aurait suivi l'ancien skill aurait appelé des commandes inexistantes ❌→✅ |",
+      "| **Screenshots ×3 mécanismes** | Rôles clarifiés + anti-doublon : `devlog shot` (manuel, sauve direct dans devlog/) ; hook `ui-shot` (auto après edit UI) ; hook `devlog-post-tool` (filet de sécurité, **ignore maintenant les screenshots déjà dans devlog/**) — plus de doublons possibles |",
+      "| **Checks ×2** | `withlog` (auto sur npm scripts) vs `devlog check` (manuel) = complémentaires, documenté dans le README |",
+      "",
+      "## ✅ Ce qui n'était PAS redondant (vérifié)",
+      "- `android/` : les builds/`.idea`/`local.properties` sont bien **ignorés** par git (0 fichier suivi) — le `find` les montrait juste sur disque",
+      "- `events/` (hook sujet) vs `devlog/` = deux couches différentes (brut machine vs lisible), conservées toutes les deux",
+      "- 89/89 tests ✅, build ✅ après nettoyage",
+      "",
+      "## 📓 Traçabilité",
+      "Tout est loggué dans `devlog/LOG.md` (audit + corrections) et le rapport `devlog/index.html` est régénéré — visible sur GitHub.",
+      "",
+      "**Règle pour éviter que ça revienne** : la CLI réelle (`--help`) est la source de vérité auto ; `commands.md`/`SKILL.md` sont de la doc à resynchroniser à chaque changement de CLI."
+    ]
+  }
+}

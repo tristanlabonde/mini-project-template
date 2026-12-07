@@ -1,0 +1,47 @@
+{
+  "seq": 988,
+  "received_at": "2026-12-07T13:53:38.514570+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "e2y9P008A",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/scripts/devlog.js",
+      "new_string": [
+        "function cleanCmd(keepShots = 15, keepChecks = 20) {",
+        "  const removed = [];",
+        "  for (const [dir, keep] of [",
+        "    [SHOTS, keepShots],",
+        "    [CHECKS, keepChecks],",
+        "  ]) {",
+        "    if (!fs.existsSync(dir)) continue;",
+        "    const files = fs.readdirSync(dir).sort();",
+        "    for (const f of files.slice(0, Math.max(0, files.length - keep))) {",
+        "      fs.unlinkSync(path.join(dir, f));",
+        "      removed.push(path.join(path.basename(dir), f));",
+        "    }",
+        "  }",
+        "  appendLog(`- [${ts()}] \\`${gitInfo()}\\` 🧹 **clean devlog** : ${removed.length} vieux fichiers supprimés (garde ${keepShots} shots / ${keepChecks} checks)`);",
+        "  console.log(`🧹 clean: ${removed.length} supprimés (garde ${keepShots} screenshots, ${keepChecks} checks)`);",
+        "  if (removed.length) reportCmd();",
+        "}",
+        "",
+        "function statusCmd() {"
+      ],
+      "old_string": "function statusCmd() {"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/scripts/devlog.js",
+      "lines_changed": 19,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 122
+  }
+}

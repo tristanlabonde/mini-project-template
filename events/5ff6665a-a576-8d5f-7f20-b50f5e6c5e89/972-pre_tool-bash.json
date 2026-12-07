@@ -1,0 +1,18 @@
+{
+  "seq": 972,
+  "received_at": "2026-12-07T13:52:52.135443+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "fUfSqa6NG",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== vrais orphelins js/jsx (pattern corrigé) ===\" && for f in $(find src -type f \\( -name \"*.js\" -o -name \"*.jsx\" \\) ! -name \"*.test.js\"); do base=$(basename \"$f\"); refs=$(grep -rl \"from ['\\\"][^'\\\"]*[/']$base['\\\"]\\|import ['\\\"][^'\\\"]*[/']$base['\\\"]\" src 2>/dev/null | grep -v \"^$f$\" | wc -l); [ \"$refs\" -eq 0 ] && echo \"ORPHELIN: $f\"; done ; echo \"=== Modal.jsx utilisé ? ===\" && grep -rln \"components/Modal\\|from './Modal'\\|from '../Modal\" src | head -3 ; echo \"=== css orphelins ===\" && for f in $(find src -name \"*.css\"); do base=$(basename \"$f\"); refs=$(grep -rl \"$base\" src --include=\"*.jsx\" --include=\"*.js\" 2>/dev/null | wc -l); [ \"$refs\" -eq 0 ] && echo \"CSS ORPHELIN: $f\"; done ; echo \"=== public/ ===\" && grep -n \"vite.svg\\|manifest\" index.html public/manifest.json | head -5"
+    }
+  }
+}
