@@ -1,0 +1,65 @@
+{
+  "seq": 114,
+  "received_at": "2026-12-07T14:49:13.067095+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "rSO5yjHBj",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "const fs=require('fs');",
+        "const p=JSON.parse(fs.readFileSync('package.json','utf8'));",
+        "p.scripts.site='node site/generate.js';",
+        "fs.writeFileSync('package.json', JSON.stringify(p,null,2)+'\\n');",
+        "\" && npm run site"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "const fs=require('fs');",
+        "const p=JSON.parse(fs.readFileSync('package.json','utf8'));",
+        "p.scripts.site='node site/generate.js';",
+        "fs.writeFileSync('package.json', JSON.stringify(p,null,2)+'\\n');",
+        "\" && npm run site"
+      ],
+      "returncode": 1,
+      "stderr": [
+        "node:fs:2436",
+        "    validateStringAfterArrayBufferView(data, 'data');",
+        "    ^",
+        "",
+        "TypeError [ERR_INVALID_ARG_TYPE]: The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received type number (NaN)",
+        "    at writeFileSync (node:fs:2436:5)",
+        "    at file:///home/debian/miniproj/mini-project-template/site/generate.js:249:1",
+        "    at ModuleJob.run (node:internal/modules/esm/module_job:272:25)",
+        "    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26)",
+        "    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:98:5) {",
+        "  code: 'ERR_INVALID_ARG_TYPE'",
+        "}",
+        "",
+        "Node.js v23.6.1",
+        ""
+      ],
+      "stdout": [
+        "",
+        "> mycycle@1.0.0 site",
+        "> node site/generate.js",
+        "",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 10841
+  }
+}

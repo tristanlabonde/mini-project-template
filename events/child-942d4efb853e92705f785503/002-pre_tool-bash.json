@@ -1,0 +1,18 @@
+{
+  "seq": 2,
+  "received_at": "2026-12-07T14:17:27.325355+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-942d4efb853e92705f785503",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-942d4efb853e92705f785503",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "8SGl5IsVO",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls /home/debian/miniproj/mini-project-template && cat /home/debian/miniproj/mini-project-template/package.json"
+    }
+  }
+}

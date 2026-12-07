@@ -1,0 +1,24 @@
+{
+  "seq": 181,
+  "received_at": "2026-12-07T14:55:44.185724+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "oCs5nbeIf",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "grep -n 'const html' /tmp/gen6.mjs && sed -n \"$(grep -n 'const html' /tmp/gen6.mjs | cut -d: -f1)p\" /tmp/gen6.mjs | od -c | head -3 && node -e \"",
+        "const src=require('fs').readFileSync('/tmp/gen6.mjs','utf8');",
+        "const i=src.indexOf('const html =');",
+        "console.log(JSON.stringify(src.slice(i, i+40)));",
+        "\""
+      ]
+    }
+  }
+}

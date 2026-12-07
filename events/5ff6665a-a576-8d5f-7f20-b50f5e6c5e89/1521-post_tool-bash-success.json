@@ -1,0 +1,40 @@
+{
+  "seq": 1521,
+  "received_at": "2026-12-07T16:04:44.896712+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ZZIEiyGjl",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -c \"<<<<<<<\\|>>>>>>>\" README.md package.json; npm test 2>&1 | grep -E \"^# (pass|fail)\"; npm run build 2>&1 | tail -2; npm run site 2>&1 | tail -3"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -c \"<<<<<<<\\|>>>>>>>\" README.md package.json; npm test 2>&1 | grep -E \"^# (pass|fail)\"; npm run build 2>&1 | tail -2; npm run site 2>&1 | tail -3",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "README.md:0",
+        "package.json:0",
+        "# pass 95",
+        "# fail 0",
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-B8Uh6dfi.js   \u001b[39m\u001b[1m\u001b[2m233.37 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip: 73.74 kB\u001b[22m",
+        "\u001b[32m✓ built in 1.38s\u001b[39m",
+        "",
+        "✅ Site généré : /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/site/index.html",
+        "   tests: null/null · planning: 32/52 · commandes CLI: 7",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 16595
+  }
+}

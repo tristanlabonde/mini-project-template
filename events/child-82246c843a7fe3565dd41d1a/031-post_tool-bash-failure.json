@@ -1,0 +1,23 @@
+{
+  "seq": 31,
+  "received_at": "2026-12-07T14:19:21.949943+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-82246c843a7fe3565dd41d1a",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-82246c843a7fe3565dd41d1a",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "xfg2OLKO7",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && git status --porcelain; echo \"exit=$?\"; cat /tmp/mycycle-test-ui-report.json | python3 -c \"import json,sys; d=json.load(sys.stdin); print(json.dumps(d['scenarios'][1], indent=2, ensure_ascii=False))\""
+    },
+    "tool_status": "failure",
+    "tool_output": null,
+    "tool_output_text": "Tool execution denied by approval callback",
+    "tool_error": "Tool execution denied by approval callback",
+    "duration_ms": 1401
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "seq": 200,
+  "received_at": "2026-12-07T14:57:39.240999+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "mhuIp03ms",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && rm -f site/_debug.mjs site/_mini.mjs && npm run site && ls -la site/ && head -c 300 site/index.html"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && rm -f site/_debug.mjs site/_mini.mjs && npm run site && ls -la site/ && head -c 300 site/index.html",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "",
+        "> mycycle@1.0.0 site",
+        "> node site/generate.js",
+        "",
+        "✅ Site généré : /home/debian/miniproj/mini-project-template/site/index.html",
+        "   tests: 89/89 · planning: 32/52 · commandes CLI: 7",
+        "total 104",
+        "drwxr-xr-x  2 debian debian  4096 Dec  7 15:57 .",
+        "drwxr-xr-x 12 debian debian  4096 Dec  7 15:48 ..",
+        "-rw-------  1 debian debian 13550 Dec  7 15:57 generate.js",
+        "-rw-r--r--  1 debian debian 81415 Dec  7 15:57 index.html",
+        "<!DOCTYPE html>",
+        "<html lang=\"fr\">",
+        "<head>",
+        "<meta charset=\"utf-8\">",
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+        "<title>MyCycle — Métadonnées du projet</title>",
+        "<style>",
+        "  :root { --bg:#0f1220; --card:#171b30; --fg:#e8eaf6; --muted:#9aa3c7; --accent:#e0608f; --accent2:#7aa2ff; -"
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 5357
+  }
+}

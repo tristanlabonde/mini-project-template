@@ -1,0 +1,35 @@
+{
+  "seq": 212,
+  "received_at": "2026-12-07T15:02:41.827258+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "fT085xp1x",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "pkill -9 -f firefox 2>/dev/null; sleep 1; rm -rf /tmp/ff-p3; cd /home/debian/miniproj/mini-project-template && (MOZ_HEADLESS=1 timeout 100 firefox --headless --screenshot \"$PWD/.artifacts/screenshots/site-annexe.png\" --window-size=1280,3200 -profile /tmp/ff-p3 \"file://$PWD/site/index.html\" > /tmp/ff.log 2>&1; echo \"exit=$?\" >> /tmp/ff.log) & ",
+        "sleep 100; cat /tmp/ff.log | tail -3; ls -la .artifacts/screenshots/ 2>/dev/null"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "pkill -9 -f firefox 2>/dev/null; sleep 1; rm -rf /tmp/ff-p3; cd /home/debian/miniproj/mini-project-template && (MOZ_HEADLESS=1 timeout 100 firefox --headless --screenshot \"$PWD/.artifacts/screenshots/site-annexe.png\" --window-size=1280,3200 -profile /tmp/ff-p3 \"file://$PWD/site/index.html\" > /tmp/ff.log 2>&1; echo \"exit=$?\" >> /tmp/ff.log) & ",
+        "sleep 100; cat /tmp/ff.log | tail -3; ls -la .artifacts/screenshots/ 2>/dev/null"
+      ],
+      "returncode": -9,
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 2392
+  }
+}

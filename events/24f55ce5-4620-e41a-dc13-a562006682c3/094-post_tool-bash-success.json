@@ -1,0 +1,46 @@
+{
+  "seq": 94,
+  "received_at": "2026-12-07T14:44:02.950131+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "M6j4jZt9B",
+    "tool_input": {
+      "timeout": 120,
+      "command": "sed -n 156,170p /home/debian/miniproj/mini-project-template/README.md"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "sed -n 156,170p /home/debian/miniproj/mini-project-template/README.md",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "### Stockage CLI",
+        "",
+        "La CLI stocke les données dans un fichier JSON local (par défaut : `~/.mycycle/data.json`). **Ce fichier utilise le même format que l'export web**, ce qui permet :",
+        "- D'exporter depuis l'app web et d'importer dans la CLI",
+        "- D'exporter depuis la CLI et d'importer dans l'app web",
+        "- D'avoir une interchangeabilité totale entre les deux interfaces",
+        "",
+        "## 🎯 Utilisation de l'application Web",
+        "",
+        "### Accueil (Dashboard)",
+        "- **Actions rapides** : 3 boutons pour un accès rapide",
+        "  - 🩸 **Mes règles commencent aujourd'hui** - Crée une période commençant à la date du jour",
+        "  - 📅 **Enregistrer une période** - Ouvre la modale pour ajouter/modifier/supprimer une période",
+        "  - 💭 **Ajouter un symptôme** - Ouvre la modale pour ajouter un symptôme",
+        "- **Phase du jour** : Affiche la phase actuelle du cycle (Menstruation, Folliculaire, Ovulation, Lutéale, Pré-menstruel)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 443023
+  }
+}

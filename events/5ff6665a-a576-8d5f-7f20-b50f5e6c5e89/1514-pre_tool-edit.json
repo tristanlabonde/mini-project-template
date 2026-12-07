@@ -1,0 +1,45 @@
+{
+  "seq": 1514,
+  "received_at": "2026-12-07T16:04:18.661248+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "e5T7rEWk2",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/package.json",
+      "old_string": [
+        "<<<<<<< HEAD",
+        "    \"build\": \"node scripts/withlog.js build vite build\",",
+        "    \"preview\": \"node scripts/withlog.js preview vite preview\",",
+        "    \"mycycle\": \"node scripts/withlog.js cli node cli/mycycle.js\",",
+        "    \"cli\": \"node scripts/withlog.js cli node cli/mycycle.js\",",
+        "    \"test\": \"node scripts/withlog.js tests node --test src/utils/*.test.js cli/*.test.js\",",
+        "    \"devlog\": \"node scripts/devlog.js\",",
+        "    \"devlog:report\": \"node scripts/devlog.js report\"",
+        "=======",
+        "    \"build\": \"vite build\",",
+        "    \"preview\": \"vite preview\",",
+        "    \"mycycle\": \"node cli/mycycle.js\",",
+        "    \"cli\": \"node cli/mycycle.js\",",
+        "    \"test\": \"node --test src/utils/*.test.js cli/*.test.js\",",
+        "    \"site\": \"node site/generate.js\"",
+        ">>>>>>> origin/main"
+      ],
+      "new_string": [
+        "    \"build\": \"node scripts/withlog.js build vite build\",",
+        "    \"preview\": \"node scripts/withlog.js preview vite preview\",",
+        "    \"mycycle\": \"node scripts/withlog.js cli node cli/mycycle.js\",",
+        "    \"cli\": \"node scripts/withlog.js cli node cli/mycycle.js\",",
+        "    \"test\": \"node scripts/withlog.js tests node --test src/utils/*.test.js cli/*.test.js\",",
+        "    \"devlog\": \"node scripts/devlog.js\",",
+        "    \"devlog:report\": \"node scripts/devlog.js report\",",
+        "    \"site\": \"node site/generate.js\""
+      ]
+    }
+  }
+}

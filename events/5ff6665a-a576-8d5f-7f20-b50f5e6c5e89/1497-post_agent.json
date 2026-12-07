@@ -1,0 +1,30 @@
+{
+  "seq": 1497,
+  "received_at": "2026-12-07T16:02:50.418337+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-994984a686b4da23b6b8262e3083ce7d",
+    "response_text": [
+      "Tout est commité et pushé ✅",
+      "",
+      "- **`4d446dd`** (nouveau) : devlog (`LOG.md`) + les 6 événements de session du hook — pushé sur `origin/android-capacitor`",
+      "- Working tree **propre**, branche **synchro** avec le remote (`android-capacitor...origin/android-capacitor`, 0 commit d’avance)",
+      "",
+      "Dernier état de la branche :",
+      "```",
+      "4d446dd chore[devlog]: log devlog + events de session",
+      "427b961 feat[sources]: croisement obligatoire (≥2 sources indépendantes)",
+      "630305e refactor[sources]: citations verbatim + blacklist organismes à scandales",
+      "e16d790 feat[hooks]: skill health-sourcing + hook source-check (sourcing auto)",
+      "```",
+      "",
+      "Rien d’autre en attente — code, tests (95/95), devlog et events sont tous sur le remote."
+    ]
+  }
+}

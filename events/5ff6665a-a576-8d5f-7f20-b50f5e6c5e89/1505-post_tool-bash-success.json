@@ -1,0 +1,63 @@
+{
+  "seq": 1505,
+  "received_at": "2026-12-07T16:03:42.385832+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "dGHqzhVq8",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git log main..origin/main --stat --oneline | head -30; echo \"===\"; git merge-base HEAD origin/main | xargs git log --oneline -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git log main..origin/main --stat --oneline | head -30; echo \"===\"; git merge-base HEAD origin/main | xargs git log --oneline -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "7d183f0 events",
+        " .../222-pre_agent-comment_je_le.json               | 16 +++++++++",
+        " .../223-post_agent.json                            | 39 ++++++++++++++++++++++",
+        " .../224-notify-turn_completed.json                 | 15 +++++++++",
+        " 3 files changed, 70 insertions(+)",
+        "fea0756 feat[subagents]: added subagents",
+        " .vibe/agents/testeur-cli.toml                      |   56 +",
+        " .vibe/agents/testeur-ui.toml                       |   56 +",
+        " README.md                                          |   23 +",
+        " ...r\\303\\251\\303\\251_moi_deux_sous_agents_un.json\" |   16 +",
+        " .../006-pre_tool-read.json                         |   17 +",
+        " .../007-pre_tool-bash.json                         |   18 +",
+        " .../008-post_tool-read-success.json                |  222 ++",
+        " .../009-post_tool-bash-success.json                |   76 +",
+        " .../010-pre_tool-read.json                         |   17 +",
+        " .../011-post_tool-read-success.json                |  202 ++",
+        " .../012-pre_tool-bash.json                         |   18 +",
+        " .../013-post_tool-bash-success.json                |  134 +",
+        " .../014-pre_tool-bash.json                         |   18 +",
+        " .../015-notify-approval_requested-bash.json        |   16 +",
+        " .../016-post_tool-bash-success.json                |  121 +",
+        " .../017-pre_tool-spawn.json                        |   66 +",
+        " .../018-pre_tool-spawn.json                        |   66 +",
+        " .../019-post_tool-spawn-success.json               |   72 +",
+        " .../020-post_tool-spawn-success.json               |   72 +",
+        " .../021-pre_tool-wait.json                         |   18 +",
+        " .../022-notify-approval_requested-bash.json        |   16 +",
+        " .../023-notify-approval_requested-bash.json        |   16 +",
+        " .../024-notify-approval_requested-bash.json        |   16 +",
+        " .../025-notify-approval_requested-bash.json        |   16 +",
+        "===",
+        "57d834f feat[skill]: added skill",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1742
+  }
+}

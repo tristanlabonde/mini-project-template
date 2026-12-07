@@ -1,0 +1,42 @@
+{
+  "seq": 159,
+  "received_at": "2026-12-07T14:53:37.457102+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "RYGjMJiHe",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && awk 'NR>=121 && NR<=246 { n=gsub(/`/,\"`\"); if (n>0) print NR\": \"n }' site/generate.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && awk 'NR>=121 && NR<=246 { n=gsub(/`/,\"`\"); if (n>0) print NR\": \"n }' site/generate.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "121: 1",
+        "187: 2",
+        "204: 2",
+        "206: 1",
+        "208: 3",
+        "220: 2",
+        "227: 2",
+        "232: 2",
+        "233: 1",
+        "234: 3",
+        "246: 1",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 68
+  }
+}

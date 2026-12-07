@@ -1,0 +1,29 @@
+{
+  "seq": 147,
+  "received_at": "2026-12-07T14:52:39.686737+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "gKohardHX",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node --input-type=module -e \"",
+        "import { readFileSync } from 'node:fs';",
+        "const src = readFileSync('site/generate.js','utf8');",
+        "const i = src.indexOf('const html = \\`');",
+        "const j = src.indexOf('\\`;', i);",
+        "const expr = src.slice(src.indexOf('\\`', i), j+1);",
+        "const now=new Date(), gitBranch='main', gitCount='50', esc=(s)=>String(s), pkg={scripts:{},dependencies:{}}, tests={pass:1,total:2,fail:0,suites:1}, done=[1], backlog=[1,2], countFiles=()=>3, agents=[], tree=()=>['x'], cliCommands=[], cliGlobalOpts=[], testFiles=[], gitCommits=[], statusBadge=()=>'';",
+        "const html = eval(expr);",
+        "console.log('typeof:', typeof html, 'len:', String(html).length);",
+        "\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seq": 1518,
+  "received_at": "2026-12-07T16:04:23.622513+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "SzJsrVS1Y",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git add package.json && git diff --name-only --diff-filter=U; echo \"--- conflits restants: $(git diff --name-only --diff-filter=U | wc -l) ---\"; ls skills/ 2>/dev/null && echo \"skills/ existe encore\" || echo \"skills/ absent (OK, supprimé côté notre branche)\"; grep -n \"subagents\\|testeur\" README.md | head -5"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git add package.json && git diff --name-only --diff-filter=U; echo \"--- conflits restants: $(git diff --name-only --diff-filter=U | wc -l) ---\"; ls skills/ 2>/dev/null && echo \"skills/ existe encore\" || echo \"skills/ absent (OK, supprimé côté notre branche)\"; grep -n \"subagents\\|testeur\" README.md | head -5",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "--- conflits restants: 0 ---",
+        "skills/ absent (OK, supprimé côté notre branche)",
+        "179:- **`testeur-cli`** (`.vibe/agents/testeur-cli.toml`) : exécute les scénarios via `node cli/mycycle.js --file <fichier isolé> --json`",
+        "180:- **`testeur-ui`** (`.vibe/agents/testeur-ui.toml`) : exécute les mêmes scénarios via la couche interface (localStorage shimé + `src/utils/*` + logique `CycleContext`)",
+        "184:Lancement (depuis une session Vibe, dossier du projet trusté) : spawn avec `config_name = \"testeur-cli\"` / `\"testeur-ui\"`. Les agents projet sont chargés au démarrage de la session : relancer Vibe après ajout/modification d'un fichier `.vibe/agents/*.toml`.",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1160
+  }
+}

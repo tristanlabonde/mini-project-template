@@ -1,0 +1,53 @@
+{
+  "seq": 87,
+  "received_at": "2026-12-07T14:35:50.493375+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "G6OGlRtDz",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cat ~/.vibe/trusted_folders.toml 2>/dev/null; echo ---; ls ~/.vibe/ 2>/dev/null"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cat ~/.vibe/trusted_folders.toml 2>/dev/null; echo ---; ls ~/.vibe/ 2>/dev/null",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "trusted = [",
+        "    \"/home/debian/prog_agent/mistral-vibe\",",
+        "    \"/home/debian/miniproj/mini-project-template\",",
+        "]",
+        "untrusted = []",
+        "---",
+        "cache.toml",
+        "config.toml",
+        "connector_bootstrap_cache.json",
+        "experiment_eval_cache.json",
+        "experiment_held_eval_cache.json",
+        "local_projects.toml",
+        "locks",
+        "logs",
+        "managed_config_cache.json",
+        "model_catalog_cache.json",
+        "plugin-data",
+        "skills-registry-cache",
+        "trusted_folders.toml",
+        "ui_startup_config.json",
+        "vibehistory",
+        "whoami_cache.json",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 558702
+  }
+}

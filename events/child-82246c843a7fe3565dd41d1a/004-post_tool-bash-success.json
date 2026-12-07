@@ -1,0 +1,61 @@
+{
+  "seq": 4,
+  "received_at": "2026-12-07T14:17:28.694401+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-82246c843a7fe3565dd41d1a",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-82246c843a7fe3565dd41d1a",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "8xIutjSxw",
+    "tool_input": {
+      "timeout": 120,
+      "command": "find /home/debian/miniproj/mini-project-template -type f -name \"*.js\" -o -type f -name \"*.jsx\" | grep -v node_modules | head -50"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "find /home/debian/miniproj/mini-project-template -type f -name \"*.js\" -o -type f -name \"*.jsx\" | grep -v node_modules | head -50",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "/home/debian/miniproj/mini-project-template/dist/assets/index-C_5R_0Qm.js",
+        "/home/debian/miniproj/mini-project-template/vite.config.js",
+        "/home/debian/miniproj/mini-project-template/src/components/PeriodTracker/PeriodTracker.jsx",
+        "/home/debian/miniproj/mini-project-template/src/components/Modal/Modal.jsx",
+        "/home/debian/miniproj/mini-project-template/src/components/Predictions/Predictions.jsx",
+        "/home/debian/miniproj/mini-project-template/src/components/QuickSymptom/QuickSymptom.jsx",
+        "/home/debian/miniproj/mini-project-template/src/components/CyclePhase/CyclePhase.jsx",
+        "/home/debian/miniproj/mini-project-template/src/components/Navbar/Navbar.jsx",
+        "/home/debian/miniproj/mini-project-template/src/pages/Stats/Stats.jsx",
+        "/home/debian/miniproj/mini-project-template/src/pages/Dashboard/Dashboard.jsx",
+        "/home/debian/miniproj/mini-project-template/src/pages/Calendar/Calendar.jsx",
+        "/home/debian/miniproj/mini-project-template/src/pages/Settings/Settings.jsx",
+        "/home/debian/miniproj/mini-project-template/src/pages/Symptoms/Symptoms.jsx",
+        "/home/debian/miniproj/mini-project-template/src/constants/cycle.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/cycle.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/colors.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/cycle.test.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/csv.test.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/colors.test.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/dates.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/csv.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/storage.js",
+        "/home/debian/miniproj/mini-project-template/src/main.jsx",
+        "/home/debian/miniproj/mini-project-template/src/context/ThemeContext.jsx",
+        "/home/debian/miniproj/mini-project-template/src/context/CycleContext.jsx",
+        "/home/debian/miniproj/mini-project-template/src/App.jsx",
+        "/home/debian/miniproj/mini-project-template/cli/mycycle.test.js",
+        "/home/debian/miniproj/mini-project-template/cli/store.test.js",
+        "/home/debian/miniproj/mini-project-template/cli/mycycle.js",
+        "/home/debian/miniproj/mini-project-template/cli/store.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 453
+  }
+}

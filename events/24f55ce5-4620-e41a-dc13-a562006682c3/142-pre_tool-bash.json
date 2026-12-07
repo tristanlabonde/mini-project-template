@@ -1,0 +1,29 @@
+{
+  "seq": 142,
+  "received_at": "2026-12-07T14:52:15.375432+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "skvtUWnoR",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && sed -n '121,246p' site/generate.js > /tmp/tpl.txt && node --input-type=module -e \"",
+        "import { readFileSync } from 'node:fs';",
+        "const lines = readFileSync('/tmp/tpl.txt','utf8');",
+        "// extraire et évaluer uniquement l'expression template",
+        "const start = lines.indexOf('\\`');",
+        "const end = lines.lastIndexOf('\\`;');",
+        "const expr = lines.slice(start, end+1);",
+        "const html = eval(expr);",
+        "console.log('eval typeof:', typeof html, String(html).length);",
+        "\""
+      ]
+    }
+  }
+}

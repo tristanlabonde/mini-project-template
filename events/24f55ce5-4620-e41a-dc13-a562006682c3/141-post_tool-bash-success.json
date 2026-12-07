@@ -1,0 +1,40 @@
+{
+  "seq": 141,
+  "received_at": "2026-12-07T14:52:06.229575+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "hQESGZODq",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && grep -n 'html' site/generate.js | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && grep -n 'html' site/generate.js | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "5:// et produit un site statique autonome : site/index.html",
+        "6:// Usage : npm run site   (puis ouvrir site/index.html)",
+        "15:const OUT = join(SITE_DIR, 'index.html');",
+        "50:  const entries = readdirSync(dir).filter((e) => !e.startsWith('.') && e !== 'node_modules' && e !== 'dist' && e !== 'index.html')",
+        "121:const html = `<!DOCTYPE html>",
+        "122:<html lang=\"fr\">",
+        "246:</html>`;",
+        "247:console.log(\"T\", typeof html, html.length);",
+        "250:writeFileSync(OUT, html);",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 83
+  }
+}

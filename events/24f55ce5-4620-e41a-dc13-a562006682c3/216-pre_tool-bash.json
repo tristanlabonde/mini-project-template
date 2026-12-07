@@ -1,0 +1,35 @@
+{
+  "seq": 216,
+  "received_at": "2026-12-07T15:03:14.739117+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "TYkePgt8j",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "const html = require('fs').readFileSync('site/index.html','utf8');",
+        "const checks = {",
+        "  'doctype': html.startsWith('<!DOCTYPE html>'),",
+        "  'pas de \\${ non évalué': !html.includes('\\${'),",
+        "  'sections présentes': ['vue','archi','cli','tests','planning','agents','git'].every(id => html.includes('id=\\\"'+id+'\\\"')),",
+        "  'tests 89/89': html.includes('89') && html.includes('tests réussis'),",
+        "  'fermeture html': html.trim().endsWith('</html>'),",
+        "  'tableau CLI': (html.match(/<code>add-period<\\/code>/)||[]).length>0,",
+        "  'planning 32/52': html.includes('32') && html.includes('fonctionnalités faites'),",
+        "  'agents listés': html.includes('testeur-cli') && html.includes('testeur-ui'),",
+        "};",
+        "let ok = true;",
+        "for (const [k,v] of Object.entries(checks)) { console.log((v?'✅':'❌')+' '+k); if(!v) ok=false; }",
+        "console.log(ok ? 'TOUT OK' : 'PROBLÈMES');",
+        "\""
+      ]
+    }
+  }
+}

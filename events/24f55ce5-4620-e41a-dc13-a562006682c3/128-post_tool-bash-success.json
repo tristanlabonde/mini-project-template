@@ -1,0 +1,41 @@
+{
+  "seq": 128,
+  "received_at": "2026-12-07T14:51:03.727496+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Cedrtk3a9",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && grep -n '`' site/generate.js | head; cp /tmp/generate.bak site/generate.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && grep -n '`' site/generate.js | head; cp /tmp/generate.bak site/generate.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "56:    out.push(`${prefix}${last ? '└── ' : '├── '}${esc(e)}${isDir ? '/' : ''}`);",
+        "83:const tnum = (k) => { const m = testOut.match(new RegExp(`ℹ ${k} (\\\\d+)`)); return m ? +m[1] : null; };",
+        "88:  if (existsSync(dir)) for (const f of readdirSync(dir)) if (f.endsWith('.test.js')) testFiles.push(`${d}/${f}`);",
+        "107:  const c = read(`.vibe/agents/${f}`);",
+        "121:const html = `<!DOCTYPE html>",
+        "187:  ${Object.entries(pkg.scripts||{}).map(([k,v])=>`<tr><td><code>npm run ${k}</code></td><td><code>${esc(v)}</code></td></tr>`).join('')}",
+        "204:  ${cliCommands.map(c=>`<tr><td><code>${esc(c.name)}</code></td><td>${esc(c.desc)}</td></tr>`).join('')}",
+        "206:  ${cliGlobalOpts.length?`<h3 style=\"margin:1rem 0 .4rem\">Options globales</h3>",
+        "208:  ${cliGlobalOpts.map(o=>`<tr><td><code>${esc(o.opt)}</code></td><td>${esc(o.desc)}</td></tr>`).join('')}</table>`:''}",
+        "220:  <table><tr><th>Fichier de test</th></tr>${testFiles.map(f=>`<tr><td><code>${esc(f)}</code></td></tr>`).join('')}</table>",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "seq": 22,
+  "received_at": "2026-12-07T14:18:47.448200+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-942d4efb853e92705f785503",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-942d4efb853e92705f785503",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "4134zsHHl",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template",
+        "# Étape 4+5 via CLI : modifier le JSON exporté (fichier temporaire) puis ré-importer via la CLI",
+        "node -e '",
+        "const fs = require(\"fs\");",
+        "const d = JSON.parse(fs.readFileSync(\"/tmp/s2-before-edit.json\",\"utf8\"));",
+        "// edit période : end 2026-09-18 -> 2026-09-19 (même heure locale, +1 jour en UTC)",
+        "d.periods[0].endDate = new Date(new Date(d.periods[0].endDate).getTime() + 86400000).toISOString();",
+        "// delete symptôme headache",
+        "d.symptoms = d.symptoms.filter(s => s.type !== \"headache\");",
+        "fs.writeFileSync(\"/tmp/s2-edited.json\", JSON.stringify(d, null, 2));",
+        "console.log(\"préparé:\", JSON.stringify({endDate: d.periods[0].endDate, symptoms: d.symptoms.map(s=>s.type)}));",
+        "'",
+        "node cli/mycycle.js --file /tmp/mycycle-test-cli.json import /tmp/s2-edited.json; echo \"import exit=$?\"",
+        "run() { local name=\"$1\"; shift; node cli/mycycle.js --file /tmp/mycycle-test-cli.json \"$@\" --json > /tmp/s2-$name.out 2>/tmp/s2-$name.err; echo \"$name exit=$?\"; }",
+        "run stats stats",
+        "run predict predict",
+        "run periods list periods",
+        "run symptoms list symptoms",
+        "node cli/mycycle.js --file /tmp/mycycle-test-cli.json export /tmp/s2-export.json >/dev/null; echo \"export exit=$?\""
+      ]
+    }
+  }
+}

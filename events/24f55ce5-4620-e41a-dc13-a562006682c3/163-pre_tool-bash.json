@@ -1,0 +1,26 @@
+{
+  "seq": 163,
+  "received_at": "2026-12-07T14:54:16.846290+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "sxAw6KOLu",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && diff /tmp/generate.bak site/generate.js; echo \"---diff end---\"; cp /tmp/generate.bak site/generate.js && node -e \"",
+        "let src = require('fs').readFileSync('site/generate.js','utf8');",
+        "// insérer un log juste avant et juste après la déclaration html",
+        "src = src.replace('const html = \\`', 'console.log(\\\"BEFORE\\\", typeof html); const html = \\`');",
+        "src = src.replace('mkdirSync(SITE_DIR', 'console.log(\\\"AFTER\\\", typeof html, html && html.length); mkdirSync(SITE_DIR');",
+        "require('fs').writeFileSync('/tmp/gen4.mjs', src.replace(\\\"new URL('..', import.meta.url).pathname\\\", \\\"'/home/debian/miniproj/mini-project-template'\\\"));",
+        "\" && node /tmp/gen4.mjs 2>&1 | head -5"
+      ]
+    }
+  }
+}

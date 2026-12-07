@@ -160,6 +160,29 @@ La CLI stocke les données dans un fichier JSON local (par défaut : `~/.mycycle
 - D'exporter depuis la CLI et d'importer dans l'app web
 - D'avoir une interchangeabilité totale entre les deux interfaces
 
+## 🌐 Site annexe de métadonnées (`npm run site`)
+
+Un petit site statique autonome est généré dans `site/index.html` par `site/generate.js`. Il est **toujours à jour** car tout est analysé en direct à chaque génération :
+
+- 🧪 **Tests** : exécution réelle de `npm test` (pass/fail/suites + fichiers de test)
+- 💻 **CLI** : commandes et options parsées depuis `node cli/mycycle.js --help`
+- 🏗️ **Architecture** : arborescence réelle de `src/` et de la racine
+- 🗓️ **Planning** : backlog de `PLANNING.md` parsé (fonctionnalités faites/à faire avec priorités)
+- 🤖 **Sous-agents** : liste des `.vibe/agents/*.toml` · 🌿 derniers commits git
+
+Régénérer après chaque changement : `npm run site`, puis ouvrir `site/index.html` dans un navigateur.
+
+## 🤖 Sous-agents de test comparatif CLI ↔ Web (`.vibe/agents/`)
+
+Deux sous-agents Vibe réutilisables sont définis dans `.vibe/agents/` pour vérifier que la CLI et l'interface web produisent des résultats identiques sur les mêmes scénarios :
+
+- **`testeur-cli`** (`.vibe/agents/testeur-cli.toml`) : exécute les scénarios via `node cli/mycycle.js --file <fichier isolé> --json`
+- **`testeur-ui`** (`.vibe/agents/testeur-ui.toml`) : exécute les mêmes scénarios via la couche interface (localStorage shimé + `src/utils/*` + logique `CycleContext`)
+
+Chaque agent retourne un rapport JSON normalisé (champs volatils `id`/`createdAt` retirés) permettant la comparaison champ par champ. Scénarios par défaut intégrés dans leurs instructions ; d'autres scénarios peuvent être fournis dans le message de lancement.
+
+Lancement (depuis une session Vibe, dossier du projet trusté) : spawn avec `config_name = "testeur-cli"` / `"testeur-ui"`. Les agents projet sont chargés au démarrage de la session : relancer Vibe après ajout/modification d'un fichier `.vibe/agents/*.toml`.
+
 ## 🎯 Utilisation de l'application Web
 
 ### Accueil (Dashboard)

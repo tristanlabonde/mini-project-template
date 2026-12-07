@@ -1,0 +1,36 @@
+{
+  "seq": 171,
+  "received_at": "2026-12-07T14:54:56.576607+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "oPDSpg3Sv",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && ./node_modules/.bin/esbuild site/generate.js --format=esm 2>/dev/null | grep -n 'html =' | head -3; ./node_modules/.bin/esbuild site/generate.js --format=esm 2>/dev/null | sed -n \"$(./node_modules/.bin/esbuild site/generate.js --format=esm 2>/dev/null | grep -n 'html =' | head -1 | cut -d: -f1),+3p\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && ./node_modules/.bin/esbuild site/generate.js --format=esm 2>/dev/null | grep -n 'html =' | head -3; ./node_modules/.bin/esbuild site/generate.js --format=esm 2>/dev/null | sed -n \"$(./node_modules/.bin/esbuild site/generate.js --format=esm 2>/dev/null | grep -n 'html =' | head -1 | cut -d: -f1),+3p\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "109:const html = `<!DOCTYPE html>",
+        "const html = `<!DOCTYPE html>",
+        "<html lang=\"fr\">",
+        "<head>",
+        "<meta charset=\"utf-8\">",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3079
+  }
+}

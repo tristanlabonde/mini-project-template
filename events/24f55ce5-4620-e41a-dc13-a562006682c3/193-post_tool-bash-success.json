@@ -1,0 +1,40 @@
+{
+  "seq": 193,
+  "received_at": "2026-12-07T14:57:19.830786+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "0GDEuxrHT",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && sed -n '187p;204p;206p;208p;220p;227p;232p;233p;234p' site/generate.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && sed -n '187p;204p;206p;208p;220p;227p;232p;233p;234p' site/generate.js",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "  ${Object.entries(pkg.scripts||{}).map(([k,v])=>`<tr><td><code>npm run ${k}</code></td><td><code>${esc(v)}</code></td></tr>`).join('')}",
+        "  ${cliCommands.map(c=>`<tr><td><code>${esc(c.name)}</code></td><td>${esc(c.desc)}</td></tr>`).join('')}",
+        "  ${cliGlobalOpts.length?`<h3 style=\"margin:1rem 0 .4rem\">Options globales</h3>",
+        "  ${cliGlobalOpts.map(o=>`<tr><td><code>${esc(o.opt)}</code></td><td>${esc(o.desc)}</td></tr>`).join('')}</table>`:''}",
+        "  <table><tr><th>Fichier de test</th></tr>${testFiles.map(f=>`<tr><td><code>${esc(f)}</code></td></tr>`).join('')}</table>",
+        "  ${backlog.map(b=>`<tr><td>${esc(b.id)}</td><td>${esc(b.feature)}</td><td>${esc(b.prio)}</td><td>${statusBadge(b.status)} ${esc(b.status)}</td></tr>`).join('')}",
+        "  <h2>🤖 Sous-agents de test (`.vibe/agents/`)</h2>",
+        "  ${agents.length?`<table><tr><th>config_name</th><th>Fichier</th><th>Description</th></tr>",
+        "  ${agents.map(a=>`<tr><td><code>${esc(a.name)}</code></td><td><code>.vibe/agents/${esc(a.file)}</code></td><td>${esc(a.desc)}</td></tr>`).join('')}</table>`",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 9564
+  }
+}

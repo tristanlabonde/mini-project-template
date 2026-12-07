@@ -1,0 +1,47 @@
+{
+  "seq": 157,
+  "received_at": "2026-12-07T14:53:30.627006+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "rATbk1TVP",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && head -122 site/generate.js | tail -2 > /tmp/mini.js && echo 'console.log(typeof html, JSON.stringify(String(html).slice(0,40)));' >> /tmp/mini.js && sed -i 's|</html>`;|</html>`;|' /tmp/mini.js && node /tmp/mini.js"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && head -122 site/generate.js | tail -2 > /tmp/mini.js && echo 'console.log(typeof html, JSON.stringify(String(html).slice(0,40)));' >> /tmp/mini.js && sed -i 's|</html>`;|</html>`;|' /tmp/mini.js && node /tmp/mini.js",
+      "returncode": 1,
+      "stderr": [
+        "/tmp/mini.js:4",
+        "",
+        "",
+        "",
+        "SyntaxError: Unexpected end of input",
+        "    at wrapSafe (node:internal/modules/cjs/loader:1670:18)",
+        "    at Module._compile (node:internal/modules/cjs/loader:1713:20)",
+        "    at Object..js (node:internal/modules/cjs/loader:1904:10)",
+        "    at Module.load (node:internal/modules/cjs/loader:1473:32)",
+        "    at Function._load (node:internal/modules/cjs/loader:1285:12)",
+        "    at TracingChannel.traceSync (node:diagnostics_channel:322:14)",
+        "    at wrapModuleLoad (node:internal/modules/cjs/loader:234:24)",
+        "    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:151:5)",
+        "    at node:internal/main/run_main_module:33:47",
+        "",
+        "Node.js v23.6.1",
+        ""
+      ],
+      "stdout": "",
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 2210
+  }
+}

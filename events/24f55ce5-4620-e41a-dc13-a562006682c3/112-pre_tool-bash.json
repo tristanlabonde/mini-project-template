@@ -1,0 +1,25 @@
+{
+  "seq": 112,
+  "received_at": "2026-12-07T14:49:02.063211+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "rSO5yjHBj",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/debian/miniproj/mini-project-template && node -e \"",
+        "const fs=require('fs');",
+        "const p=JSON.parse(fs.readFileSync('package.json','utf8'));",
+        "p.scripts.site='node site/generate.js';",
+        "fs.writeFileSync('package.json', JSON.stringify(p,null,2)+'\\n');",
+        "\" && npm run site"
+      ]
+    }
+  }
+}

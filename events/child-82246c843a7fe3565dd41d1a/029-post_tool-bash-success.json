@@ -1,0 +1,46 @@
+{
+  "seq": 29,
+  "received_at": "2026-12-07T14:19:14.872357+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-82246c843a7fe3565dd41d1a",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/child-82246c843a7fe3565dd41d1a",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "PAEtCzN5u",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node /tmp/mycycle-test-ui.mjs > /tmp/mycycle-test-ui-report.json && node -e \"const r=require('/tmp/mycycle-test-ui-report.json'); for (const s of r.scenarios) { console.log('--- Scénario', s.scenario, '---'); console.log('actions:', JSON.stringify(s.actions_effectuees, null, 1)); if (s.today) console.log('today:', JSON.stringify(s.today)); }\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node /tmp/mycycle-test-ui.mjs > /tmp/mycycle-test-ui-report.json && node -e \"const r=require('/tmp/mycycle-test-ui-report.json'); for (const s of r.scenarios) { console.log('--- Scénario', s.scenario, '---'); console.log('actions:', JSON.stringify(s.actions_effectuees, null, 1)); if (s.today) console.log('today:', JSON.stringify(s.today)); }\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "--- Scénario 1 ---",
+        "actions: [",
+        " \"ajout période: start=2026-10-02, end=2026-10-06, flow=heavy\",",
+        " \"ajout période: start=2026-10-30, end=2026-11-03, flow=medium\",",
+        " \"ajout symptôme: date=2026-10-03, type=cramps, severity=severe, notes=\\\"test comparatif\\\"\"",
+        "]",
+        "today: {\"cycleDay\":39,\"phase\":\"prémenstruelle\",\"symptomsDuJour\":[]}",
+        "--- Scénario 2 ---",
+        "actions: [",
+        " \"ajout période: start=2026-09-14, end=2026-09-18, flow=light\",",
+        " \"ajout symptôme: date=2026-09-15, type=headache, severity=mild, notes=\\\"\\\"\",",
+        " \"ajout symptôme: date=2026-09-16, type=fatigue, severity=medium, notes=\\\"\\\"\",",
+        " \"édition période id=mxdcweku9elih: {\\\"endDate\\\":\\\"2026-09-19\\\"}\",",
+        " \"suppression symptôme id=mxdcwekuu7qc0\"",
+        "]",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 15609
+  }
+}
