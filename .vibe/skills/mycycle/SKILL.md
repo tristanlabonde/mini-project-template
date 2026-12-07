@@ -22,54 +22,53 @@ Toujours depuis la racine du projet :
 ```bash
 npm run cli -- <commande> [options]
 # ou directement :
-node cli/mycycle.js <commande> [options]
+node cli/mycycle.js [options globales] <commande> [options]
 ```
 
-Options globales (toutes les commandes) :
+> ⚠️ Les **options globales vont AVANT la commande** : `node cli/mycycle.js --json today`
+
+Options globales :
 
 | Option | Effet |
 |---|---|
-| `--json` | sortie JSON brute sur stdout (à parser, jamais de texte mélangé) |
+| `--json`, `-j` | sortie JSON brute sur stdout (à parser, jamais de texte mélangé) |
 | `--file <chemin>` | fichier de données à utiliser (défaut : `~/.mycycle/data.json`) |
+| `--force`, `-f` | confirmation auto pour les commandes dangereuses (`clear`) |
+| `--help`, `-h` | aide complète (liste auto des commandes — toujours à jour) |
 
-## Commandes essentielles
+## Commandes (10 — voir `node cli/mycycle.js --help`)
 
 ```bash
-npm run cli -- today --json                 # jour du cycle, phase, symptômes du jour, prédictions
-npm run cli -- predict --json               # prochaines règles, ovulation, fenêtre fertile
-npm run cli -- add-period --start 2026-11-27 [--end 2026-11-30] [--flow medium]
-npm run cli -- add-symptom --date 2026-11-27 --type cramps --severity severe --notes "..."
-npm run cli -- list periods --json          # périodes avec leurs id
-npm run cli -- list symptoms --json         # symptômes avec leurs id
-npm run cli -- list symptom-types --json    # catalogue des types de symptômes connus
-npm run cli -- stats --json                 # moyennes, régularité, symptômes fréquents
-npm run cli -- edit-period <id> --end 2026-11-30
-npm run cli -- delete-period <id>
-npm run cli -- delete-symptom <id>
-npm run cli -- export --out data.json       # export JSON (même format que l'export web)
-npm run cli -- import data.json             # import JSON (remplace les données)
-npm run cli -- reset --yes                  # supprime tout
-npm run cli -- help                         # aide complète
+npm run cli -- today                        # phase + jour du cycle aujourd'hui, symptômes du jour
+npm run cli -- --json predict               # prochaines règles, ovulation, fenêtre fertile (JSON)
+npm run cli -- add-period --start 2026-12-07 [--end 2026-12-11] [--flow medium]
+npm run cli -- add-symptom --date 2026-12-07 --type cramps --severity severe --notes "..."
+npm run cli -- list periods                 # ou: list symptoms
+npm run cli -- stats                        # moyennes, régularité, symptômes fréquents
+npm run cli -- export backup.json           # export JSON (même schéma que l'export web)
+npm run cli -- import backup.json           # import JSON (remplace les données)
+npm run cli -- settings                     # affiche/modifie les paramètres
+npm run cli -- --force clear                # supprime TOUTES les données (dangereux)
 ```
 
-Référence détaillée (toutes les commandes, options, exemples) : `references/commands.md`
+Référence détaillée (options de chaque commande, schéma JSON, exemples) :
+`references/commands.md`. Édition/suppression d'une entrée = UI web uniquement
+(pas de commande edit/delete dans la CLI).
 
 ## Règles à respecter impérativement
 
-1. **Lire avant d'écrire** : lancer `today --json` (ou `list ... --json`) pour connaître
+1. **Lire avant d'écrire** : lancer `--json today` (ou `list periods`) pour connaître
    l'état courant avant toute modification.
-2. **Dates au format strict `YYYY-MM-DD`** en heure locale (ex: `2026-11-27`).
+2. **Dates au format strict `YYYY-MM-DD`** en heure locale (ex: `2026-12-07`).
    La date du jour s'obtient avec `date +%F`.
 3. **Valeurs contrôlées** :
    - `--flow` : `light | medium | heavy | spotting`
    - `--severity` : `mild | medium | severe`
-   - `--type` (symptôme) : id du catalogue, obtenu via `list symptom-types --json`
-     (ex: `cramps`, `headache`, `fatigue`, `mood_swings`…)
-4. **Codes de sortie** : `0` = OK · `1` = commande inconnue · `2` = erreur de
-   validation (message lisible sur stderr, ex: date invalide, `--end` avant `--start`).
-5. **Ids** : les commandes `edit-*` / `delete-*` prennent l'`id` affiché par
-   `list periods --json` / `list symptoms --json`.
-6. **Interopérabilité web ↔ CLI** : le fichier JSON de la CLI a exactement le même
+   - `--type` (symptôme) : id du catalogue `SYMPTOM_CATEGORIES` dans
+     `src/constants/cycle.js` (ex: `cramps`, `headache`, `fatigue`, `mood_swings`…)
+4. **Codes de sortie** : `0` = OK · `1` = commande inconnue / confirmation manquante
+   (message sur stderr).
+5. **Interopérabilité web ↔ CLI** : le fichier JSON de la CLI a exactement le même
    schéma que l'export de l'app web (Paramètres > Données). On peut donc importer
    un export du navigateur dans la CLI et réciproquement.
 

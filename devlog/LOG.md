@@ -31,3 +31,4 @@ Journal de bord du développement (généré par `scripts/devlog.js`).
 - [2026-12-07T13-49-43] `android-capacitor@402b735` ✅ **check auto `build`** `vite build` (exit 0, 1.7s) — [détail](checks/2026-12-07T13-49-43-build.txt)
 - [2026-12-07T13-49-43] `android-capacitor@402b735` Audit anti-redondance: supprime skills/ racine (doublon du skill Vibe), commands.md resynchronise sur le --help reel de la CLI (10 commandes), devlog_hook ignore les screenshots deja dans devlog/, README anti-redondance (qui fait quoi). 89/89 tests ✅ build ✅
 - [2026-12-07T13-49-44] `android-capacitor@402b735` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 11 checks)
+- [2026-12-07T13-50-49] `android-capacitor@3d78bbd` SKILL.md .vibe resynchronise sur la CLI reelle (suppression edit-period/delete/reset/symptom-types obsolètes, options globales avant commande, --force clear)
