@@ -76,6 +76,9 @@ def handle_screenshot(cmd: str) -> None:
     src = Path(m.group(1))
     if not src.is_absolute():
         src = (ROOT / src).resolve()
+    # déjà dans devlog/ (ex: pris via `npm run devlog -- shot`) -> pas de copie
+    if "devlog" in src.parts:
+        return
     if not src.exists():
         return
     try:

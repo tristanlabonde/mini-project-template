@@ -27,3 +27,7 @@ Journal de bord du développement (généré par `scripts/devlog.js`).
 - [2026-12-07T13-45-16] `android-capacitor@135074c` ✅ **check auto `build`** `vite build` (exit 0, 1.7s) — [détail](checks/2026-12-07T13-45-16-build.txt)
 - [2026-12-07T13-45-24] `android-capacitor@135074c` Merge origin/main (57d834f: skill node-app-development + tests CLI) dans android-capacitor. Conflit package.json résolu en fusionnant withlog/devlog + test CLI élargi. 89/89 tests ✅, build ✅.
 - [2026-12-07T13-45-24] `android-capacitor@135074c` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 9 checks)
+- [2026-12-07T13-49-41] `android-capacitor@402b735` ✅ **check auto `tests`** `node --test src/utils/colors.test.js src/utils/csv.test.js src/utils/cycle.test.js cli/mycycle.test.js cli/store.test.js` (exit 0, 5.0s) — [détail](checks/2026-12-07T13-49-41-tests.txt)
+- [2026-12-07T13-49-43] `android-capacitor@402b735` ✅ **check auto `build`** `vite build` (exit 0, 1.7s) — [détail](checks/2026-12-07T13-49-43-build.txt)
+- [2026-12-07T13-49-43] `android-capacitor@402b735` Audit anti-redondance: supprime skills/ racine (doublon du skill Vibe), commands.md resynchronise sur le --help reel de la CLI (10 commandes), devlog_hook ignore les screenshots deja dans devlog/, README anti-redondance (qui fait quoi). 89/89 tests ✅ build ✅
+- [2026-12-07T13-49-44] `android-capacitor@402b735` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 11 checks)

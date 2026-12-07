@@ -1,0 +1,50 @@
+{
+  "seq": 944,
+  "received_at": "2026-12-07T13:49:08.115755+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "jmzIVRIva",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "new_string": [
+        "- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)",
+        "- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)",
+        "- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)",
+        "- `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur",
+        "",
+        "### Qui fait quoi (anti-redondance)",
+        "",
+        "| Mécanisme | Rôle unique | Quand l'utiliser |",
+        "|---|---|---|",
+        "| `npm run devlog -- shot <name> <url>` | screenshot **manuel** explicite → sauve direct dans `devlog/screenshots/` | quand je veux capturer une page précise |",
+        "| hook `ui-shot-post-tool` | screenshot **auto** après chaque édition de fichier UI | automatique, rien à faire |",
+        "| hook `devlog-post-tool` | **filet de sécurité** : loggue les commandes bash + copie les screenshots `firefox` faits à la main (hors `devlog/`) | automatique, récupère ce qui a été fait à la main |",
+        "| `scripts/withlog.js` (wrappé sur build/test/cli) | check **auto** à chaque `npm run` | automatique |",
+        "| `npm run devlog -- check <name> <cmd>` | check **manuel** pour une commande ponctuelle hors npm scripts | à la demande |",
+        "| `cli/mycycle.js --help` | résumé **auto** des commandes CLI (toujours à jour) | référence rapide |",
+        "| `.vibe/skills/mycycle/references/commands.md` | doc **détaillée** de la CLI pour l'agent | lecture longue |",
+        "| `.vibe/skills/mycycle/SKILL.md` | **unique** skill Vibe du projet (seul `.vibe/skills/` est découvert) | — |"
+      ],
+      "old_string": [
+        "- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)",
+        "- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)",
+        "- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)",
+        "- `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "lines_changed": 17,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 44
+  }
+}

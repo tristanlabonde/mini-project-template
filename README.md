@@ -256,6 +256,19 @@ npm run devlog -- status                         # résumé dans le terminal
 - `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)
 - `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur
 
+### Qui fait quoi (anti-redondance)
+
+| Mécanisme | Rôle unique | Quand l'utiliser |
+|---|---|---|
+| `npm run devlog -- shot <name> <url>` | screenshot **manuel** explicite → sauve direct dans `devlog/screenshots/` | quand je veux capturer une page précise |
+| hook `ui-shot-post-tool` | screenshot **auto** après chaque édition de fichier UI | automatique, rien à faire |
+| hook `devlog-post-tool` | **filet de sécurité** : loggue les commandes bash + copie les screenshots `firefox` faits à la main (hors `devlog/`) | automatique, récupère ce qui a été fait à la main |
+| `scripts/withlog.js` (wrappé sur build/test/cli) | check **auto** à chaque `npm run` | automatique |
+| `npm run devlog -- check <name> <cmd>` | check **manuel** pour une commande ponctuelle hors npm scripts | à la demande |
+| `cli/mycycle.js --help` | résumé **auto** des commandes CLI (toujours à jour) | référence rapide |
+| `.vibe/skills/mycycle/references/commands.md` | doc **détaillée** de la CLI pour l'agent | lecture longue |
+| `.vibe/skills/mycycle/SKILL.md` | **unique** skill Vibe du projet (seul `.vibe/skills/` est découvert) | — |
+
 ### Automatisation (indépendante de la mémoire de l'agent)
 
 Le suivi ne dépend pas de l'agent qui pense à logger :
