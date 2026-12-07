@@ -1,0 +1,34 @@
+{
+  "seq": 9,
+  "received_at": "2026-12-07T13:18:31.766260+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "5FmTzsI9Q",
+    "tool_input": {
+      "timeout": 120,
+      "command": "find /home/debian/miniproj/mini-project-template -type f \\( -name \"*.test.*\" -o -name \"*.spec.*\" \\) -not -path \"*/node_modules/*\" 2>/dev/null"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "find /home/debian/miniproj/mini-project-template -type f \\( -name \"*.test.*\" -o -name \"*.spec.*\" \\) -not -path \"*/node_modules/*\" 2>/dev/null",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "/home/debian/miniproj/mini-project-template/src/utils/cycle.test.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/csv.test.js",
+        "/home/debian/miniproj/mini-project-template/src/utils/colors.test.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 246
+  }
+}

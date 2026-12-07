@@ -1,0 +1,16 @@
+{
+  "seq": 72,
+  "received_at": "2026-12-07T13:33:56.028651+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-8b3b4340f88e6adc97d5d0feb6901645",
+    "input_kind": "user",
+    "prompt": "<vibe_warning>Your previous response was interrupted before it finished, and its unfinished output was discarded. Continue working on the pending user request from where the work stands, and write your reply in full.</vibe_warning>"
+  }
+}

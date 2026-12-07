@@ -1,0 +1,27 @@
+{
+  "seq": 58,
+  "received_at": "2026-12-07T13:24:39.866573+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "9RG8yq1yd",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/cli/store.test.js",
+      "new_string": "import { EMPTY_DATA as EMPTY } from '../src/utils/storage.js';",
+      "old_string": "import { EMPTY } from '../src/utils/storage.js';"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/cli/store.test.js",
+      "lines_changed": 1,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 160
+  }
+}

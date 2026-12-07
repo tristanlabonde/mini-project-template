@@ -1,0 +1,62 @@
+{
+  "seq": 34,
+  "received_at": "2026-12-07T13:22:27.782812+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "wY0UlIOQW",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --help 2>&1 | head -30; echo \"EXIT: $?\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && node cli/mycycle.js --help 2>&1 | head -30; echo \"EXIT: $?\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "",
+        "MyCycle CLI - Outil de suivi du cycle menstruel en ligne de commande",
+        "",
+        "Usage: node cli/mycycle.js [global-options] <command> [command-options]",
+        "",
+        "Global Options (avant la commande):",
+        "  --file <path>     Chemin vers le fichier de donnees (defaut: ~/.mycycle/data.json)",
+        "  --help, -h        Affiche cette aide",
+        "  --version, -v     Affiche la version",
+        "  --json, -j        Sortie au format JSON",
+        "  --force, -f       Force (pour les commandes dangereuses)",
+        "",
+        "Commands:",
+        "  today              Affiche la phase et le jour du cycle aujourd'hui",
+        "  predict            Affiche les predictions (prochaines regles, ovulation, fenetre fertile)",
+        "  add-period         Ajoute une periode (regles)",
+        "  add-symptom        Ajoute un symptome",
+        "  list <type>        Liste les periods ou symptomes (type: periods, symptoms)",
+        "  stats              Affiche les statistiques du cycle et des symptomes",
+        "  export [file]      Exporte les donnees vers un fichier JSON",
+        "  import <file>      Importe les donnees depuis un fichier JSON",
+        "  settings           Affiche/modifie les parametres",
+        "  clear              Supprime toutes les donnees (avec confirmation)",
+        "",
+        "Command Options for add-period:",
+        "  --start <date>    Date de debut (YYYY-MM-DD)",
+        "  --end <date>      Date de fin (YYYY-MM-DD)",
+        "  --flow <level>    Niveau de flux (light, medium, heavy, spotting)",
+        "",
+        "Command Options for add-symptom:",
+        "EXIT: 0",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 23011
+  }
+}

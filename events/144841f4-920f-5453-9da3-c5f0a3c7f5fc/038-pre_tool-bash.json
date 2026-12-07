@@ -1,0 +1,18 @@
+{
+  "seq": 38,
+  "received_at": "2026-12-07T13:22:40.427991+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "g6tMkFKoZ",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && TMP=$(mktemp -d) && F=\"$TMP/data.json\" && node cli/mycycle.js --file \"$F\" add-period --start 2025-11-01 --end 2025-11-05 >/dev/null && node cli/mycycle.js --file \"$F\" add-symptom --date 2025-11-02 --type cramps --severity severe && echo \"--- stats ---\" && node cli/mycycle.js --file \"$F\" stats && echo \"--- predict ---\" && node cli/mycycle.js --file \"$F\" predict && echo \"--- list ---\" && node cli/mycycle.js --file \"$F\" list periods && node cli/mycycle.js --file \"$F\" list symptoms && node cli/mycycle.js --file \"$F\" export \"$TMP/out.json\" && echo \"--- export ok ---\" && node cli/mycycle.js --file \"$F\" --json today && rm -rf \"$TMP\""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "seq": 5,
+  "received_at": "2026-12-07T13:18:25.817223+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-73fffdeca48645cd1a1d95717a1a92b6",
+    "input_kind": "user",
+    "prompt": "fais moi un état des tests actuels du projet"
+  }
+}

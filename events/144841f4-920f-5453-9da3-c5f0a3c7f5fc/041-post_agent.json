@@ -1,0 +1,42 @@
+{
+  "seq": 41,
+  "received_at": "2026-12-07T13:22:51.830416+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-97dd9216ec82d6319954de83ee7ff71d",
+    "response_text": [
+      "# La CLI est-elle testée ?",
+      "",
+      "**Non, aucun test automatisé** — mais elle fonctionne en smoke test manuel.",
+      "",
+      "## Tests automatisés",
+      "",
+      "- Le script `npm test` ne couvre que `src/utils/*.test.js` (52 tests). Aucun fichier `cli/*.test.js` n'existe.",
+      "- `cli/mycycle.js` (773 lignes) et `cli/store.js` (38 lignes, persistance JSON) n'ont **aucune couverture de test**.",
+      "",
+      "## Smoke test manuel (fait à l'instant) ✅",
+      "",
+      "Avec un fichier de données temporaire, toute la chaîne fonctionne :",
+      "",
+      "| Commande | Résultat |",
+      "|---|---|",
+      "| `add-period --start 2025-11-01 --end 2025-11-05` | ✅ période ajoutée |",
+      "| `add-symptom --date ... --type cramps --severity severe` | ✅ symptôme ajouté |",
+      "| `stats` | ✅ stats cycle + symptômes correctes |",
+      "| `predict` | ✅ prochaines règles 29/11, ovulation 15/11, fenêtre fertile 10–16/11 |",
+      "| `list periods` / `list symptoms` | ✅ affichage correct |",
+      "| `export out.json` | ✅ export OK |",
+      "| `--json today` | ✅ sortie JSON valide (jour 402, phase prémenstruelle) |",
+      "",
+      "## Point de vigilance",
+      "",
+      "La CLI **réutilise la logique métier testée** de `src/utils/` (cycle, dates), donc le cœur des calculs est couvert indirectement. En revanche, sa propre couche — `cli/store.js` (`loadData`/`saveData`/`normalizeData` sur fichier JSON) et le parsing des arguments dans `mycycle.js` — n'est testée ni automatiquement ni par les 52 tests existants. Un test d'intégration CLI (exécution du binaire avec `--file` temporaire) serait le prochain chantier utile."
+    ]
+  }
+}
