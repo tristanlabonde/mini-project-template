@@ -1,0 +1,18 @@
+{
+  "seq": 3,
+  "received_at": "2026-12-07T13:27:14.190851+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "d62a7ae0-316d-f168-bb43-7a5d9e213f67",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/d62a7ae0-316d-f168-bb43-7a5d9e213f67",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "KFfleVMDz",
+    "tool_input": {
+      "timeout": 120,
+      "command": "git pull"
+    }
+  }
+}

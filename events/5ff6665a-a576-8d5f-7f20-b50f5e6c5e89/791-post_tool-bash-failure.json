@@ -1,0 +1,23 @@
+{
+  "seq": 791,
+  "received_at": "2026-11-30T13:28:17.315392+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "osP3MG54b",
+    "tool_input": {
+      "timeout": 120,
+      "command": "export ANDROID_HOME=$HOME/android-sdk && ~/android-sdk/cmdline-tools/11.0/bin/sdkmanager --sdk_root=$ANDROID_HOME \"emulator\" \"system-images;android-34;google_apis;x86_64\" 2>&1 | tail -2 && avdmanager create avd -n mycycle -k \"system-images;android-34;google_apis;x86_64\" -d pixel_6 --force 2>&1 | tail -2 && avdmanager list avd | head -4"
+    },
+    "tool_status": "failure",
+    "tool_output": null,
+    "tool_output_text": "Tool execution denied by approval callback",
+    "tool_error": "Tool execution denied by approval callback",
+    "duration_ms": 16998
+  }
+}

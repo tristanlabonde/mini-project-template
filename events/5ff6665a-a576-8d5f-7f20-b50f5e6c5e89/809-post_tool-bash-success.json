@@ -1,0 +1,44 @@
+{
+  "seq": 809,
+  "received_at": "2026-12-07T13:28:57.098343+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "3zrBjimXF",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git branch --show-current && git fetch origin -q && echo \"=== en retard sur origin ? ===\" && git log --oneline HEAD..origin/android-capacitor 2>/dev/null | head -10 ; git log --oneline HEAD..origin/main | head -10 && echo \"=== diff fichiers (hors events) ===\" && git diff --stat HEAD origin/main -- . ':!events' 2>/dev/null | tail -10"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git branch --show-current && git fetch origin -q && echo \"=== en retard sur origin ? ===\" && git log --oneline HEAD..origin/android-capacitor 2>/dev/null | head -10 ; git log --oneline HEAD..origin/main | head -10 && echo \"=== diff fichiers (hors events) ===\" && git diff --stat HEAD origin/main -- . ':!events' 2>/dev/null | tail -10",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "android-capacitor",
+        "=== en retard sur origin ? ===",
+        "=== diff fichiers (hors events) ===",
+        " android/variables.gradle                           |   16 -",
+        " capacitor.config.json                              |   16 -",
+        " package-lock.json                                  | 1143 --------------------",
+        " package.json                                       |    4 -",
+        " src/App.jsx                                        |   30 +-",
+        " src/components/Navbar/Navbar.css                   |    6 -",
+        " src/pages/Settings/Settings.jsx                    |   45 +-",
+        " src/styles/global.css                              |   10 -",
+        " src/utils/notifications.js                         |  135 ---",
+        " 63 files changed, 21 insertions(+), 2374 deletions(-)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 4016
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "seq": 2,
+  "received_at": "2026-12-07T13:27:12.555919+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "d62a7ae0-316d-f168-bb43-7a5d9e213f67",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/d62a7ae0-316d-f168-bb43-7a5d9e213f67",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-91c3d995c42df5cda491f23dc8315582",
+    "input_kind": "user",
+    "prompt": "pull le projet"
+  }
+}
