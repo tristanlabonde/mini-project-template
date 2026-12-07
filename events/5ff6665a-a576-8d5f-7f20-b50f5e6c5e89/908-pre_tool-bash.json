@@ -1,0 +1,18 @@
+{
+  "seq": 908,
+  "received_at": "2026-12-07T13:44:58.168226+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "w0GRq2mb4",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== OURS (android-capacitor) ===\" && git show :2:package.json | head -30 && echo \"=== THEIRS (origin/main) ===\" && git show :3:package.json | head -30 && echo \"=== diff deps ===\" && git diff :2:package.json :3:package.json | grep -E \"^[+-].*(capacitor|test|scripts)\" | head -10"
+    }
+  }
+}

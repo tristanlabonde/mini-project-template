@@ -23,3 +23,7 @@ Journal de bord du développement (généré par `scripts/devlog.js`).
 - [2026-12-07T13-43-07] `android-capacitor@9c9bbb4` ⚠️ **UI modifiée** (`src/styles/global.css`) → vérification visuelle recommandée
 - [2026-12-07T13-43-12] `android-capacitor@9c9bbb4` 📸 **screenshots auto après modif UI** : `/calendar` → screenshots/2026-12-07T13-43-07-uifix-calendar.png, `/symptoms` → screenshots/2026-12-07T13-43-09-uifix-symptoms.png, `/stats` → screenshots/2026-12-07T13-43-10-uifix-stats.png, `/settings` → screenshots/2026-12-07T13-43-11-uifix-settings.png
 - [2026-12-07T13-43-38] `android-capacitor@9c9bbb4` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 7 checks)
+- [2026-12-07T13-45-14] `android-capacitor@135074c` ✅ **check auto `tests`** `node --test src/utils/colors.test.js src/utils/csv.test.js src/utils/cycle.test.js cli/mycycle.test.js cli/store.test.js` (exit 0, 5.0s) — [détail](checks/2026-12-07T13-45-14-tests.txt)
+- [2026-12-07T13-45-16] `android-capacitor@135074c` ✅ **check auto `build`** `vite build` (exit 0, 1.7s) — [détail](checks/2026-12-07T13-45-16-build.txt)
+- [2026-12-07T13-45-24] `android-capacitor@135074c` Merge origin/main (57d834f: skill node-app-development + tests CLI) dans android-capacitor. Conflit package.json résolu en fusionnant withlog/devlog + test CLI élargi. 89/89 tests ✅, build ✅.
+- [2026-12-07T13-45-24] `android-capacitor@135074c` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 9 checks)
