@@ -1,0 +1,16 @@
+# Devlog MyCycle
+
+Journal de bord du développement (généré par `scripts/devlog.js`).
+
+- [2026-12-07T13-35-52] `android-capacitor@cd1a23d` Mise en place du devlog (scripts/devlog.js) : log + check + shot + report. Branche android-capacitor, portage Capacitor 6 fait, APK debug compilé.
+- [2026-12-07T13-35-55] `android-capacitor@cd1a23d` ✅ **check `build`** (exit 0, 2.7s) — [détail](checks/2026-12-07T13-35-55-build.txt)
+- [2026-12-07T13-35-56] `android-capacitor@cd1a23d` ✅ **check `tests`** (exit 0, 1.0s) — [détail](checks/2026-12-07T13-35-56-tests.txt)
+- [2026-12-07T13-35-56] `android-capacitor@cd1a23d` ❌ **check `cli-help`** (exit 1, 0.2s) — [détail](checks/2026-12-07T13-35-56-cli-help.txt)
+- [2026-12-07T13-36-14] `android-capacitor@cd1a23d` ✅ **check `cli-help`** (exit 0, 0.1s) — [détail](checks/2026-12-07T13-36-14-cli-help.txt)
+- [2026-12-07T13-36-14] `android-capacitor@cd1a23d` Observation: la CLI attend --help (pas 'help') — check cli-help initialement ❌ puis ✅ avec --help
+- [2026-12-07T13-36-14] `android-capacitor@cd1a23d` ✅ **check `cli-today`** (exit 0, 0.2s) — [détail](checks/2026-12-07T13-36-14-cli-today.txt)
+- [2026-12-07T13-36-15] `android-capacitor@cd1a23d` ✅ **check `cli-today2`** (exit 0, 0.2s) — [détail](checks/2026-12-07T13-36-15-cli-today2.txt)
+- [2026-12-07T13-36-16] `android-capacitor@cd1a23d` 📸 **screenshot `dashboard`** (390×844, http://localhost:5173/) — [voir](screenshots/2026-12-07T13-36-15-dashboard.png)
+- [2026-12-07T13-36-18] `android-capacitor@cd1a23d` 📸 **screenshot `settings-appearance`** (390×844, http://localhost:5173/settings) — [voir](screenshots/2026-12-07T13-36-16-settings-appearance.png)
+- [2026-12-07T13-36-19] `android-capacitor@cd1a23d` 📸 **screenshot `calendar`** (390×844, http://localhost:5173/calendar) — [voir](screenshots/2026-12-07T13-36-18-calendar.png)
+- [2026-12-07T13-36-24] `android-capacitor@cd1a23d` 📊 **rapport regénéré** — [devlog/index.html](index.html) (3 screenshots, 6 checks)

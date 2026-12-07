@@ -236,6 +236,26 @@ La skill contient :
 
 Pour qu'un agent utilise cette skill, placez le dossier `skills/mycycle/` dans le projet et référencez-le dans le `AGENTS.md` ou trustez le dossier.
 
+## 📓 Devlog — feedback de développement
+
+Le projet embarque un **devlog** (`scripts/devlog.js`) pour tracer ce qui est fait et
+observé en travaillant dessus. Tout est committé dans `devlog/` (visible sur Git) :
+
+```bash
+npm run devlog -- log "message"                  # ajoute une ligne à devlog/LOG.md
+npm run devlog -- check build npm run build      # exécute une commande, sauve le résultat
+                                                 # dans devlog/checks/<ts>-build.txt
+npm run devlog -- shot dashboard http://localhost:5173/ 390 844
+                                                 # screenshot headless -> devlog/screenshots/
+npm run devlog -- report                         # génère devlog/index.html (galerie + logs + checks)
+npm run devlog -- status                         # résumé dans le terminal
+```
+
+- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)
+- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)
+- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)
+- `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur
+
 ## 📱 Version Android (branche `android-capacitor`)
 
 L'application est portée sur Android avec **Capacitor 6** (WebView native + API

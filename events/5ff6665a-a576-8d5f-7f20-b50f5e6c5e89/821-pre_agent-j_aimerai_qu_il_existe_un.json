@@ -1,0 +1,16 @@
+{
+  "seq": 821,
+  "received_at": "2026-12-07T13:33:31.734082+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-f249f32f36face18532f6425f39bac7f",
+    "input_kind": "user",
+    "prompt": "j'aimerai qu'il existe un système d'output te permettant d'avoir un meilleur feedback sur le projet quand tu travailles dessus, de plus, j'aimerai avoir des logs de ce que tu fais et ce que tu observes avec par exemple des sauvegardes de capture d'écran quand tu en fais pour regarder l'aspect visuel, ce genres de choses. Soit créatif"
+  }
+}

@@ -1,0 +1,8 @@
+# check: cli-help
+# cmd: node cli/mycycle.js help
+# exit: 1 (0.2s)
+# date: 2026-12-07T13:35:56.787Z
+# branche: android-capacitor@cd1a23d
+
+Tapez "node cli/mycycle.js --help" pour voir les commandes disponibles.
+Commande inconnue : help

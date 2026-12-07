@@ -1,0 +1,11 @@
+# check: cli-today
+# cmd: node cli/mycycle.js add-period --start 2026-12-01 --file /tmp/devlog-cli.json
+# exit: 0 (0.2s)
+# date: 2026-12-07T13:36:14.789Z
+# branche: android-capacitor@cd1a23d
+
+Periode ajoutee avec succes !
+   Debut     : mardi 1 décembre 2026
+   Fin       : En cours
+   Flux      : Normal
+   ID        : 1796650574679

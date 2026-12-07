@@ -1,0 +1,17 @@
+# check: cli-today2
+# cmd: node cli/mycycle.js today --file /tmp/devlog-cli.json
+# exit: 0 (0.2s)
+# date: 2026-12-07T13:36:15.121Z
+# branche: android-capacitor@cd1a23d
+
+AUJOURD HUI
+==================================================
+   Jour du cycle : 7
+   Phase          : Phase folliculaire
+
+ PRDICTIONS
+==================================================
+   Prochaines regles : mardi 29 décembre 2026 (dans 22 jours)
+   Ovulation        : mardi 15 décembre 2026 (dans 8 jours)
+   Fenetre fertile  : 10 déc. 2026 -> 16 déc. 2026
+                     (3 a 9 jours)

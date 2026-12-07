@@ -1,0 +1,41 @@
+{
+  "seq": 825,
+  "received_at": "2026-12-07T13:34:28.108233+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "92NbsxEpD",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "old_string": "## 📱 Version Android (branche `android-capacitor`)",
+      "new_string": [
+        "## 📓 Devlog — feedback de développement",
+        "",
+        "Le projet embarque un **devlog** (`scripts/devlog.js`) pour tracer ce qui est fait et",
+        "observé en travaillant dessus. Tout est committé dans `devlog/` (visible sur Git) :",
+        "",
+        "```bash",
+        "npm run devlog -- log \"message\"                  # ajoute une ligne à devlog/LOG.md",
+        "npm run devlog -- check build npm run build      # exécute une commande, sauve le résultat",
+        "                                                 # dans devlog/checks/<ts>-build.txt",
+        "npm run devlog -- shot dashboard http://localhost:5173/ 390 844",
+        "                                                 # screenshot headless -> devlog/screenshots/",
+        "npm run devlog -- report                         # génère devlog/index.html (galerie + logs + checks)",
+        "npm run devlog -- status                         # résumé dans le terminal",
+        "```",
+        "",
+        "- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)",
+        "- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)",
+        "- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)",
+        "- `devlog/index.html` — **rapport visuel** à ouvrir dans le navigateur",
+        "",
+        "## 📱 Version Android (branche `android-capacitor`)"
+      ]
+    }
+  }
+}

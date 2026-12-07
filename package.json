@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "mycycle": "node cli/mycycle.js",
     "cli": "node cli/mycycle.js",
-    "test": "node --test src/utils/*.test.js"
+    "test": "node --test src/utils/*.test.js",
+    "devlog": "node scripts/devlog.js",
+    "devlog:report": "node scripts/devlog.js report"
   },
   "dependencies": {
     "@capacitor/core": "^6.2.4",
