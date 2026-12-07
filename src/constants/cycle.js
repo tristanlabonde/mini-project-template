@@ -19,6 +19,7 @@ export const PHASE_INFO = {
     description: 'Jours de règles',
     longDescription:
       "C'est le premier jour de votre cycle. Votre utérus élimine la muqueuse utérine.",
+    info: "Avoir ses règles est normal et sain : c'est le signe que votre cycle fonctionne. La durée et l'abondance varient beaucoup d'une personne à l'autre (2 à 7 jours en général) — ce qui compte, c'est votre propre normalité.",
     color: '#e74c3c',
     icon: '🩸',
   },
@@ -27,6 +28,7 @@ export const PHASE_INFO = {
     description: "Préparation à l'ovulation",
     longDescription:
       "Votre corps se prépare à l'ovulation. Les follicules dans vos ovaires commencent à mûrir.",
+    info: "Après les règles, les œstrogènes remontent et l'énergie revient souvent. Cette phase dure en moyenne une dizaine de jours, mais sa durée varie naturellement d'un cycle à l'autre.",
     color: '#3498db',
     icon: '🌱',
   },
@@ -35,6 +37,7 @@ export const PHASE_INFO = {
     description: 'Période fertile',
     longDescription:
       "C'est votre période la plus fertile ! Un ovule est libéré et peut être fécondé pendant 12-24 heures.",
+    info: "L'ovulation a lieu une seule fois par cycle, environ 14 jours avant les prochaines règles. La fenêtre fertile s'étend sur plusieurs jours (environ 5 jours avant l'ovulation jusqu'à 1 jour après) car les spermatozoïdes survivent plusieurs jours.",
     color: '#9b59b6',
     icon: '✨',
   },
@@ -43,6 +46,7 @@ export const PHASE_INFO = {
     description: "Après l'ovulation",
     longDescription:
       "Le follicule vide devient le corps jaune et produit de la progestérone pour préparer l'utérus.",
+    info: "La phase lutéale dure en général 12 à 14 jours. Des sautes d'humeur ou une fatigue légère peuvent apparaître — c'est hormonal et temporaire.",
     color: '#f39c12',
     icon: '🌙',
   },
@@ -51,10 +55,38 @@ export const PHASE_INFO = {
     description: 'Avant les règles',
     longDescription:
       "Si la grossesse ne se produit pas, les niveaux d'hormones chutent, menant à vos règles.",
+    info: "Le syndrome prémenstruel (SPM) est fréquent : irritabilité, fatigue, rétention d'eau… Des règles très douloureuses ou un cycle très irrégulier méritent d'en parler à un professionnel de santé.",
     color: '#e67e22',
     icon: '🌧️',
   },
 };
+
+// Sources fiables pour aller plus loin (affichées dans les statistiques)
+export const HEALTH_SOURCES = [
+  {
+    name: 'Ameli.fr (Assurance Maladie)',
+    url: 'https://www.ameli.fr/assure/sante/themes/regles-feminines',
+    desc: 'Cycle menstruel, règles et suivi — informations officielles françaises.',
+  },
+  {
+    name: 'INSERM — Santé reproductive',
+    url: 'https://www.inserm.fr/dossier-sante/sante-reproductive',
+    desc: 'Recherche publique française sur la santé reproductive.',
+  },
+  {
+    name: 'NHS — Periods & ovulation (UK)',
+    url: 'https://www.nhs.uk/conditions/periods/',
+    desc: "Guide médical britannique sur les règles, l'ovulation et la fenêtre fertile.",
+  },
+  {
+    name: 'Santé publique France',
+    url: 'https://www.santepubliquefrance.fr/',
+    desc: 'Ressources de santé publique, prévention et repères fiables.',
+  },
+];
+
+export const MEDICAL_DISCLAIMER =
+  "Ces informations sont données à titre éducatif et ne remplacent pas un avis médical. En cas de doute, de douleurs importantes ou de cycle très irrégulier, consultez un médecin, une sage-femme ou un gynécologue.";
 
 export const FLOW_LEVELS = [
   { id: 'spotting', label: 'Spotting' },

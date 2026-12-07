@@ -1,0 +1,34 @@
+{
+  "seq": 1034,
+  "received_at": "2026-12-07T14:18:29.151225+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "tKvmghAxS",
+    "tool_input": {
+      "timeout": 120,
+      "command": "pgrep -f \"node.*vite\" | head -3 ; curl -s -o /dev/null -w \"5173: %{http_code}\\n\" --max-time 2 http://localhost:5173/ || echo \"5173 down\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "pgrep -f \"node.*vite\" | head -3 ; curl -s -o /dev/null -w \"5173: %{http_code}\\n\" --max-time 2 http://localhost:5173/ || echo \"5173 down\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "30657",
+        "5173: 000",
+        "5173 down",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1139
+  }
+}

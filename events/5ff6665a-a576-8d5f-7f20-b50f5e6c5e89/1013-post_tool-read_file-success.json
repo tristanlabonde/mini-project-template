@@ -1,0 +1,57 @@
+{
+  "seq": 1013,
+  "received_at": "2026-12-07T14:16:31.592961+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "WbaxISDjy",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Stats/Stats.jsx",
+      "limit": 22,
+      "offset": 92
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": [
+        "        <h2>Répartition des phases du cycle</h2>",
+        "        <div className=\"phase-chart\">",
+        "          {Object.values(CYCLE_PHASES).map((phase) => {",
+        "            const info = PHASE_INFO[phase];",
+        "            const count = phaseDistribution[phase] || 0;",
+        "            const percentage = Math.round((count / cycleLength) * 100);",
+        "",
+        "            return (",
+        "              <div key={phase} className=\"phase-card\" style={{ '--phase-color': info.color }}>",
+        "                <div className=\"phase-info\">",
+        "                  <span className=\"phase-name\">{info.name}</span>",
+        "                  <span className=\"phase-percentage\">{percentage}%</span>",
+        "                </div>",
+        "              </div>",
+        "            );",
+        "          })}",
+        "        </div>",
+        "      </section>",
+        "",
+        "      <section className=\"symptoms-stats\">",
+        "        <h2>Statistiques des symptômes</h2>",
+        "        <div className=\"symptoms-grid\">",
+        ""
+      ],
+      "file_size_bytes": 9588,
+      "lines_read": 22,
+      "next_offset": 114,
+      "offset": 92,
+      "path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Stats/Stats.jsx",
+      "returned_bytes": 853,
+      "total_lines": 252,
+      "was_truncated": true
+    },
+    "tool_error": null,
+    "duration_ms": 39
+  }
+}

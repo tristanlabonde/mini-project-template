@@ -1,0 +1,32 @@
+{
+  "seq": 1070,
+  "received_at": "2026-12-07T14:46:27.860682+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "omKCTegLo",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && (nohup npm run dev -- --port 5173 --strictPort > /tmp/vite.log 2>&1 &) ; sleep 5 ; curl -s -o /dev/null -w \"5173: %{http_code}\\n\" http://localhost:5173/"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && (nohup npm run dev -- --port 5173 --strictPort > /tmp/vite.log 2>&1 &) ; sleep 5 ; curl -s -o /dev/null -w \"5173: %{http_code}\\n\" http://localhost:5173/",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "5173: 200",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 7073
+  }
+}

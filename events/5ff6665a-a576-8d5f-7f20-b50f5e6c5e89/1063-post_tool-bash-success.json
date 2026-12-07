@@ -1,0 +1,32 @@
+{
+  "seq": 1063,
+  "received_at": "2026-12-07T14:46:11.080449+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "LAsqriZ7n",
+    "tool_input": {
+      "timeout": 120,
+      "command": "pkill -x firefox ; sleep 1 ; cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot stats-top http://localhost:5173/stats 390 844 && grep -c \"phase-education\\|health-sources\\|medical-disclaimer\" dist/assets/*.css && node scripts/devlog.js report"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "pkill -x firefox ; sleep 1 ; cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot stats-top http://localhost:5173/stats 390 844 && grep -c \"phase-education\\|health-sources\\|medical-disclaimer\" dist/assets/*.css && node scripts/devlog.js report",
+      "returncode": -9,
+      "stderr": [
+        "",
+        "[The command timed out after 120s and was stopped. The output above is what it printed until then. To give it more time, start it with `tools.process.start` and read its output with `tools.process.output`.]"
+      ],
+      "stdout": "",
+      "timed_out": true,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 122101
+  }
+}

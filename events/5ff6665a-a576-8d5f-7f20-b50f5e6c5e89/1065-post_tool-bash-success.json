@@ -1,0 +1,35 @@
+{
+  "seq": 1065,
+  "received_at": "2026-12-07T14:46:15.258338+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "SJ47U81SI",
+    "tool_input": {
+      "timeout": 120,
+      "command": "pgrep -x firefox | head -3 ; ls -t /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/ | head -3 ; curl -s -o /dev/null -w \"5173: %{http_code}\\n\" --max-time 2 http://localhost:5173/"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "pgrep -x firefox | head -3 ; ls -t /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/ | head -3 ; curl -s -o /dev/null -w \"5173: %{http_code}\\n\" --max-time 2 http://localhost:5173/",
+      "returncode": 7,
+      "stderr": "",
+      "stdout": [
+        "2026-12-07T14-18-05-stats-education2.png",
+        "2026-12-07T14-17-18-stats-education.png",
+        "2026-12-07T14-16-31-uifix-stats.png",
+        "5173: 000",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 76
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "seq": 1054,
+  "received_at": "2026-12-07T14:27:18.110855+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "LYKDPf1ax",
+    "tool_input": {
+      "timeout": 120,
+      "command": "sleep 45 ; cat /tmp/shot.log ; ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/*stats-education-v2* 2>/dev/null || echo \"toujours pas fait\" ; pgrep -f firefox | head -2"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "sleep 45 ; cat /tmp/shot.log ; ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/*stats-education-v2* 2>/dev/null || echo \"toujours pas fait\" ; pgrep -f firefox | head -2",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "toujours pas fait",
+        "13276",
+        "13281",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 113137
+  }
+}

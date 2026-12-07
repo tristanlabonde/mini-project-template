@@ -87,7 +87,7 @@ function shotCmd(name, url, width = '390', height = '844') {
     execFileSync(
       'firefox',
       ['--headless', `--profile`, profile, '--screenshot', file, `--window-size=${width},${height}`, url],
-      { stdio: ['ignore', 'ignore', 'pipe'], timeout: 60000 }
+      { stdio: ['ignore', 'ignore', 'pipe'], timeout: 150000 }
     );
   } finally {
     fs.rmSync(profile, { recursive: true, force: true });

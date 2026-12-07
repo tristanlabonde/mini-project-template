@@ -1,0 +1,33 @@
+{
+  "seq": 1057,
+  "received_at": "2026-12-07T14:29:06.576210+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "VbaFoBoWw",
+    "tool_input": {
+      "timeout": 120,
+      "command": "sleep 60 ; cat /tmp/shot.log ; ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/*stats-education-v2* 2>/dev/null || echo \"pas fait\" ; pgrep -f firefox > /dev/null && echo \"firefox tourne encore\" || echo \"firefox fini\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "sleep 60 ; cat /tmp/shot.log ; ls -la /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/*stats-education-v2* 2>/dev/null || echo \"pas fait\" ; pgrep -f firefox > /dev/null && echo \"firefox tourne encore\" || echo \"firefox fini\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "pas fait",
+        "firefox tourne encore",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 102067
+  }
+}

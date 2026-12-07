@@ -1,0 +1,36 @@
+{
+  "seq": 1079,
+  "received_at": "2026-12-07T14:54:42.199552+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "4bOqPQJNm",
+    "tool_input": {
+      "timeout": 120,
+      "command": "pkill -x firefox ; sleep 1 ; cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && curl -s http://localhost:5173/src/pages/Stats/Stats.jsx | grep -o \"phase-education\\|HEALTH_SOURCES\\|MEDICAL_DISCLAIMER\" | sort | uniq -c && npm run build 2>&1 | tail -1 && grep -c \"phase-education-card\\|health-sources\\|medical-disclaimer\" dist/assets/*.css && node scripts/devlog.js shot stats-page http://localhost:5173/stats 390 844"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "pkill -x firefox ; sleep 1 ; cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && curl -s http://localhost:5173/src/pages/Stats/Stats.jsx | grep -o \"phase-education\\|HEALTH_SOURCES\\|MEDICAL_DISCLAIMER\" | sort | uniq -c && npm run build 2>&1 | tail -1 && grep -c \"phase-education-card\\|health-sources\\|medical-disclaimer\" dist/assets/*.css && node scripts/devlog.js shot stats-page http://localhost:5173/stats 390 844",
+      "returncode": -9,
+      "stderr": [
+        "",
+        "[The command timed out after 120s and was stopped. The output above is what it printed until then. To give it more time, start it with `tools.process.start` and read its output with `tools.process.output`.]"
+      ],
+      "stdout": [
+        "\u001b[32m✓ built in 1.87s\u001b[39m",
+        "1",
+        ""
+      ],
+      "timed_out": true,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 180352
+  }
+}

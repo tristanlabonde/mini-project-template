@@ -1,6 +1,12 @@
 import React, { useMemo } from 'react';
 import { useCycle } from '../../context/CycleContext';
-import { CYCLE_PHASES, PHASE_INFO, SYMPTOM_BY_ID } from '../../constants/cycle.js';
+import {
+  CYCLE_PHASES,
+  PHASE_INFO,
+  SYMPTOM_BY_ID,
+  HEALTH_SOURCES,
+  MEDICAL_DISCLAIMER,
+} from '../../constants/cycle.js';
 import { getPhaseForCycleDay, getPhaseForDate } from '../../utils/cycle.js';
 import './Stats.css';
 
@@ -106,6 +112,50 @@ function Stats() {
               </div>
             );
           })}
+        </div>
+      </section>
+
+      <section className="phase-education">
+        <h2>Comprendre les phases de votre cycle</h2>
+        <p className="section-intro">
+          Le cycle menstruel se divise en 5 phases. Chacune a un rôle précis — les
+          connaître aide à interpréter ce que vous ressentez.
+        </p>
+        <div className="phase-education-grid">
+          {Object.values(CYCLE_PHASES).map((phase) => {
+            const info = PHASE_INFO[phase];
+            return (
+              <article
+                key={phase}
+                className="phase-education-card"
+                style={{ '--phase-color': info.color }}
+              >
+                <header>
+                  <span className="phase-education-icon">{info.icon}</span>
+                  <div>
+                    <h3>{info.name}</h3>
+                    <p className="phase-education-desc">{info.description}</p>
+                  </div>
+                </header>
+                <p className="phase-education-info">{info.info}</p>
+              </article>
+            );
+          })}
+        </div>
+
+        <div className="health-sources">
+          <h3>📚 Sources fiables pour aller plus loin</h3>
+          <ul>
+            {HEALTH_SOURCES.map((source) => (
+              <li key={source.url}>
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  {source.name}
+                </a>{' '}
+                — {source.desc}
+              </li>
+            ))}
+          </ul>
+          <p className="medical-disclaimer">ℹ️ {MEDICAL_DISCLAIMER}</p>
         </div>
       </section>
 
