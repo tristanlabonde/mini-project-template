@@ -1,0 +1,43 @@
+{
+  "seq": 1279,
+  "received_at": "2026-12-07T15:41:36.936074+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "E1dq6m0oB",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "old_string": [
+        "- **Hook Vibe `post_tool` « ui-shot »** (`.vibe/hooks/ui_shot_hook.py`, row",
+        "  `ui-shot-post-tool`) → dès qu'un fichier d'UI est modifié (`.jsx`/`.css` de",
+        "  `src/components`, `src/pages`, `src/styles`, `index.html`), un **screenshot",
+        "  automatique** de la page concernée est pris dans `devlog/screenshots/`",
+        "  (fichier global → toutes les pages, throttle 30 s), un rappel ⚠️ est écrit",
+        "  dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server",
+        "  doit tourner (`npm run dev`, `http://localhost:5173`)."
+      ],
+      "new_string": [
+        "- **Hook Vibe `post_tool` « ui-shot »** (`.vibe/hooks/ui_shot_hook.py`, row",
+        "  `ui-shot-post-tool`) → dès qu'un fichier d'UI est modifié (`.jsx`/`.css` de",
+        "  `src/components`, `src/pages`, `src/styles`, `index.html`), un **screenshot",
+        "  automatique** de la page concernée est pris dans `devlog/screenshots/`",
+        "  (fichier global → toutes les pages, throttle 30 s), un rappel ⚠️ est écrit",
+        "  dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server",
+        "  doit tourner (`npm run dev`, `http://localhost:5173`).",
+        "- **Hook Vibe `post_tool` « source-check »** (`.vibe/hooks/source_check_hook.py`,",
+        "  row `source-check-post-tool`) → dès qu'un fichier `src/` ou `cli/` est édité",
+        "  avec du **contenu de santé** (ovulation, fertile, SPM, hormone, grossesse…)",
+        "  **sans source**, un rappel est renvoyé à l'agent + loggué dans `LOG.md` :",
+        "  appliquer le skill `.vibe/skills/health-sourcing/` (source déclarée dans",
+        "  `SOURCES` avec URL vérifiée HTTP 200, lien « Source : … » affiché dans l'UI,",
+        "  test dans `src/utils/cycle.test.js`). Le skill `health-sourcing` se charge",
+        "  aussi automatiquement dès qu'on touche à du contenu éducatif de santé."
+      ]
+    }
+  }
+}

@@ -267,7 +267,8 @@ npm run devlog -- status                         # résumé dans le terminal
 | `npm run devlog -- check <name> <cmd>` | check **manuel** pour une commande ponctuelle hors npm scripts | à la demande |
 | `cli/mycycle.js --help` | résumé **auto** des commandes CLI (toujours à jour) | référence rapide |
 | `.vibe/skills/mycycle/references/commands.md` | doc **détaillée** de la CLI pour l'agent | lecture longue |
-| `.vibe/skills/mycycle/SKILL.md` | **unique** skill Vibe du projet (seul `.vibe/skills/` est découvert) | — |
+| `.vibe/skills/mycycle/SKILL.md` | skill Vibe **CLI / données de cycle** (seul `.vibe/skills/` est découvert) | — |
+| `.vibe/skills/health-sourcing/SKILL.md` | skill Vibe **sourcing obligatoire** de tout contenu de santé | — |
 
 ### Automatisation (indépendante de la mémoire de l'agent)
 
@@ -287,6 +288,14 @@ Le suivi ne dépend pas de l'agent qui pense à logger :
   (fichier global → toutes les pages, throttle 30 s), un rappel ⚠️ est écrit
   dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server
   doit tourner (`npm run dev`, `http://localhost:5173`).
+- **Hook Vibe `post_tool` « source-check »** (`.vibe/hooks/source_check_hook.py`,
+  row `source-check-post-tool`) → dès qu'un fichier `src/` ou `cli/` est édité
+  avec du **contenu de santé** (ovulation, fertile, SPM, hormone, grossesse…)
+  **sans source**, un rappel est renvoyé à l'agent + loggué dans `LOG.md` :
+  appliquer le skill `.vibe/skills/health-sourcing/` (source déclarée dans
+  `SOURCES` avec URL vérifiée HTTP 200, lien « Source : … » affiché dans l'UI,
+  test dans `src/utils/cycle.test.js`). Le skill `health-sourcing` se charge
+  aussi automatiquement dès qu'on touche à du contenu éducatif de santé.
 
 ## 📱 Version Android (branche `android-capacitor`)
 

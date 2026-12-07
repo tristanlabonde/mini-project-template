@@ -71,6 +71,14 @@ Référence détaillée (options de chaque commande, schéma JSON, exemples) :
 5. **Interopérabilité web ↔ CLI** : le fichier JSON de la CLI a exactement le même
    schéma que l'export de l'app web (Paramètres > Données). On peut donc importer
    un export du navigateur dans la CLI et réciproquement.
+6. **Contenu de santé = sourcé** : toute information médicale/éducative ajoutée ou
+   modifiée (phases du cycle, ovulation, fenêtre fertile, SPM, prédictions,
+   symptômes expliqués…) doit être accompagnée d'une source fiable vérifiée —
+   charge le skill **`health-sourcing`** (`.vibe/skills/health-sourcing/SKILL.md`) :
+   source déclarée dans `SOURCES` (`src/constants/cycle.js`, URL vérifiée HTTP 200),
+   lien « Source : … » affiché dans l'UI à côté du texte, test ajouté dans
+   `src/utils/cycle.test.js`. Le hook `source-check-post-tool` rappelle cette règle
+   automatiquement à chaque édition concernée.
 
 ## Workflows typiques
 

@@ -1,0 +1,50 @@
+{
+  "seq": 1267,
+  "received_at": "2026-12-07T15:40:54.683571+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "7FCvBa5aq",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks.toml",
+      "old_string": [
+        "# UI-shot: dès qu'un fichier d'UI est modifié, prend automatiquement un",
+        "# screenshot de la page concernée dans devlog/screenshots/ et rappelle",
+        "# l'agent de vérifier le rendu visuel.",
+        "[[hooks]]",
+        "name = \"ui-shot-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/ui_shot_hook.py\"",
+        "timeout = 90.0",
+        "description = \"Auto-screenshot the affected page when UI files are edited + remind to check visuals\""
+      ],
+      "new_string": [
+        "# UI-shot: dès qu'un fichier d'UI est modifié, prend automatiquement un",
+        "# screenshot de la page concernée dans devlog/screenshots/ et rappelle",
+        "# l'agent de vérifier le rendu visuel.",
+        "[[hooks]]",
+        "name = \"ui-shot-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/ui_shot_hook.py\"",
+        "timeout = 90.0",
+        "description = \"Auto-screenshot the affected page when UI files are edited + remind to check visuals\"",
+        "",
+        "# Source-check: dès qu'un fichier src/ ou cli/ est édité avec du contenu de",
+        "# santé (ovulation, fertile, SPM, hormone...) sans source, rappelle à l'agent",
+        "# de sourcer (SOURCES vérifiées HTTP 200 + lien affiché + test) — voir le",
+        "# skill .vibe/skills/health-sourcing/SKILL.md.",
+        "[[hooks]]",
+        "name = \"source-check-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/source_check_hook.py\"",
+        "timeout = 10.0",
+        "description = \"Remind to source any health-related content added to src/ or cli/ (skill health-sourcing)\""
+      ]
+    }
+  }
+}

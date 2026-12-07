@@ -1,0 +1,35 @@
+{
+  "seq": 1287,
+  "received_at": "2026-12-07T15:41:49.928911+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Slysohvsr",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && echo \"hook compile OK\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && node scripts/devlog.js log \"feat[hooks]: skill health-sourcing + hook source-check-post-tool — tout contenu santé édité dans src/ ou cli/ sans source déclenche un rappel auto (SOURCES vérifiées HTTP 200 + lien UI + test); hook testé avec 4 payloads (négatif/positif/sourcé/constante)\" 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && echo \"hook compile OK\" && npm test 2>&1 | grep -E \"^# (pass|fail)\" && node scripts/devlog.js log \"feat[hooks]: skill health-sourcing + hook source-check-post-tool — tout contenu santé édité dans src/ ou cli/ sans source déclenche un rappel auto (SOURCES vérifiées HTTP 200 + lien UI + test); hook testé avec 4 payloads (négatif/positif/sourcé/constante)\" 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "hook compile OK",
+        "# pass 93",
+        "# fail 0",
+        "📝 - [2026-12-07T15-41-49] `android-capacitor@8d4271c` feat[hooks]: skill health-sourcing + hook source-check-post-tool — tout contenu santé édité dans src/ ou cli/ sans source déclenche un rappel auto (SOURCES vérifiées HTTP 200 + lien UI + test); hook testé avec 4 payloads (négatif/positif/sourcé/constante)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 6808
+  }
+}

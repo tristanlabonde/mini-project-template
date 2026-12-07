@@ -1,0 +1,16 @@
+{
+  "seq": 1252,
+  "received_at": "2026-12-07T15:37:34.413171+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-1268b0604e3c5fd56c744d9275a0234c",
+    "input_kind": "user",
+    "prompt": "ajoute un hook ou un skill qui te fait sourcer automatiquement"
+  }
+}

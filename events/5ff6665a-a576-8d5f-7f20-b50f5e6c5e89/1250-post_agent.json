@@ -1,0 +1,40 @@
+{
+  "seq": 1250,
+  "received_at": "2026-12-07T15:28:33.571598+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-799fe5c2db141858d2345f533669fe0f",
+    "response_text": [
+      "Commit `8d4271c` pushé sur `android-capacitor`. Voici les deux réponses :",
+      "",
+      "## À quoi sert `Ctrl+Maj+R` ?",
+      "Ton navigateur garde une **copie en cache** des fichiers du site (JS, CSS, images) pour afficher les pages plus vite. Quand le code change côté serveur, il peut continuer à te servir l’**ancienne copie** — c’est exactement ce qui s’est passé. `Ctrl+Maj+R` (Windows/Linux) ou `Cmd+Maj+R` (Mac) = « recharge la page en ignorant le cache » : il retélécharge tout depuis le serveur. Astuce : en **navigation privée** (`Ctrl+Maj+N`), il n’y a pas de cache, donc tu vois toujours la dernière version.",
+      "",
+      "## Sourcing des descriptions — fait ✅",
+      "",
+      "**Méthode** : une seule constante `SOURCES` dans `src/constants/cycle.js` avec **10 sources dont chaque URL a été vérifiée en HTTP 200** (2 URLs mortes dans l’ancienne liste ont été remplacées : `ameli.fr/.../regles-feminines` et `inserm.fr/dossier-sante/sante-reproductive` retournaient 404).",
+      "",
+      "**Par phase**, affiché en pied de chaque carte dans Statistiques (« 📖 Sources : … ») :",
+      "",
+      "| Phase | Sources |",
+      "|---|---|",
+      "| Menstruation | NHS — Periods · Ameli.fr — conseils sur les règles · Onsexprime.fr (Santé publique France) |",
+      "| Folliculaire | NHS — cycle & fertilité · Manuel MSD — le cycle menstruel |",
+      "| Ovulation | NHS — « Quand suis-je la plus fertile ? » · NHS — cycle & fertilité · Ameli.fr — fenêtre fertile (méthodes naturelles) |",
+      "| Lutéale | Manuel MSD — le cycle menstruel · NHS — cycle & fertilité |",
+      "| Prémenstruelle | NHS — syndrome prémenstruel · Manuel MSD — SPM · Ameli.fr — dysménorrhée |",
+      "",
+      "**Ailleurs dans l’app** : sous les **Prédictions** (prochaines règles / ovulation / fenêtre fertile) sur l’accueil, une note sourcée a été ajoutée : *« Estimations calculées à partir de la moyenne de vos cycles enregistrés — chaque cycle peut arriver plus tôt ou plus tard. Source : NHS »* (`PREDICTION_NOTE`).",
+      "",
+      "**Garanties** : 4 nouveaux tests empêchent toute régression — chaque phase doit avoir ≥1 source en `https://`, `HEALTH_SOURCES` doit être complet, et toute source utilisée doit être déclarée dans `SOURCES`. Résultat : **93/93 tests OK**, build OK, vérifié visuellement par screenshot (`devlog/screenshots/2026-12-07T15-25-37-stats-sources.png`).",
+      "",
+      "Tu verras les changements avec un `Ctrl+Maj+R` sur `http://localhost:5173/stats`."
+    ]
+  }
+}

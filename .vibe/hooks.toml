@@ -74,3 +74,14 @@ type = "post_tool"
 command = "python3 .vibe/hooks/ui_shot_hook.py"
 timeout = 90.0
 description = "Auto-screenshot the affected page when UI files are edited + remind to check visuals"
+
+# Source-check: dès qu'un fichier src/ ou cli/ est édité avec du contenu de
+# santé (ovulation, fertile, SPM, hormone...) sans source, rappelle à l'agent
+# de sourcer (SOURCES vérifiées HTTP 200 + lien affiché + test) — voir le
+# skill .vibe/skills/health-sourcing/SKILL.md.
+[[hooks]]
+name = "source-check-post-tool"
+type = "post_tool"
+command = "python3 .vibe/hooks/source_check_hook.py"
+timeout = 10.0
+description = "Remind to source any health-related content added to src/ or cli/ (skill health-sourcing)"
