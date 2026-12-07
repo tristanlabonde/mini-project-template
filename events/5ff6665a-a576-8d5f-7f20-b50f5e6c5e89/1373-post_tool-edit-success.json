@@ -1,0 +1,60 @@
+{
+  "seq": 1373,
+  "received_at": "2026-12-07T15:50:11.196217+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "yU2Mw5k15",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/skills/health-sourcing/SKILL.md",
+      "new_string": [
+        "Sources à privilégier (toutes publiques et vérifiables) : **NHS** (nhs.uk),",
+        "**Ameli.fr** (Assurance Maladie), **Onsexprime.fr** (édité par Santé publique",
+        "France), **INSERM**.",
+        "",
+        "## Sources éthiques — organismes à scandales = interdits",
+        "",
+        "**Ne jamais utiliser comme source un organisme privé à but lucratif ayant des",
+        "condamnations documentées pour tromperie sanitaire.** La liste des domaines",
+        "blacklistés vit dans `BLOCKED_SOURCE_DOMAINS` (`src/constants/cycle.js`) et le",
+        "hook `source-check-post-tool` bloque tout ajout qui y figure. Exemples documentés :",
+        "",
+        "- `msdmanuals.com` / `merck.com` — Merck & Co., affaire **Vioxx** (retrait mondial",
+        "  en 2004, condamnation à ~4,85 milliards $ en 2007)",
+        "- `purduepharma.com` — affaire des **opioïdes**",
+        "",
+        "Privilégier les **institutions publiques indépendantes** : NHS (service public UK),",
+        "Assurance Maladie / Ameli.fr, Santé publique France (Onsexprime.fr), INSERM.",
+        "",
+        "## Citations verbatim obligatoires",
+        "",
+        "Les textes éducatifs affichés à l'utilisateur doivent être des **citations tirées",
+        "verbatim des sources**, pas des paraphrases de l'agent :",
+        "",
+        "- champ `quote` de `PHASE_INFO` : citation entre guillemets « … » ;",
+        "- si la source est en anglais et que `quote` est une traduction, remplir aussi",
+        "  `quoteOriginal` avec le **texte original anglais** (affiché sous la traduction) ;",
+        "- ne jamais inventer une citation : la recopier depuis la page de la source",
+        "  (vérifier le texte avec `open_url` / curl avant de la recopier)."
+      ],
+      "old_string": [
+        "Sources à privilégier (toutes publiques et vérifiables) : **NHS** (nhs.uk),",
+        "**Manuel MSD version grand public** (msdmanuals.com/fr/accueil), **Ameli.fr**",
+        "(Assurance Maladie), **Onsexprime.fr** (édité par Santé publique France), **INSERM**."
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/skills/health-sourcing/SKILL.md",
+      "lines_changed": 28,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 1399
+  }
+}

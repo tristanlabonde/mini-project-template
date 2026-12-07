@@ -1,0 +1,46 @@
+{
+  "seq": 1347,
+  "received_at": "2026-12-07T15:48:37.850820+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "Yl6GvIqBG",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/constants/cycle.js",
+      "old_string": [
+        "  onsexprime: {",
+        "    name: 'Onsexprime.fr (édité par Santé publique France) — Règles et pertes blanches',",
+        "    url: 'https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html',",
+        "  },",
+        "};"
+      ],
+      "new_string": [
+        "  onsexprime: {",
+        "    name: 'Onsexprime.fr (édité par Santé publique France) — Règles et pertes blanches',",
+        "    url: 'https://www.onsexprime.fr/extension/onsexprime/tools/app-regles/index.html',",
+        "  },",
+        "};",
+        "",
+        "// ============================================================",
+        "// Domaines d'organismes à scandales documentés — INTERDITS comme source.",
+        "// Règle « sources éthiques » : on privilégie les institutions publiques",
+        "// indépendantes (NHS, Assurance Maladie/Ameli, Santé publique France,",
+        "// INSERM…) et on exclut les acteurs privés condamnés pour tromperie sanitaire.",
+        "// Ex. Merck & Co. (éditeur du Manuel MSD) : affaire Vioxx, retrait mondial en",
+        "// 2004 et condamnation à ~4,85 milliards $ en 2007 → msdmanuals.com blacklisté.",
+        "// Le hook .vibe/hooks/source_check_hook.py lit cette liste et bloque tout ajout.",
+        "// ============================================================",
+        "export const BLOCKED_SOURCE_DOMAINS = [",
+        "  'msdmanuals.com', // Merck & Co. — affaire Vioxx",
+        "  'merck.com',",
+        "  'purduepharma.com', // affaire des opioïdes",
+        "];"
+      ]
+    }
+  }
+}

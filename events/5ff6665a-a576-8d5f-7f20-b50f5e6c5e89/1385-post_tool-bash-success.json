@@ -1,0 +1,46 @@
+{
+  "seq": 1385,
+  "received_at": "2026-12-07T15:51:26.239331+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "fo6DA6Gz9",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/constants/cycle.js\",\"new_string\":\"url: \\\"https://www.msdmanuals.com/fr/accueil/le-cycle-menstruel\\\"\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[blacklist seul -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>L ovulation a lieu 14 jours avant les règles — source: https://www.msdmanuals.com/x</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[santé + blacklist -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>L ovulation a lieu 14 jours avant les règles — source: https://www.nhs.uk/conditions/periods/</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[santé + source NHS -> exit $?]\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 -m py_compile .vibe/hooks/source_check_hook.py && \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/constants/cycle.js\",\"new_string\":\"url: \\\"https://www.msdmanuals.com/fr/accueil/le-cycle-menstruel\\\"\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[blacklist seul -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>L ovulation a lieu 14 jours avant les règles — source: https://www.msdmanuals.com/x</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[santé + blacklist -> exit $?]\"; \\",
+        "echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/pages/Stats/Stats.jsx\",\"new_string\":\"<p>L ovulation a lieu 14 jours avant les règles — source: https://www.nhs.uk/conditions/periods/</p>\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[santé + source NHS -> exit $?]\""
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "🚫 Domaine blacklisté `msdmanuals.com` détecté dans `src/constants/cycle.js` : organisme à scandale documenté (liste BLOCKED_SOURCE_DOMAINS dans src/constants/cycle.js, ex. Merck/Manuel MSD — affaire Vioxx). Ce n'est PAS une source valide : utilise une institution publique indépendante (NHS, Ameli.fr, Onsexprime/Santé publique France, INSERM) et vérifie l'URL en HTTP 200.",
+        "[blacklist seul -> exit 0]",
+        "🚫 Domaine blacklisté `msdmanuals.com` détecté dans `src/pages/Stats/Stats.jsx` : organisme à scandale documenté (liste BLOCKED_SOURCE_DOMAINS dans src/constants/cycle.js, ex. Merck/Manuel MSD — affaire Vioxx). Ce n'est PAS une source valide : utilise une institution publique indépendante (NHS, Ameli.fr, Onsexprime/Santé publique France, INSERM) et vérifie l'URL en HTTP 200.",
+        "[santé + blacklist -> exit 0]",
+        "[santé + source NHS -> exit 0]",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 26628
+  }
+}

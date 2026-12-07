@@ -1,0 +1,39 @@
+{
+  "seq": 1379,
+  "received_at": "2026-12-07T15:50:37.247022+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "gbU39E3Qf",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -rn \"msdCycle\\|msdPms\\|msdmanuals\" src/ cli/ --include=\"*.js\" --include=\"*.jsx\" | grep -v test | grep -v BLOCKED; echo \"--- refs restantes OK si vide ---\"; npm test 2>&1 | grep -E \"^# (pass|fail)\"; npm run build 2>&1 | tail -2; echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/constants/cycle.js\",\"new_string\":\"msdCycle: { url: \\\"https://www.msdmanuals.com/fr/accueil/le-cycle-menstruel\\\" }\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[blacklist test -> exit $?]\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -rn \"msdCycle\\|msdPms\\|msdmanuals\" src/ cli/ --include=\"*.js\" --include=\"*.jsx\" | grep -v test | grep -v BLOCKED; echo \"--- refs restantes OK si vide ---\"; npm test 2>&1 | grep -E \"^# (pass|fail)\"; npm run build 2>&1 | tail -2; echo '{\"tool\":\"edit\",\"args\":{\"file_path\":\"src/constants/cycle.js\",\"new_string\":\"msdCycle: { url: \\\"https://www.msdmanuals.com/fr/accueil/le-cycle-menstruel\\\" }\"}}' | /usr/bin/python3 .vibe/hooks/source_check_hook.py; echo \"[blacklist test -> exit $?]\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "src/constants/cycle.js:61:// 2004 et condamnation à ~4,85 milliards $ en 2007 → msdmanuals.com blacklisté.",
+        "src/constants/cycle.js:65:  'msdmanuals.com', // Merck & Co. — affaire Vioxx",
+        "--- refs restantes OK si vide ---",
+        "# pass 94",
+        "# fail 0",
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-BZ9i4zSc.js   \u001b[39m\u001b[1m\u001b[2m232.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip: 73.34 kB\u001b[22m",
+        "\u001b[32m✓ built in 1.41s\u001b[39m",
+        "[blacklist test -> exit 0]",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 9448
+  }
+}

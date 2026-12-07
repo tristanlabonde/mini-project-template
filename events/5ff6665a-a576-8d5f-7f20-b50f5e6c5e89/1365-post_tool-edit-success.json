@@ -1,0 +1,55 @@
+{
+  "seq": 1365,
+  "received_at": "2026-12-07T15:49:53.528360+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "6fERBBbjc",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks/source_check_hook.py",
+      "new_string": [
+        "        edited_text = \"\\n\".join(texts)",
+        "        hits = sorted(set(m.group(0).lower() for m in HEALTH_TERMS.finditer(edited_text)))",
+        "        if not hits:",
+        "            return 0",
+        "",
+        "        # Domaine blacklisté (organisme à scandale) = jamais une source valide,",
+        "        # même s'il est accompagné d'une URL : on bloque avant le check source.",
+        "        files = \", \".join(target)",
+        "        for d in blocked_domains():",
+        "            if d in edited_text.lower():",
+        "                append_log(",
+        "                    f\"- [{ts()}] `{git_info()}` 🚫 **Domaine source blacklisté** `{d}` dans `{files}` \"",
+        "                    \"→ organisme à scandale documenté (voir BLOCKED_SOURCE_DOMAINS), à remplacer par une \"",
+        "                    \"institution publique indépendante (NHS, Ameli, Santé publique France, INSERM)\"",
+        "                )",
+        "                print(",
+        "                    f\"🚫 Domaine blacklisté `{d}` détecté dans `{files}` : organisme à scandale documenté \"",
+        "                    \"(liste BLOCKED_SOURCE_DOMAINS dans src/constants/cycle.js, ex. Merck/Manuel MSD — affaire \"",
+        "                    \"Vioxx). Ce n'est PAS une source valide : utilise une institution publique indépendante \"",
+        "                    \"(NHS, Ameli.fr, Onsexprime/Santé publique France, INSERM) et vérifie l'URL en HTTP 200.\"",
+        "                )",
+        "                return 0"
+      ],
+      "old_string": [
+        "        edited_text = \"\\n\".join(texts)",
+        "        hits = sorted(set(m.group(0).lower() for m in HEALTH_TERMS.finditer(edited_text)))",
+        "        if not hits:",
+        "            return 0"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks/source_check_hook.py",
+      "lines_changed": 22,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 6649
+  }
+}

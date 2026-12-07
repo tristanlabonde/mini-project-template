@@ -1,0 +1,86 @@
+# check(auto): tests
+# cmd: node --test src/utils/colors.test.js src/utils/csv.test.js src/utils/cycle.test.js cli/mycycle.test.js cli/store.test.js
+# exit: 0 (5.0s)
+# date: 2026-12-07T15:50:34.766Z
+# branche: android-capacitor@e16d790
+
+        # Subtest: retourne la phase actuelle du cycle
+        ok 1 - retourne la phase actuelle du cycle
+          ---
+          duration_ms: 0.339682
+          ...
+        1..1
+    ok 2 - getCurrentCyclePhase()
+      ---
+      duration_ms: 0.461637
+      type: 'suite'
+      ...
+    1..2
+ok 26 - cycle.js - Jour du cycle et phase actuelle
+  ---
+  duration_ms: 1.097004
+  type: 'suite'
+  ...
+# Subtest: cycle.js - Durées effectives
+    # Subtest: getEffectiveCycleLength retourne la duree moyenne mesurée
+    ok 1 - getEffectiveCycleLength retourne la duree moyenne mesurée
+      ---
+      duration_ms: 0.153961
+      ...
+    # Subtest: getEffectivePeriodLength retourne la duree moyenne mesurée
+    ok 2 - getEffectivePeriodLength retourne la duree moyenne mesurée
+      ---
+      duration_ms: 0.119228
+      ...
+    # Subtest: getEffectiveCycleLength utilise les parametres si aucune mesure
+    ok 3 - getEffectiveCycleLength utilise les parametres si aucune mesure
+      ---
+      duration_ms: 0.151679
+      ...
+    1..3
+ok 27 - cycle.js - Durées effectives
+  ---
+  duration_ms: 0.658307
+  type: 'suite'
+  ...
+# Subtest: constantes — sourcing du contenu éducatif
+    # Subtest: chaque phase possède une citation verbatim entre guillemets + au moins une source https
+    ok 1 - chaque phase possède une citation verbatim entre guillemets + au moins une source https
+      ---
+      duration_ms: 0.387671
+      ...
+    # Subtest: aucune source ne provient d'un domaine blacklisté (organismes à scandales)
+    ok 2 - aucune source ne provient d'un domaine blacklisté (organismes à scandales)
+      ---
+      duration_ms: 0.398106
+      ...
+    # Subtest: HEALTH_SOURCES contient des entrées complètes (nom, url https, desc)
+    ok 3 - HEALTH_SOURCES contient des entrées complètes (nom, url https, desc)
+      ---
+      duration_ms: 0.131266
+      ...
+    # Subtest: PREDICTION_NOTE a un texte explicatif et une source valide
+    ok 4 - PREDICTION_NOTE a un texte explicatif et une source valide
+      ---
+      duration_ms: 0.103029
+      ...
+    # Subtest: toutes les sources utilisées sont déclarées dans SOURCES
+    ok 5 - toutes les sources utilisées sont déclarées dans SOURCES
+      ---
+      duration_ms: 0.17838
+      ...
+    1..5
+ok 28 - constantes — sourcing du contenu éducatif
+  ---
+  duration_ms: 1.535715
+  type: 'suite'
+  ...
+1..28
+# tests 94
+# suites 36
+# pass 94
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4876.409289

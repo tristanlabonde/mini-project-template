@@ -1,0 +1,33 @@
+{
+  "seq": 1388,
+  "received_at": "2026-12-07T15:51:34.781894+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ZmLiUj9xH",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot stats-quotes http://localhost:5173/stats 390 3600 2>&1 | tail -1 && node scripts/devlog.js log \"refactor[sources]: descriptions remplacées par des citations verbatim (quote + quoteOriginal si traduction) tirées de NHS/Ameli/Onsexprime; Manuel MSD/Merck retiré (affaire Vioxx) + BLOCKED_SOURCE_DOMAINS blacklist lue par le hook source-check; skill health-sourcing mis à jour (sources éthiques + citations obligatoires); 94/94 tests OK, build OK, hook testé (blacklist seul / santé+blacklist / santé+NHS)\" 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot stats-quotes http://localhost:5173/stats 390 3600 2>&1 | tail -1 && node scripts/devlog.js log \"refactor[sources]: descriptions remplacées par des citations verbatim (quote + quoteOriginal si traduction) tirées de NHS/Ameli/Onsexprime; Manuel MSD/Merck retiré (affaire Vioxx) + BLOCKED_SOURCE_DOMAINS blacklist lue par le hook source-check; skill health-sourcing mis à jour (sources éthiques + citations obligatoires); 94/94 tests OK, build OK, hook testé (blacklist seul / santé+blacklist / santé+NHS)\" 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "📸 screenshot stats-quotes -> devlog/screenshots/2026-12-07T15-51-33-stats-quotes.png",
+        "📝 - [2026-12-07T15-51-34] `android-capacitor@e16d790` refactor[sources]: descriptions remplacées par des citations verbatim (quote + quoteOriginal si traduction) tirées de NHS/Ameli/Onsexprime; Manuel MSD/Merck retiré (affaire Vioxx) + BLOCKED_SOURCE_DOMAINS blacklist lue par le hook source-check; skill health-sourcing mis à jour (sources éthiques + citations obligatoires); 94/94 tests OK, build OK, hook testé (blacklist seul / santé+blacklist / santé+NHS)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3646
+  }
+}

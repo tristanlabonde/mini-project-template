@@ -1,0 +1,35 @@
+{
+  "seq": 1370,
+  "received_at": "2026-12-07T15:50:09.697981+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "3oehFV47N",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/skills/health-sourcing/SKILL.md",
+      "old_string": [
+        "## Anti-patterns interdits",
+        "",
+        "- ❌ Inventer un chiffre, une durée ou un pourcentage sans source.",
+        "- ❌ Réutiliser une URL sans l'avoir re-vérifiée (les pages changent, des 404 apparaissent).",
+        "- ❌ Écrire du contenu éducatif dans un composant sans lien de source à côté.",
+        "- ❌ Modifier `PHASE_INFO` sans mettre à jour ses `sources` et les tests."
+      ],
+      "new_string": [
+        "## Anti-patterns interdits",
+        "",
+        "- ❌ Inventer un chiffre, une durée ou un pourcentage sans source.",
+        "- ❌ Paraphraser au lieu de citer : le texte affiché doit être une citation verbatim (`quote` + `quoteOriginal` si traduction).",
+        "- ❌ Utiliser un domaine de `BLOCKED_SOURCE_DOMAINS` (organisme à scandale, ex. Merck/Manuel MSD).",
+        "- ❌ Réutiliser une URL sans l'avoir re-vérifiée (les pages changent, des 404 apparaissent).",
+        "- ❌ Écrire du contenu éducatif dans un composant sans lien de source à côté.",
+        "- ❌ Modifier `PHASE_INFO` sans mettre à jour ses `sources`, sa `quote` et les tests."
+      ]
+    }
+  }
+}

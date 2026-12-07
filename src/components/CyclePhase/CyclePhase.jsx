@@ -4,7 +4,7 @@ import './CyclePhase.css';
 /**
  * Carte d'affichage de la phase du cycle.
  * `phase` est l'entrée PHASE_INFO correspondant à la phase courante
- * (name, description, longDescription, color, icon).
+ * (name, description, quote, color, icon).
  */
 function CyclePhase({ phase }) {
   return (

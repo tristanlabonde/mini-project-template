@@ -34,14 +34,6 @@ export const SOURCES = {
     name: 'NHS — Pre-menstrual syndrome (syndrome prémenstruel)',
     url: 'https://www.nhs.uk/conditions/pre-menstrual-syndrome/',
   },
-  msdCycle: {
-    name: 'Manuel MSD (grand public) — Le cycle menstruel',
-    url: 'https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-probl%C3%A8mes-de-sant%C3%A9-de-la-femme/biologie-de-l-appareil-g%C3%A9nital-f%C3%A9minin/le-cycle-menstruel',
-  },
-  msdPms: {
-    name: 'Manuel MSD (grand public) — Syndrome prémenstruel (SPM)',
-    url: 'https://www.msdmanuals.com/fr/accueil/probl%C3%A8mes-de-sant%C3%A9-de-la-femme/troubles-menstruels-et-saignements-ut%C3%A9rins-anormaux/syndrome-pr%C3%A9menstruel-spm',
-  },
   ameliRegles: {
     name: 'Ameli.fr — Informations et conseils sur les règles',
     url: 'https://www.ameli.fr/assure/sante/themes/puberte/informations-conseils-regles',
@@ -60,34 +52,55 @@ export const SOURCES = {
   },
 };
 
-// Métadonnées d'affichage d'une phase (nom, couleur, icône, description, sources)
+// ============================================================
+// Domaines d'organismes à scandales documentés — INTERDITS comme source.
+// Règle « sources éthiques » : on privilégie les institutions publiques
+// indépendantes (NHS, Assurance Maladie/Ameli, Santé publique France,
+// INSERM…) et on exclut les acteurs privés condamnés pour tromperie sanitaire.
+// Ex. Merck & Co. (éditeur du Manuel MSD) : affaire Vioxx, retrait mondial en
+// 2004 et condamnation à ~4,85 milliards $ en 2007 → msdmanuals.com blacklisté.
+// Le hook .vibe/hooks/source_check_hook.py lit cette liste et bloque tout ajout.
+// ============================================================
+export const BLOCKED_SOURCE_DOMAINS = [
+  'msdmanuals.com', // Merck & Co. — affaire Vioxx
+  'merck.com',
+  'purduepharma.com', // affaire des opioïdes
+];
+
+// Métadonnées d'affichage d'une phase (nom, couleur, icône, description,
+// citation `quote` tirée verbatim des `sources`, `quoteOriginal` quand la
+// source est en anglais et que `quote` est une traduction fidèle).
 export const PHASE_INFO = {
   [CYCLE_PHASES.MENSTRUATION]: {
     name: 'Menstruation',
     description: 'Jours de règles',
-    longDescription:
-      "C'est le premier jour de votre cycle. Votre utérus élimine la muqueuse utérine.",
-    info: "Avoir ses règles est normal et sain : c'est le signe que votre cycle fonctionne. La durée et l'abondance varient beaucoup d'une personne à l'autre (2 à 7 jours en général) — ce qui compte, c'est votre propre normalité.",
+    // Citation verbatim — Ameli.fr (voir SOURCES.ameliRegles)
+    quote:
+      '« Phénomène naturel, les règles correspondent à un écoulement sanguin venant de l\u2019utérus. Leur durée, leur abondance et leur fréquence peuvent être très variables d\u2019une personne à l\u2019autre. »',
     color: '#e74c3c',
     icon: '🩸',
-    sources: [SOURCES.nhsPeriods, SOURCES.ameliRegles, SOURCES.onsexprime],
+    sources: [SOURCES.ameliRegles, SOURCES.nhsPeriods, SOURCES.onsexprime],
   },
   [CYCLE_PHASES.FOLLICULAR]: {
     name: 'Phase folliculaire',
     description: "Préparation à l'ovulation",
-    longDescription:
-      "Votre corps se prépare à l'ovulation. Les follicules dans vos ovaires commencent à mûrir.",
-    info: "Après les règles, les œstrogènes remontent et l'énergie revient souvent. Cette phase dure en moyenne une dizaine de jours, mais sa durée varie naturellement d'un cycle à l'autre.",
+    // Traduction fidèle — NHS (voir quoteOriginal)
+    quote:
+      '« À chaque cycle, la hausse du taux d\u2019œstrogènes fait que l\u2019ovaire développe et libère un ovule (ovulation). La paroi de l\u2019utérus commence aussi à s\u2019épaissir. »',
+    quoteOriginal:
+      'In each cycle, rising levels of the hormone oestrogen cause the ovary to develop and release an egg (ovulation). The womb lining also starts to thicken.',
     color: '#3498db',
     icon: '🌱',
-    sources: [SOURCES.nhsCycle, SOURCES.msdCycle],
+    sources: [SOURCES.nhsCycle, SOURCES.ameliRegles],
   },
   [CYCLE_PHASES.OVULATION]: {
     name: 'Ovulation',
     description: 'Période fertile',
-    longDescription:
-      "C'est votre période la plus fertile ! Un ovule est libéré et peut être fécondé pendant 12-24 heures.",
-    info: "L'ovulation a lieu une seule fois par cycle, environ 14 jours avant les prochaines règles. La fenêtre fertile s'étend sur plusieurs jours (environ 5 jours avant l'ovulation jusqu'à 1 jour après) car les spermatozoïdes survivent plusieurs jours.",
+    // Traduction fidèle — NHS (voir quoteOriginal)
+    quote:
+      '« On est plus susceptible de tomber enceinte autour de l\u2019ovulation (libération d\u2019un ovule). Celle-ci a généralement lieu environ 14 jours avant le début des règles suivantes, mais cela dépend de la durée du cycle menstruel. »',
+    quoteOriginal:
+      "You're more likely to get pregnant around the time you ovulate (release an egg). This is usually about 14 days before the start of your next period but depends on how long your menstrual cycle is.",
     color: '#9b59b6',
     icon: '✨',
     sources: [SOURCES.nhsFertile, SOURCES.nhsCycle, SOURCES.ameliFertilite],
@@ -95,22 +108,24 @@ export const PHASE_INFO = {
   [CYCLE_PHASES.LUTEAL]: {
     name: 'Phase lutéale',
     description: "Après l'ovulation",
-    longDescription:
-      "Le follicule vide devient le corps jaune et produit de la progestérone pour préparer l'utérus.",
-    info: "La phase lutéale dure en général 12 à 14 jours. Des sautes d'humeur ou une fatigue légère peuvent apparaître — c'est hormonal et temporaire.",
+    // Citation verbatim — Ameli.fr (voir SOURCES.ameliRegles)
+    quote:
+      '« La durée de la phase lutéale, plus constante, est généralement comprise entre 12 et 16 jours. »',
     color: '#f39c12',
     icon: '🌙',
-    sources: [SOURCES.msdCycle, SOURCES.nhsCycle],
+    sources: [SOURCES.ameliRegles, SOURCES.nhsCycle],
   },
   [CYCLE_PHASES.PREMENSTRUAL]: {
     name: 'Phase prémenstruelle',
     description: 'Avant les règles',
-    longDescription:
-      "Si la grossesse ne se produit pas, les niveaux d'hormones chutent, menant à vos règles.",
-    info: "Le syndrome prémenstruel (SPM) est fréquent : irritabilité, fatigue, rétention d'eau… Des règles très douloureuses ou un cycle très irrégulier méritent d'en parler à un professionnel de santé.",
+    // Traduction fidèle — NHS (voir quoteOriginal)
+    quote:
+      '« Le SPM (syndrome prémenstruel) désigne les symptômes que certaines femmes peuvent ressentir dans les semaines précédant leurs règles. Il peut toucher toute personne ayant ses règles. Les symptômes de chaque femme sont différents et peuvent varier d\u2019un mois à l\u2019autre, mais la plupart des femmes connaissent le SPM à un moment ou à un autre. »',
+    quoteOriginal:
+      "PMS (premenstrual syndrome) is the name for the symptoms women can experience in the weeks before their period. It can affect anyone who has periods. Each woman's symptoms are different and can vary from month to month, but most women have PMS at some point.",
     color: '#e67e22',
     icon: '🌧️',
-    sources: [SOURCES.nhsPms, SOURCES.msdPms, SOURCES.ameliDouleurs],
+    sources: [SOURCES.nhsPms, SOURCES.ameliDouleurs],
   },
 };
 
@@ -130,8 +145,8 @@ export const HEALTH_SOURCES = [
     desc: "Guide médical britannique : les phases du cycle, l'ovulation et la fertilité.",
   },
   {
-    ...SOURCES.msdCycle,
-    desc: 'Manuel médical de référence (version grand public) : le cycle menstruel expliqué en détail.',
+    ...SOURCES.nhsPeriods,
+    desc: 'Règles : durée, fréquence et signes normaux — service public de santé britannique.',
   },
 ];
 

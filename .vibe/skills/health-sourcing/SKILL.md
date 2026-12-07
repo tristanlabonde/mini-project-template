@@ -21,8 +21,33 @@ Tout passe par `src/constants/cycle.js` :
 - `PREDICTION_NOTE.source` : note sous les prédictions (prochaines règles, ovulation, fenêtre fertile).
 
 Sources à privilégier (toutes publiques et vérifiables) : **NHS** (nhs.uk),
-**Manuel MSD version grand public** (msdmanuals.com/fr/accueil), **Ameli.fr**
-(Assurance Maladie), **Onsexprime.fr** (édité par Santé publique France), **INSERM**.
+**Ameli.fr** (Assurance Maladie), **Onsexprime.fr** (édité par Santé publique
+France), **INSERM**.
+
+## Sources éthiques — organismes à scandales = interdits
+
+**Ne jamais utiliser comme source un organisme privé à but lucratif ayant des
+condamnations documentées pour tromperie sanitaire.** La liste des domaines
+blacklistés vit dans `BLOCKED_SOURCE_DOMAINS` (`src/constants/cycle.js`) et le
+hook `source-check-post-tool` bloque tout ajout qui y figure. Exemples documentés :
+
+- `msdmanuals.com` / `merck.com` — Merck & Co., affaire **Vioxx** (retrait mondial
+  en 2004, condamnation à ~4,85 milliards $ en 2007)
+- `purduepharma.com` — affaire des **opioïdes**
+
+Privilégier les **institutions publiques indépendantes** : NHS (service public UK),
+Assurance Maladie / Ameli.fr, Santé publique France (Onsexprime.fr), INSERM.
+
+## Citations verbatim obligatoires
+
+Les textes éducatifs affichés à l'utilisateur doivent être des **citations tirées
+verbatim des sources**, pas des paraphrases de l'agent :
+
+- champ `quote` de `PHASE_INFO` : citation entre guillemets « … » ;
+- si la source est en anglais et que `quote` est une traduction, remplir aussi
+  `quoteOriginal` avec le **texte original anglais** (affiché sous la traduction) ;
+- ne jamais inventer une citation : la recopier depuis la page de la source
+  (vérifier le texte avec `open_url` / curl avant de la recopier).
 
 ## Checklist à chaque ajout / modification de contenu éducatif
 
@@ -40,9 +65,11 @@ Sources à privilégier (toutes publiques et vérifiables) : **NHS** (nhs.uk),
 ## Anti-patterns interdits
 
 - ❌ Inventer un chiffre, une durée ou un pourcentage sans source.
+- ❌ Paraphraser au lieu de citer : le texte affiché doit être une citation verbatim (`quote` + `quoteOriginal` si traduction).
+- ❌ Utiliser un domaine de `BLOCKED_SOURCE_DOMAINS` (organisme à scandale, ex. Merck/Manuel MSD).
 - ❌ Réutiliser une URL sans l'avoir re-vérifiée (les pages changent, des 404 apparaissent).
 - ❌ Écrire du contenu éducatif dans un composant sans lien de source à côté.
-- ❌ Modifier `PHASE_INFO` sans mettre à jour ses `sources` et les tests.
+- ❌ Modifier `PHASE_INFO` sans mettre à jour ses `sources`, sa `quote` et les tests.
 
 ## Rappel automatique
 

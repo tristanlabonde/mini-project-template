@@ -1,0 +1,44 @@
+{
+  "seq": 1360,
+  "received_at": "2026-12-07T15:49:46.753883+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "GfDB4PTaC",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks/source_check_hook.py",
+      "old_string": [
+        "# Signes qu'une source accompagne déjà l'édition",
+        "SOURCE_PATTERN = re.compile(r\"(https?://\\S+|SOURCES\\.|PHASE_INFO|HEALTH_SOURCES|PREDICTION_NOTE|MEDICAL_DISCLAIMER)\")"
+      ],
+      "new_string": [
+        "# Signes qu'une source accompagne déjà l'édition",
+        "SOURCE_PATTERN = re.compile(r\"(https?://\\S+|SOURCES\\.|PHASE_INFO|HEALTH_SOURCES|PREDICTION_NOTE|MEDICAL_DISCLAIMER)\")",
+        "",
+        "# Domaines blacklistés (organismes à scandales documentés, ex. Merck/Vioxx).",
+        "# La liste source est BLOCKED_SOURCE_DOMAINS dans src/constants/cycle.js ;",
+        "# FALLBACK_BLOCKED sert de secours si le fichier est illisible.",
+        "FALLBACK_BLOCKED = (\"msdmanuals.com\", \"merck.com\", \"purduepharma.com\")",
+        "CONSTANTS_FILE = ROOT / \"src\" / \"constants\" / \"cycle.js\"",
+        "",
+        "",
+        "def blocked_domains() -> tuple:",
+        "    try:",
+        "        text = CONSTANTS_FILE.read_text(encoding=\"utf-8\")",
+        "        m = re.search(r\"BLOCKED_SOURCE_DOMAINS\\s*=\\s*\\[(.*?)\\]\", text, re.DOTALL)",
+        "        if m:",
+        "            found = tuple(re.findall(r\"['\\\"]([^'\\\"]+)['\\\"]\", m.group(1)))",
+        "            if found:",
+        "                return found",
+        "    except Exception:",
+        "        pass",
+        "    return FALLBACK_BLOCKED"
+      ]
+    }
+  }
+}

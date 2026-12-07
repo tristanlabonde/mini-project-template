@@ -1,0 +1,38 @@
+{
+  "seq": 1368,
+  "received_at": "2026-12-07T15:49:59.312902+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "UxoW56Dke",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks/source_check_hook.py",
+      "new_string": [
+        "        if SOURCE_PATTERN.search(edited_text):",
+        "            return 0  # une source accompagne déjà le contenu édité",
+        "",
+        "        append_log("
+      ],
+      "old_string": [
+        "        if SOURCE_PATTERN.search(edited_text):",
+        "            return 0  # une source accompagne déjà le contenu édité",
+        "",
+        "        files = \", \".join(target)",
+        "        append_log("
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks/source_check_hook.py",
+      "lines_changed": 5,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 1440
+  }
+}

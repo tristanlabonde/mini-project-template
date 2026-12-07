@@ -1,0 +1,34 @@
+{
+  "seq": 1291,
+  "received_at": "2026-12-07T15:42:04.865956+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-1268b0604e3c5fd56c744d9275a0234c",
+    "response_text": [
+      "Fait et pushé (`e16d790` sur `android-capacitor`). J’ai mis **les deux mécanismes**, comme ça le sourcing ne dépend jamais de ma mémoire ou d’un contexte chargé :",
+      "",
+      "## 1. Skill `health-sourcing` (`.vibe/skills/health-sourcing/SKILL.md`)",
+      "Vibe le **charge automatiquement** dès que la situation correspond à sa description (« ajouter/modifier du contenu de santé dans MyCycle »). Il contient la règle absolue + la checklist :",
+      "- source déclarée dans `SOURCES` (`src/constants/cycle.js`) avec **URL vérifiée HTTP 200** (`curl`)",
+      "- lien « 📖 Source : … » **affiché dans l'UI** à côté du texte",
+      "- test ajouté dans `src/utils/cycle.test.js`",
+      "- `MEDICAL_DISCLAIMER` à proximité, `npm test` + build + screenshot",
+      "- anti-patterns interdits (chiffres inventés, URLs non re-vérifiées…)",
+      "",
+      "## 2. Hook `source-check-post-tool` (`.vibe/hooks/source_check_hook.py` + row dans `hooks.toml`)",
+      "À **chaque édition de fichier** `src/` ou `cli/`, le hook scanne le contenu édité : s’il contient des termes de santé (ovulation, fenêtre fertile, SPM, hormone, grossesse, dysménorrhée…) **sans URL ni référence à `SOURCES`/`PHASE_INFO`/`HEALTH_SOURCES`**, il m’envoie un rappel automatique sur stdout + log dans `devlog/LOG.md`. Testé avec 4 payloads : CSS pur → silence ✅ · texte santé non sourcé → rappel ⚠️ · texte santé avec lien NHS → silence ✅ · édition de `SOURCES` elle-même → silence ✅. Le hook termine toujours en exit 0, il ne casse jamais rien.",
+      "",
+      "## Câblage",
+      "- Le skill `mycycle` a maintenant une **règle 6** : « contenu de santé = sourcé → charge `health-sourcing` »",
+      "- Le **README** documente les deux nouveautés dans la section « Automatisation (indépendante de la mémoire de l’agent) »",
+      "",
+      "93/93 tests toujours OK, hook Python compilé. Dès la prochaine fois que j’éditerai un texte médical dans l’app sans source, le hook me le dira tout seul."
+    ]
+  }
+}

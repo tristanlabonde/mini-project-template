@@ -137,7 +137,14 @@ function Stats() {
                     <p className="phase-education-desc">{info.description}</p>
                   </div>
                 </header>
-                <p className="phase-education-info">{info.info}</p>
+                <blockquote className="phase-education-quote">
+                  {info.quote}
+                  {info.quoteOriginal && (
+                    <span className="phase-quote-original">
+                      Texte original : « {info.quoteOriginal} »
+                    </span>
+                  )}
+                </blockquote>
                 <footer className="phase-education-sources">
                   📖 Source{info.sources.length > 1 ? 's' : ''} :{' '}
                   {info.sources.map((s, i) => (

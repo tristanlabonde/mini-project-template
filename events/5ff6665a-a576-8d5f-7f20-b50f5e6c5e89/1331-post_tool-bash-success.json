@@ -1,0 +1,51 @@
+{
+  "seq": 1331,
+  "received_at": "2026-12-07T15:46:54.803497+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "GZqNpJeaP",
+    "tool_input": {
+      "timeout": 120,
+      "command": "F=/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/tool-results/run_typescript-NF2HSPfj7-00100b0ef55d1384.json; mkdir -p /tmp/src && for k in nhsCycle nhsPeriods nhsFertile nhsPms ameliRegles ameliFertilite ameliDouleurs onsexprime; do jq -r \".$k.content\" $F > /tmp/src/$k.md; done; wc -c /tmp/src/*.md; echo \"=== nhsCycle phases ===\"; grep -n -i -A2 \"menstrual phase\\|follicular\\|ovulation phase\\|luteal\\|10 to 16 days\\|survive\" /tmp/src/nhsCycle.md | head -40"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "F=/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/tool-results/run_typescript-NF2HSPfj7-00100b0ef55d1384.json; mkdir -p /tmp/src && for k in nhsCycle nhsPeriods nhsFertile nhsPms ameliRegles ameliFertilite ameliDouleurs onsexprime; do jq -r \".$k.content\" $F > /tmp/src/$k.md; done; wc -c /tmp/src/*.md; echo \"=== nhsCycle phases ===\"; grep -n -i -A2 \"menstrual phase\\|follicular\\|ovulation phase\\|luteal\\|10 to 16 days\\|survive\" /tmp/src/nhsCycle.md | head -40",
+      "returncode": 0,
+      "stderr": [
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        "/usr/bin/bash: ligne 1: jq : commande introuvable",
+        ""
+      ],
+      "stdout": [
+        "0 /tmp/src/ameliDouleurs.md",
+        "0 /tmp/src/ameliFertilite.md",
+        "0 /tmp/src/ameliRegles.md",
+        "0 /tmp/src/nhsCycle.md",
+        "0 /tmp/src/nhsFertile.md",
+        "0 /tmp/src/nhsPeriods.md",
+        "0 /tmp/src/nhsPms.md",
+        "0 /tmp/src/onsexprime.md",
+        "0 total",
+        "=== nhsCycle phases ===",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1155
+  }
+}

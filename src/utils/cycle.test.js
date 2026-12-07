@@ -594,16 +594,39 @@ describe('cycle.js - Durées effectives', () => {
 // =============================================================================
 
 describe('constantes — sourcing du contenu éducatif', () => {
-  const { PHASE_INFO, HEALTH_SOURCES, PREDICTION_NOTE, SOURCES } = constantsModule;
+  const { PHASE_INFO, HEALTH_SOURCES, PREDICTION_NOTE, SOURCES, BLOCKED_SOURCE_DOMAINS } = constantsModule;
 
-  it('chaque phase du cycle possède au moins une source nommée en https', () => {
+  it('chaque phase possède une citation verbatim entre guillemets + au moins une source https', () => {
     for (const phase of Object.values(CYCLE_PHASES)) {
       const info = PHASE_INFO[phase];
       ok(info, `PHASE_INFO manquant pour la phase ${phase}`);
+      ok(
+        typeof info.quote === 'string' && info.quote.trim().startsWith('«') && info.quote.trim().endsWith('»'),
+        `phase ${phase}: quote manquante ou non entre guillemets « … » (citation verbatim obligatoire)`
+      );
+      ok(!('info' in info) && !('longDescription' in info), `phase ${phase}: ancien champ descriptif encore présent (remplacer par quote)`);
+      if (info.quoteOriginal) {
+        ok(info.quoteOriginal.trim().length > 20, `phase ${phase}: quoteOriginal trop court`);
+      }
       ok(Array.isArray(info.sources) && info.sources.length > 0, `phase ${phase} sans source`);
       for (const s of info.sources) {
         ok(typeof s.name === 'string' && s.name.length > 0, `source sans nom pour ${phase}`);
         ok(/^https:\/\/[^\s]+$/.test(s.url), `URL invalide pour ${phase}: ${s.url}`);
+      }
+    }
+  });
+
+  it('aucune source ne provient d\'un domaine blacklisté (organismes à scandales)', () => {
+    ok(Array.isArray(BLOCKED_SOURCE_DOMAINS) && BLOCKED_SOURCE_DOMAINS.length > 0, 'BLOCKED_SOURCE_DOMAINS vide');
+    const urls = [
+      ...Object.values(SOURCES).map((s) => s.url),
+      ...Object.values(PHASE_INFO).flatMap((p) => p.sources.map((s) => s.url)),
+      ...HEALTH_SOURCES.map((s) => s.url),
+      PREDICTION_NOTE.source.url,
+    ];
+    for (const u of urls) {
+      for (const d of BLOCKED_SOURCE_DOMAINS) {
+        ok(!u.includes(d), `domaine blacklisté utilisé comme source: ${u}`);
       }
     }
   });

@@ -1,0 +1,40 @@
+{
+  "seq": 1357,
+  "received_at": "2026-12-07T15:49:08.675598+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "qV0lzIulw",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Stats/Stats.jsx",
+      "new_string": [
+        "                <blockquote className=\"phase-education-quote\">",
+        "                  {info.quote}",
+        "                  {info.quoteOriginal && (",
+        "                    <span className=\"phase-quote-original\">",
+        "                      Texte original : « {info.quoteOriginal} »",
+        "                    </span>",
+        "                  )}",
+        "                </blockquote>",
+        "                <footer className=\"phase-education-sources\">"
+      ],
+      "old_string": [
+        "                <p className=\"phase-education-info\">{info.info}</p>",
+        "                <footer className=\"phase-education-sources\">"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Stats/Stats.jsx",
+      "lines_changed": 9,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 79
+  }
+}

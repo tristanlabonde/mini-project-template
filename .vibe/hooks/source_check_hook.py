@@ -41,6 +41,25 @@ HEALTH_TERMS = re.compile(
 # Signes qu'une source accompagne déjà l'édition
 SOURCE_PATTERN = re.compile(r"(https?://\S+|SOURCES\.|PHASE_INFO|HEALTH_SOURCES|PREDICTION_NOTE|MEDICAL_DISCLAIMER)")
 
+# Domaines blacklistés (organismes à scandales documentés, ex. Merck/Vioxx).
+# La liste source est BLOCKED_SOURCE_DOMAINS dans src/constants/cycle.js ;
+# FALLBACK_BLOCKED sert de secours si le fichier est illisible.
+FALLBACK_BLOCKED = ("msdmanuals.com", "merck.com", "purduepharma.com")
+CONSTANTS_FILE = ROOT / "src" / "constants" / "cycle.js"
+
+
+def blocked_domains() -> tuple:
+    try:
+        text = CONSTANTS_FILE.read_text(encoding="utf-8")
+        m = re.search(r"BLOCKED_SOURCE_DOMAINS\s*=\s*\[(.*?)\]", text, re.DOTALL)
+        if m:
+            found = tuple(re.findall(r"['\"]([^'\"]+)['\"]", m.group(1)))
+            if found:
+                return found
+    except Exception:
+        pass
+    return FALLBACK_BLOCKED
+
 PATH_FIELDS = ("file_path", "path", "filename")
 TEXT_FIELDS = ("new_string", "content", "text", "diff", "arguments", "code", "command")
 
@@ -97,6 +116,25 @@ def main() -> int:
             return 0
 
         edited_text = "\n".join(texts)
+        files = ", ".join(target)
+
+        # Domaine blacklisté (organisme à scandale) = jamais une source valide :
+        # on bloque AVANT tout, même sans terme de santé dans l'édition.
+        for d in blocked_domains():
+            if d in edited_text.lower():
+                append_log(
+                    f"- [{ts()}] `{git_info()}` 🚫 **Domaine source blacklisté** `{d}` dans `{files}` "
+                    "→ organisme à scandale documenté (voir BLOCKED_SOURCE_DOMAINS), à remplacer par une "
+                    "institution publique indépendante (NHS, Ameli, Santé publique France, INSERM)"
+                )
+                print(
+                    f"🚫 Domaine blacklisté `{d}` détecté dans `{files}` : organisme à scandale documenté "
+                    "(liste BLOCKED_SOURCE_DOMAINS dans src/constants/cycle.js, ex. Merck/Manuel MSD — affaire "
+                    "Vioxx). Ce n'est PAS une source valide : utilise une institution publique indépendante "
+                    "(NHS, Ameli.fr, Onsexprime/Santé publique France, INSERM) et vérifie l'URL en HTTP 200."
+                )
+                return 0
+
         hits = sorted(set(m.group(0).lower() for m in HEALTH_TERMS.finditer(edited_text)))
         if not hits:
             return 0
@@ -108,7 +146,6 @@ def main() -> int:
         if SOURCE_PATTERN.search(edited_text):
             return 0  # une source accompagne déjà le contenu édité
 
-        files = ", ".join(target)
         append_log(
             f"- [{ts()}] `{git_info()}` ⚠️ **Contenu santé non sourcé** dans `{files}` "
             f"(termes: {', '.join(hits[:5])}) → appliquer le skill `health-sourcing` : "
