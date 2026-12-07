@@ -1,0 +1,40 @@
+{
+  "seq": 1556,
+  "received_at": "2026-12-07T16:12:30.102079+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Ofl0dbo1R",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run site 2>&1 | tail -2; echo \"--- contenu généré:\"; grep -o \"commandes) :\" site/index.html | head -1; grep -o \"<b>95</b><span>tests réussis\\|95/95\\|10 commandes\" site/index.html | head -3; grep -o \"<code>list &lt;type&gt;</code>\\|<code>export \\[file\\]</code>\\|<code>import &lt;file&gt;</code>\" site/index.html"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run site 2>&1 | tail -2; echo \"--- contenu généré:\"; grep -o \"commandes) :\" site/index.html | head -1; grep -o \"<b>95</b><span>tests réussis\\|95/95\\|10 commandes\" site/index.html | head -3; grep -o \"<code>list &lt;type&gt;</code>\\|<code>export \\[file\\]</code>\\|<code>import &lt;file&gt;</code>\" site/index.html",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "✅ Site généré : /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/site/index.html",
+        "   tests: 95/95 · planning: 32/52 · commandes CLI: 10",
+        "--- contenu généré:",
+        "commandes) :",
+        "95/95",
+        "10 commandes",
+        "<code>list &lt;type&gt;</code>",
+        "<code>export [file]</code>",
+        "<code>import &lt;file&gt;</code>",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 34746
+  }
+}

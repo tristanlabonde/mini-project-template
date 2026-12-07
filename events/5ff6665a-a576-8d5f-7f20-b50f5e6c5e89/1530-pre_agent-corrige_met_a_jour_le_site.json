@@ -1,0 +1,16 @@
+{
+  "seq": 1530,
+  "received_at": "2026-12-07T16:06:35.452523+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-f0d68664956df1e6d33121b4b3878a7d",
+    "input_kind": "user",
+    "prompt": "corrige, met a jour le site annexe"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "seq": 1540,
+  "received_at": "2026-12-07T16:07:34.897714+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "S0K1tmZro",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/site/generate.js",
+      "old_string": [
+        "const testOut = run('npm test 2>&1');",
+        "const tnum = (k) => { const m = testOut.match(new RegExp(`ℹ ${k} (\\\\d+)`)); return m ? +m[1] : null; };"
+      ],
+      "new_string": [
+        "const testOut = run('npm test 2>&1');",
+        "// Node 18 = reporter TAP (\"# pass 95\"), Node 20+ = reporter spec (\"ℹ pass 95\")",
+        "const tnum = (k) => {",
+        "  let m = testOut.match(new RegExp(`^# ${k} (\\\\d+)`, 'm'));",
+        "  if (!m) m = testOut.match(new RegExp(`ℹ ${k} (\\\\d+)`));",
+        "  return m ? +m[1] : null;",
+        "};"
+      ]
+    }
+  }
+}

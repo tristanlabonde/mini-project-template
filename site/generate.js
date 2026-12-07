@@ -65,22 +65,29 @@ const cliCommands = [];
 {
   const m = help.match(/Commands:\n([\s\S]*?)\n\n/);
   if (m) for (const line of m[1].split('\n')) {
-    const cm = line.match(/^\s{2}(\S+)\s{2,}(.*)$/);
-    if (cm) cliCommands.push({ name: cm[1], desc: cm[2].trim() });
+    // ex: "  today              Affiche..." ou "  list <type>        Liste..." / "  export [file]  ..."
+    const cm = line.match(/^\s{2}([a-z][a-z0-9-]*(?:\s+[<\[][^\s]+?[>\]])?)\s{2,}(.*)$/);
+    if (cm) cliCommands.push({ name: cm[1].replace(/\s+/, ' '), desc: cm[2].trim() });
   }
 }
 const cliGlobalOpts = [];
 {
   const m = help.match(/Global Options \(avant la commande\):\n([\s\S]*?)\n\n/);
   if (m) for (const line of m[1].split('\n')) {
-    const cm = line.match(/^\s{2}(--?\S+(?:, -?\w+)?)\s+(\S.*?)\s{2,}(.*)$/);
-    if (cm) cliGlobalOpts.push({ opt: cm[1], desc: cm[3].trim() });
+    // ex: "  --file <path>     Chemin..." ou "  --help, -h        Affiche..."
+    const cm = line.match(/^\s{2}(--?[^\s,]+(?:,\s*-?\w+)?(?:\s+[<\[][^\s]+?[>\]])?)\s{2,}(.*)$/);
+    if (cm) cliGlobalOpts.push({ opt: cm[1].replace(/\s+/g, ' '), desc: cm[2].trim() });
   }
 }
 
 // ---------- 4. Tests (exécution réelle) ----------
 const testOut = run('npm test 2>&1');
-const tnum = (k) => { const m = testOut.match(new RegExp(`ℹ ${k} (\\d+)`)); return m ? +m[1] : null; };
+// Node 18 = reporter TAP ("# pass 95"), Node 20+ = reporter spec ("ℹ pass 95")
+const tnum = (k) => {
+  let m = testOut.match(new RegExp(`^# ${k} (\\d+)`, 'm'));
+  if (!m) m = testOut.match(new RegExp(`ℹ ${k} (\\d+)`));
+  return m ? +m[1] : null;
+};
 const tests = { total: tnum('tests'), pass: tnum('pass'), fail: tnum('fail'), suites: tnum('suites') };
 const testFiles = [];
 for (const d of ['src/utils', 'cli']) {

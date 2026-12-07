@@ -1,0 +1,38 @@
+{
+  "seq": 1567,
+  "received_at": "2026-12-07T16:18:35.977291+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "dxq9iujmv",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run site 2>&1 | tail -2 && grep -o \"<code>--help, -h</code>\\|<code>--json, -j</code>\\|<code>--file &lt;path&gt;</code>\\|<code>--force, -f</code>\" site/index.html && node scripts/devlog.js shot site-annexe-v2 \"file://$PWD/site/index.html\" 1280 2400 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run site 2>&1 | tail -2 && grep -o \"<code>--help, -h</code>\\|<code>--json, -j</code>\\|<code>--file &lt;path&gt;</code>\\|<code>--force, -f</code>\" site/index.html && node scripts/devlog.js shot site-annexe-v2 \"file://$PWD/site/index.html\" 1280 2400 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "✅ Site généré : /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/site/index.html",
+        "   tests: 95/95 · planning: 32/52 · commandes CLI: 10",
+        "<code>--file &lt;path&gt;</code>",
+        "<code>--help, -h</code>",
+        "<code>--json, -j</code>",
+        "<code>--force, -f</code>",
+        "📸 screenshot site-annexe-v2 -> devlog/screenshots/2026-12-07T16-18-34-site-annexe-v2.png",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 65107
+  }
+}

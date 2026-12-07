@@ -1,0 +1,38 @@
+{
+  "seq": 1524,
+  "received_at": "2026-12-07T16:05:06.481607+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "5z8JUXiKJ",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js log \"merge: origin/main (7d183f0) dans android-capacitor — subagents testeur-cli/testeur-ui + script site + README; conflit package.json résolu (scripts withlog gardés + 'site' ajouté); 95/95 tests OK, build OK, npm run site OK\" 2>&1 | tail -1; git add -A && git commit --no-edit 2>&1 | head -2 && git push origin android-capacitor 2>&1 | tail -1 && git status -sb | head -1 && git log --oneline -3"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js log \"merge: origin/main (7d183f0) dans android-capacitor — subagents testeur-cli/testeur-ui + script site + README; conflit package.json résolu (scripts withlog gardés + 'site' ajouté); 95/95 tests OK, build OK, npm run site OK\" 2>&1 | tail -1; git add -A && git commit --no-edit 2>&1 | head -2 && git push origin android-capacitor 2>&1 | tail -1 && git status -sb | head -1 && git log --oneline -3",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "📝 - [2026-12-07T16-05-04] `android-capacitor@4d446dd` merge: origin/main (7d183f0) dans android-capacitor — subagents testeur-cli/testeur-ui + script site + README; conflit package.json résolu (scripts withlog gardés + 'site' ajouté); 95/95 tests OK, build OK, npm run site OK",
+        "[android-capacitor c7f3b01] Merge remote-tracking branch 'origin/main' into android-capacitor",
+        "   4d446dd..c7f3b01  android-capacitor -> android-capacitor",
+        "## android-capacitor...origin/android-capacitor",
+        "c7f3b01 Merge remote-tracking branch 'origin/main' into android-capacitor",
+        "4d446dd chore[devlog]: log devlog + events de session (croisement des sources)",
+        "427b961 feat[sources]: croisement obligatoire des faits (≥2 sources de domaines indépendants)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3613
+  }
+}

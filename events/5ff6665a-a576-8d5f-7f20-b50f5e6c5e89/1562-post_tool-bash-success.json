@@ -1,0 +1,57 @@
+{
+  "seq": 1562,
+  "received_at": "2026-12-07T16:17:15.408772+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "cJqnyEb4v",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node -e '",
+        "const { execSync } = require(\"child_process\");",
+        "const help = execSync(\"node cli/mycycle.js --help\", {encoding:\"utf8\"});",
+        "const m = help.match(/Global Options \\(avant la commande\\):\\n([\\s\\S]*?)\\n\\n/);",
+        "console.log(\"bloc:\", !!m);",
+        "if (m) for (const line of m[1].split(\"\\n\")) {",
+        "  const cm = line.match(/^\\s{2}(--?\\S+(?:, -?\\w+)?)\\s+(\\S.*?)\\s{2,}(.*)$/);",
+        "  console.log(cm ? \"OK \" + cm[1] : \"NO \" + JSON.stringify(line.slice(0,50)));",
+        "}'"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node -e '",
+        "const { execSync } = require(\"child_process\");",
+        "const help = execSync(\"node cli/mycycle.js --help\", {encoding:\"utf8\"});",
+        "const m = help.match(/Global Options \\(avant la commande\\):\\n([\\s\\S]*?)\\n\\n/);",
+        "console.log(\"bloc:\", !!m);",
+        "if (m) for (const line of m[1].split(\"\\n\")) {",
+        "  const cm = line.match(/^\\s{2}(--?\\S+(?:, -?\\w+)?)\\s+(\\S.*?)\\s{2,}(.*)$/);",
+        "  console.log(cm ? \"OK \" + cm[1] : \"NO \" + JSON.stringify(line.slice(0,50)));",
+        "}'"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "bloc: true",
+        "OK --file",
+        "OK --help,",
+        "OK --version,",
+        "OK --json,",
+        "OK --force,",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1312
+  }
+}

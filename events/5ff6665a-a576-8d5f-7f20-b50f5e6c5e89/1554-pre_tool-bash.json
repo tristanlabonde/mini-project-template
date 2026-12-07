@@ -1,0 +1,18 @@
+{
+  "seq": 1554,
+  "received_at": "2026-12-07T16:11:55.286683+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Ofl0dbo1R",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run site 2>&1 | tail -2; echo \"--- contenu généré:\"; grep -o \"commandes) :\" site/index.html | head -1; grep -o \"<b>95</b><span>tests réussis\\|95/95\\|10 commandes\" site/index.html | head -3; grep -o \"<code>list &lt;type&gt;</code>\\|<code>export \\[file\\]</code>\\|<code>import &lt;file&gt;</code>\" site/index.html"
+    }
+  }
+}

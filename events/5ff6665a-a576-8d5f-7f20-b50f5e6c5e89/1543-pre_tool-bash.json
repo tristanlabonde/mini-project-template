@@ -1,0 +1,18 @@
+{
+  "seq": 1543,
+  "received_at": "2026-12-07T16:07:39.163568+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "lPFGup1A5",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run site 2>&1 | tail -3; echo \"---\"; git ls-files site/ ; grep -n \"site\" .gitignore 2>/dev/null; echo \"--- vérif contenu généré:\"; grep -o \"commandes</span>\\|95</b>\\|10 commandes\\|95/95\" site/index.html | head -5; grep -c \"<code>add-period</code>\\|<code>list &lt;type&gt;</code>\" site/index.html"
+    }
+  }
+}

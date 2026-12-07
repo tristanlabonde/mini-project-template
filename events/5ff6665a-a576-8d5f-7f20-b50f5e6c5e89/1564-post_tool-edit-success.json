@@ -1,0 +1,40 @@
+{
+  "seq": 1564,
+  "received_at": "2026-12-07T16:17:28.260970+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "bXJOXguSg",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/site/generate.js",
+      "new_string": [
+        "  const m = help.match(/Global Options \\(avant la commande\\):\\n([\\s\\S]*?)\\n\\n/);",
+        "  if (m) for (const line of m[1].split('\\n')) {",
+        "    // ex: \"  --file <path>     Chemin...\" ou \"  --help, -h        Affiche...\"",
+        "    const cm = line.match(/^\\s{2}(--?[^\\s,]+(?:,\\s*-?\\w+)?(?:\\s+[<\\[][^\\s]+?[>\\]])?)\\s{2,}(.*)$/);",
+        "    if (cm) cliGlobalOpts.push({ opt: cm[1].replace(/\\s+/g, ' '), desc: cm[2].trim() });",
+        "  }"
+      ],
+      "old_string": [
+        "  const m = help.match(/Global Options \\(avant la commande\\):\\n([\\s\\S]*?)\\n\\n/);",
+        "  if (m) for (const line of m[1].split('\\n')) {",
+        "    const cm = line.match(/^\\s{2}(--?\\S+(?:, -?\\w+)?)\\s+(\\S.*?)\\s{2,}(.*)$/);",
+        "    if (cm) cliGlobalOpts.push({ opt: cm[1], desc: cm[3].trim() });",
+        "  }"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/site/generate.js",
+      "lines_changed": 6,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 29
+  }
+}
