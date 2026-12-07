@@ -1,0 +1,39 @@
+{
+  "seq": 28,
+  "received_at": "2026-12-07T13:21:59.241199+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "4OSYq5SGf",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls -la /home/debian/miniproj/mini-project-template/cli/ && wc -l /home/debian/miniproj/mini-project-template/cli/*"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls -la /home/debian/miniproj/mini-project-template/cli/ && wc -l /home/debian/miniproj/mini-project-template/cli/*",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "total 40",
+        "drwxr-xr-x  2 debian debian  4096 Nov 30 11:11 .",
+        "drwxr-xr-x 11 debian debian  4096 Nov 30 14:07 ..",
+        "-rwxr-xr-x  1 debian debian 26157 Nov 30 11:11 mycycle.js",
+        "-rw-r--r--  1 debian debian  1419 Nov 30 11:11 store.js",
+        "  773 /home/debian/miniproj/mini-project-template/cli/mycycle.js",
+        "   38 /home/debian/miniproj/mini-project-template/cli/store.js",
+        "  811 total",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 221
+  }
+}

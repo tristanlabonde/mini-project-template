@@ -1,0 +1,89 @@
+{
+  "seq": 74,
+  "received_at": "2026-12-07T13:34:13.864359+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "vibe.todo",
+    "tool_call_id": "uqEdzKuE7",
+    "tool_input": {
+      "action": "write",
+      "todos": [
+        {
+          "content": "Lire cli/mycycle.js et store.js en détail",
+          "id": "1",
+          "priority": "high",
+          "status": "completed"
+        },
+        {
+          "content": "Créer cli/store.test.js (tests unitaires persistance)",
+          "id": "2",
+          "priority": "high",
+          "status": "completed"
+        },
+        {
+          "content": "Créer cli/mycycle.test.js (tests d'intégration CLI via sous-processus)",
+          "id": "3",
+          "priority": "high",
+          "status": "completed"
+        },
+        {
+          "content": "Étendre le script npm test aux tests CLI",
+          "id": "4",
+          "priority": "medium",
+          "status": "completed"
+        },
+        {
+          "content": "Exécuter la suite complète et vérifier",
+          "id": "5",
+          "priority": "high",
+          "status": "completed"
+        }
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "message": "Updated 5 todos",
+      "todos": [
+        {
+          "content": "Lire cli/mycycle.js et store.js en détail",
+          "id": "1",
+          "priority": "high",
+          "status": "completed"
+        },
+        {
+          "content": "Créer cli/store.test.js (tests unitaires persistance)",
+          "id": "2",
+          "priority": "high",
+          "status": "completed"
+        },
+        {
+          "content": "Créer cli/mycycle.test.js (tests d'intégration CLI via sous-processus)",
+          "id": "3",
+          "priority": "high",
+          "status": "completed"
+        },
+        {
+          "content": "Étendre le script npm test aux tests CLI",
+          "id": "4",
+          "priority": "medium",
+          "status": "completed"
+        },
+        {
+          "content": "Exécuter la suite complète et vérifier",
+          "id": "5",
+          "priority": "high",
+          "status": "completed"
+        }
+      ],
+      "total_count": 5,
+      "verb": "Updated"
+    },
+    "tool_error": null,
+    "duration_ms": 75
+  }
+}

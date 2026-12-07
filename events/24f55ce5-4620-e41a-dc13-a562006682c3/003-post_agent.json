@@ -1,0 +1,15 @@
+{
+  "seq": 3,
+  "received_at": "2026-12-07T13:41:27.085802+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "24f55ce5-4620-e41a-dc13-a562006682c3",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/24f55ce5-4620-e41a-dc13-a562006682c3",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-1f34221592b4dd11f5d6ada15d7b178d",
+    "response_text": "Bonjour ! Je suis prêt à t'aider. Que souhaites-tu faire aujourd'hui ?"
+  }
+}

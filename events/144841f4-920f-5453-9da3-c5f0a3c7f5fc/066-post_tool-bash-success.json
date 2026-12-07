@@ -1,0 +1,56 @@
+{
+  "seq": 66,
+  "received_at": "2026-12-07T13:25:27.529451+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "RnB33DKBI",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/debian/miniproj/mini-project-template && npm test 2>&1 | tail -25"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/debian/miniproj/mini-project-template && npm test 2>&1 | tail -25",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "ℹ cancelled 0",
+        "ℹ skipped 0",
+        "ℹ todo 0",
+        "ℹ duration_ms 8661.26823",
+        "",
+        "✖ failing tests:",
+        "",
+        "test at cli/mycycle.test.js:68:3",
+        "✖ ajoute une période et la persiste dans le fichier (488.712142ms)",
+        "  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:",
+        "  ",
+        "    assert.ok(onDisk.periods[0].startDate.startsWith('2025-11-01'))",
+        "  ",
+        "      at TestContext.<anonymous> (file:///home/debian/miniproj/mini-project-template/cli/mycycle.test.js:74:12)",
+        "      at Test.runInAsyncScope (node:async_hooks:211:14)",
+        "      at Test.run (node:internal/test_runner/test:931:25)",
+        "      at async Promise.all (index 0)",
+        "      at async Suite.run (node:internal/test_runner/test:1310:7)",
+        "      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {",
+        "    generatedMessage: true,",
+        "    code: 'ERR_ASSERTION',",
+        "    actual: false,",
+        "    expected: true,",
+        "    operator: '=='",
+        "  }",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 9650
+  }
+}

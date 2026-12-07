@@ -9,7 +9,7 @@
     "preview": "node scripts/withlog.js preview vite preview",
     "mycycle": "node scripts/withlog.js cli node cli/mycycle.js",
     "cli": "node scripts/withlog.js cli node cli/mycycle.js",
-    "test": "node scripts/withlog.js tests node --test src/utils/*.test.js",
+    "test": "node scripts/withlog.js tests node --test src/utils/*.test.js cli/*.test.js",
     "devlog": "node scripts/devlog.js",
     "devlog:report": "node scripts/devlog.js report"
   },

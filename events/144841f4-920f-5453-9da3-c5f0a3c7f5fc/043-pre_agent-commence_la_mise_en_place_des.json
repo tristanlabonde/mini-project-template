@@ -1,0 +1,16 @@
+{
+  "seq": 43,
+  "received_at": "2026-12-07T13:23:22.445607+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-5cc7b6779388c2ac61351a3bb1204d03",
+    "input_kind": "user",
+    "prompt": "commence la mise en place des tests sur la CLI"
+  }
+}

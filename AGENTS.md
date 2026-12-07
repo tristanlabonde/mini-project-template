@@ -23,3 +23,14 @@ analysis, which is why it is important to keep.
 To reuse in another project: copy the `.vibe/` directory into that project's
 root and trust the folder. New event types need no script changes — just add
 a `[[hooks]]` row in `hooks.toml`.
+
+# Development workflow
+
+For every application creation, feature implementation,
+bug fix or refactoring, load and follow the
+node-app-development skill located at:
+
+.vibe/skills/node-app-development/SKILL.md
+
+Visual verification, test tracking and README maintenance
+are mandatory parts of the development workflow.

@@ -1,0 +1,43 @@
+{
+  "seq": 75,
+  "received_at": "2026-12-07T13:34:28.472937+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-8b3b4340f88e6adc97d5d0feb6901645",
+    "response_text": [
+      "Les tests de la CLI sont en place et passent : **89 tests, 89 pass, 0 fail** (contre 52 avant).",
+      "",
+      "## Ce qui a été ajouté",
+      "",
+      "| Fichier | Type | Tests |",
+      "|---|---|---|",
+      "| `cli/store.test.js` | Unitaires — persistance (`loadData`/`saveData`/`removeDataFile`/`defaultDataFile`) | 10 |",
+      "| `cli/mycycle.test.js` | Intégration — exécute le vrai binaire `node cli/mycycle.js` en sous-processus avec un `--file` temporaire | 27 |",
+      "| `package.json` | `npm test` couvre maintenant `src/utils/*.test.js cli/*.test.js` | — |",
+      "",
+      "## Couverture des tests CLI",
+      "",
+      "- **Options globales** : `--help`, `--version`, commande inconnue (exit 1)",
+      "- **add-period** : succès + persistance sur disque, sortie `--json`, et les 4 cas d'erreur (sans `--start`, fin < début, flux invalide, date invalide)",
+      "- **add-symptom** : succès, défauts (`medium`), erreurs (sans date, sans type, sévérité invalide)",
+      "- **list** : vide, `--json` periods/symptoms, type invalide",
+      "- **stats / predict / today** : en `--json`, avec et sans données (predictions nulles sans période)",
+      "- **settings** : valeurs par défaut, modification persistée",
+      "- **export / import** : aller-retour complet via fichier, fichier introuvable, format invalide",
+      "- **clear** : refus sans `--force`, reset effectif avec `--force`",
+      "",
+      "Chaque test isole ses données dans un dossier temporaire (`mktemp`) nettoyé après coup.",
+      "",
+      "## Deux remarques",
+      "",
+      "1. **`cli/store.js` est du code mort** : rien ne l'importe (`mycycle.js` a ses propres `loadData`/`saveData` en inline). Je l'ai testé quand même puisqu'il existe, mais il mériterait d'être soit branché, soit supprimé.",
+      "2. Un test a révélé un détail : les dates sont stockées en UTC (`toISOString` après `startOfDay` local), donc `2025-11-01` à minuit en Europe/Paris devient `2025-10-31T23:00:00Z` — le test compare en re-parsant en local pour rester fiable quel que soit le fuseau horaire."
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seq": 22,
+  "received_at": "2026-12-07T13:19:15.801450+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-73fffdeca48645cd1a1d95717a1a92b6",
+    "response_text": [
+      "# État des tests du projet mycycle",
+      "",
+      "## Résultat global",
+      "",
+      "**52 tests — 52 passés — 0 échoué** (`npm test` → `node --test src/utils/*.test.js`, ~430 ms)",
+      "",
+      "| Fichier de test | Tests | Pass | Fail | Module testé |",
+      "|---|---|---|---|---|",
+      "| `src/utils/cycle.test.js` | 44 | 44 | 0 | `cycle.js` (logique métier cycle) |",
+      "| `src/utils/csv.test.js` | 4 | 4 | 0 | `csv.js` (export CSV) |",
+      "| `src/utils/colors.test.js` | 4 | 4 | 0 | `colors.js` (couleurs thème) |",
+      "",
+      "## Ce qui est bien couvert",
+      "",
+      "- **`cycle.js` (242 lignes)** — le cœur métier : périodes, phases, prédictions (prochaines règles, ovulation, fenêtre fertile), statistiques de cycle et de symptômes, durées effectives. 17 fonctions exportées, toutes exercées.",
+      "- **`csv.js`** — échappement des cellules, génération CRLF, tri des périodes/symptômes.",
+      "- **`colors.js`** — conversion hex↔rgb et `shadeColor` (éclaircir/assombrir avec bornes).",
+      "",
+      "## Trous de couverture",
+      "",
+      "- **`src/utils/dates.js`** (8 fonctions : `daysBetween`, `formatDate`, `getMonthDates`, etc.) — **aucun test dédié**. Un seul import indirect dans `cycle.test.js`.",
+      "- **`src/utils/storage.js`** (7 exports : `normalizeData`, `createPeriod`, `createSymptom`, tris…) — **aucun test dédié**, alors que c'est la couche de persistance (localStorage).",
+      "- **Aucun test de composants React** — `src/components/` (Modal, Navbar, Predictions, PeriodTracker, etc.), `src/pages/`, `src/context/` ne sont pas testés (pas de framework de test React configuré : pas de vitest/jest/testing-library dans les devDependencies).",
+      "",
+      "## En résumé",
+      "",
+      "La logique métier pure est solidement testée (52/52 ✅), mais la persistance (`storage.js`), les utilitaires de dates (`dates.js`) et toute la couche UI React restent sans couverture."
+    ]
+  }
+}

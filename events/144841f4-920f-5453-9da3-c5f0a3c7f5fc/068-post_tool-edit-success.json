@@ -1,0 +1,38 @@
+{
+  "seq": 68,
+  "received_at": "2026-12-07T13:25:36.251966+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "transcript_path": "/home/debian/.vibe/logs/session/unified/144841f4-920f-5453-9da3-c5f0a3c7f5fc",
+    "cwd": "/home/debian/miniproj/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "4hth9DRJL",
+    "tool_input": {
+      "file_path": "/home/debian/miniproj/mini-project-template/cli/mycycle.test.js",
+      "new_string": [
+        "    // startOfDay en local puis toISOString : comparer en re-parsant en local",
+        "    const start = new Date(onDisk.periods[0].startDate);",
+        "    const end = new Date(onDisk.periods[0].endDate);",
+        "    assert.equal(start.getFullYear(), 2025);",
+        "    assert.equal(start.getMonth(), 10); // novembre",
+        "    assert.equal(start.getDate(), 1);",
+        "    assert.equal(end.getDate(), 5);"
+      ],
+      "old_string": [
+        "    assert.ok(onDisk.periods[0].startDate.startsWith('2025-11-01'));",
+        "    assert.ok(onDisk.periods[0].endDate.startsWith('2025-11-05'));"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/debian/miniproj/mini-project-template/cli/mycycle.test.js",
+      "lines_changed": 7,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 47
+  }
+}
