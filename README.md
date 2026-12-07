@@ -267,6 +267,13 @@ Le suivi ne dépend pas de l'agent qui pense à logger :
   dans `.vibe/hooks.toml`) → chaque commande bash exécutée est logguée dans
   `LOG.md`, et tout screenshot `firefox --screenshot` est copié automatiquement
   dans `devlog/screenshots/`
+- **Hook Vibe `post_tool` « ui-shot »** (`.vibe/hooks/ui_shot_hook.py`, row
+  `ui-shot-post-tool`) → dès qu'un fichier d'UI est modifié (`.jsx`/`.css` de
+  `src/components`, `src/pages`, `src/styles`, `index.html`), un **screenshot
+  automatique** de la page concernée est pris dans `devlog/screenshots/`
+  (fichier global → toutes les pages, throttle 30 s), un rappel ⚠️ est écrit
+  dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server
+  doit tourner (`npm run dev`, `http://localhost:5173`).
 
 ## 📱 Version Android (branche `android-capacitor`)
 

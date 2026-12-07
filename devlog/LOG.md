@@ -18,3 +18,8 @@ Journal de bord du développement (généré par `scripts/devlog.js`).
 - [2026-12-07T13-39-56] `android-capacitor@b65156f` 📸 **auto-screenshot** copié depuis `hook-test.png` — [voir](screenshots/2026-12-07T13-39-56-auto-hook-test.png)
 - [2026-12-07T13-39-56] `android-capacitor@b65156f` ✅ **check auto `build`** `vite build` (exit 0, 2.7s) — [détail](checks/2026-12-07T13-39-56-build.txt)
 - [2026-12-07T13-40-09] `android-capacitor@b65156f` 📊 **rapport regénéré** — [devlog/index.html](index.html) (4 screenshots, 7 checks)
+- [2026-12-07T13-42-57] `android-capacitor@9c9bbb4` ⚠️ **UI modifiée** (`src/pages/Dashboard/Dashboard.css`) → vérification visuelle recommandée
+- [2026-12-07T13-42-58] `android-capacitor@9c9bbb4` 📸 **screenshots auto après modif UI** : `/` → screenshots/2026-12-07T13-42-57-uifix-dashboard.png
+- [2026-12-07T13-43-07] `android-capacitor@9c9bbb4` ⚠️ **UI modifiée** (`src/styles/global.css`) → vérification visuelle recommandée
+- [2026-12-07T13-43-12] `android-capacitor@9c9bbb4` 📸 **screenshots auto après modif UI** : `/calendar` → screenshots/2026-12-07T13-43-07-uifix-calendar.png, `/symptoms` → screenshots/2026-12-07T13-43-09-uifix-symptoms.png, `/stats` → screenshots/2026-12-07T13-43-10-uifix-stats.png, `/settings` → screenshots/2026-12-07T13-43-11-uifix-settings.png
+- [2026-12-07T13-43-38] `android-capacitor@9c9bbb4` 📊 **rapport regénéré** — [devlog/index.html](index.html) (9 screenshots, 7 checks)

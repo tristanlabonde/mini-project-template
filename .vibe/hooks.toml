@@ -64,3 +64,13 @@ type = "post_tool"
 command = "python3 .vibe/hooks/devlog_hook.py"
 timeout = 10.0
 description = "Feed devlog/ automatically from post_tool events (bash commands + screenshots)"
+
+# UI-shot: dès qu'un fichier d'UI est modifié, prend automatiquement un
+# screenshot de la page concernée dans devlog/screenshots/ et rappelle
+# l'agent de vérifier le rendu visuel.
+[[hooks]]
+name = "ui-shot-post-tool"
+type = "post_tool"
+command = "python3 .vibe/hooks/ui_shot_hook.py"
+timeout = 90.0
+description = "Auto-screenshot the affected page when UI files are edited + remind to check visuals"

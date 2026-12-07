@@ -1,0 +1,38 @@
+{
+  "seq": 890,
+  "received_at": "2026-12-07T13:43:12.857667+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "WutOGxji3",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo '{\"hook_event_name\":\"post_tool\",\"tool_name\":\"edit\",\"tool_status\":\"success\",\"tool_input\":{\"file_path\":\"src/styles/global.css\"},\"cwd\":\"/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template\",\"session_id\":\"test-hook\"}' | /usr/bin/python3 .vibe/hooks/ui_shot_hook.py ; echo \"exit: $?\" ; ls -t devlog/screenshots/ | grep uifix | head -6"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo '{\"hook_event_name\":\"post_tool\",\"tool_name\":\"edit\",\"tool_status\":\"success\",\"tool_input\":{\"file_path\":\"src/styles/global.css\"},\"cwd\":\"/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template\",\"session_id\":\"test-hook\"}' | /usr/bin/python3 .vibe/hooks/ui_shot_hook.py ; echo \"exit: $?\" ; ls -t devlog/screenshots/ | grep uifix | head -6",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "📸 UI modifiée (src/styles/global.css) : 4 screenshot(s) auto pris (/calendar, /symptoms, /stats, /settings). Regarde-les dans devlog/screenshots/ / devlog/index.html et ajuste le CSS si le rendu ne va pas.",
+        "exit: 0",
+        "2026-12-07T13-43-11-uifix-settings.png",
+        "2026-12-07T13-43-10-uifix-stats.png",
+        "2026-12-07T13-43-09-uifix-symptoms.png",
+        "2026-12-07T13-43-07-uifix-calendar.png",
+        "2026-12-07T13-42-57-uifix-dashboard.png",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 5815
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seq": 894,
+  "received_at": "2026-12-07T13:43:37.698617+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "xyxT46yVj",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "new_string": [
+        "- **Hook Vibe `post_tool`** (`.vibe/hooks/devlog_hook.py`, row `devlog-post-tool`",
+        "  dans `.vibe/hooks.toml`) → chaque commande bash exécutée est logguée dans",
+        "  `LOG.md`, et tout screenshot `firefox --screenshot` est copié automatiquement",
+        "  dans `devlog/screenshots/`",
+        "- **Hook Vibe `post_tool` « ui-shot »** (`.vibe/hooks/ui_shot_hook.py`, row",
+        "  `ui-shot-post-tool`) → dès qu'un fichier d'UI est modifié (`.jsx`/`.css` de",
+        "  `src/components`, `src/pages`, `src/styles`, `index.html`), un **screenshot",
+        "  automatique** de la page concernée est pris dans `devlog/screenshots/`",
+        "  (fichier global → toutes les pages, throttle 30 s), un rappel ⚠️ est écrit",
+        "  dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server",
+        "  doit tourner (`npm run dev`, `http://localhost:5173`)."
+      ],
+      "old_string": [
+        "- **Hook Vibe `post_tool`** (`.vibe/hooks/devlog_hook.py`, row `devlog-post-tool`",
+        "  dans `.vibe/hooks.toml`) → chaque commande bash exécutée est logguée dans",
+        "  `LOG.md`, et tout screenshot `firefox --screenshot` est copié automatiquement",
+        "  dans `devlog/screenshots/`"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "lines_changed": 11,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 94
+  }
+}

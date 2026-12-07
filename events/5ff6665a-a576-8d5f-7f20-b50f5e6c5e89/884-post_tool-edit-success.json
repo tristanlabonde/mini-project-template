@@ -1,0 +1,55 @@
+{
+  "seq": 884,
+  "received_at": "2026-12-07T13:42:51.862920+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "NoA1aKgCO",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks.toml",
+      "new_string": [
+        "# Devlog: alimente devlog/ automatiquement à chaque commande bash",
+        "# (commandes logguées dans devlog/LOG.md, screenshots copiés dans devlog/screenshots/).",
+        "[[hooks]]",
+        "name = \"devlog-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/devlog_hook.py\"",
+        "timeout = 10.0",
+        "description = \"Feed devlog/ automatically from post_tool events (bash commands + screenshots)\"",
+        "",
+        "# UI-shot: dès qu'un fichier d'UI est modifié, prend automatiquement un",
+        "# screenshot de la page concernée dans devlog/screenshots/ et rappelle",
+        "# l'agent de vérifier le rendu visuel.",
+        "[[hooks]]",
+        "name = \"ui-shot-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/ui_shot_hook.py\"",
+        "timeout = 90.0",
+        "description = \"Auto-screenshot the affected page when UI files are edited + remind to check visuals\""
+      ],
+      "old_string": [
+        "# Devlog: alimente devlog/ automatiquement à chaque commande bash",
+        "# (commandes logguées dans devlog/LOG.md, screenshots copiés dans devlog/screenshots/).",
+        "[[hooks]]",
+        "name = \"devlog-post-tool\"",
+        "type = \"post_tool\"",
+        "command = \"python3 .vibe/hooks/devlog_hook.py\"",
+        "timeout = 10.0",
+        "description = \"Feed devlog/ automatically from post_tool events (bash commands + screenshots)\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks.toml",
+      "lines_changed": 18,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 2019
+  }
+}
