@@ -1,0 +1,50 @@
+{
+  "seq": 2233,
+  "received_at": "2026-12-14T15:01:29.850343+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "tQ8hov5Lf",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'PYEOF'",
+        "import json, datetime, re",
+        "",
+        "cli = json.load(open('/tmp/rapport-mycycle-cli.json'))",
+        "ui = json.load(open('/tmp/mycycle-test-ui-report.json'))",
+        "",
+        "MOIS = {'janv.':1,'févr.':2,'mars':3,'avr.':4,'mai':5,'juin':6,'juil.':7,'août':8,'sept.':9,'oct.':10,'nov.':11,'déc.':12}",
+        "def fr_date(s):",
+        "    m = re.match(r'(\\d+) (\\w+\\.?) (\\d{4})', s)",
+        "    return f\"{m.group(3)}-{MOIS[m.group(2)]:02d}-{int(m.group(1)):02d}\"",
+        "def local_date(iso):",
+        "    return datetime.datetime.fromisoformat(iso.replace('Z','+00:00')).astimezone().date().isoformat()",
+        "",
+        "ok = True",
+        "def check(label, a, b):",
+        "    global ok",
+        "    good = a == b; ok = ok and good",
+        "    print(('✅' if good else '❌'), label, '' if good else f'| CLI: {a} | UI: {b}')",
+        "",
+        "for sc in (1,2):",
+        "    c = next(s for s in cli['scenarios'] if s['scenario']==sc)",
+        "    u = next(s for s in ui if s['scenario']==sc)",
+        "    cp = c['predict']['predictions']; up = u['predict']",
+        "    print(f'--- scénario {sc} ---')",
+        "    check('ovulation', fr_date(cp['ovulation']), up['ovulation'])",
+        "    check('fertileWindow', (fr_date(cp['fertileWindow']['start']), fr_date(cp['fertileWindow']['end'])), (up['fertileWindow']['start'], up['fertileWindow']['end']))",
+        "    check('nextPeriod (predict)', fr_date(cp['nextPeriod']), up['nextPeriod'])",
+        "",
+        "print()",
+        "print('RÉSULTAT:', '✅ CLI ≡ UI (mêmes données, stats et prédictions)' if ok else '❌ écarts réels')",
+        "PYEOF"
+      ]
+    }
+  }
+}

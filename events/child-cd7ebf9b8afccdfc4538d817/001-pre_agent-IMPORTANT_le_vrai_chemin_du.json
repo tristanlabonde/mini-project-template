@@ -1,0 +1,19 @@
+{
+  "seq": 1,
+  "received_at": "2026-12-14T14:58:55.031069+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "pre_agent",
+    "agent_name": "testeur-cli",
+    "turn_id": "child-cd7ebf9b8afccdfc4538d817:turn:1",
+    "input_kind": "user",
+    "prompt": [
+      "IMPORTANT : le vrai chemin du projet dans cet environnement est /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template (le chemin /home/debian/miniproj/... mentionné dans tes instructions est celui d'une autre machine — ne l'utilise PAS). Travaille depuis /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template. Exécute les SCÉNARIOS PAR DÉFAUT de ta configuration, produis le rapport JSON complet demandé, et sauvegarde-le aussi dans le fichier /tmp demandé par tes instructions. Ne modifie aucun fichier du projet (hors /tmp), ne commit rien.",
+      "Rapport attendu : /tmp/rapport-mycycle-cli.json + rapport JSON dans ton message final."
+    ]
+  }
+}

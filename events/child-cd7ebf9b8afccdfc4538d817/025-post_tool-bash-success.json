@@ -1,0 +1,40 @@
+{
+  "seq": 25,
+  "received_at": "2026-12-14T15:00:25.679270+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "cKTAGG5ww",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git status --porcelain 2>/dev/null | head -5; echo \"git-status-exit:$?\"; ls -la /tmp/rapport-mycycle-cli.json /tmp/s1-export.json /tmp/s2-export.json"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git status --porcelain 2>/dev/null | head -5; echo \"git-status-exit:$?\"; ls -la /tmp/rapport-mycycle-cli.json /tmp/s1-export.json /tmp/s2-export.json",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        " M devlog/LOG.md",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/2201-post_tool-bash-success.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/2202-post_agent.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/2203-notify-turn_completed.json",
+        "?? events/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89/2204-pre_agent-lance_les_tests_des.json",
+        "git-status-exit:0",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche 9799 déc.  14 16:00 /tmp/rapport-mycycle-cli.json",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche  840 déc.  14 15:59 /tmp/s1-export.json",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche  617 déc.  14 15:59 /tmp/s2-export.json",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 708
+  }
+}

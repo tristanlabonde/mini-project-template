@@ -1,0 +1,25 @@
+{
+  "seq": 18,
+  "received_at": "2026-12-14T14:59:50.588949+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "HLBoMwGpr",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+        "cp /tmp/s1-export.json /tmp/s1-replay.json",
+        "F=/tmp/s1-replay.json",
+        "for c in today predict stats; do echo \"=== $c ===\"; node cli/mycycle.js --file $F $c --json; echo \"EXIT:$?\"; done",
+        "echo \"=== list periods ===\"; node cli/mycycle.js --file $F list periods --json; echo \"EXIT:$?\"",
+        "echo \"=== list symptoms ===\"; node cli/mycycle.js --file $F list symptoms --json; echo \"EXIT:$?\""
+      ]
+    }
+  }
+}

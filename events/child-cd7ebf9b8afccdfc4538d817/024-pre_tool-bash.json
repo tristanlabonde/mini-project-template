@@ -1,0 +1,18 @@
+{
+  "seq": 24,
+  "received_at": "2026-12-14T15:00:24.908090+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "cKTAGG5ww",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && git status --porcelain 2>/dev/null | head -5; echo \"git-status-exit:$?\"; ls -la /tmp/rapport-mycycle-cli.json /tmp/s1-export.json /tmp/s2-export.json"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seq": 17,
+  "received_at": "2026-12-14T14:59:04.895827+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-81578e4ecbfaf946ab6c6c2b",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-81578e4ecbfaf946ab6c6c2b",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "YBe2MVnH2",
+    "tool_input": {
+      "timeout": 120,
+      "command": "grep -E '\"(type|name|version)\"' /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/package.json; node --version; date +%F"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "grep -E '\"(type|name|version)\"' /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/package.json; node --version; date +%F",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "  \"name\": \"mycycle\",",
+        "  \"version\": \"1.0.0\",",
+        "  \"type\": \"module\",",
+        "v18.19.1",
+        "2026-12-14",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 865
+  }
+}

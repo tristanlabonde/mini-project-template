@@ -1,0 +1,40 @@
+{
+  "seq": 23,
+  "received_at": "2026-12-14T15:00:22.284163+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "7HH3uTgAw",
+    "tool_input": {
+      "timeout": 120,
+      "command": "node /tmp/gen-rapport.js > /tmp/gen-rapport-out.txt 2>&1; echo \"EXIT:$?\"; head -5 /tmp/gen-rapport-out.txt; echo \"---\"; node -e 'const r=require(\"/tmp/rapport-mycycle-cli.json\"); console.log(\"scenarios:\", r.scenarios.length, \"| s1 export_final:\", JSON.stringify(r.scenarios[0].export_final)); console.log(\"s2 export_final:\", JSON.stringify(r.scenarios[1].export_final));'"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "node /tmp/gen-rapport.js > /tmp/gen-rapport-out.txt 2>&1; echo \"EXIT:$?\"; head -5 /tmp/gen-rapport-out.txt; echo \"---\"; node -e 'const r=require(\"/tmp/rapport-mycycle-cli.json\"); console.log(\"scenarios:\", r.scenarios.length, \"| s1 export_final:\", JSON.stringify(r.scenarios[0].export_final)); console.log(\"s2 export_final:\", JSON.stringify(r.scenarios[1].export_final));'",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "EXIT:0",
+        "Rapport ecrit dans /tmp/rapport-mycycle-cli.json",
+        "{",
+        "  \"projet\": \"/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template\",",
+        "  \"fichier_donnees\": \"/tmp/mycycle-test-cli.json\",",
+        "  \"scenarios\": [",
+        "---",
+        "scenarios: 2 | s1 export_final: {\"periods\":[{\"startDate\":\"2026-10-01T22:00:00.000Z\",\"endDate\":\"2026-10-05T22:00:00.000Z\",\"flowLevel\":\"heavy\"},{\"startDate\":\"2026-10-29T23:00:00.000Z\",\"endDate\":\"2026-11-02T23:00:00.000Z\",\"flowLevel\":\"medium\"}],\"symptoms\":[{\"date\":\"2026-10-02T22:00:00.000Z\",\"type\":\"cramps\",\"severity\":\"severe\",\"notes\":\"test comparatif\"}],\"settings\":{\"averageCycleLength\":28,\"averagePeriodLength\":5,\"lastPeriodStart\":null,\"notificationsEnabled\":true,\"darkMode\":false}}",
+        "s2 export_final: {\"periods\":[{\"startDate\":\"2026-09-13T22:00:00.000Z\",\"endDate\":\"2026-09-18T22:00:00.000Z\",\"flowLevel\":\"light\"}],\"symptoms\":[{\"date\":\"2026-09-15T22:00:00.000Z\",\"type\":\"fatigue\",\"severity\":\"medium\",\"notes\":\"\"}],\"settings\":{\"averageCycleLength\":28,\"averagePeriodLength\":5,\"lastPeriodStart\":null,\"notificationsEnabled\":true,\"darkMode\":false}}",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 857
+  }
+}

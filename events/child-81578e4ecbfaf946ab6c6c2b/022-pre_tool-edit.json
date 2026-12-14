@@ -1,0 +1,37 @@
+{
+  "seq": 22,
+  "received_at": "2026-12-14T14:59:47.968082+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-81578e4ecbfaf946ab6c6c2b",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-81578e4ecbfaf946ab6c6c2b",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "uL08UATv5",
+    "tool_input": {
+      "file_path": "/tmp/mycycle-test-ui.mjs",
+      "old_string": [
+        "// ---- Sérialisation : Dates -> 'YYYY-MM-DD' local (comme toLocalISODate) ----",
+        "function serialize(value) {",
+        "  return JSON.parse(",
+        "    JSON.stringify(value, (key, val) => (val instanceof Date ? toLocalISODate(val) : val))",
+        "  );",
+        "}"
+      ],
+      "new_string": [
+        "// ---- Sérialisation : Dates -> 'YYYY-MM-DD' local (comme toLocalISODate) ----",
+        "// (toJSON de Date passerait en UTC avant le replacer : on transforme en profondeur nous-mêmes)",
+        "function serialize(value) {",
+        "  if (value instanceof Date) return toLocalISODate(value);",
+        "  if (Array.isArray(value)) return value.map(serialize);",
+        "  if (value && typeof value === 'object') {",
+        "    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, serialize(v)]));",
+        "  }",
+        "  return value;",
+        "}"
+      ]
+    }
+  }
+}

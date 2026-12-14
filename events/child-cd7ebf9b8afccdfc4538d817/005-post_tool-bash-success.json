@@ -1,0 +1,53 @@
+{
+  "seq": 5,
+  "received_at": "2026-12-14T14:58:57.797305+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "4AcBBsI4k",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ls /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ls /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/cli 2>/dev/null"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ls /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ls /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/cli 2>/dev/null",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "AGENTS.md",
+        "android",
+        "capacitor.config.json",
+        "cli",
+        "devlog",
+        "dist",
+        "events",
+        "index.html",
+        "node_modules",
+        "package.json",
+        "package-lock.json",
+        "PLANNING.md",
+        "public",
+        "README.md",
+        "scripts",
+        "site",
+        "src",
+        "vite.config.js",
+        "mycycle.js",
+        "mycycle.test.js",
+        "store.js",
+        "store.test.js",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 188
+  }
+}

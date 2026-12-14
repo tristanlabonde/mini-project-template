@@ -1,0 +1,27 @@
+{
+  "seq": 12,
+  "received_at": "2026-12-14T14:59:21.921997+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "child-cd7ebf9b8afccdfc4538d817",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/child-cd7ebf9b8afccdfc4538d817",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "xkmPItMUS",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -f /tmp/mycycle-test-cli.json /tmp/s2-export.json /tmp/s2-tmp.json",
+        "F=/tmp/mycycle-test-cli.json",
+        "run() { echo \"=== CMD: $* ===\"; node cli/mycycle.js --file $F \"$@\" --json; echo \"EXIT:$?\"; }",
+        "run add-period --start 2026-09-14 --end 2026-09-18 --flow light",
+        "run add-symptom --date 2026-09-15 --type headache --severity mild",
+        "run add-symptom --date 2026-09-16 --type fatigue --severity medium",
+        "echo \"--- list periods (pour id) ---\"; node cli/mycycle.js --file $F list periods --json",
+        "echo \"--- list symptoms (pour id) ---\"; node cli/mycycle.js --file $F list symptoms --json"
+      ]
+    }
+  }
+}
