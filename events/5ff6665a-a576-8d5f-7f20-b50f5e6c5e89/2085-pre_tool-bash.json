@@ -1,0 +1,39 @@
+{
+  "seq": 2085,
+  "received_at": "2026-12-14T14:44:39.390800+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "hfaJJMame",
+    "tool_input": {
+      "timeout": 180,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'PYEOF'",
+        "p = 'src/pages/Symptoms/Symptoms.css'",
+        "s = open(p).read()",
+        "old = \"\"\".symptoms-stats .stat-card {",
+        "  background-color: var(--surface-color);",
+        "  border: 1px solid var(--border-light);",
+        "  border-radius: var(--border-radius-lg);",
+        "}\"\"\"",
+        "new = \"\"\".symptoms-stats .stat-card {",
+        "  /* background (pas background-color) : écrase le dégradé de .stat-card du Dashboard */",
+        "  background: var(--surface-color);",
+        "  border: 1px solid var(--border-light);",
+        "  border-radius: var(--border-radius-lg);",
+        "}\"\"\"",
+        "assert old in s",
+        "s = s.replace(old, new, 1)",
+        "open(p, 'w').write(s)",
+        "print(\"OK\")",
+        "PYEOF",
+        "npm run build 2>&1 | tail -1 && node scripts/devlog.js shot \"da4-symptoms\" \"http://localhost:4180/symptoms\" 390 900 2>&1 | tail -1"
+      ]
+    }
+  }
+}

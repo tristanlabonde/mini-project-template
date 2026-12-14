@@ -1,0 +1,18 @@
+{
+  "seq": 2032,
+  "received_at": "2026-12-14T14:40:44.180693+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "W5rFn0isz",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n -A8 \"calendar-day.today\\|calendar-day.period\\|day-number\" src/pages/Calendar/Calendar.css | head -40; echo \"=== Dashboard action-buttons ===\"; sed -n '60,95p' src/pages/Dashboard/Dashboard.css; echo \"=== Stats overview-card ===\"; grep -n -A10 \"\\.overview-card {\" src/pages/Stats/Stats.css"
+    }
+  }
+}

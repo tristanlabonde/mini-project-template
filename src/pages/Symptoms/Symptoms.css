@@ -77,7 +77,7 @@
 
 .category-filter button:hover {
   border-color: var(--primary-color);
-  background-color: rgba(255, 107, 157, 0.1);
+  background-color: rgba(235, 122, 90, 0.1);
 }
 
 .category-filter button.active {
@@ -104,7 +104,7 @@
 .search-bar input:focus {
   outline: none;
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  box-shadow: 0 0 0 3px rgba(235, 122, 90, 0.1);
 }
 
 .search-bar span {
@@ -216,18 +216,18 @@
 
 /* High contrast severity badges */
 .severity-mild {
-  background-color: var(--success-color);
-  color: white;
+  background-color: color-mix(in srgb, var(--success-color) 20%, transparent);
+  color: var(--text-primary);
 }
 
 .severity-medium {
-  background-color: var(--warning-color);
-  color: white;
+  background-color: color-mix(in srgb, var(--warning-color) 24%, transparent);
+  color: var(--text-primary);
 }
 
 .severity-severe {
-  background-color: var(--error-color);
-  color: white;
+  background-color: color-mix(in srgb, var(--error-color) 22%, transparent);
+  color: var(--text-primary);
 }
 
 .symptom-notes {
@@ -307,3 +307,52 @@
     font-size: var(--font-size);
   }
 }
+
+/* ============================================================
+   Formes « Warm Safe Place » — cartes scopées (évite le conflit
+   avec .stat-card du Dashboard) et badges lisibles.
+   ============================================================ */
+.symptoms-stats .stat-card {
+  /* background (pas background-color) : écrase le dégradé de .stat-card du Dashboard */
+  background: var(--surface-color);
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-lg);
+}
+
+.symptoms-stats .stat-value {
+  font-family: var(--font-display);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+}
+
+.symptoms-stats .stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.symptom-card {
+  border-radius: var(--border-radius-xl);
+  border: 1px solid var(--border-light);
+}
+
+.symptom-category {
+  background-color: color-mix(in srgb, var(--primary-color) 16%, transparent);
+  color: var(--primary-dark);
+}
+
+.symptom-type {
+  font-family: var(--font-display);
+}
+
+.date-main {
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+  font-size: var(--font-size);
+}
+

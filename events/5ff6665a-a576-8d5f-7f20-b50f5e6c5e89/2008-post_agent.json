@@ -1,0 +1,42 @@
+{
+  "seq": 2008,
+  "received_at": "2026-12-14T14:35:23.048844+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-87c7fcd22da96f9a8c7bc043ff2bc181",
+    "response_text": [
+      "Relecture terminée et pushée (`5a0c2ff`). Voici le bilan :",
+      "",
+      "## ✅ Ce qui est propre (vérifié)",
+      "- **`scripts/devlog.js` `shotCmd`** : lock stale-proof (pid:timestamp), `timeout -k` externe, kill des `firefox-bin` orphelins avant/après, validation du PNG, réécriture auto `localhost`→IP conteneur — testé : **5 shots en ~1 s chacun**",
+      "- **`scripts/serve-dist.js`** : serveur statique Node avec fallback SPA, propre",
+      "- **Polices self-hostées** (`public/fonts/*.woff2` + `fonts.css`) : aucun `fonts.googleapis` restant (grep = 0)",
+      "- **`dist/`** : gitignoré, les fichiers de test `t*.html` ont disparu au rebuild",
+      "- Vieux serveurs de test (preview 4174, python, dev 5173) arrêtés ; seul `serve-dist:4180` reste, volontairement",
+      "",
+      "## 🧹 Reliquats trouvés et supprimés",
+      "| Reliquat | Action |",
+      "|---|---|",
+      "| `public/manifest.json` `theme_color: #ff6b9d` (vieux rose froid) | → `#eb7a5a` |",
+      "| skill `node-app-development` : captures vers `.artifacts/screenshots/` (obsolète) | → procédure robuste `serve-dist` + `devlog shot` + IP auto |",
+      "| skills `mycycle` / `health-sourcing` : refs 5173 / commande shot incomplète | → `--host`, procédure serve-dist à jour |",
+      "| `ui_shot_hook.py` : docstring + message « lancer npm run dev » sans fallback | → fallback **dev 5173 → dist 4180**, testé de bout en bout (shot auto `uifix-dashboard` pris via dist) |",
+      "| `.vibe/hooks/__pycache__/*.pyc` **commité** (2 fichiers) | retiré du suivi + `__pycache__/`, `*.pyc`, `devlog/.shot-lock` ajoutés au `.gitignore` |",
+      "| README section ui-shot | → fallback dist + réécriture IP + timeout/pkill documentés |",
+      "",
+      "## 🔗 Intégration dans hooks & skills (confirmée)",
+      "- `ui_shot_hook.py` : `pick_base_url()` teste 5173 puis 4180, réécriture IP via `resolve_dev_url`, `timeout 45` + `pkill -f /usr/lib/firefox/firefox` — **testé avec un vrai payload : screenshot auto pris**",
+      "- `devlog_hook.py` : inchangé, cohérent (ne double-copie pas les shots devlog)",
+      "- Skills : `node-app-development` (vérification visuelle → `devlog/screenshots/` + procédure), `mycycle` (web + procédure shot), `health-sourcing` (checklist shot à jour)",
+      "- `hooks.toml`, `package.json` (`dev`/`preview` en `--host`) : cohérents",
+      "",
+      "95/95 tests OK, build OK, tout est commité et pushé sur `android-capacitor`."
+    ]
+  }
+}

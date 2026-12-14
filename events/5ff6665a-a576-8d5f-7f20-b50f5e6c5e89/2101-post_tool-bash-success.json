@@ -1,0 +1,35 @@
+{
+  "seq": 2101,
+  "received_at": "2026-12-14T14:46:04.772688+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "h0D14br3F",
+    "tool_input": {
+      "timeout": 180,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -f dist/tcard.html && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && node scripts/devlog.js log \"feat[da]: formes fancy + lisibilité — pilules (boutons/filtres/actions/nav), navbar floutée translucide, cellules calendrier arrondies + today en pastille pleine, cartes radius 30px; contraste: text-secondary #7d5a45, badges fond clair + texte cacao, chiffres Fraunces; fix piège background shorthand vs dégradé (stat-cards symptômes); vieux rgba(255,107,157) sweepés → terracotta; 95/95 tests, build OK, shots da4-* vérifiés\" 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -f dist/tcard.html && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && node scripts/devlog.js log \"feat[da]: formes fancy + lisibilité — pilules (boutons/filtres/actions/nav), navbar floutée translucide, cellules calendrier arrondies + today en pastille pleine, cartes radius 30px; contraste: text-secondary #7d5a45, badges fond clair + texte cacao, chiffres Fraunces; fix piège background shorthand vs dégradé (stat-cards symptômes); vieux rgba(255,107,157) sweepés → terracotta; 95/95 tests, build OK, shots da4-* vérifiés\" 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "# pass 95",
+        "# fail 0",
+        "\u001b[32m✓ built in 1.26s\u001b[39m",
+        "📝 - [2026-12-14T14-46-04] `android-capacitor@5a0c2ff` feat[da]: formes fancy + lisibilité — pilules (boutons/filtres/actions/nav), navbar floutée translucide, cellules calendrier arrondies + today en pastille pleine, cartes radius 30px; contraste: text-secondary #7d5a45, badges fond clair + texte cacao, chiffres Fraunces; fix piège background shorthand vs dégradé (stat-cards symptômes); vieux rgba(255,107,157) sweepés → terracotta; 95/95 tests, build OK, shots da4-* vérifiés",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 26004
+  }
+}

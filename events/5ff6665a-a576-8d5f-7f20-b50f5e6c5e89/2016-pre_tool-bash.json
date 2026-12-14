@@ -1,0 +1,18 @@
+{
+  "seq": 2016,
+  "received_at": "2026-12-14T14:39:33.148049+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "M4gzjQhZk",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n -A12 \"\\.symptom-stat-card\\|\\.stats-grid\\|\\.stat-card\\b\\|symptom-stat\" src/pages/Symptoms/Symptoms.css | head -50; echo \"=== journal list ===\"; grep -n -A10 \"\\.symptom-log\\|\\.symptom-entry\\|\\.log-entry\\|\\.empty-state\" src/pages/Symptoms/Symptoms.css | head -50"
+    }
+  }
+}

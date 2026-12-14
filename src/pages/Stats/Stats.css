@@ -44,7 +44,8 @@
   gap: var(--spacing-md);
   background-color: var(--surface-color);
   padding: var(--spacing-lg);
-  border-radius: var(--border-radius-lg);
+  border-radius: var(--border-radius-xl);
+  border: 1px solid var(--border-light);
   box-shadow: var(--shadow);
 }
 

@@ -24,8 +24,8 @@
   --surface-color: #fffbf6;        /* blanc chaud */
   --surface-elevated: #fffbf6;
   --text-primary: #5c3a2a;         /* cacao */
-  --text-secondary: #977463;       /* taupe cacao */
-  --text-tertiary: #c9ae9c;
+  --text-secondary: #7d5a45;       /* taupe cacao foncé (contraste 4.8:1) */
+  --text-tertiary: #b08e78;
   --text-light: #f7ead9;
   --border-color: #f0dfce;         /* sable rosé */
   --border-light: #f7ead9;
@@ -208,16 +208,18 @@ button:active:not(:disabled) {
 
 /* Primary Button */
 .btn-primary {
-  padding: var(--spacing-md) var(--spacing-xl);
+  padding: var(--spacing-md) var(--spacing-2xl);
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
   border: none;
+  border-radius: var(--border-radius-full);
+  box-shadow: 0 6px 16px rgba(235, 122, 90, 0.35);
 }
 
 .btn-primary:hover:not(:disabled) {
   background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
   transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 10px 22px rgba(235, 122, 90, 0.42);
 }
 
 /* Secondary Button */
@@ -262,10 +264,10 @@ button:active:not(:disabled) {
 input, textarea, select {
   font-family: var(--font-family);
   font-size: var(--font-size);
-  padding: var(--spacing-md);
-  border: 1px solid var(--border-color);
-  border-radius: var(--border-radius);
-  background-color: var(--surface-color);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: 1.5px solid var(--border-color);
+  border-radius: 14px;
+  background-color: #fdf6ec;
   color: var(--text-primary);
   transition: all var(--transition);
 }
@@ -320,7 +322,9 @@ textarea {
   left: 0;
   right: 0;
   height: var(--navbar-height);
-  background-color: var(--surface-elevated);
+  background-color: color-mix(in srgb, var(--surface-elevated) 85%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-top: 1px solid var(--border-color);
   display: flex;
   justify-content: space-around;
@@ -376,6 +380,8 @@ textarea {
 
 .nav-item.active {
   color: var(--primary-color);
+  background-color: color-mix(in srgb, var(--primary-color) 13%, transparent);
+  border-radius: var(--border-radius-full);
 }
 
 .nav-item.active .nav-icon {

@@ -63,7 +63,7 @@
 }
 
 .settings-nav button:hover {
-  background-color: rgba(255, 107, 157, 0.1);
+  background-color: rgba(235, 122, 90, 0.1);
 }
 
 .settings-nav button.active {
@@ -179,7 +179,7 @@
 .form-group select:focus {
   outline: none;
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  box-shadow: 0 0 0 3px rgba(235, 122, 90, 0.1);
 }
 
 .form-group.toggle {
@@ -268,7 +268,7 @@
 .color-option input:checked + span {
   border-color: var(--primary-color);
   border-width: 3px;
-  box-shadow: 0 0 0 2px rgba(255, 107, 157, 0.3);
+  box-shadow: 0 0 0 2px rgba(235, 122, 90, 0.3);
 }
 
 .note {
@@ -311,7 +311,7 @@
 
 .data-action-button:hover {
   border-color: var(--primary-color);
-  background-color: rgba(255, 107, 157, 0.1);
+  background-color: rgba(235, 122, 90, 0.1);
 }
 
 .data-action-button.import {

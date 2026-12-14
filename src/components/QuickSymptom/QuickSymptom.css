@@ -32,7 +32,7 @@
 
 .selected-symptom:hover {
   border-color: var(--primary-color);
-  background-color: rgba(255, 107, 157, 0.1);
+  background-color: rgba(235, 122, 90, 0.1);
 }
 
 .selected-symptom-value {
@@ -80,7 +80,7 @@
 
 .symptom-button:hover {
   border-color: var(--primary-color);
-  background-color: rgba(255, 107, 157, 0.1);
+  background-color: rgba(235, 122, 90, 0.1);
 }
 
 .symptom-button.selected {
@@ -113,11 +113,11 @@
 
 .severity-option:hover {
   border-color: var(--primary-color);
-  background-color: rgba(255, 107, 157, 0.1);
+  background-color: rgba(235, 122, 90, 0.1);
 }
 
 .severity-option.selected {
-  background-color: rgba(255, 107, 157, 0.2);
+  background-color: rgba(235, 122, 90, 0.2);
   border-color: var(--primary-color);
 }
 
@@ -187,7 +187,7 @@
 .notes-input:focus {
   outline: none;
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  box-shadow: 0 0 0 3px rgba(235, 122, 90, 0.1);
 }
 
 .symptom-search {
@@ -204,7 +204,7 @@
 .symptom-search:focus {
   outline: none;
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  box-shadow: 0 0 0 3px rgba(235, 122, 90, 0.1);
 }
 
 .symptom-search-results {
@@ -236,7 +236,7 @@
 }
 
 .symptom-result:hover {
-  background-color: rgba(255, 107, 157, 0.05);
+  background-color: rgba(235, 122, 90, 0.05);
 }
 
 .no-results {

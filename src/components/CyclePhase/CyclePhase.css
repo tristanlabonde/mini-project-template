@@ -1,11 +1,12 @@
 /* Cycle Phase Component Styles */
 
 .cycle-phase {
-  background: linear-gradient(135deg, var(--surface-color) 0%, rgba(255, 255, 255, 0.5) 100%);
-  border-radius: var(--border-radius-lg);
-  padding: var(--spacing-lg);
+  background: linear-gradient(135deg, var(--surface-color) 0%, color-mix(in srgb, var(--surface-color) 88%, var(--primary-light)) 100%);
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-xl);
+  padding: var(--spacing-xl);
   margin-bottom: var(--spacing-xl);
-  box-shadow: var(--shadow);
+  box-shadow: var(--shadow-md);
 }
 
 .phase-header {

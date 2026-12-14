@@ -1,0 +1,41 @@
+{
+  "seq": 2060,
+  "received_at": "2026-12-14T14:42:44.240648+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "EqszdHXDY",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ls dist/assets/*.css; curl -s http://192.168.53.231:4180/ | grep -o 'assets/[^\"]*\\.css'; echo \"--- règle symptoms-stats dans CE fichier:\"; CSS=$(curl -s http://192.168.53.231:4180/ | grep -o 'assets/[^\"]*\\.css'); curl -s \"http://192.168.53.231:4180/$CSS\" | grep -o \"symptoms-stats[^{]*{[^}]*}\" | head -3; echo \"--- stat-card dashboard:\"; curl -s \"http://192.168.53.231:4180/$CSS\" | grep -o \"\\.stat-card{[^}]*}\" | head -3"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ls dist/assets/*.css; curl -s http://192.168.53.231:4180/ | grep -o 'assets/[^\"]*\\.css'; echo \"--- règle symptoms-stats dans CE fichier:\"; CSS=$(curl -s http://192.168.53.231:4180/ | grep -o 'assets/[^\"]*\\.css'); curl -s \"http://192.168.53.231:4180/$CSS\" | grep -o \"symptoms-stats[^{]*{[^}]*}\" | head -3; echo \"--- stat-card dashboard:\"; curl -s \"http://192.168.53.231:4180/$CSS\" | grep -o \"\\.stat-card{[^}]*}\" | head -3",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "dist/assets/index-BppvjMHN.css",
+        "assets/index-BppvjMHN.css",
+        "--- règle symptoms-stats dans CE fichier:",
+        "symptoms-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:var(--spacing-md);margin-bottom:var(--spacing-xl)}",
+        "symptoms-stats{grid-template-columns:repeat(2,1fr)}",
+        "symptoms-stats .stat-card{background-color:var(--surface-color);border:1px solid var(--border-light);border-radius:var(--border-radius-lg)}",
+        "--- stat-card dashboard:",
+        ".stat-card{display:flex;flex-direction:column;align-items:center;background:linear-gradient(135deg,var(--primary-color) 0%,var(--primary-dark) 100%);color:#fff;padding:var(--spacing-md) var(--spacing-2xl);border-radius:var(--border-radius-xl);box-shadow:0 8px 20px #eb7a5a66;min-width:110px}",
+        ".stat-card{min-width:110px}",
+        ".stat-card{display:flex;flex-direction:column;align-items:center;background-color:var(--surface-color);padding:var(--spacing-lg);border-radius:var(--border-radius-lg);box-shadow:var(--shadow)}",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 763
+  }
+}
