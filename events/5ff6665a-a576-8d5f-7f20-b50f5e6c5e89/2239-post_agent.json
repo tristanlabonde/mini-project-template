@@ -1,0 +1,37 @@
+{
+  "seq": 2239,
+  "received_at": "2026-12-14T15:01:51.692579+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-ac4c29285faffad3f02147aad5cb9f76",
+    "response_text": [
+      "Tests des sub-agents lancés et validés ✅ (commit `29fbd11`, pushé)",
+      "",
+      "## Ce qui a été fait",
+      "- **Spawn des 2 sub-agents** via `agents.spawn` avec `config_name = \"testeur-cli\"` / `\"testeur-ui\"` (leurs `.toml` du merge), en leur signalant le bon chemin projet (celui du toml pointait vers la machine du binôme)",
+      "- **2 scénarios chacun** exécutés, toutes les commandes en exit 0 :",
+      "  - *Scénario 1* : 2 périodes + 1 symptôme saisis, lectures today/predict/stats/list/export",
+      "  - *Scénario 2* : édition de période (end → +1 jour) et suppression de symptôme via le contournement 100 % CLI (export → modif JSON → import)",
+      "- **Rapports** : `/tmp/rapport-mycycle-cli.json` + `/tmp/mycycle-test-ui-report.json`, tracés dans `devlog/checks/`",
+      "",
+      "## Comparaison CLI ≡ UI (normalisée : dates FR/ISO, `id`/`createdAt` retirés)",
+      "| Champ | CLI | UI | |",
+      "|---|---|---|---|",
+      "| Périodes / symptômes | identiques | identiques | ✅ |",
+      "| Stats cycle (28 j, 5 j, « Régulier ») | identiques | identiques | ✅ |",
+      "| Stats symptômes | identiques | identiques | ✅ |",
+      "| Prédictions (nextPeriod, ovulation, fenêtre fertile) | 27/11, 13/11, 08–14/11 | identiques | ✅ |",
+      "| Today (jour 46, phase prémenstruelle) | identique | identique | ✅ |",
+      "",
+      "**Verdict : ✅ CLI et UI produisent exactement les mêmes résultats** — la logique métier partagée (`src/utils/*`) est bien cohérente entre les deux interfaces.",
+      "",
+      "Un seul écart mineur noté : `settings.notificationDetails` existe dans l’export UI (ajouté par `normalizeData`) mais pas dans l’export CLI — différence de schéma cosmétique, non bloquante."
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "seq": 2257,
+  "received_at": "2026-12-14T15:22:49.355333+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "B622OV73P",
+    "tool_input": {
+      "timeout": 180,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'PYEOF'",
+        "import glob, re",
+        "# tous les boutons \"rond\" de formulaires/actions passent en chip (18px)",
+        "button_sels = ['.add-symptom-button', '.edit-button', '.delete-button', '.cancel-button',",
+        "               '.submit-button', '.data-action-button', '.today-button', '.quick-add-button']",
+        "n = 0",
+        "for p in glob.glob('src/**/*.css', recursive=True):",
+        "    s = open(p).read()",
+        "    orig = s",
+        "    for sel in button_sels:",
+        "        idx = s.find(sel)",
+        "        while idx != -1:",
+        "            brace = s.find('{', idx)",
+        "            end = s.find('}', brace)",
+        "            if brace == -1 or end == -1: break",
+        "            block = s[brace:end]",
+        "            nb = block.replace('border-radius: var(--border-radius);', 'border-radius: var(--border-radius-chip);')",
+        "            if nb != block:",
+        "                s = s[:brace] + nb + s[end:]; n += 1",
+        "            idx = s.find(sel, idx + 1)",
+        "    if s != orig:",
+        "        open(p, 'w').write(s)",
+        "        print(\"chip:\", p)",
+        "print(\"total blocs:\", n)",
+        "PYEOF",
+        "npm run build 2>&1 | tail -1 && npm test 2>&1 | grep -E \"^# (pass|fail)\""
+      ]
+    }
+  }
+}

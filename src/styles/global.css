@@ -49,6 +49,7 @@
   --border-radius-lg: 22px;
   --border-radius-xl: 30px;
   --border-radius-full: 50%;
+  --border-radius-chip: 12px;  /* forme « chip » des boutons/badges/filtres : arrondie mais jamais ovale, cohérente avec les champs 14px */
 
   /* Shadows — chaudes (brun cacao au lieu de noir) */
   --shadow-sm: 0 1px 3px rgba(122, 60, 40, 0.08);
@@ -212,7 +213,7 @@ button:active:not(:disabled) {
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
   border: none;
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
   box-shadow: 0 6px 16px rgba(235, 122, 90, 0.35);
 }
 
@@ -381,7 +382,7 @@ textarea {
 .nav-item.active {
   color: var(--primary-color);
   background-color: color-mix(in srgb, var(--primary-color) 13%, transparent);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
 }
 
 .nav-item.active .nav-icon {

@@ -1,0 +1,31 @@
+{
+  "seq": 2300,
+  "received_at": "2026-12-14T15:25:24.210451+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.read_file",
+    "tool_call_id": "Zjva73k1g",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/2026-12-14T15-25-13-da7-dashboard.png"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "content": "Image file (image/png, 57792 bytes).",
+      "file_size_bytes": 57792,
+      "lines_read": 0,
+      "next_offset": null,
+      "offset": 0,
+      "path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/2026-12-14T15-25-13-da7-dashboard.png",
+      "returned_bytes": 0,
+      "total_lines": null,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 42
+  }
+}

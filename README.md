@@ -278,11 +278,14 @@ Identité chaude et accueillante, pensée pour une app de suivi de cycle :
   style feather, `stroke: currentColor`), pastilles rondes assorties
   (`color-mix(in srgb, currentColor 13%, transparent)`), ombres chaudes
   (brun cacao), coins très arrondis.
-- **Formes « fancy »** : boutons primaires et filtres en **pilules**
-  (`border-radius-full`), actions rapides en pilules horizontales avec pastille
-  d'icône, navbar translucide floutée (`backdrop-filter`) avec onglet actif en
-  pilule, cellules du calendrier arrondies avec « aujourd'hui » en pastille pleine
-  terracotta, cartes en `border-radius-xl` (30px) avec bordure chaude.
+- **Formes « fancy » et cohérentes** — plus d'ovales : les boutons, filtres,
+  badges et onglet actif utilisent le token `--border-radius-chip: 12px`
+  (rectangle arrondi, jamais ovale car < hauteur/2), les champs 14px, les cartes
+  22–30px ; seuls les vrais cercles restent en `50%` : pastilles d'icônes,
+  pastilles de couleur, points indicateurs, switch, barres de progression.
+  Navbar translucide floutée (`backdrop-filter`), actions rapides en cartes chip
+  horizontales avec pastille d'icône, cellules du calendrier arrondies avec
+  « aujourd'hui » en pastille pleine terracotta, cartes en `border-radius-xl`.
 - **Lisibilité** : `--text-secondary` assombri à `#7d5a45` (contraste ≈ 4,8:1 sur
   le fond crème), badges de sévérité/catégorie en fond clair + texte cacao (au lieu
   de blanc sur couleur), chiffres des cartes en Fraunces. Piège évité : pour

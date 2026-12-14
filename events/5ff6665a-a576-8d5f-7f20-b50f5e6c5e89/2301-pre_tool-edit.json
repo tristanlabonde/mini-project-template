@@ -1,0 +1,34 @@
+{
+  "seq": 2301,
+  "received_at": "2026-12-14T15:25:34.181324+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "ZyVPvpWsJ",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "old_string": [
+        "- **Formes « fancy »** : boutons primaires et filtres en **pilules**",
+        "  (`border-radius-full`), actions rapides en pilules horizontales avec pastille",
+        "  d'icône, navbar translucide floutée (`backdrop-filter`) avec onglet actif en",
+        "  pilule, cellules du calendrier arrondies avec « aujourd'hui » en pastille pleine",
+        "  terracotta, cartes en `border-radius-xl` (30px) avec bordure chaude."
+      ],
+      "new_string": [
+        "- **Formes « fancy » et cohérentes** — plus d'ovales : les boutons, filtres,",
+        "  badges et onglet actif utilisent le token `--border-radius-chip: 12px`",
+        "  (rectangle arrondi, jamais ovale car < hauteur/2), les champs 14px, les cartes",
+        "  22–30px ; seuls les vrais cercles restent en `50%` : pastilles d'icônes,",
+        "  pastilles de couleur, points indicateurs, switch, barres de progression.",
+        "  Navbar translucide floutée (`backdrop-filter`), actions rapides en cartes chip",
+        "  horizontales avec pastille d'icône, cellules du calendrier arrondies avec",
+        "  « aujourd'hui » en pastille pleine terracotta, cartes en `border-radius-xl`."
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "seq": 2278,
+  "received_at": "2026-12-14T15:24:04.989933+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "6f71fpXOW",
+    "tool_input": {
+      "timeout": 180,
+      "command": "for p in $(ps aux | grep \"[f]irefox\" | awk '{print $2}'); do kill -9 $p 2>/dev/null; done; rm -f /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/.shot-lock; curl -s -o /dev/null -w \"serve: %{http_code}\\n\" --max-time 3 http://192.168.53.231:4180/; cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot \"da6-symptoms\" \"http://localhost:4180/symptoms\" 390 900 2>&1 | tail -1"
+    }
+  }
+}

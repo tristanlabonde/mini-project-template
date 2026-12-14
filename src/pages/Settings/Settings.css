@@ -301,7 +301,7 @@
   padding: var(--spacing-md) var(--spacing-lg);
   background-color: var(--surface-elevated);
   border: 1px solid var(--border-color);
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size);
   color: var(--text-primary);
   cursor: pointer;

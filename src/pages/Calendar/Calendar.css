@@ -63,7 +63,7 @@
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
   border: none;
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
   cursor: pointer;
@@ -214,7 +214,7 @@
 
 .phase-badge {
   padding: var(--spacing-xs) var(--spacing-md);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
   color: white;
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
@@ -259,7 +259,7 @@
 
 .symptom-severity {
   padding: var(--spacing-xs) var(--spacing-md);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-semibold);
 }
@@ -334,7 +334,7 @@
 .period-actions .delete-button {
   padding: var(--spacing-sm) var(--spacing-md);
   border: none;
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-medium);
   cursor: pointer;
@@ -435,6 +435,6 @@
 
 /* Boutons de navigation du calendrier en pilules */
 .nav-button, .month-button {
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
 }
 

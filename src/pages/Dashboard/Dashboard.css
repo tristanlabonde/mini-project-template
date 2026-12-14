@@ -79,7 +79,7 @@
   padding: var(--spacing-md) var(--spacing-lg);
   background-color: var(--surface-color);
   border: 1.5px solid var(--border-light);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
   color: var(--text-primary);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
@@ -172,7 +172,7 @@
 .edit-button, .delete-button {
   padding: var(--spacing-sm) var(--spacing-md);
   border: none;
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-medium);
   cursor: pointer;
@@ -226,7 +226,7 @@
 
 .symptom-severity {
   padding: var(--spacing-xs) var(--spacing-md);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
   text-transform: uppercase;
@@ -293,7 +293,7 @@
   color: var(--text-secondary);
   cursor: pointer;
   padding: var(--spacing-xs) var(--spacing-sm);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-chip);
   line-height: 1;
 }
 
@@ -332,7 +332,7 @@
   background-color: var(--surface-color);
   color: var(--text-primary);
   border: 1px solid var(--border-color);
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size);
   font-weight: var(--font-weight-medium);
   cursor: pointer;
@@ -348,7 +348,7 @@
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
   border: none;
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-chip);
   font-size: var(--font-size);
   font-weight: var(--font-weight-semibold);
   cursor: pointer;
