@@ -1,0 +1,36 @@
+{
+  "seq": 1796,
+  "received_at": "2026-12-14T13:39:35.815139+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "UjazMIWSn",
+    "tool_input": {
+      "timeout": 120,
+      "command": "ps aux | grep \"[f]irefox\" | awk '{print $11}' | sort | uniq -c; echo \"--- kill ciblé:\"; for p in $(ps aux | grep \"[f]irefox\" | awk '{print $2}'); do kill -9 $p 2>/dev/null; done; sleep 1; ps aux | grep -c \"[f]irefox\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "ps aux | grep \"[f]irefox\" | awk '{print $11}' | sort | uniq -c; echo \"--- kill ciblé:\"; for p in $(ps aux | grep \"[f]irefox\" | awk '{print $2}'); do kill -9 $p 2>/dev/null; done; sleep 1; ps aux | grep -c \"[f]irefox\"",
+      "returncode": 1,
+      "stderr": "",
+      "stdout": [
+        "      1 /usr/lib/firefox/crashhelper",
+        "      1 /usr/lib/firefox/firefox",
+        "      9 /usr/lib/firefox/firefox-bin",
+        "--- kill ciblé:",
+        "0",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3840
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "seq": 1697,
+  "received_at": "2026-12-14T13:21:51.028933+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "JgJQ2e5nk",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | grep -A6 \"error during build\" | head -12; grep -n \"<>\" src/pages/Settings/Settings.jsx"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | grep -A6 \"error during build\" | head -12; grep -n \"<>\" src/pages/Settings/Settings.jsx",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "\u001b[31merror during build:",
+        "\u001b[31m[vite:esbuild] Transform failed with 2 errors:",
+        "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Settings/Settings.jsx:319:16: ERROR: Unexpected closing \"div\" tag does not match opening fragment tag",
+        "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Settings/Settings.jsx:320:18: ERROR: Unterminated regular expression\u001b[31m",
+        "file: \u001b[36m/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/pages/Settings/Settings.jsx:319:16\u001b[31m",
+        "\u001b[33m",
+        "\u001b[33mUnexpected closing \"div\" tag does not match opening fragment tag\u001b[33m",
+        "247:                  <>",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 2217
+  }
+}

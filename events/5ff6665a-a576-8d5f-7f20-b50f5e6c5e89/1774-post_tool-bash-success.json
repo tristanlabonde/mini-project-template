@@ -1,0 +1,54 @@
+{
+  "seq": 1774,
+  "received_at": "2026-12-14T13:37:13.886276+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ZoufkZx2C",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"shot\\|firefox\\|timeout\\|screenshot\" scripts/devlog.js | head -30"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"shot\\|firefox\\|timeout\\|screenshot\" scripts/devlog.js | head -30",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "9://   node scripts/devlog.js shot <name> <url> [w] [h] # screenshot headless -> devlog/screenshots/",
+        "23:const SHOTS = path.join(DEVLOG, 'screenshots');",
+        "64:    output = execSync(cmd, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], timeout: 240000 }).toString();",
+        "82:function shotCmd(name, url, width = '390', height = '844') {",
+        "88:      'firefox',",
+        "89:      ['--headless', `--profile`, profile, '--screenshot', file, `--window-size=${width},${height}`, url],",
+        "90:      { stdio: ['ignore', 'ignore', 'pipe'], timeout: 150000 }",
+        "95:  const line = `- [${ts()}] \\`${gitInfo()}\\` 📸 **screenshot \\`${label}\\`** (${width}×${height}, ${url}) — [voir](screenshots/${path.basename(file)})`;",
+        "97:  console.log(`📸 screenshot ${label} -> ${path.relative(ROOT, file)}`);",
+        "105:  const shots = listDir(SHOTS).filter((f) => f.endsWith('.png'));",
+        "110:  const shotHtml = shots",
+        "113:      return `<figure><a href=\"screenshots/${f}\" target=\"_blank\"><img src=\"screenshots/${f}\" loading=\"lazy\"></a><figcaption>${name}<br><small>${f.slice(0, 19)}</small></figcaption></figure>`;",
+        "165:  <h2>📸 Captures d'écran (${shots.length})</h2>",
+        "167:${shotHtml || '<p>Aucune capture pour le moment.</p>'}",
+        "187:  appendLog(`- [${ts()}] \\`${gitInfo()}\\` 📊 **rapport regénéré** — [devlog/index.html](index.html) (${shots.length} screenshots, ${checks.length} checks)`);",
+        "188:  console.log(`📊 rapport -> ${path.relative(ROOT, out)} (${shots.length} shots, ${checks.length} checks)`);",
+        "208:  appendLog(`- [${ts()}] \\`${gitInfo()}\\` 🧹 **clean devlog** : ${removed.length} vieux fichiers supprimés (garde ${keepShots} shots / ${keepChecks} checks)`);",
+        "209:  console.log(`🧹 clean: ${removed.length} supprimés (garde ${keepShots} screenshots, ${keepChecks} checks)`);",
+        "214:  const shots = listDir(SHOTS).filter((f) => f.endsWith('.png')).length;",
+        "219:  console.log(`  📸 ${shots} screenshots (devlog/screenshots/)`);",
+        "234:  case 'shot':",
+        "235:    shotCmd(args[0], args[1], args[2], args[3]);",
+        "250:  node scripts/devlog.js shot <name> <url> [largeur] [hauteur]",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 31
+  }
+}

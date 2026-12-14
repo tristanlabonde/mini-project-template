@@ -1,0 +1,15 @@
+{
+  "seq": 1,
+  "received_at": "2026-12-14T13:08:25.793611+00:00",
+  "hook_event_name": "session_start",
+  "event": {
+    "hook_event_name": "session_start",
+    "session_id": "17f3f51c-80ee-0e52-4fd1-3af7f07c9097",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/17f3f51c-80ee-0e52-4fd1-3af7f07c9097",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "source": "startup",
+    "agent_name": "default",
+    "model": "mistral-large-4-0"
+  }
+}

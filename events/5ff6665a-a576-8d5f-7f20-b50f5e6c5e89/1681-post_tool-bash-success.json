@@ -1,0 +1,52 @@
+{
+  "seq": 1681,
+  "received_at": "2026-12-14T13:21:04.089746+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "HbiUW0Usv",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | grep -B5 \"at readableAddChunk\\|Error\\|error\" | head -30"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | grep -B5 \"at readableAddChunk\\|Error\\|error\" | head -30",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "",
+        "\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m",
+        "transforming...",
+        "\u001b[32m✓\u001b[39m 11 modules transformed.",
+        "\u001b[31mx\u001b[39m Build failed in 173ms",
+        "\u001b[31merror during build:",
+        "\u001b[31m[vite:esbuild] Transform failed with 1 error:",
+        "--",
+        "2  |  import Icon from '../../components/Icon/Icon';, { useState, useMemo } from 'react';",
+        "   |  ^",
+        "3  |  import { useCycle } from '../../context/CycleContext';",
+        "4  |  import {",
+        "\u001b[31m",
+        "    at failureErrorWithLog (/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/node_modules/esbuild/lib/main.js:1472:15)",
+        "--",
+        "    at responseCallbacks.<computed> (/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/node_modules/esbuild/lib/main.js:622:9)",
+        "    at handleIncomingPacket (/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/node_modules/esbuild/lib/main.js:677:12)",
+        "    at Socket.readFromStdout (/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/node_modules/esbuild/lib/main.js:600:7)",
+        "    at Socket.emit (node:events:517:28)",
+        "    at addChunk (node:internal/streams/readable:368:12)",
+        "    at readableAddChunk (node:internal/streams/readable:341:9)",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1891
+  }
+}

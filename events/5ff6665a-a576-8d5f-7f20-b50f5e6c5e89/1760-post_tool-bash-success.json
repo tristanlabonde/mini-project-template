@@ -1,0 +1,57 @@
+{
+  "seq": 1760,
+  "received_at": "2026-12-14T13:25:17.774348+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "BItGb61Fc",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'EOF'",
+        "import re, glob",
+        "emoji_re = re.compile('[\\U0001F000-\\U0001FAFF\\u2600-\\u27BF\\uFE0F\\u2B50\\u2705\\u274C\\u26A0\\u2139\\u200D]', re.UNICODE)",
+        "for p in glob.glob('src/**/*.jsx', recursive=True) + glob.glob('src/**/*.js', recursive=True):",
+        "    if '.test.' in p: continue",
+        "    for i, line in enumerate(open(p), 1):",
+        "        for m in emoji_re.finditer(line):",
+        "            print(f\"{p}:{i}: {m.group(0)}  | {line.strip()[:80]}\")",
+        "EOF"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'EOF'",
+        "import re, glob",
+        "emoji_re = re.compile('[\\U0001F000-\\U0001FAFF\\u2600-\\u27BF\\uFE0F\\u2B50\\u2705\\u274C\\u26A0\\u2139\\u200D]', re.UNICODE)",
+        "for p in glob.glob('src/**/*.jsx', recursive=True) + glob.glob('src/**/*.js', recursive=True):",
+        "    if '.test.' in p: continue",
+        "    for i, line in enumerate(open(p), 1):",
+        "        for m in emoji_re.finditer(line):",
+        "            print(f\"{p}:{i}: {m.group(0)}  | {line.strip()[:80]}\")",
+        "EOF"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "src/pages/Stats/Stats.jsx:150: 📖  | 📖 Citation :{' '}",
+        "src/pages/Symptoms/Symptoms.jsx:123: 🔍  | <span>🔍</span>",
+        "src/pages/Symptoms/Symptoms.jsx:177: ✏  | ✏️",
+        "src/pages/Symptoms/Symptoms.jsx:177: ️  | ✏️",
+        "src/pages/Settings/Settings.jsx:385: 📥  | 📥 Exporter les données (JSON)",
+        "src/utils/notifications.js:39: 🔔  | const title = 'MyCycle 🔔';",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 846
+  }
+}

@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import Icon from '../../components/Icon/Icon';
 import { useCycle } from '../../context/CycleContext';
 import {
   SYMPTOM_CATEGORIES,
@@ -119,7 +120,7 @@ function Symptoms() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />
-          <span>🔍</span>
+          <span><Icon name="sparkles" size={16} /></span>
         </div>
 
         <button className="add-symptom-button" onClick={openAddModal}>
@@ -173,13 +174,13 @@ function Symptoms() {
                       className="action-button edit"
                       onClick={() => openEditModal(symptom)}
                     >
-                      ✏️
+                      <Icon name="edit" size={16} />
                     </button>
                     <button
                       className="action-button delete"
                       onClick={() => handleDelete(symptom.id)}
                     >
-                      🗑️
+                      <Icon name="trash" size={16} />
                     </button>
                   </div>
                 </div>

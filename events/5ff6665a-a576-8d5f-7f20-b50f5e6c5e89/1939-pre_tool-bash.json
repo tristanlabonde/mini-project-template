@@ -1,0 +1,18 @@
+{
+  "seq": 1939,
+  "received_at": "2026-12-14T14:25:26.380523+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "ytABauzBq",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && setsid nohup node scripts/serve-dist.js 4180 > /tmp/serv.log 2>&1 < /dev/null & sleep 2; curl -s -o /dev/null -w \"up: %{http_code}\\n\" --max-time 3 http://192.168.53.231:4180/"
+    }
+  }
+}

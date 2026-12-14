@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { useCycle } from '../../context/CycleContext';
-import { PHASE_INFO } from '../../constants/cycle.js';
+import Icon from '../../components/Icon/Icon';
+import { PHASE_INFO} from '../../constants/cycle.js';
 import {
   formatDate,
   formatShortDate,
@@ -151,7 +152,7 @@ function Calendar() {
                 >
                   <div className="day-number">{day.getDate()}</div>
                   {isPeriod && <div className="period-indicator"></div>}
-                  {hasSymptoms && <div className="symptom-indicator">💭</div>}
+                  {hasSymptoms && <div className="symptom-indicator"><Icon name="message" size={12} /></div>}
                   {isToday && <div className="today-indicator"></div>}
                 </div>
               );

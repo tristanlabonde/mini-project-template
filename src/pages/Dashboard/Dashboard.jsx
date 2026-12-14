@@ -3,6 +3,7 @@ import { useCycle } from '../../context/CycleContext';
 import { PHASE_INFO, FLOW_LABELS, SYMPTOM_BY_ID, SEVERITY_LABELS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import { getPeriodLength } from '../../utils/cycle.js';
+import Icon from '../../components/Icon/Icon';
 import CyclePhase from '../../components/CyclePhase/CyclePhase';
 import Predictions from '../../components/Predictions/Predictions';
 import PeriodTracker from '../../components/PeriodTracker/PeriodTracker';
@@ -67,15 +68,15 @@ function Dashboard() {
         <h2>Actions rapides</h2>
         <div className="action-buttons">
           <button className="action-button" onClick={handleQuickPeriodStart}>
-            <span className="action-icon">🩸</span>
+            <span className="action-icon"><Icon name="droplet" size={22} /></span>
             <span>Mes règles commencent aujourd'hui</span>
           </button>
           <button className="action-button" onClick={() => setShowPeriodModal(true)}>
-            <span className="action-icon">📅</span>
+            <span className="action-icon"><Icon name="calendar" size={22} /></span>
             <span>Enregistrer une période</span>
           </button>
           <button className="action-button" onClick={() => setShowSymptomModal(true)}>
-            <span className="action-icon">💭</span>
+            <span className="action-icon"><Icon name="message" size={22} /></span>
             <span>Ajouter un symptôme</span>
           </button>
         </div>

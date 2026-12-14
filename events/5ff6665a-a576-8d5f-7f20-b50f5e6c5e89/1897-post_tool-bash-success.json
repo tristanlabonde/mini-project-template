@@ -1,0 +1,53 @@
+{
+  "seq": 1897,
+  "received_at": "2026-12-14T14:06:27.963682+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "LZmM3oEuS",
+    "tool_input": {
+      "timeout": 60,
+      "command": [
+        "cat > /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/dist/t3.html <<'EOF'",
+        "<html><body><h1>test notif</h1><script>",
+        "if ('Notification' in window) { Notification.requestPermission().then(p => { document.title = 'perm:' + p; }); }",
+        "</script></body></html>",
+        "EOF",
+        "cd /tmp && rm -rf /tmp/ffpF && mkdir -p /tmp/ffpF && time timeout 40 firefox --headless --profile /tmp/ffpF --screenshot /tmp/test16.png --window-size=390,844 http://192.168.53.231:4174/t3.html 2>&1 | tail -1; ls -la /tmp/test16.png 2>/dev/null || echo \"PAS DE PNG notif\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cat > /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/dist/t3.html <<'EOF'",
+        "<html><body><h1>test notif</h1><script>",
+        "if ('Notification' in window) { Notification.requestPermission().then(p => { document.title = 'perm:' + p; }); }",
+        "</script></body></html>",
+        "EOF",
+        "cd /tmp && rm -rf /tmp/ffpF && mkdir -p /tmp/ffpF && time timeout 40 firefox --headless --profile /tmp/ffpF --screenshot /tmp/test16.png --window-size=390,844 http://192.168.53.231:4174/t3.html 2>&1 | tail -1; ls -la /tmp/test16.png 2>/dev/null || echo \"PAS DE PNG notif\""
+      ],
+      "returncode": 0,
+      "stderr": [
+        "",
+        "real\t0m40,051s",
+        "user\t0m3,525s",
+        "sys\t0m1,000s",
+        ""
+      ],
+      "stdout": [
+        "*** You are running in headless mode.",
+        "PAS DE PNG notif",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 41409
+  }
+}

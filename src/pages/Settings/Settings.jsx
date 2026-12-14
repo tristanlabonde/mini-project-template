@@ -3,6 +3,7 @@ import { useCycle } from '../../context/CycleContext';
 import { useTheme } from '../../context/ThemeContext';
 import { DEFAULT_SETTINGS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
+import Icon from '../../components/Icon/Icon';
 import { periodsToCsv, symptomsToCsv, downloadCsv } from '../../utils/csv.js';
 import {
   requestNotificationPermission,
@@ -13,12 +14,12 @@ import {
 import './Settings.css';
 
 const SECTIONS = [
-  { id: 'profile', label: '👤 Profil' },
-  { id: 'cycle', label: '📅 Cycle' },
-  { id: 'notifications', label: '🔔 Notifications' },
-  { id: 'appearance', label: '🎨 Apparence' },
-  { id: 'data', label: '💾 Données' },
-  { id: 'about', label: 'ℹ️ À propos' },
+  { id: 'profile', label: 'Profil', icon: 'home' },
+  { id: 'cycle', label: 'Cycle', icon: 'calendar' },
+  { id: 'notifications', label: 'Notifications', icon: 'bell' },
+  { id: 'appearance', label: 'Apparence', icon: 'sparkles' },
+  { id: 'data', label: 'Données', icon: 'download' },
+  { id: 'about', label: 'À propos', icon: 'info' },
 ];
 
 function Settings() {
@@ -130,6 +131,7 @@ function Settings() {
                 className={activeSection === section.id ? 'active' : ''}
                 onClick={() => setActiveSection(section.id)}
               >
+                <Icon name={section.icon} size={16} className="inline-icon" />
                 {section.label}
               </button>
             ))}
@@ -142,7 +144,7 @@ function Settings() {
               <h2>Profil</h2>
               <div className="profile-card">
                 <div className="profile-avatar">
-                  <span>👩</span>
+                  <Icon name="heart" size={30} />
                 </div>
                 <div className="profile-info">
                   <h3>Utilisateur MyCycle</h3>
@@ -305,7 +307,7 @@ function Settings() {
 
                     <div className="form-group">
                       <button className="data-action-button" onClick={testNotification}>
-                        🔔 Tester la notification
+                        <Icon name="bell" size={16} className="inline-icon" /> Tester la notification
                       </button>
                     </div>
 
@@ -380,7 +382,7 @@ function Settings() {
 
               <div className="data-actions">
                 <button className="data-action-button" onClick={exportData}>
-                  📥 Exporter les données (JSON)
+                  <Icon name="download" size={16} className="inline-icon" /> Exporter les données (JSON)
                 </button>
                 <button
                   className="data-action-button"
@@ -395,10 +397,10 @@ function Settings() {
                     );
                   }}
                 >
-                  📊 Exporter en CSV (périodes + symptômes)
+                  <Icon name="bar-chart" size={16} className="inline-icon" /> Exporter en CSV (périodes + symptômes)
                 </button>
                 <label className="data-action-button import">
-                  📤 Importer les données
+                  <Icon name="download" size={16} className="inline-icon" /> Importer les données
                   <input
                     type="file"
                     accept=".json"
@@ -407,13 +409,13 @@ function Settings() {
                   />
                 </label>
                 <button className="data-action-button reset" onClick={handleResetData}>
-                  🗑️ Réinitialiser les données
+                  <Icon name="trash" size={16} className="inline-icon" /> Réinitialiser les données
                 </button>
               </div>
 
               <div className="data-warning">
                 <p>
-                  ⚠️ Attention : La réinitialisation des données supprimera toutes vos
+                  <Icon name="alert-triangle" size={15} className="inline-icon" /> Attention : La réinitialisation des données supprimera toutes vos
                   périodes et symptômes enregistrés de manière permanente.
                 </p>
               </div>
@@ -424,7 +426,7 @@ function Settings() {
             <div className="settings-section">
               <h2>À propos de MyCycle</h2>
               <div className="about-content">
-                <div className="app-icon">🌸</div>
+                <div className="app-icon"><Icon name="flower" size={40} /></div>
                 <h3>MyCycle</h3>
                 <p>Version 1.0.0</p>
                 <p>
@@ -445,7 +447,7 @@ function Settings() {
                 </div>
 
                 <div className="credits">
-                  <p>Développé avec ❤️ pour vous aider à prendre soin de votre santé</p>
+                  <p>Développé avec <Icon name="heart" size={13} className="inline-icon" /> pour vous aider à prendre soin de votre santé</p>
                 </div>
               </div>
             </div>

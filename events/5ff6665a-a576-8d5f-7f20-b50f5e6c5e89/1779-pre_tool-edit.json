@@ -1,0 +1,54 @@
+{
+  "seq": 1779,
+  "received_at": "2026-12-14T13:37:50.536715+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "w0dAjYXDk",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/.vibe/hooks/ui_shot_hook.py",
+      "old_string": [
+        "def take_shot(url_path: str, dest: Path) -> bool:",
+        "    profile = tempfile.mkdtemp(prefix=\"devlog-ui-\")",
+        "    try:",
+        "        subprocess.run(",
+        "            [\"firefox\", \"--headless\", \"--profile\", profile, \"--screenshot\", str(dest),",
+        "             \"--window-size=390,844\", DEV_URL + url_path],",
+        "            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=45,",
+        "        )",
+        "        return dest.exists() and dest.stat().st_size > 1000",
+        "    except Exception as exc:",
+        "        print(f\"ui_shot_hook shot: {exc}\", file=sys.stderr)",
+        "        return False",
+        "    finally:",
+        "        shutil.rmtree(profile, ignore_errors=True)"
+      ],
+      "new_string": [
+        "def take_shot(url_path: str, dest: Path) -> bool:",
+        "    profile = tempfile.mkdtemp(prefix=\"devlog-ui-\")",
+        "    try:",
+        "        # \"timeout 45\" borne dure externe : firefox est tué quoi qu'il arrive",
+        "        subprocess.run(",
+        "            [\"timeout\", \"45\", \"firefox\", \"--headless\", \"--profile\", profile, \"--screenshot\", str(dest),",
+        "             \"--window-size=390,844\", DEV_URL + url_path],",
+        "            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=55,",
+        "        )",
+        "        return dest.exists() and dest.stat().st_size > 1000",
+        "    except Exception as exc:",
+        "        print(f\"ui_shot_hook shot: {exc}\", file=sys.stderr)",
+        "        return False",
+        "    finally:",
+        "        shutil.rmtree(profile, ignore_errors=True)",
+        "        try:",
+        "            subprocess.run([\"pkill\", \"-x\", \"firefox\"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)",
+        "        except Exception:",
+        "            pass"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "seq": 1800,
+  "received_at": "2026-12-14T13:39:53.839302+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "s0qqeWIF5",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'EOF'",
+        "p = 'scripts/devlog.js'",
+        "s = open(p).read()",
+        "a = \"execFileSync('pkill', ['-x', 'firefox'], { stdio: 'ignore' })\"",
+        "b = \"execFileSync('pkill', ['-f', '/usr/lib/firefox/firefox'], { stdio: 'ignore' })\"",
+        "n = s.count(a)",
+        "assert n == 2, n",
+        "s = s.replace(a, b)",
+        "open(p, 'w').write(s)",
+        "print(\"devlog.js OK,\", n, \"pkill remplacés\")",
+        "",
+        "p = '.vibe/hooks/ui_shot_hook.py'",
+        "s = open(p).read()",
+        "a = 'subprocess.run([\"pkill\", \"-x\", \"firefox\"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)'",
+        "b = 'subprocess.run([\"pkill\", \"-f\", \"/usr/lib/firefox/firefox\"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)'",
+        "assert a in s",
+        "s = s.replace(a, b)",
+        "open(p, 'w').write(s)",
+        "print(\"ui_shot_hook.py OK\")",
+        "EOF",
+        "node --check scripts/devlog.js && echo \"devlog syntaxe OK\"; /usr/bin/python3 -m py_compile .vibe/hooks/ui_shot_hook.py && echo \"hook compile OK\""
+      ]
+    }
+  }
+}

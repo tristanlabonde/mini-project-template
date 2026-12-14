@@ -1,0 +1,29 @@
+{
+  "seq": 1573,
+  "received_at": "2026-12-07T16:21:24.376034+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-f0d68664956df1e6d33121b4b3878a7d",
+    "response_text": [
+      "Corrigé et pushé (`77ef80c`) ✅ — le site annexe est maintenant à jour :",
+      "",
+      "**3 bugs trouvés et corrigés dans `site/generate.js` :**",
+      "",
+      "| Symptôme | Cause | Fix |",
+      "|---|---|---|",
+      "| `commandes CLI: 7` | la classe `[<` n’était pas fermée → `[<` = littéral, donc `list <type>`, `export [file]`, `import <file>` ne matchaient pas | regex corrigé `[<\\[]…[>\\]]` → **10/10 commandes** |",
+      "| `tests: null/null` | le parse cherchait `ℹ pass` (reporter spec de Node 20+), on est en Node 18 → format TAP `# pass` | parse TAP en priorité, `ℹ` en fallback → **95/95** |",
+      "| options globales tronquées (`--help,`) | `\\S+` mangeait la virgule de `--help, -h` | regex non-greedy → **`--file <path>`, `--help, -h`, `--json, -j`, etc. complets** |",
+      "",
+      "Le planning 32/52 était lui correct (52 lignes de backlog, 32 faites).",
+      "",
+      "**Site régénéré** (`site/index.html`, commité) : 95/95 tests · 32/52 planning · 10 commandes CLI · 79 commits · branche courante, vérifié par screenshot (`devlog/screenshots/2026-12-07T16-18-34-site-annexe-v2.png`). Relance `npm run site` après chaque changement pour le rafraîchir."
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "seq": 1592,
+  "received_at": "2026-12-14T13:15:51.284954+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:311:XZnSz6ZTK:0:tool:1",
+    "tool_input": {
+      "limit": 6,
+      "query": "best warm color palette cozy wellness app design 2025 peach terracotta cocoa hex codes"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "6EEkC8aA": {
+        "can_open": true,
+        "date": null,
+        "description": "The Warm Peach color palette: <strong>#f9d5a8, #f9c9a3, #f7b89c, #f39f83, #eb7a5a, #d96d5a, #c75a46, #a34c34, #7a3c28</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/6OVnJXi75vLQse8oKF-0pekK2-p5nSewDRzhz02HXyo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmNhYTkzYjQ1/NjIxNGIwODg2ODUy/YjExYjQ2MTE3MThh/ZmQ0MmEzMjA5ZmIw/OGYwZGY4NTc1NjMx/ZjAwMjI5Ny9jb2xv/cmRyb3AuaW8v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://colordrop.io/api/image/55288"
+        },
+        "rank": 4,
+        "snippets": [
+          "Explore this warm, earthy color palette featuring soft peach tones and rich terracotta hues, perfect for creating inviting and cozy designs. ... Warm Peach color palette created on Sep 26, 2025, 8:22:20 AM."
+        ],
+        "source": "brave",
+        "title": "Warm Peach Color Palette - Hex Codes & PNG Download",
+        "url": "https://colordrop.io/palette/55288"
+      },
+      "8frUtTz6": {
+        "can_open": true,
+        "date": null,
+        "description": "The Warm Terracotta color palette: <strong>#e6b2a0, #d49b79, #c3825a, #a96243, #8e4a35</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/6OVnJXi75vLQse8oKF-0pekK2-p5nSewDRzhz02HXyo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmNhYTkzYjQ1/NjIxNGIwODg2ODUy/YjExYjQ2MTE3MThh/ZmQ0MmEzMjA5ZmIw/OGYwZGY4NTc1NjMx/ZjAwMjI5Ny9jb2xv/cmRyb3AuaW8v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://colordrop.io/api/image/38297"
+        },
+        "rank": 5,
+        "snippets": [
+          "Explore a warm and inviting color palette featuring soft peach, sandy beige, rich terracotta, deep rust, and earthy brown tones, perfect for creating a cozy and stylish ambiance in any design project. ... Warm Terracotta color palette created on Jun 27, 2025, 7:14:03 AM."
+        ],
+        "source": "brave",
+        "title": "Warm Terracotta Color Palette - Hex Codes & PNG Download",
+        "url": "https://colordrop.io/palette/38297"
+      },
+      "IrzFbinj": {
+        "can_open": true,
+        "date": null,
+        "description": "The Warm Terracotta color palette: <strong>#f6e7d7, #f2c6a0, #e9a88d, #d67c66, #b05647, #8e3a30, #6a2b25, #4a1e1c</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/6OVnJXi75vLQse8oKF-0pekK2-p5nSewDRzhz02HXyo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmNhYTkzYjQ1/NjIxNGIwODg2ODUy/YjExYjQ2MTE3MThh/ZmQ0MmEzMjA5ZmIw/OGYwZGY4NTc1NjMx/ZjAwMjI5Ny9jb2xv/cmRyb3AuaW8v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://colordrop.io/api/image/39037"
+        },
+        "rank": 2,
+        "snippets": [
+          "Explore a warm and inviting color palette featuring soft cream, peach, and rich earthy tones, perfect for creating cozy and elegant designs. ... Warm Terracotta color palette created on Jul 1, 2025, 8:39:43 AM."
+        ],
+        "source": "brave",
+        "title": "Warm Terracotta Color Palette - Hex Codes & PNG Download",
+        "url": "https://colordrop.io/palette/39037"
+      },
+      "SvVci2kO": {
+        "can_open": true,
+        "date": null,
+        "description": "<strong>Cozy palettes</strong> usually rely on <strong>warm</strong> neutrals (cream, beige, taupe) plus muted accents (terracotta, honey, dusty rose, moss).",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/adMdRw6rtiMYj-6ntsLMpc7LznsMd2TE0Z7JJPJdcvA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzZmYTZjZTc3/ZDBjMmM1YTgzNTc3/MGQ2ZWU3NTJhNzY3/ODc1ZTE1MGViNGFl/NzAyY2M5NmJmZDc4/ZDdkYzg1YS93d3cu/bWVkaWEuaW8v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [
+          "Absolutely. Keep saturation low, use clean typography, add plenty of whitespace, and rely on one confident accent (like amber or terracotta). Modern cozy looks more minimal than rustic. Try maple, rust, pumpkin, honey gold, and cocoa brown paired with cream.",
+          "Cozy palettes usually rely on warm neutrals (cream, beige, taupe) plus muted accents (terracotta, honey, dusty rose, moss). They avoid harsh contrast and overly saturated colors, creating a soft, settled look. Yes—cozy palettes are great for wellness, lifestyle, food, and editorial UI.",
+          "Cozy palettes pair best with warm neutrals first: cream, oatmeal, sand, taupe, and cocoa brown. These shades create a soft base that makes any accent color feel more “settled” and less sharp. For accents, muted versions of seasonal hues work especially well—burnt orange, dusty rose, moss green, or honey gold.",
+          "Earthy and artisanal like freshly fired clay, this palette feels handmade and honest. Use the soft peach-cream for backgrounds and packaging wraps, then bring in terracotta for logos and stamps. It pairs naturally with uncoated paper, pottery photography, and simple monoline marks."
+        ],
+        "source": "brave",
+        "title": "Cozy Color Palette Combinations (Hex Codes + AI Design)",
+        "url": "https://www.media.io/color-palette/cozy-color-palette.html"
+      },
+      "jlGMYiWi": {
+        "can_open": true,
+        "date": null,
+        "description": "The Warm Terracotta color palette: <strong>#f4e0d2, #e2b5a1, #d49a8c, #c78e7e, #b57c6e, #a56a5e, #9b5850, #8a4644</strong>.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/6OVnJXi75vLQse8oKF-0pekK2-p5nSewDRzhz02HXyo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmNhYTkzYjQ1/NjIxNGIwODg2ODUy/YjExYjQ2MTE3MThh/ZmQ0MmEzMjA5ZmIw/OGYwZGY4NTc1NjMx/ZjAwMjI5Ny9jb2xv/cmRyb3AuaW8v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://colordrop.io/api/image/10787"
+        },
+        "rank": 3,
+        "snippets": [
+          "Explore this warm, earthy color palette featuring soft peach tones and deep terracotta hues, perfect for creating a cozy and inviting atmosphere in your design projects. ... Warm Terracotta color palette created on Mar 4, 2025, 5:01:01 AM."
+        ],
+        "source": "brave",
+        "title": "Warm Terracotta Color Palette - Hex Codes & PNG Download",
+        "url": "https://colordrop.io/palette/10787"
+      },
+      "kqBi5MB5": {
+        "can_open": true,
+        "date": null,
+        "description": "Spiced Cocoa: HEX: <strong>#5A2A27 #8C3B2A #B85C38 #E0A458 #F5E6D3</strong> · Mood: deep and indulgent · Best for: chocolate bar wrapper design",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/adMdRw6rtiMYj-6ntsLMpc7LznsMd2TE0Z7JJPJdcvA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzZmYTZjZTc3/ZDBjMmM1YTgzNTc3/MGQ2ZWU3NTJhNzY3/ODc1ZTE1MGViNGFl/NzAyY2M5NmJmZDc4/ZDdkYzg1YS93d3cu/bWVkaWEuaW8v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [
+          "Earthy and handcrafted, these warm tones evoke fired clay, sun-warmed stucco, and a cozy workshop. Lean on terracotta and cocoa brown for logos, then use the sandy beige for stationery backgrounds. The softer peach helps transitions between blocks of color without feeling harsh.",
+          "If you want a tonal look, stay within warm families (peach → terracotta → cocoa) and use one darker shade for text and structure.",
+          "Below are 20 warm color combinations with HEX codes, plus practical tips and AI prompts you can reuse to generate matching visuals fast. ... Warm tones—reds, oranges, ambers, peaches, and terracottas—are closely tied to sunlight, firelight, and natural materials, so they feel instantly human and inviting.",
+          "Prompt: stylized vector canyon landscape website hero banner, layered rock shapes and sun disk, dominant coral and peach with golden yellow highlights, clean modern flat design, subtle grain texture, minimal text placeholder, no photos --ar 21:9 ... Cozy and café-like, these browns and creams echo cinnamon dust, steamed milk, and toasted pastries."
+        ],
+        "source": "brave",
+        "title": "The 20 Best Warm Color Palettes (Hex + AI Design)",
+        "url": "https://www.media.io/color-palette/warm-color-palette.html"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 7792
+  }
+}

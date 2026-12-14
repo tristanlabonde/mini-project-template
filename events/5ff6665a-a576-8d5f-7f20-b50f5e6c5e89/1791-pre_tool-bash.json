@@ -1,0 +1,18 @@
+{
+  "seq": 1791,
+  "received_at": "2026-12-14T13:39:17.573903+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "6MozEl2qt",
+    "tool_input": {
+      "timeout": 60,
+      "command": "ps aux | grep -c \"[f]irefox\"; cd /tmp && timeout 40 firefox --headless --profile /tmp/ff-test-$$ --screenshot /tmp/test.png --window-size=390,844 http://localhost:5173/ 2>&1 | tail -5; echo \"exit=$?\"; ls -la /tmp/test.png 2>/dev/null"
+    }
+  }
+}

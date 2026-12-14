@@ -16,8 +16,13 @@
 }
 
 .phase-icon {
-  font-size: var(--font-size-3xl);
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: var(--border-radius-full);
+  background-color: color-mix(in srgb, currentColor 14%, transparent);
 }
 
 .phase-info h2 {

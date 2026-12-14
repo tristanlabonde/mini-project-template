@@ -1,0 +1,32 @@
+{
+  "seq": 1766,
+  "received_at": "2026-12-14T13:27:47.290581+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "IDRQxk0rE",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && for p in \"dashboard:/\" \"calendar:/calendar\" \"symptoms:/symptoms\" \"settings:/settings\"; do n=${p%%:*}; u=${p#*:}; node scripts/devlog.js shot \"da2-$n\" \"http://localhost:5173$u\" 390 844 2>&1 | tail -1; done; node scripts/devlog.js shot \"da2-stats\" \"http://localhost:5173/stats\" 390 3400 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && for p in \"dashboard:/\" \"calendar:/calendar\" \"symptoms:/symptoms\" \"settings:/settings\"; do n=${p%%:*}; u=${p#*:}; node scripts/devlog.js shot \"da2-$n\" \"http://localhost:5173$u\" 390 844 2>&1 | tail -1; done; node scripts/devlog.js shot \"da2-stats\" \"http://localhost:5173/stats\" 390 3400 2>&1 | tail -1",
+      "returncode": -9,
+      "stderr": [
+        "",
+        "[The command timed out after 120s and was stopped. The output above is what it printed until then. To give it more time, start it with `tools.process.start` and read its output with `tools.process.output`.]"
+      ],
+      "stdout": "",
+      "timed_out": true,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 121028
+  }
+}

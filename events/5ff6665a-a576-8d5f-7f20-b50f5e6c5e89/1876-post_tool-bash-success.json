@@ -1,0 +1,37 @@
+{
+  "seq": 1876,
+  "received_at": "2026-12-14T13:59:51.061229+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "FHZBtEuwb",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | tail -2 && ls dist/fonts/ | head -3 && ls dist/fonts.css"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | tail -2 && ls dist/fonts/ | head -3 && ls dist/fonts.css",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-CQs5RSr5.js   \u001b[39m\u001b[1m\u001b[2m239.47 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip: 75.08 kB\u001b[22m",
+        "\u001b[32m✓ built in 1.33s\u001b[39m",
+        "Fraunces-500.woff2",
+        "Fraunces-600.woff2",
+        "Fraunces-700.woff2",
+        "dist/fonts.css",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 16259
+  }
+}

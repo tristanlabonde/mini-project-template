@@ -1,0 +1,18 @@
+{
+  "seq": 1579,
+  "received_at": "2026-12-14T13:15:28.870444+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "6VvH6rdDF",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && wc -l src/styles/global.css && grep -rn \"icon:\" src/constants/cycle.js | head; echo \"--- emojis dans src:\"; grep -rno \"🩸\\|🌱\\|✨\\|🌙\\|🌧️\\|🏠\\|📅\\|💭\\|📊\\|🌸\\|💕\\|📚\\|ℹ️\\|⚠️\\|✅\\|❌\\|🔔\\|📈\\|⚙️\\|💾\\|🗑️\" src/ --include=\"*.jsx\" --include=\"*.js\" | grep -v test | awk -F: '{print $1}' | sort | uniq -c | sort -rn"
+    }
+  }
+}

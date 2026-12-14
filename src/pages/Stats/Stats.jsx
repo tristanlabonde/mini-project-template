@@ -8,6 +8,7 @@ import {
   MEDICAL_DISCLAIMER,
 } from '../../constants/cycle.js';
 import { getPhaseForCycleDay, getPhaseForDate } from '../../utils/cycle.js';
+import Icon from '../../components/Icon/Icon';
 import './Stats.css';
 
 function Stats() {
@@ -48,7 +49,7 @@ function Stats() {
         <h2>Aperçu du cycle</h2>
         <div className="overview-cards">
           <div className="overview-card">
-            <div className="card-icon cycle-icon">📅</div>
+            <div className="card-icon cycle-icon"><Icon name="calendar" size={22} /></div>
             <div className="card-content">
               <span className="card-label">Durée moyenne du cycle</span>
               <span className="card-value">
@@ -60,7 +61,7 @@ function Stats() {
           </div>
 
           <div className="overview-card">
-            <div className="card-icon period-icon">🩸</div>
+            <div className="card-icon period-icon"><Icon name="droplet" size={22} /></div>
             <div className="card-content">
               <span className="card-label">Durée moyenne des règles</span>
               <span className="card-value">
@@ -74,10 +75,10 @@ function Stats() {
           <div className="overview-card">
             <div className="card-icon regularity-icon">
               {cycleStats.regularity === 'Régulier'
-                ? '✅'
+                ? <Icon name="check-circle" size={22} />
                 : cycleStats.regularity === 'Légèrement irrégulier'
-                ? '⚠️'
-                : '❌'}
+                ? <Icon name="alert-triangle" size={22} />
+                : <Icon name="x-circle" size={22} />}
             </div>
             <div className="card-content">
               <span className="card-label">Régularité</span>
@@ -86,7 +87,7 @@ function Stats() {
           </div>
 
           <div className="overview-card">
-            <div className="card-icon total-icon">📊</div>
+            <div className="card-icon total-icon"><Icon name="bar-chart" size={22} /></div>
             <div className="card-content">
               <span className="card-label">Périodes enregistrées</span>
               <span className="card-value">{cycleData.periods.length}</span>
@@ -131,7 +132,7 @@ function Stats() {
                 style={{ '--phase-color': info.color }}
               >
                 <header>
-                  <span className="phase-education-icon">{info.icon}</span>
+                  <span className="phase-education-icon"><Icon name={info.icon} size={26} strokeWidth={1.8} /></span>
                   <div>
                     <h3>{info.name}</h3>
                     <p className="phase-education-desc">{info.description}</p>
@@ -146,7 +147,7 @@ function Stats() {
                   )}
                 </blockquote>
                 <footer className="phase-education-sources">
-                  📖 Citation :{' '}
+                  <><Icon name="book-open" size={13} className="inline-icon" /> Citation : </>
                   <a
                     href={info.citedSource.url}
                     target="_blank"
@@ -154,7 +155,7 @@ function Stats() {
                   >
                     {info.citedSource.name}
                   </a>
-                  {' '}· ✅ fait vérifié par croisement ({info.verifiedBy.length}{' '}
+                  {' '}· <Icon name="check-circle" size={12} className="inline-icon" /> fait vérifié par croisement ({info.verifiedBy.length}{''}
                   source{info.verifiedBy.length > 1 ? 's' : ''} indépendantes) :{' '}
                   {info.verifiedBy.map((s, i) => (
                     <span key={s.url}>
@@ -171,7 +172,7 @@ function Stats() {
         </div>
 
         <div className="health-sources">
-          <h3>📚 Sources fiables pour aller plus loin</h3>
+          <h3><Icon name="book-open" size={18} className="inline-icon" /> Sources fiables pour aller plus loin</h3>
           <ul>
             {HEALTH_SOURCES.map((source) => (
               <li key={source.url}>
@@ -182,7 +183,7 @@ function Stats() {
               </li>
             ))}
           </ul>
-          <p className="medical-disclaimer">ℹ️ {MEDICAL_DISCLAIMER}</p>
+          <p className="medical-disclaimer"><Icon name="info" size={14} className="inline-icon" /> {MEDICAL_DISCLAIMER}</p>
         </div>
       </section>
 
@@ -269,7 +270,7 @@ function Stats() {
         <div className="insights-list">
           {cycleStats.regularity === 'Régulier' && (
             <div className="insight-card">
-              <span className="insight-icon">✅</span>
+              <span className="insight-icon"><Icon name="check-circle" size={18} /></span>
               <span className="insight-text">
                 Votre cycle est régulier, ce qui est excellent pour la planification
               </span>
@@ -277,7 +278,7 @@ function Stats() {
           )}
           {cycleStats.regularity && cycleStats.regularity !== 'Régulier' && (
             <div className="insight-card">
-              <span className="insight-icon">ℹ️</span>
+              <span className="insight-icon"><Icon name="info" size={18} /></span>
               <span className="insight-text">
                 Votre cycle est irrégulier. Cela peut être normal, mais vous pouvez
                 consulter un professionnel de santé si cela vous préoccupe
@@ -286,7 +287,7 @@ function Stats() {
           )}
           {cycleStats.averageCycleLength && cycleStats.averageCycleLength < 21 && (
             <div className="insight-card">
-              <span className="insight-icon">ℹ️</span>
+              <span className="insight-icon"><Icon name="info" size={18} /></span>
               <span className="insight-text">
                 Votre cycle est court (moins de 21 jours). Cela peut indiquer une
                 ovulation précoce
@@ -295,7 +296,7 @@ function Stats() {
           )}
           {cycleStats.averageCycleLength && cycleStats.averageCycleLength > 35 && (
             <div className="insight-card">
-              <span className="insight-icon">ℹ️</span>
+              <span className="insight-icon"><Icon name="info" size={18} /></span>
               <span className="insight-text">
                 Votre cycle est long (plus de 35 jours). Cela peut être normal, mais
                 vous pouvez en parler à votre médecin
@@ -304,7 +305,7 @@ function Stats() {
           )}
           {symptomStats.total === 0 && (
             <div className="insight-card">
-              <span className="insight-icon">💡</span>
+              <span className="insight-icon"><Icon name="sparkles" size={18} /></span>
               <span className="insight-text">
                 Commencez à enregistrer vos symptômes pour obtenir des insights plus
                 personnalisés
@@ -313,7 +314,7 @@ function Stats() {
           )}
           {symptomStats.total > 0 && (
             <div className="insight-card">
-              <span className="insight-icon">📊</span>
+              <span className="insight-icon"><Icon name="bar-chart" size={18} /></span>
               <span className="insight-text">
                 Vous avez enregistré {symptomStats.total} symptômes, ce qui vous aide à
                 mieux comprendre votre corps

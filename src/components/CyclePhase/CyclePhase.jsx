@@ -1,4 +1,5 @@
 import React from 'react';
+import Icon from '../Icon/Icon';
 import './CyclePhase.css';
 
 /**
@@ -11,7 +12,7 @@ function CyclePhase({ phase }) {
     <section className="cycle-phase" style={{ '--phase-color': phase.color }}>
       <div className="phase-header">
         <span className="phase-icon" style={{ color: phase.color }}>
-          {phase.icon}
+          <Icon name={phase.icon} size={30} strokeWidth={1.8} />
         </span>
         <div className="phase-info">
           <h2>{phase.name}</h2>

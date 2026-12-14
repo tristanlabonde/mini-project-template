@@ -1,0 +1,18 @@
+{
+  "seq": 1845,
+  "received_at": "2026-12-14T13:51:48.903698+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "JYrcwhRYX",
+    "tool_input": {
+      "timeout": 100,
+      "command": "IP=$(hostname -I | awk '{print $1}'); echo \"IP=$IP\"; cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && (nohup npx vite preview --port 4174 --strictPort --host 0.0.0.0 > /tmp/preview2.log 2>&1 &); sleep 3; curl -s -o /dev/null -w \"via IP: %{http_code}\\n\" --max-time 3 \"http://$IP:4174/\"; cd /tmp && rm -rf /tmp/ffp9 && mkdir -p /tmp/ffp9 && time timeout 60 firefox --headless --profile /tmp/ffp9 --screenshot /tmp/test10.png --window-size=390,844 \"http://$IP:4174/t.html\" 2>&1 | tail -1; ls -la /tmp/test10.png 2>/dev/null || echo \"PAS DE PNG via IP\""
+    }
+  }
+}

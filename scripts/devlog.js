@@ -79,22 +79,77 @@ function checkCmd(name, cmdParts) {
   console.log(`${status} check ${label}: exit ${code} en ${secs}s -> ${path.relative(ROOT, file)}`);
 }
 
+// Firefox headless de ce sandbox ne joint pas le loopback : on réécrit
+// localhost/127.0.0.1 en IP du conteneur (le serveur doit écouter sur 0.0.0.0).
+function hostIp() {
+  try {
+    const out = execSync('hostname -I', { encoding: 'utf8' }).trim().split(/\s+/);
+    return out[0] || null;
+  } catch { return null; }
+}
+function resolveShotUrl(url) {
+  const ip = hostIp();
+  if (!ip) return url;
+  return url.replace(/^(https?:\/\/)(localhost|127\.0\.0\.1)/i, `$1${ip}`);
+}
+
 function shotCmd(name, url, width = '390', height = '844') {
+  url = resolveShotUrl(url);
   const label = slug(name);
   const file = path.join(SHOTS, `${ts()}-${label}.png`);
+  const lock = path.join(DEVLOG, '.shot-lock');
+
+  // --- Lock anti-concurrence, stale-proof : un lock est valide seulement si
+  // son PID est vivant ET jeune (< 150s), sinon on le vole (crash précédent) ---
+  if (fs.existsSync(lock)) {
+    try {
+      const content = fs.readFileSync(lock, 'utf8').trim();
+      const m = content.match(/^(\d+):(\d+)$/);
+      const stale = !m || Date.now() - Number(m[2]) > 150000 || !fs.existsSync(`/proc/${m[1]}`);
+      if (!stale) {
+        console.log(`🔒 shot ${label} ignoré : un autre shot est en cours (pid ${m[1]})`);
+        return;
+      }
+    } catch { /* lock illisible -> on le remplace */ }
+  }
+  fs.writeFileSync(lock, `${process.pid}:${Date.now()}`);
+
+  // --- Timeout adaptatif : pages hautes = rendu plus lent ---
+  const h = parseInt(height, 10) || 844;
+  const secs = h <= 900 ? 60 : 100;
+
+  // --- Kill des firefox headless orphelins (pkill -x = match exact, ne tue pas ce script) ---
+  try { execFileSync('pkill', ['-f', '/usr/lib/firefox/firefox'], { stdio: 'ignore' }); } catch { /* aucun firefox */ }
+
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'devlog-ff-'));
+  let ok = false;
+  let errMsg = '';
   try {
     execFileSync(
-      'firefox',
-      ['--headless', `--profile`, profile, '--screenshot', file, `--window-size=${width},${height}`, url],
-      { stdio: ['ignore', 'ignore', 'pipe'], timeout: 150000 }
+      'timeout', // borne dure externe : -k force le KILL après le TERM
+      ['-k', '5', `${secs}`, 'firefox', '--headless', `--profile`, profile, '--screenshot', file, `--window-size=${width},${height}`, url],
+      { stdio: ['ignore', 'ignore', 'pipe'], timeout: (secs + 15) * 1000 }
     );
+    ok = fs.existsSync(file) && fs.statSync(file).size > 1000;
+    if (!ok) errMsg = 'fichier absent ou vide';
+  } catch (err) {
+    errMsg = (err.killed || err.signal) ? `timeout ${secs}s dépassé` : String(err.message || err).slice(0, 200);
   } finally {
     fs.rmSync(profile, { recursive: true, force: true });
+    try { fs.rmSync(lock, { force: true }); } catch { /* lock déjà parti */ }
+    try { execFileSync('pkill', ['-f', '/usr/lib/firefox/firefox'], { stdio: 'ignore' }); } catch { /* ok */ }
   }
-  const line = `- [${ts()}] \`${gitInfo()}\` 📸 **screenshot \`${label}\`** (${width}×${height}, ${url}) — [voir](screenshots/${path.basename(file)})`;
-  appendLog(line);
-  console.log(`📸 screenshot ${label} -> ${path.relative(ROOT, file)}`);
+
+  if (ok) {
+    const line = `- [${ts()}] \`${gitInfo()}\` 📸 **screenshot \`${label}\`** (${width}×${height}, ${url}) — [voir](screenshots/${path.basename(file)})`;
+    appendLog(line);
+    console.log(`📸 screenshot ${label} -> ${path.relative(ROOT, file)}`);
+  } else {
+    try { fs.rmSync(file, { force: true }); } catch { /* rien à supprimer */ }
+    const line = `- [${ts()}] \`${gitInfo()}\` ❌ **screenshot \`${label}\` échoué** (${errMsg}) — ${url}`;
+    appendLog(line);
+    console.log(`❌ screenshot ${label} échoué: ${errMsg}`);
+  }
 }
 
 function listDir(dir) {

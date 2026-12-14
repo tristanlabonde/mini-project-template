@@ -1,0 +1,35 @@
+{
+  "seq": 1885,
+  "received_at": "2026-12-14T14:03:04.520992+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "f6MJ2qMeL",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -i \"stylesheet\\|fonts\" dist/index.html; echo \"--- preview serve:\"; curl -s http://192.168.53.231:4174/ | head -20"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -i \"stylesheet\\|fonts\" dist/index.html; echo \"--- preview serve:\"; curl -s http://192.168.53.231:4174/ | head -20",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "    <!-- Polices self-hostées (public/fonts + fonts.css) : aucun appel réseau externe,",
+        "    <link rel=\"stylesheet\" href=\"/fonts.css\" />",
+        "    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-I2lTuLze.css\">",
+        "--- preview serve:",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1483
+  }
+}

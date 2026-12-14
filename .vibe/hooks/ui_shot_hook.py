@@ -33,6 +33,25 @@ SHOTS = DEVLOG / "screenshots"
 LOG = DEVLOG / "LOG.md"
 STATE = DEVLOG / ".shot-state.json"
 DEV_URL = os.environ.get("DEVLOG_DEV_URL", "http://localhost:5173")
+
+def _host_ip():
+    try:
+        out = subprocess.run(["hostname", "-I"], capture_output=True, text=True).stdout.split()
+        return out[0] if out else None
+    except Exception:
+        return None
+
+
+def resolve_dev_url(url):
+    """Firefox headless de ce sandbox ne joint pas le loopback :
+    localhost/127.0.0.1 sont réécrits en IP du conteneur."""
+    ip = _host_ip()
+    if not ip:
+        return url
+    return re.sub(r"^(https?://)(localhost|127\.0\.0\.1)", lambda m: m.group(1) + ip, url, flags=re.IGNORECASE)
+
+
+DEV_URL = resolve_dev_url(DEV_URL)
 THROTTLE_S = 30
 
 PAGES = {
@@ -128,10 +147,11 @@ def save_state(state: dict) -> None:
 def take_shot(url_path: str, dest: Path) -> bool:
     profile = tempfile.mkdtemp(prefix="devlog-ui-")
     try:
+        # "timeout 45" borne dure externe : firefox est tué quoi qu'il arrive
         subprocess.run(
-            ["firefox", "--headless", "--profile", profile, "--screenshot", str(dest),
+            ["timeout", "45", "firefox", "--headless", "--profile", profile, "--screenshot", str(dest),
              "--window-size=390,844", DEV_URL + url_path],
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=45,
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=55,
         )
         return dest.exists() and dest.stat().st_size > 1000
     except Exception as exc:
@@ -139,6 +159,10 @@ def take_shot(url_path: str, dest: Path) -> bool:
         return False
     finally:
         shutil.rmtree(profile, ignore_errors=True)
+        try:
+            subprocess.run(["pkill", "-f", "/usr/lib/firefox/firefox"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        except Exception:
+            pass
 
 
 def main() -> int:

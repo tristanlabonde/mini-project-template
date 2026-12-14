@@ -1,6 +1,7 @@
 import React from 'react';
 import { formatDate, formatShortDate, startOfDay, daysBetween } from '../../utils/dates.js';
 import { PREDICTION_NOTE } from '../../constants/cycle.js';
+import Icon from '../Icon/Icon';
 import './Predictions.css';
 
 function Predictions({ predictions }) {
@@ -30,7 +31,7 @@ function Predictions({ predictions }) {
       <h2>Prédictions</h2>
       <div className="prediction-cards">
         <div className={cardClass(nextPeriod)}>
-          <div className="prediction-icon">📅</div>
+          <div className="prediction-icon"><Icon name="calendar" size={26} /></div>
           <div className="prediction-info">
             <h3>Prochaines règles</h3>
             <p>
@@ -45,7 +46,7 @@ function Predictions({ predictions }) {
         </div>
 
         <div className={cardClass(ovulation)}>
-          <div className="prediction-icon">🌸</div>
+          <div className="prediction-icon"><Icon name="flower" size={26} /></div>
           <div className="prediction-info">
             <h3>Ovulation</h3>
             <p>
@@ -61,7 +62,7 @@ function Predictions({ predictions }) {
 
         {fertileWindow && (
           <div className="prediction-card fertile-window">
-            <div className="prediction-icon">💕</div>
+            <div className="prediction-icon"><Icon name="heart" size={26} /></div>
             <div className="prediction-info">
               <h3>Fenêtre fertile</h3>
               <p>Du {formatShortDate(fertileWindow.start)}</p>
@@ -71,7 +72,7 @@ function Predictions({ predictions }) {
         )}
       </div>
       <p className="predictions-note">
-        ℹ️ {PREDICTION_NOTE.text}{' '}
+        <Icon name="info" size={14} className="inline-icon" /> {PREDICTION_NOTE.text}{' '}
         <a
           href={PREDICTION_NOTE.source.url}
           target="_blank"

@@ -36,7 +36,7 @@ export async function getPermissionLabel() {
 
 /** Envoie une notification de test immédiate (web ou natif). */
 export async function sendTestNotification() {
-  const title = 'MyCycle 🔔';
+  const title = 'MyCycle';
   const body = 'Ceci est une notification de test — tout fonctionne !';
   if (isNativePlatform()) {
     await LocalNotifications.schedule({
@@ -120,14 +120,14 @@ export async function scheduleCycleReminders(predictions, details) {
   if (details?.periodReminder && predictions.nextPeriod) {
     const veille = new Date(predictions.nextPeriod.getTime() - oneDay);
     await scheduleReminder({
-      title: 'MyCycle 🩸',
+      title: 'MyCycle — règles prévues',
       body: 'Vos règles sont prévues demain selon vos prédictions.',
       when: atDateHour(veille, hour),
     });
   }
   if (details?.ovulationReminder && predictions.ovulation) {
     await scheduleReminder({
-      title: 'MyCycle 🌸',
+      title: 'MyCycle — ovulation prévue',
       body: "Aujourd'hui c'est l'ovulation prévue — période fertile !",
       when: atDateHour(predictions.ovulation, hour),
     });

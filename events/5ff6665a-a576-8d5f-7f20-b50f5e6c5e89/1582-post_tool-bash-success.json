@@ -1,0 +1,47 @@
+{
+  "seq": 1582,
+  "received_at": "2026-12-14T13:15:37.175950+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "6VvH6rdDF",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && wc -l src/styles/global.css && grep -rn \"icon:\" src/constants/cycle.js | head; echo \"--- emojis dans src:\"; grep -rno \"🩸\\|🌱\\|✨\\|🌙\\|🌧️\\|🏠\\|📅\\|💭\\|📊\\|🌸\\|💕\\|📚\\|ℹ️\\|⚠️\\|✅\\|❌\\|🔔\\|📈\\|⚙️\\|💾\\|🗑️\" src/ --include=\"*.jsx\" --include=\"*.js\" | grep -v test | awk -F: '{print $1}' | sort | uniq -c | sort -rn"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && wc -l src/styles/global.css && grep -rn \"icon:\" src/constants/cycle.js | head; echo \"--- emojis dans src:\"; grep -rno \"🩸\\|🌱\\|✨\\|🌙\\|🌧️\\|🏠\\|📅\\|💭\\|📊\\|🌸\\|💕\\|📚\\|ℹ️\\|⚠️\\|✅\\|❌\\|🔔\\|📈\\|⚙️\\|💾\\|🗑️\" src/ --include=\"*.jsx\" --include=\"*.js\" | grep -v test | awk -F: '{print $1}' | sort | uniq -c | sort -rn",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "697 src/styles/global.css",
+        "100:    icon: '🩸',",
+        "115:    icon: '🌱',",
+        "131:    icon: '✨',",
+        "144:    icon: '🌙',",
+        "159:    icon: '🌧️',",
+        "--- emojis dans src:",
+        "     14 src/pages/Stats/Stats.jsx",
+        "      9 src/pages/Settings/Settings.jsx",
+        "      5 src/constants/cycle.js",
+        "      4 src/components/Predictions/Predictions.jsx",
+        "      3 src/utils/notifications.js",
+        "      3 src/pages/Dashboard/Dashboard.jsx",
+        "      1 src/pages/Symptoms/Symptoms.jsx",
+        "      1 src/pages/Calendar/Calendar.jsx",
+        "      1 src/components/PeriodTracker/PeriodTracker.jsx",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 8201
+  }
+}

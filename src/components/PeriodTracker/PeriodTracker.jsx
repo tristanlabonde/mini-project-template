@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import Icon from '../Icon/Icon';
 import { FLOW_LEVELS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
 import './PeriodTracker.css';
@@ -144,7 +145,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
 
           {hasOverlap() && (
             <div className="warning-message">
-              ⚠️ Attention : cette période chevauche une période existante
+              <Icon name="alert-triangle" size={14} className="inline-icon" /> Attention : cette période chevauche une période existante
             </div>
           )}
 

@@ -7,25 +7,32 @@
    CSS Variables (Design Tokens)
    ============================================================ */
 :root {
-  /* Colors - Light Theme (default) */
-  --primary-color: #ff6b9d;
-  --primary-dark: #e85a8a;
-  --primary-light: #ff8fab;
-  --secondary-color: #9b59b6;
-  --accent-color: #3498db;
-  --background-color: #f8f9fa;
-  --surface-color: #ffffff;
-  --surface-elevated: #ffffff;
-  --text-primary: #2c3e50;
-  --text-secondary: #7f8c8d;
-  --text-tertiary: #bdc3c7;
-  --text-light: #ecf0f1;
-  --border-color: #e0e0e0;
-  --border-light: #f0f0f0;
-  --success-color: #2ecc71;
-  --warning-color: #f39c12;
-  --error-color: #e74c3c;
-  
+  /* ============================================================
+     Palette « Warm Safe Place » — dérivée de palettes chaudes
+     publiées et vérifiées :
+     - colordrop.io/palette/55288 « Warm Peach » (#F9D5A8…#7A3C28)
+     - colordrop.io/palette/38297 « Warm Terracotta » (#E6B2A0…#8E4A35)
+     - thebrandalchemists.com « soulful/boho palettes 2025 »
+       (#FDF1DB crème, #F2D2C2 blush, #722A07 cacao)
+     ============================================================ */
+  --primary-color: #eb7a5a;        /* pêche terracotta */
+  --primary-dark: #c75a46;         /* terracotta profond */
+  --primary-light: #f7b89c;        /* pêche clair */
+  --secondary-color: #a96243;      /* caramel */
+  --accent-color: #7f9a83;         /* sauge apaisante */
+  --background-color: #fbf1e6;     /* crème pêche */
+  --surface-color: #fffbf6;        /* blanc chaud */
+  --surface-elevated: #fffbf6;
+  --text-primary: #5c3a2a;         /* cacao */
+  --text-secondary: #977463;       /* taupe cacao */
+  --text-tertiary: #c9ae9c;
+  --text-light: #f7ead9;
+  --border-color: #f0dfce;         /* sable rosé */
+  --border-light: #f7ead9;
+  --success-color: #7f9a83;        /* sauge */
+  --warning-color: #d9a05b;        /* miel */
+  --error-color: #c75a46;          /* terracotta profond */
+
   /* Spacing */
   --spacing-xs: 4px;
   --spacing-sm: 8px;
@@ -34,24 +41,25 @@
   --spacing-xl: 20px;
   --spacing-2xl: 24px;
   --spacing-3xl: 32px;
-  
-  /* Border Radius */
-  --border-radius-sm: 6px;
-  --border-radius: 8px;
-  --border-radius-md: 12px;
-  --border-radius-lg: 16px;
-  --border-radius-xl: 24px;
+
+  /* Border Radius — généreusement arrondi, effet « doux » */
+  --border-radius-sm: 8px;
+  --border-radius: 12px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 22px;
+  --border-radius-xl: 30px;
   --border-radius-full: 50%;
-  
-  /* Shadows */
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
-  --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  --shadow-md: 0 4px 15px rgba(0, 0, 0, 0.1);
-  --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);
-  --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.2);
-  
-  /* Typography */
-  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+  /* Shadows — chaudes (brun cacao au lieu de noir) */
+  --shadow-sm: 0 1px 3px rgba(122, 60, 40, 0.08);
+  --shadow: 0 2px 12px rgba(122, 60, 40, 0.1);
+  --shadow-md: 0 6px 18px rgba(122, 60, 40, 0.12);
+  --shadow-lg: 0 10px 30px rgba(122, 60, 40, 0.16);
+  --shadow-xl: 0 14px 44px rgba(122, 60, 40, 0.2);
+
+  /* Typography — Fraunces (titres, chaleureux) + Nunito (texte, doux) */
+  --font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-size-xs: 12px;
   --font-size-sm: 14px;
   --font-size: 16px;
@@ -86,22 +94,28 @@
   --container-padding: 20px;
 }
 
-/* Dark Theme (la couleur principale est posée en inline par ThemeContext) */
+/* Dark Theme — version « cacao » chaude (la couleur principale est posée
+   en inline par ThemeContext) */
 [data-theme="dark"] {
-  --secondary-color: #a569bd;
-  --accent-color: #3d96d5;
-  --background-color: #1a252f;
-  --surface-color: #2c3e50;
-  --surface-elevated: #34495e;
-  --text-primary: #ecf0f1;
-  --text-secondary: #bdc3c7;
-  --text-tertiary: #95a5a6;
-  --text-light: #2c3e50;
-  --border-color: #34495e;
-  --border-light: #2c3e50;
-  --success-color: #27ae60;
-  --warning-color: #d35400;
-  --error-color: #c0392b;
+  --secondary-color: #c98a6b;
+  --accent-color: #9ab5a0;
+  --background-color: #241811;     /* cacao très profond */
+  --surface-color: #32241b;
+  --surface-elevated: #3b2b20;
+  --text-primary: #f7ead9;
+  --text-secondary: #c9ae9c;
+  --text-tertiary: #a08a76;
+  --text-light: #32241b;
+  --border-color: #4a382b;
+  --border-light: #3b2b20;
+  --success-color: #9ab5a0;
+  --warning-color: #d9a05b;
+  --error-color: #e08a70;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 14px 44px rgba(0, 0, 0, 0.55);
 }
 
 /* ============================================================
@@ -124,16 +138,21 @@ body {
   line-height: 1.6;
   color: var(--text-primary);
   background-color: var(--background-color);
+  /* Dégradé crème très subtil, ambiance chaleureuse */
+  background-image: linear-gradient(180deg, var(--background-color) 0%, color-mix(in srgb, var(--background-color) 82%, var(--primary-light)) 100%);
+  background-attachment: fixed;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Typography */
+/* Typography — titres en Fraunces (serif chaleureux) */
 h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
   font-weight: var(--font-weight-semibold);
-  line-height: 1.3;
+  line-height: 1.25;
   margin-bottom: var(--spacing-md);
+  letter-spacing: 0.01em;
 }
 
 h1 { font-size: var(--font-size-3xl); }
@@ -254,7 +273,7 @@ input, textarea, select {
 input:focus, textarea:focus, select:focus {
   outline: none;
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  box-shadow: 0 0 0 3px rgba(235, 122, 90, 0.18);
 }
 
 textarea {
@@ -348,7 +367,7 @@ textarea {
 
 .nav-item:hover:not(.active) {
   color: var(--text-primary);
-  background-color: rgba(0, 0, 0, 0.02);
+  background-color: rgba(235, 122, 90, 0.08);
 }
 
 .nav-item:hover:not(.active) .nav-icon {
@@ -550,6 +569,30 @@ textarea {
 .gap-sm { gap: var(--spacing-sm); }
 .gap-md { gap: var(--spacing-md); }
 .gap-lg { gap: var(--spacing-lg); }
+
+
+/* ============================================================
+   Icônes (composant Icon) — pastille assortie à la couleur courante
+   ============================================================ */
+.inline-icon {
+  vertical-align: -2px;
+  margin-right: 2px;
+}
+
+.card-icon,
+.action-icon,
+.prediction-icon,
+.insight-icon,
+.app-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--border-radius-full);
+  background-color: color-mix(in srgb, currentColor 13%, transparent);
+  color: var(--primary-color);
+}
 
 /* ============================================================
    Toast Notifications

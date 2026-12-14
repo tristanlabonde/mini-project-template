@@ -1,0 +1,32 @@
+{
+  "seq": 1919,
+  "received_at": "2026-12-14T14:10:41.918650+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "eRplMXs7d",
+    "tool_input": {
+      "timeout": 180,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot \"da2-stats\" \"http://localhost:4180/stats\" 390 3400 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && node scripts/devlog.js shot \"da2-stats\" \"http://localhost:4180/stats\" 390 3400 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "❌ screenshot da2-stats échoué: Command failed: timeout 100 firefox --headless --profile /tmp/devlog-ff-qg6ahS --screenshot /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/devlog/screenshots/2026-12-14T14-09-",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 101724
+  }
+}

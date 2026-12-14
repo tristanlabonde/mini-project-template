@@ -1,0 +1,33 @@
+{
+  "seq": 1938,
+  "received_at": "2026-12-14T14:25:19.252743+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "DE4IREXPh",
+    "tool_input": {
+      "timeout": 120,
+      "command": "curl -s -o /dev/null -w \"4180: %{http_code}\\n\" --max-time 3 http://192.168.53.231:4180/ ; curl -s -o /dev/null -w \"4180 localhost: %{http_code}\\n\" --max-time 3 http://localhost:4180/ ; ps aux | grep \"[s]erve-dist\" | awk '{print $2, $11, $12, $13}'; ss -tlnp 2>/dev/null | grep 4180"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "curl -s -o /dev/null -w \"4180: %{http_code}\\n\" --max-time 3 http://192.168.53.231:4180/ ; curl -s -o /dev/null -w \"4180 localhost: %{http_code}\\n\" --max-time 3 http://localhost:4180/ ; ps aux | grep \"[s]erve-dist\" | awk '{print $2, $11, $12, $13}'; ss -tlnp 2>/dev/null | grep 4180",
+      "returncode": 1,
+      "stderr": "",
+      "stdout": [
+        "4180: 000",
+        "4180 localhost: 000",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 4583
+  }
+}

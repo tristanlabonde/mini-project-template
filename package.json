@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host",
     "build": "node scripts/withlog.js build vite build",
-    "preview": "node scripts/withlog.js preview vite preview",
+    "preview": "node scripts/withlog.js preview vite preview --host",
     "mycycle": "node scripts/withlog.js cli node cli/mycycle.js",
     "cli": "node scripts/withlog.js cli node cli/mycycle.js",
     "test": "node scripts/withlog.js tests node --test src/utils/*.test.js cli/*.test.js",

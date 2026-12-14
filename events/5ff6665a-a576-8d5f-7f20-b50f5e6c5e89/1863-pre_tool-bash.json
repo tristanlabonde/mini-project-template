@@ -1,0 +1,18 @@
+{
+  "seq": 1863,
+  "received_at": "2026-12-14T13:55:31.066843+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "whahltOfX",
+    "tool_input": {
+      "timeout": 90,
+      "command": "cd /tmp && rm -rf /tmp/ffpB && mkdir -p /tmp/ffpB && time timeout 60 firefox --headless --profile /tmp/ffpB --screenshot /tmp/test12.png --window-size=390,844 \"file:///home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/dist/index.html\" 2>&1 | tail -1; ls -la /tmp/test12.png 2>/dev/null || echo \"PAS DE PNG file SPA\""
+    }
+  }
+}

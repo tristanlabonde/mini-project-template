@@ -1,0 +1,35 @@
+{
+  "seq": 1968,
+  "received_at": "2026-12-14T14:29:16.515430+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "BkkydRgNC",
+    "tool_input": {
+      "timeout": 180,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && node scripts/devlog.js log \"feat[da]: direction artistique Warm Safe Place — palette chaude sourcée (colordrop 55288/38297 + brandalchemists), Fraunces+Nunito self-hostées, composant Icon SVG (0 emoji), pastilles/ombres chaudes, thème sombre cacao; processus screenshot rendu robuste (serve-dist.js statique + réécriture localhost→IP + lock stale-proof + timeout -k + kill firefox-bin): 5 shots en ~1s chacun; 95/95 tests OK, build OK\" 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && node scripts/devlog.js log \"feat[da]: direction artistique Warm Safe Place — palette chaude sourcée (colordrop 55288/38297 + brandalchemists), Fraunces+Nunito self-hostées, composant Icon SVG (0 emoji), pastilles/ombres chaudes, thème sombre cacao; processus screenshot rendu robuste (serve-dist.js statique + réécriture localhost→IP + lock stale-proof + timeout -k + kill firefox-bin): 5 shots en ~1s chacun; 95/95 tests OK, build OK\" 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "# pass 95",
+        "# fail 0",
+        "\u001b[32m✓ built in 1.26s\u001b[39m",
+        "📝 - [2026-12-14T14-29-16] `android-capacitor@77ef80c` feat[da]: direction artistique Warm Safe Place — palette chaude sourcée (colordrop 55288/38297 + brandalchemists), Fraunces+Nunito self-hostées, composant Icon SVG (0 emoji), pastilles/ombres chaudes, thème sombre cacao; processus screenshot rendu robuste (serve-dist.js statique + réécriture localhost→IP + lock stale-proof + timeout -k + kill firefox-bin): 5 shots en ~1s chacun; 95/95 tests OK, build OK",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 8875
+  }
+}

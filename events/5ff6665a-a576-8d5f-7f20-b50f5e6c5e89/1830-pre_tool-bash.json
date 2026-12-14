@@ -1,0 +1,18 @@
+{
+  "seq": 1830,
+  "received_at": "2026-12-14T13:48:10.993402+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "k007TdR7J",
+    "tool_input": {
+      "timeout": 90,
+      "command": "cp /tmp/t.html /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/dist/t.html && cd /tmp && rm -rf /tmp/ffp5 && mkdir -p /tmp/ffp5 && time timeout 60 firefox --headless --profile /tmp/ffp5 --screenshot /tmp/test6.png --window-size=390,844 http://localhost:4173/t.html 2>&1 | tail -1; ls -la /tmp/test6.png 2>/dev/null || echo \"PAS DE PNG http\""
+    }
+  }
+}

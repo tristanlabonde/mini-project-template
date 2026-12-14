@@ -1,0 +1,41 @@
+{
+  "seq": 1856,
+  "received_at": "2026-12-14T13:53:27.784442+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Twj9ALDId",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n -A3 \"resolveShotUrl\" scripts/devlog.js | head -12; node -e \"const ip='192.168.53.231'; const url='http://localhost:4174/'; console.log(url.replace(/^(https?:\\/\\/)(localhost|127\\.0\\.0\\.1)/i, \\`\\$1\\${ip}\\`))\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n -A3 \"resolveShotUrl\" scripts/devlog.js | head -12; node -e \"const ip='192.168.53.231'; const url='http://localhost:4174/'; console.log(url.replace(/^(https?:\\/\\/)(localhost|127\\.0\\.0\\.1)/i, \\`\\$1\\${ip}\\`))\"",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "90:function resolveShotUrl(url) {",
+        "91-  const ip = hostIp();",
+        "92-  if (!ip) return url;",
+        "93-  return url.replace(/^(https?:\\/\\/)(localhost|127\\.0\\.0\\.1)/i, `$1${ip}`);",
+        "--",
+        "97:  url = resolveShotUrl(url);",
+        "98-  const label = slug(name);",
+        "99-  const file = path.join(SHOTS, `${ts()}-${label}.png`);",
+        "100-  const lock = path.join(DEVLOG, '.shot-lock');",
+        "http://192.168.53.231:4174/",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1062
+  }
+}

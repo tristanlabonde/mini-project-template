@@ -1,0 +1,57 @@
+{
+  "seq": 1817,
+  "received_at": "2026-12-14T13:43:23.680486+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "Zdt9Vhwht",
+    "tool_input": {
+      "timeout": 90,
+      "command": [
+        "cat > /tmp/t2.html <<'EOF'",
+        "<html><head>",
+        "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+        "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>",
+        "<link href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap\" rel=\"stylesheet\">",
+        "</head><body style=\"font-family:Nunito,sans-serif;background:#fbf1e6\"><h1 style=\"font-family:Fraunces,serif\">test fonts</h1></body></html>",
+        "EOF",
+        "cd /tmp && rm -rf /tmp/ffprof3 && mkdir -p /tmp/ffprof3 && time timeout 60 firefox --headless --profile /tmp/ffprof3 --screenshot /tmp/test4.png --window-size=390,844 file:///tmp/t2.html 2>&1 | tail -1; ls -la /tmp/test4.png 2>/dev/null || echo \"PAS DE PNG\""
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": [
+        "cat > /tmp/t2.html <<'EOF'",
+        "<html><head>",
+        "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+        "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>",
+        "<link href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap\" rel=\"stylesheet\">",
+        "</head><body style=\"font-family:Nunito,sans-serif;background:#fbf1e6\"><h1 style=\"font-family:Fraunces,serif\">test fonts</h1></body></html>",
+        "EOF",
+        "cd /tmp && rm -rf /tmp/ffprof3 && mkdir -p /tmp/ffprof3 && time timeout 60 firefox --headless --profile /tmp/ffprof3 --screenshot /tmp/test4.png --window-size=390,844 file:///tmp/t2.html 2>&1 | tail -1; ls -la /tmp/test4.png 2>/dev/null || echo \"PAS DE PNG\""
+      ],
+      "returncode": 0,
+      "stderr": [
+        "",
+        "real\t0m1,386s",
+        "user\t0m1,124s",
+        "sys\t0m0,351s",
+        ""
+      ],
+      "stdout": [
+        "*** You are running in headless mode.",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche 6794 déc.  14 14:43 /tmp/test4.png",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3878
+  }
+}

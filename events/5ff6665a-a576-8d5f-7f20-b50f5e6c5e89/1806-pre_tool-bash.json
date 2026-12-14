@@ -1,0 +1,18 @@
+{
+  "seq": 1806,
+  "received_at": "2026-12-14T13:41:09.302845+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "00Clcs9Lk",
+    "tool_input": {
+      "timeout": 30,
+      "command": "curl -s -o /dev/null -w \"fonts.googleapis: %{http_code} en %{time_total}s\\n\" --max-time 8 \"https://fonts.googleapis.com/css2?family=Nunito:wght@400&display=swap\" -A \"Mozilla/5.0\"; curl -s -o /dev/null -w \"fonts.gstatic: %{http_code} en %{time_total}s\\n\" --max-time 8 \"https://fonts.gstatic.com\" -A \"Mozilla/5.0\""
+    }
+  }
+}

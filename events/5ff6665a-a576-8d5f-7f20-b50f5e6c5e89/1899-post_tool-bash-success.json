@@ -1,0 +1,36 @@
+{
+  "seq": 1899,
+  "received_at": "2026-12-14T14:06:40.005752+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "5485aZAjw",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"requestPermission\\|requestNotificationPermission\" src/utils/notifications.js src/pages/Settings/Settings.jsx src/App.jsx | head"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"requestPermission\\|requestNotificationPermission\" src/utils/notifications.js src/pages/Settings/Settings.jsx src/App.jsx | head",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "src/utils/notifications.js:16:export async function requestNotificationPermission() {",
+        "src/utils/notifications.js:18:    const res = await LocalNotifications.requestPermissions();",
+        "src/utils/notifications.js:22:    return (await Notification.requestPermission()) === 'granted';",
+        "src/pages/Settings/Settings.jsx:9:  requestNotificationPermission,",
+        "src/pages/Settings/Settings.jsx:59:      const granted = await requestNotificationPermission();",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 41
+  }
+}

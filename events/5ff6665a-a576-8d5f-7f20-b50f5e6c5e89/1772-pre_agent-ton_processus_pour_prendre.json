@@ -1,0 +1,16 @@
+{
+  "seq": 1772,
+  "received_at": "2026-12-14T13:37:06.072600+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-b98bf84ae07d6312c1c538701aa30a0f",
+    "input_kind": "user",
+    "prompt": "ton processus pour prendre des screenshots timeout souvent/ te fais te retrouver dans des boucles infinis, change ce processus pour le rendre plus robuste puis reprends ou tu en étais"
+  }
+}

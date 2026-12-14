@@ -96,8 +96,8 @@ export const PHASE_INFO = {
       '« Phénomène naturel, les règles correspondent à un écoulement sanguin venant de l\u2019utérus. Leur durée, leur abondance et leur fréquence peuvent être très variables d\u2019une personne à l\u2019autre. »',
     citedSource: SOURCES.ameliRegles,
     verifiedBy: [SOURCES.ameliRegles, SOURCES.nhsPeriods, SOURCES.onsexprime],
-    color: '#e74c3c',
-    icon: '🩸',
+    color: '#c75a46',
+    icon: 'droplet',
     sources: [SOURCES.ameliRegles, SOURCES.nhsPeriods, SOURCES.onsexprime],
   },
   [CYCLE_PHASES.FOLLICULAR]: {
@@ -111,8 +111,8 @@ export const PHASE_INFO = {
       'In each cycle, rising levels of the hormone oestrogen cause the ovary to develop and release an egg (ovulation). The womb lining also starts to thicken.',
     citedSource: SOURCES.nhsCycle,
     verifiedBy: [SOURCES.nhsCycle, SOURCES.ameliRegles],
-    color: '#3498db',
-    icon: '🌱',
+    color: '#e8985e',
+    icon: 'sprout',
     sources: [SOURCES.nhsCycle, SOURCES.ameliRegles],
   },
   [CYCLE_PHASES.OVULATION]: {
@@ -127,8 +127,8 @@ export const PHASE_INFO = {
       "You're more likely to get pregnant around the time you ovulate (release an egg). This is usually about 14 days before the start of your next period but depends on how long your menstrual cycle is.",
     citedSource: SOURCES.nhsFertile,
     verifiedBy: [SOURCES.nhsFertile, SOURCES.ppMenstruation, SOURCES.womenshealth],
-    color: '#9b59b6',
-    icon: '✨',
+    color: '#c86b85',
+    icon: 'sparkles',
     sources: [SOURCES.nhsFertile, SOURCES.nhsCycle, SOURCES.ppMenstruation, SOURCES.womenshealth, SOURCES.ameliFertilite],
   },
   [CYCLE_PHASES.LUTEAL]: {
@@ -140,8 +140,8 @@ export const PHASE_INFO = {
       '« La durée de la phase lutéale, plus constante, est généralement comprise entre 12 et 16 jours. »',
     citedSource: SOURCES.ameliRegles,
     verifiedBy: [SOURCES.ameliRegles, SOURCES.nhsCycle],
-    color: '#f39c12',
-    icon: '🌙',
+    color: '#c99a5b',
+    icon: 'moon',
     sources: [SOURCES.ameliRegles, SOURCES.nhsCycle],
   },
   [CYCLE_PHASES.PREMENSTRUAL]: {
@@ -155,8 +155,8 @@ export const PHASE_INFO = {
       "PMS (premenstrual syndrome) is the name for the symptoms women can experience in the weeks before their period. It can affect anyone who has periods. Each woman's symptoms are different and can vary from month to month, but most women have PMS at some point.",
     citedSource: SOURCES.nhsPms,
     verifiedBy: [SOURCES.nhsPms, SOURCES.onsexprimeGalere],
-    color: '#e67e22',
-    icon: '🌧️',
+    color: '#a9746e',
+    icon: 'cloud-rain',
     sources: [SOURCES.nhsPms, SOURCES.onsexprimeGalere, SOURCES.ameliDouleurs],
   },
 };
@@ -284,12 +284,14 @@ export const DEFAULT_SETTINGS = {
 };
 
 // Couleurs principales proposées (apparence)
+// Palette « Warm Safe Place » (dérivée des palettes colordrop 55288/38297 et
+// thebrandalchemists « soulful 2025 ») — tons chauds et accueillants.
 export const PRIMARY_COLORS = [
-  { id: 'pink', label: 'Rose', value: '#ff6b9d' },
-  { id: 'purple', label: 'Violet', value: '#9b59b6' },
-  { id: 'blue', label: 'Bleu', value: '#3498db' },
-  { id: 'green', label: 'Vert', value: '#2ecc71' },
-  { id: 'orange', label: 'Orange', value: '#e67e22' },
+  { id: 'terracotta', label: 'Terracotta', value: '#eb7a5a' },
+  { id: 'prune', label: 'Prune', value: '#c86b85' },
+  { id: 'miel', label: 'Miel', value: '#e0a458' },
+  { id: 'sauge', label: 'Sauge', value: '#7f9a83' },
+  { id: 'cacao', label: 'Cacao', value: '#a96243' },
 ];
 
 // Tailles de police proposées (apparence)

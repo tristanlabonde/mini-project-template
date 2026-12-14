@@ -259,6 +259,29 @@ La skill contient :
 
 Pour qu'un agent utilise cette skill, placez le dossier `skills/mycycle/` dans le projet et référencez-le dans le `AGENTS.md` ou trustez le dossier.
 
+## 🎨 Direction artistique « Warm Safe Place »
+
+Identité chaude et accueillante, pensée pour une app de suivi de cycle :
+
+- **Palette** dérivée de palettes chaudes publiées et vérifiées (colordrop.io
+  palettes « Warm Peach » #55288 et « Warm Terracotta » #38297, et
+  thebrandalchemists.com « soulful/boho 2025 ») : crème pêche `#fbf1e6`,
+  terracotta `#eb7a5a` (couleur principale), cacao `#5c3a2a` (texte), sauge
+  `#7f9a83`, miel `#d9a05b`. Thème sombre « cacao » `#241811`.
+  Les 5 couleurs de phases et les choix de couleur principale (Paramètres) suivent
+  la même gamme chaude (`PRIMARY_COLORS` dans `src/constants/cycle.js`).
+- **Typographie** : Fraunces (titres, serif chaleureux) + Nunito (texte, sans
+  arrondie douce), **self-hostées** dans `public/fonts/` + `public/fonts.css`
+  (aucun appel réseau externe → fonctionne offline, APK comprise, et ne bloque
+  pas les rendus headless).
+- **Icônes** : plus d'emoji — composant `src/components/Icon/Icon.jsx` (SVG inline
+  style feather, `stroke: currentColor`), pastilles rondes assorties
+  (`color-mix(in srgb, currentColor 13%, transparent)`), ombres chaudes
+  (brun cacao), coins très arrondis.
+- Tokens centralisés dans `src/styles/global.css` (`:root` + `[data-theme="dark"]`),
+  couleur principale et taille de police surjectées en inline sur `<html>` par
+  `ThemeContext`.
+
 ## 📓 Devlog — feedback de développement
 
 Le projet embarque un **devlog** (`scripts/devlog.js`) pour tracer ce qui est fait et
@@ -268,11 +291,19 @@ observé en travaillant dessus. Tout est committé dans `devlog/` (visible sur G
 npm run devlog -- log "message"                  # ajoute une ligne à devlog/LOG.md
 npm run devlog -- check build npm run build      # exécute une commande, sauve le résultat
                                                  # dans devlog/checks/<ts>-build.txt
-npm run devlog -- shot dashboard http://localhost:5173/ 390 844
+npm run devlog -- shot dashboard http://localhost:4180/ 390 844
                                                  # screenshot headless -> devlog/screenshots/
 npm run devlog -- report                         # génère devlog/index.html (galerie + logs + checks)
 npm run devlog -- status                         # résumé dans le terminal
 ```
+
+> 📸 **Screenshots robustes** : dans ce sandbox, firefox headless ne joint pas le
+> loopback et `vite preview`/`vite dev` le bloquent. Le processus fiable est :
+> `npm run build` puis `node scripts/serve-dist.js 4180` (serveur statique Node avec
+> fallback SPA, lancé détaché avec `setsid`), puis `npm run devlog -- shot <nom>
+> http://localhost:4180/...` — `devlog.js` réécrit automatiquement `localhost` en IP
+> du conteneur, pose un **lock stale-proof** (pid:timestamp), borne chaque tir avec
+> `timeout -k` et tue les `firefox-bin` orphelins avant/après. Un shot = ~1 s.
 
 - `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)
 - `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)

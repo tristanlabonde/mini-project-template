@@ -1,0 +1,40 @@
+{
+  "seq": 1814,
+  "received_at": "2026-12-14T13:43:12.371511+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "OXzeY0OTZ",
+    "tool_input": {
+      "timeout": 90,
+      "command": "echo '<html><body style=\"background:#fbf1e6\"><h1>test</h1></body></html>' > /tmp/t.html && cd /tmp && rm -rf /tmp/ffprof2 && mkdir -p /tmp/ffprof2 && time timeout 60 firefox --headless --profile /tmp/ffprof2 --screenshot /tmp/test3.png --window-size=390,844 file:///tmp/t.html 2>&1 | tail -2; ls -la /tmp/test3.png 2>/dev/null || echo \"PAS DE PNG\"; firefox --version 2>/dev/null"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "echo '<html><body style=\"background:#fbf1e6\"><h1>test</h1></body></html>' > /tmp/t.html && cd /tmp && rm -rf /tmp/ffprof2 && mkdir -p /tmp/ffprof2 && time timeout 60 firefox --headless --profile /tmp/ffprof2 --screenshot /tmp/test3.png --window-size=390,844 file:///tmp/t.html 2>&1 | tail -2; ls -la /tmp/test3.png 2>/dev/null || echo \"PAS DE PNG\"; firefox --version 2>/dev/null",
+      "returncode": 0,
+      "stderr": [
+        "",
+        "real\t0m1,270s",
+        "user\t0m0,906s",
+        "sys\t0m0,307s",
+        ""
+      ],
+      "stdout": [
+        "*** You are running in headless mode.",
+        "-rw-rw-r-- 1 tcollemiche tcollemiche 4923 déc.  14 14:43 /tmp/test3.png",
+        "Mozilla Firefox 162.0",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 5107
+  }
+}

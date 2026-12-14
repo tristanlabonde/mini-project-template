@@ -1,0 +1,33 @@
+{
+  "seq": 1906,
+  "received_at": "2026-12-14T14:08:02.678260+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "3Ca0t5CzW",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/dist && CSS=$(ls assets/*.css | head -1) && JS=$(ls assets/index-*.js | head -1) && echo \"<html><head><link rel=stylesheet href=/$CSS></head><body style=background:#fbf1e6><h1>css only</h1></body></html>\" > t4.html && echo \"<html><body><h1>js only</h1><script type=module src=/$JS></script></body></html>\" > t5.html && cd /tmp && for t in t4 t5; do rm -rf /tmp/ffp$t && mkdir -p /tmp/ffp$t && /usr/bin/timeout 30 firefox --headless --profile /tmp/ffp$t --screenshot /tmp/$t.png --window-size=390,844 http://192.168.53.231:4174/$t.html >/dev/null 2>&1; ls -la /tmp/$t.png >/dev/null 2>&1 && echo \"$t: OK\" || echo \"$t: BLOQUÉ\"; done"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/dist && CSS=$(ls assets/*.css | head -1) && JS=$(ls assets/index-*.js | head -1) && echo \"<html><head><link rel=stylesheet href=/$CSS></head><body style=background:#fbf1e6><h1>css only</h1></body></html>\" > t4.html && echo \"<html><body><h1>js only</h1><script type=module src=/$JS></script></body></html>\" > t5.html && cd /tmp && for t in t4 t5; do rm -rf /tmp/ffp$t && mkdir -p /tmp/ffp$t && /usr/bin/timeout 30 firefox --headless --profile /tmp/ffp$t --screenshot /tmp/$t.png --window-size=390,844 http://192.168.53.231:4174/$t.html >/dev/null 2>&1; ls -la /tmp/$t.png >/dev/null 2>&1 && echo \"$t: OK\" || echo \"$t: BLOQUÉ\"; done",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "t4: BLOQUÉ",
+        "t5: BLOQUÉ",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 61711
+  }
+}

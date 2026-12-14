@@ -169,12 +169,12 @@
 }
 
 .edit-button {
-  background-color: rgba(52, 152, 219, 0.2);
+  background-color: rgba(235, 122, 90, 0.15);
   color: var(--accent-color);
 }
 
 .edit-button:hover {
-  background-color: rgba(52, 152, 219, 0.4);
+  background-color: rgba(235, 122, 90, 0.3);
 }
 
 .delete-button {

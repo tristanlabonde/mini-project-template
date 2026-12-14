@@ -1,0 +1,39 @@
+{
+  "seq": 1811,
+  "received_at": "2026-12-14T13:42:58.778420+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "4To4z2SzD",
+    "tool_input": {
+      "timeout": 120,
+      "command": "mkdir -p /tmp/ffprof && cd /tmp && time timeout 90 firefox --headless --profile /tmp/ffprof --screenshot /tmp/test2.png --window-size=390,844 http://localhost:5173/ 2>&1 | tail -3; ls -la /tmp/test2.png 2>/dev/null || echo \"PAS DE PNG\""
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "mkdir -p /tmp/ffprof && cd /tmp && time timeout 90 firefox --headless --profile /tmp/ffprof --screenshot /tmp/test2.png --window-size=390,844 http://localhost:5173/ 2>&1 | tail -3; ls -la /tmp/test2.png 2>/dev/null || echo \"PAS DE PNG\"",
+      "returncode": 0,
+      "stderr": [
+        "",
+        "real\t1m30,048s",
+        "user\t0m3,828s",
+        "sys\t0m1,124s",
+        ""
+      ],
+      "stdout": [
+        "*** You are running in headless mode.",
+        "PAS DE PNG",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 91893
+  }
+}

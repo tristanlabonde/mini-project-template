@@ -1,0 +1,18 @@
+{
+  "seq": 1824,
+  "received_at": "2026-12-14T13:46:51.948552+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "qpMwBkXyU",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm run build 2>&1 | tail -2 && (nohup npx vite preview --port 4173 --strictPort > /tmp/preview.log 2>&1 &); for i in $(seq 1 15); do code=$(curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 http://localhost:4173/ 2>/dev/null); [ \"$code\" = \"200\" ] && { echo \"preview up: $code\"; break; }; sleep 1; done; tail -2 /tmp/preview.log"
+    }
+  }
+}

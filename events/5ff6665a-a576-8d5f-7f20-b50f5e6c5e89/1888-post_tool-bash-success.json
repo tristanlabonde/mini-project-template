@@ -1,0 +1,33 @@
+{
+  "seq": 1888,
+  "received_at": "2026-12-14T14:03:14.449236+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "iFetcKNOa",
+    "tool_input": {
+      "timeout": 60,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ss -tlnp 2>/dev/null | grep -E \"417[0-9]|5173\" ; for p in $(ss -tlnp 2>/dev/null | grep -oE 'pid=[0-9]+' | cut -d= -f2 | sort -u); do cmd=$(ps -p $p -o args= 2>/dev/null); echo \"$cmd\" | grep -q \"vite\" && echo \"kill vite $p\" && kill $p; done; sleep 1; (nohup npx vite preview --port 4174 --strictPort --host 0.0.0.0 > /tmp/preview2.log 2>&1 &); for i in $(seq 1 15); do code=$(curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 \"http://192.168.53.231:4174/\" 2>/dev/null); [ \"$code\" = \"200\" ] && { echo \"preview IP up: $code\"; break; }; sleep 1; done; curl -s http://192.168.53.231:4174/ | grep -c fonts.css"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && ss -tlnp 2>/dev/null | grep -E \"417[0-9]|5173\" ; for p in $(ss -tlnp 2>/dev/null | grep -oE 'pid=[0-9]+' | cut -d= -f2 | sort -u); do cmd=$(ps -p $p -o args= 2>/dev/null); echo \"$cmd\" | grep -q \"vite\" && echo \"kill vite $p\" && kill $p; done; sleep 1; (nohup npx vite preview --port 4174 --strictPort --host 0.0.0.0 > /tmp/preview2.log 2>&1 &); for i in $(seq 1 15); do code=$(curl -s -o /dev/null -w \"%{http_code}\" --max-time 2 \"http://192.168.53.231:4174/\" 2>/dev/null); [ \"$code\" = \"200\" ] && { echo \"preview IP up: $code\"; break; }; sleep 1; done; curl -s http://192.168.53.231:4174/ | grep -c fonts.css",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "preview IP up: 200",
+        "2",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 3572
+  }
+}

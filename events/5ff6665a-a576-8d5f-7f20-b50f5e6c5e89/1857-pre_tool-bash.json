@@ -1,0 +1,39 @@
+{
+  "seq": 1857,
+  "received_at": "2026-12-14T13:53:35.629565+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "pQ2euRwWt",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && /usr/bin/python3 - <<'PYEOF'",
+        "p = 'scripts/devlog.js'",
+        "s = open(p).read()",
+        "old = 'url.replace(/^(https?:\\\\\\\\/\\\\\\\\/)(localhost|127\\\\\\\\.0\\\\\\\\.0\\\\\\\\.1)/i'",
+        "new = 'url.replace(/^(https?:\\\\/\\\\/)(localhost|127\\\\.0\\\\.0\\\\.1)/i'",
+        "assert old in s, \"pattern js non trouvé\"",
+        "s = s.replace(old, new)",
+        "open(p, 'w').write(s)",
+        "print(\"devlog.js corrigé\")",
+        "",
+        "p = '.vibe/hooks/ui_shot_hook.py'",
+        "s = open(p).read()",
+        "old = 're.sub(r\"^(https?://)(localhost|127\\\\\\\\.0\\\\\\\\.0\\\\\\\\.1)\"'",
+        "new = 're.sub(r\"^(https?://)(localhost|127\\\\.0\\\\.0\\\\.1)\"'",
+        "assert old in s, \"pattern py non trouvé\"",
+        "s = s.replace(old, new)",
+        "open(p, 'w').write(s)",
+        "print(\"hook corrigé\")",
+        "PYEOF",
+        "node --check scripts/devlog.js && grep -n \"url.replace\" scripts/devlog.js && /usr/bin/python3 -m py_compile .vibe/hooks/ui_shot_hook.py && grep -n \"re.sub\" .vibe/hooks/ui_shot_hook.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "seq": 1869,
+  "received_at": "2026-12-14T13:59:06.268922+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "903XEdFub",
+    "tool_input": {
+      "timeout": 120,
+      "command": [
+        "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && mkdir -p public/fonts && UA=\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36\" && curl -s -A \"$UA\" \"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap\" -o /tmp/gf.css && /usr/bin/python3 - <<'EOF'",
+        "import re, urllib.request, os",
+        "css = open('/tmp/gf.css').read()",
+        "# garder uniquement les blocs \"latin\" (dernier subset de chaque famille)",
+        "blocks = re.findall(r'/\\* (\\w[\\w-]*) \\*/\\s*@font-face \\{(.*?)\\}', css, re.DOTALL)",
+        "out = []",
+        "os.makedirs('public/fonts', exist_ok=True)",
+        "seen = set()",
+        "for subset, body in blocks:",
+        "    if subset != 'latin':",
+        "        continue",
+        "    fam = re.search(r\"font-family: '([^']+)'\", body).group(1)",
+        "    weight = re.search(r\"font-weight: (\\d+)\", body).group(1)",
+        "    style = re.search(r\"font-style: (\\w+)\", body).group(1)",
+        "    url = re.search(r\"url\\((https://[^)]+\\.woff2)\\)\", body).group(1)",
+        "    fname = f\"{fam.replace(' ','')}-{weight}{'i' if style=='italic' else ''}.woff2\"",
+        "    if fname in seen: continue",
+        "    seen.add(fname)",
+        "    urllib.request.urlretrieve(url, f'public/fonts/{fname}')",
+        "    out.append(f\"\"\"@font-face {{",
+        "  font-family: '{fam}';",
+        "  font-style: {style};",
+        "  font-weight: {weight};",
+        "  font-display: swap;",
+        "  src: url('/fonts/{fname}') format('woff2');",
+        "}}\"\"\")",
+        "    print(\"téléchargé:\", fname, os.path.getsize(f'public/fonts/{fname}'), \"octets\")",
+        "open('public/fonts.css', 'w').write('\\n'.join(out) + '\\n')",
+        "print(\"fonts.css généré,\", len(out), \"faces\")",
+        "EOF",
+        "ls -la public/fonts/ | head"
+      ]
+    }
+  }
+}

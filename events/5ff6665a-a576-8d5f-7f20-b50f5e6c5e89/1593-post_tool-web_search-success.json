@@ -1,0 +1,119 @@
+{
+  "seq": 1593,
+  "received_at": "2026-12-14T13:15:51.333573+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "connector_web_search.web_search",
+    "tool_call_id": "typescript:311:XZnSz6ZTK:0:tool:2",
+    "tool_input": {
+      "limit": 6,
+      "query": "menstrual cycle tracking app UI design warm soft colors inspiration dribbble behance article"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "7HDg6Jqr": {
+        "can_open": true,
+        "date": null,
+        "description": "A collection of <strong>design inspiration</strong> titled Period <strong>tracker App ui design</strong> by 邹昶燊",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Lzam8sYUPmdHlNEEbu5FVDhzzZBJ9reDuyLed-NhpDY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTNlMWE2YThk/NTk2M2IxOTRmM2Iz/ODFhMzMzYjU1MjY4/ZDAwODc4NWI2N2My/ZGIxZDc1M2YzMjQz/ZDgxYTU5My9kcmli/YmJsZS5jb20v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": "https://cdn.dribbble.com/uploads/68059/original/f95c1a744395b01385a3685ba20daac0.png?1770659618"
+        },
+        "rank": 5,
+        "snippets": [],
+        "source": "brave",
+        "title": "Period tracker App ui design by 邹昶燊 | Dribbble",
+        "url": "https://dribbble.com/Phoenix_Zou/collections/1246505-Period-tracker-App-ui-design?page=1"
+      },
+      "IDYVJWgs": {
+        "can_open": true,
+        "date": null,
+        "description": "Discover 23 Period <strong>Tracker App designs on Dribbble</strong>. Your resource to discover and connect with designers worldwide.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Lzam8sYUPmdHlNEEbu5FVDhzzZBJ9reDuyLed-NhpDY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTNlMWE2YThk/NTk2M2IxOTRmM2Iz/ODFhMzMzYjU1MjY4/ZDAwODc4NWI2N2My/ZGIxZDc1M2YzMjQz/ZDgxYTU5My9kcmli/YmJsZS5jb20v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 0,
+        "snippets": [],
+        "source": "brave",
+        "title": "Period Tracker App designs, themes, templates and downloadable graphic elements on Dribbble",
+        "url": "https://dribbble.com/tags/period-tracker-app"
+      },
+      "NTgvqnYr": {
+        "can_open": true,
+        "date": null,
+        "description": "Discover 29 <strong>Menstrual Cycle designs on Dribbble</strong>. Your resource to discover and connect with designers worldwide.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Lzam8sYUPmdHlNEEbu5FVDhzzZBJ9reDuyLed-NhpDY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTNlMWE2YThk/NTk2M2IxOTRmM2Iz/ODFhMzMzYjU1MjY4/ZDAwODc4NWI2N2My/ZGIxZDc1M2YzMjQz/ZDgxYTU5My9kcmli/YmJsZS5jb20v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 3,
+        "snippets": [],
+        "source": "brave",
+        "title": "Menstrual Cycle designs, themes, templates and downloadable graphic elements on Dribbble",
+        "url": "https://dribbble.com/tags/menstrual-cycle"
+      },
+      "UETvPUcf": {
+        "can_open": true,
+        "date": null,
+        "description": "Discover 100+ Period <strong>Tracker designs on Dribbble</strong>. Your resource to discover and connect with designers worldwide.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Lzam8sYUPmdHlNEEbu5FVDhzzZBJ9reDuyLed-NhpDY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTNlMWE2YThk/NTk2M2IxOTRmM2Iz/ODFhMzMzYjU1MjY4/ZDAwODc4NWI2N2My/ZGIxZDc1M2YzMjQz/ZDgxYTU5My9kcmli/YmJsZS5jb20v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 2,
+        "snippets": [],
+        "source": "brave",
+        "title": "Period Tracker designs, themes, templates and downloadable graphic elements on Dribbble",
+        "url": "https://dribbble.com/tags/period-tracker"
+      },
+      "ivO5XNj2": {
+        "can_open": true,
+        "date": null,
+        "description": "Explore thousands of high-quality <strong>menstruation</strong> app images on <strong>Dribbble</strong>. Your resource to get inspired, discover and connect with designers worldwide.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Lzam8sYUPmdHlNEEbu5FVDhzzZBJ9reDuyLed-NhpDY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTNlMWE2YThk/NTk2M2IxOTRmM2Iz/ODFhMzMzYjU1MjY4/ZDAwODc4NWI2N2My/ZGIxZDc1M2YzMjQz/ZDgxYTU5My9kcmli/YmJsZS5jb20v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 4,
+        "snippets": [],
+        "source": "brave",
+        "title": "Browse thousands of Menstruation App images for design inspiration | Dribbble",
+        "url": "https://dribbble.com/search/menstruation-app"
+      },
+      "p6DyNSHL": {
+        "can_open": true,
+        "date": null,
+        "description": "Discover 26 Period App <strong>designs on Dribbble</strong>. Your resource to discover and connect with designers worldwide.",
+        "metadata": {
+          "favicon": "https://imgs.search.brave.com/Lzam8sYUPmdHlNEEbu5FVDhzzZBJ9reDuyLed-NhpDY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTNlMWE2YThk/NTk2M2IxOTRmM2Iz/ODFhMzMzYjU1MjY4/ZDAwODc4NWI2N2My/ZGIxZDc1M2YzMjQz/ZDgxYTU5My9kcmli/YmJsZS5jb20v",
+          "lang": "en",
+          "source": "brave",
+          "thumbnail": null
+        },
+        "rank": 1,
+        "snippets": [],
+        "source": "brave",
+        "title": "Period App designs, themes, templates and downloadable graphic elements on Dribbble",
+        "url": "https://dribbble.com/tags/period-app"
+      }
+    },
+    "tool_error": null,
+    "duration_ms": 7779
+  }
+}

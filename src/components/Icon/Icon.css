@@ -1,0 +1,6 @@
+/* Icône SVG inline — hérite de currentColor */
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  vertical-align: middle;
+}

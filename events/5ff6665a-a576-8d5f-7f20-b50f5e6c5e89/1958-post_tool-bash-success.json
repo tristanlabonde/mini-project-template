@@ -1,0 +1,40 @@
+{
+  "seq": 1958,
+  "received_at": "2026-12-14T14:28:43.048558+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "6IOvnrkjh",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"ui-shot\\|Automatisation\\|devlog/\" README.md | head -8; grep -n \"Direction artistique\\|## 🎨\\|## Design\" README.md | head"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && grep -n \"ui-shot\\|Automatisation\\|devlog/\" README.md | head -8; grep -n \"Direction artistique\\|## 🎨\\|## Design\" README.md | head",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "265:observé en travaillant dessus. Tout est committé dans `devlog/` (visible sur Git) :",
+        "268:npm run devlog -- log \"message\"                  # ajoute une ligne à devlog/LOG.md",
+        "270:                                                 # dans devlog/checks/<ts>-build.txt",
+        "272:                                                 # screenshot headless -> devlog/screenshots/",
+        "273:npm run devlog -- report                         # génère devlog/index.html (galerie + logs + checks)",
+        "277:- `devlog/LOG.md` — journal de bord horodaté (branche@commit à chaque entrée)",
+        "278:- `devlog/screenshots/` — captures d'écran de l'UI (feedback visuel)",
+        "279:- `devlog/checks/` — résultats complets des commandes de vérif (build, tests, CLI…)",
+        "53:### 🎨 Interface intuitive",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 81
+  }
+}

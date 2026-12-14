@@ -1,0 +1,55 @@
+{
+  "seq": 1964,
+  "received_at": "2026-12-14T14:29:01.212551+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "lCYK5KQRy",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "new_string": [
+        "```bash",
+        "npm run devlog -- log \"message\"                  # ajoute une ligne à devlog/LOG.md",
+        "npm run devlog -- check build npm run build      # exécute une commande, sauve le résultat",
+        "                                                 # dans devlog/checks/<ts>-build.txt",
+        "npm run devlog -- shot dashboard http://localhost:4180/ 390 844",
+        "                                                 # screenshot headless -> devlog/screenshots/",
+        "npm run devlog -- report                         # génère devlog/index.html (galerie + logs + checks)",
+        "npm run devlog -- status                         # résumé dans le terminal",
+        "```",
+        "",
+        "> 📸 **Screenshots robustes** : dans ce sandbox, firefox headless ne joint pas le",
+        "> loopback et `vite preview`/`vite dev` le bloquent. Le processus fiable est :",
+        "> `npm run build` puis `node scripts/serve-dist.js 4180` (serveur statique Node avec",
+        "> fallback SPA, lancé détaché avec `setsid`), puis `npm run devlog -- shot <nom>",
+        "> http://localhost:4180/...` — `devlog.js` réécrit automatiquement `localhost` en IP",
+        "> du conteneur, pose un **lock stale-proof** (pid:timestamp), borne chaque tir avec",
+        "> `timeout -k` et tue les `firefox-bin` orphelins avant/après. Un shot = ~1 s."
+      ],
+      "old_string": [
+        "```bash",
+        "npm run devlog -- log \"message\"                  # ajoute une ligne à devlog/LOG.md",
+        "npm run devlog -- check build npm run build      # exécute une commande, sauve le résultat",
+        "                                                 # dans devlog/checks/<ts>-build.txt",
+        "npm run devlog -- shot dashboard http://localhost:5173/ 390 844",
+        "                                                 # screenshot headless -> devlog/screenshots/",
+        "npm run devlog -- report                         # génère devlog/index.html (galerie + logs + checks)",
+        "npm run devlog -- status                         # résumé dans le terminal",
+        "```"
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "lines_changed": 17,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 61
+  }
+}
