@@ -20,6 +20,23 @@ export function isPeriodDay(periods, date) {
   });
 }
 
+/**
+ * Vrai si l'intervalle [startDate, endDate||startDate] chevauche au moins une
+ * période existante. `excludeId` permet d'ignorer une période (mode édition).
+ * Utilisé pour INTERDIRE l'ajout de règles sur un jour déjà couvert — sinon
+ * les périodes se cumulent et faussent le calcul des prochaines règles.
+ */
+export function periodsOverlap(periods, startDate, endDate = null, excludeId = null) {
+  const start = startOfDay(startDate);
+  const end = startOfDay(endDate || startDate);
+  return periods.some((period) => {
+    if (excludeId && period.id === excludeId) return false;
+    const ps = startOfDay(period.startDate);
+    const pe = period.endDate ? startOfDay(period.endDate) : ps;
+    return start <= pe && end >= ps;
+  });
+}
+
 /** Périodes couvrant `date` (généralement 0 ou 1). */
 export function getPeriodsForDate(periods, date) {
   const target = startOfDay(date);

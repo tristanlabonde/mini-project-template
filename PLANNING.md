@@ -26,7 +26,7 @@ Légende : ✅ déjà fait · 🔴 P0 must · 🟠 P1 should · 🟡 P2 could ·
 |---|---|---|---|
 | A1 | Enregistrer une période (début, fin, niveau de flux) | P0 | ✅ |
 | A2 | Modifier / supprimer une période existante (UI d'édition) | P0 | ✅ (edit/delete dans le détail du jour, calendrier) |
-| A3 | Avertissement de chevauchement de périodes | P1 | ✅ |
+| A3 | Chevauchement de périodes **bloquant** (ajout impossible sur un jour déjà couvert, web + CLI) | P1 | ✅ |
 | A4 | Bouton rapide « Mes règles commencent aujourd'hui » | P1 | ✅ (bouton 1-clic accueil) |
 | A5 | Historique des périodes trié, avec durée | P1 | ✅ (partiel : tri OK, édition = A2) |
 | A6 | Flux renseigné jour par jour (et pas seulement par période) | P2 | ⚪ |

@@ -1,0 +1,16 @@
+# check(auto): build
+# cmd: vite build
+# exit: 0 (1.7s)
+# date: 2026-12-14T14:56:08.695Z
+# branche: android-capacitor@4d134e6
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 70 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.92 kB[22m[1m[22m[2m │ gzip:  0.51 kB[22m
+[2mdist/[22m[2massets/[22m[35mindex-B9mWwnPL.css  [39m[1m[2m 61.31 kB[22m[1m[22m[2m │ gzip:  8.84 kB[22m
+[2mdist/[22m[2massets/[22m[36mweb-CzWuzjIF.js     [39m[1m[2m  3.44 kB[22m[1m[22m[2m │ gzip:  1.10 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-DRQRil28.js   [39m[1m[2m240.62 kB[22m[1m[22m[2m │ gzip: 75.47 kB[22m
+[32m✓ built in 1.31s[39m

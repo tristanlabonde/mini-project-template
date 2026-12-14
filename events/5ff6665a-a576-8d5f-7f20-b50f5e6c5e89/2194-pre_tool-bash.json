@@ -1,0 +1,18 @@
+{
+  "seq": 2194,
+  "received_at": "2026-12-14T14:57:32.684730+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "XcAJQwSs4",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && timeout 30 firefox --headless --profile /tmp/ffseed --screenshot /tmp/overlap-seeded2.png --window-size=390,1250 \"http://192.168.53.231:4180/\" >/dev/null 2>&1; cp /tmp/overlap-seeded2.png devlog/screenshots/$(date -u +%Y-%m-%dT%H-%M-%S)-overlap-btn-seeded-full.png && ls -t devlog/screenshots/ | head -1"
+    }
+  }
+}

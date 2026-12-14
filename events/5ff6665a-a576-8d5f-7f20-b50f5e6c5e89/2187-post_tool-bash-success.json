@@ -1,0 +1,33 @@
+{
+  "seq": 2187,
+  "received_at": "2026-12-14T14:57:08.509769+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "x6lhNA2r9",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -rf /tmp/ffseed && mkdir -p /tmp/ffseed && timeout 15 firefox --headless --profile /tmp/ffseed \"http://192.168.53.231:4180/today.html\" >/dev/null 2>&1; timeout 30 firefox --headless --profile /tmp/ffseed --screenshot /tmp/overlap-seeded.png --window-size=390,844 \"http://192.168.53.231:4180/\" >/dev/null 2>&1; ls -la /tmp/overlap-seeded.png && cp /tmp/overlap-seeded.png devlog/screenshots/$(date -u +%Y-%m-%dT%H-%M-%S)-overlap-btn-seeded.png && echo copié"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && rm -rf /tmp/ffseed && mkdir -p /tmp/ffseed && timeout 15 firefox --headless --profile /tmp/ffseed \"http://192.168.53.231:4180/today.html\" >/dev/null 2>&1; timeout 30 firefox --headless --profile /tmp/ffseed --screenshot /tmp/overlap-seeded.png --window-size=390,844 \"http://192.168.53.231:4180/\" >/dev/null 2>&1; ls -la /tmp/overlap-seeded.png && cp /tmp/overlap-seeded.png devlog/screenshots/$(date -u +%Y-%m-%dT%H-%M-%S)-overlap-btn-seeded.png && echo copié",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "-rw-rw-r-- 1 tcollemiche tcollemiche 69578 déc.  14 15:57 /tmp/overlap-seeded.png",
+        "copié",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 17347
+  }
+}

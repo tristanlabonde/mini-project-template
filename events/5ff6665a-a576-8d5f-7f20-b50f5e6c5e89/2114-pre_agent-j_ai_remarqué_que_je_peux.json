@@ -1,0 +1,16 @@
+{
+  "seq": 2114,
+  "received_at": "2026-12-14T14:49:49.851160+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-2deffddf41fec7910251accab5f54442",
+    "input_kind": "user",
+    "prompt": "j'ai remarqué que je peux cliqué autant de fois que je veux sur le bouton \"mes règles commencent aujourd'hui et l'app ajoute des règles sur ce jour autant de fois que je clique. Il faudrait qu'il soit impossible d'ajouter des règles sur un jour où des règles sont déjà enregistrées. ( car ça fausse le calcul des prochaines règles uassi)"
+  }
+}

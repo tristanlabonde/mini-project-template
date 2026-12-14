@@ -1,0 +1,39 @@
+{
+  "seq": 2161,
+  "received_at": "2026-12-14T14:54:52.719069+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "1I3XqmZiZ",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/src/styles/global.css",
+      "old_string": [
+        "/* ============================================================",
+        "   Toast Notifications",
+        "   ============================================================ */"
+      ],
+      "new_string": [
+        "/* Message d'erreur inline (formulaires) — fond rouge chaud + texte foncé */",
+        ".error-message {",
+        "  background-color: color-mix(in srgb, var(--error-color) 14%, transparent);",
+        "  border-left: 3px solid var(--error-color);",
+        "  color: var(--error-color);",
+        "  font-weight: var(--font-weight-semibold);",
+        "  padding: var(--spacing-md) var(--spacing-lg);",
+        "  border-radius: var(--border-radius);",
+        "  margin: var(--spacing-md) 0;",
+        "  font-size: var(--font-size-sm);",
+        "}",
+        "",
+        "/* ============================================================",
+        "   Toast Notifications",
+        "   ============================================================ */"
+      ]
+    }
+  }
+}

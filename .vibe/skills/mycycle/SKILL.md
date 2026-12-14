@@ -73,7 +73,12 @@ Référence détaillée (options de chaque commande, schéma JSON, exemples) :
 5. **Interopérabilité web ↔ CLI** : le fichier JSON de la CLI a exactement le même
    schéma que l'export de l'app web (Paramètres > Données). On peut donc importer
    un export du navigateur dans la CLI et réciproquement.
-6. **Contenu de santé = sourcé** : toute information médicale/éducative ajoutée ou
+6. **Chevauchement de périodes interdit (bloquant)** : `add-period` refuse
+   (exit 1) toute période qui chevauche une période existante — même règle dans
+   l'app web (bouton « Mes règles commencent aujourd'hui » désactivé si des
+   règles couvrent déjà aujourd'hui, modale PeriodTracker bloque le submit).
+   Ne jamais cumuler de périodes sur un même jour (ça fausse les prédictions).
+7. **Contenu de santé = sourcé** : toute information médicale/éducative ajoutée ou
    modifiée (phases du cycle, ovulation, fenêtre fertile, SPM, prédictions,
    symptômes expliqués…) doit être accompagnée d'une source fiable vérifiée —
    charge le skill **`health-sourcing`** (`.vibe/skills/health-sourcing/SKILL.md`) :

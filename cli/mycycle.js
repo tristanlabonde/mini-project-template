@@ -427,6 +427,14 @@ function cmdAddPeriod(data, filePath, commandArgs, options) {
     createdAt: new Date().toISOString(),
   };
   
+  // BLOQUANT : aucune période ne peut chevaucher une période existante
+  // (sinon les règles se cumuleraient sur un même jour et fausseraient
+  // le calcul des prochaines règles).
+  if (cycleUtils.periodsOverlap(data.periods, newPeriod.startDate, newPeriod.endDate)) {
+    console.error('Refus : cette periode chevauche une periode existante (regles deja enregistrees sur ces jours).');
+    exit(1);
+  }
+
   data.periods.push(newPeriod);
   data.periods.sort((a, b) => new Date(a.startDate) - new Date(b.startDate));
   

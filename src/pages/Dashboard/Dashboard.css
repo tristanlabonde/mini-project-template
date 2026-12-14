@@ -90,6 +90,14 @@
   box-shadow: var(--shadow-sm);
 }
 
+.action-button.disabled,
+.action-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none;
+}
+
 .action-button:hover {
   background-color: rgba(235, 122, 90, 0.05);
   border-color: var(--primary-color);

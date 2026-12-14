@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useCycle } from '../../context/CycleContext';
 import { PHASE_INFO, FLOW_LABELS, SYMPTOM_BY_ID, SEVERITY_LABELS } from '../../constants/cycle.js';
 import { formatDate, toLocalISODate } from '../../utils/dates.js';
-import { getPeriodLength } from '../../utils/cycle.js';
+import { getPeriodLength, isPeriodDay } from '../../utils/cycle.js';
 import Icon from '../../components/Icon/Icon';
 import CyclePhase from '../../components/CyclePhase/CyclePhase';
 import Predictions from '../../components/Predictions/Predictions';
@@ -26,13 +26,30 @@ function Dashboard() {
   const [showSymptomModal, setShowSymptomModal] = useState(false);
   const [editingPeriod, setEditingPeriod] = useState(null);
 
+  // Toast de feedback (ex: refus d'ajout de période qui chevauche)
+  const [toast, setToast] = useState(null);
+  const toastTimer = useRef(null);
+  const showToast = (msg, type = 'error') => {
+    setToast({ msg, type });
+    clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setToast(null), 4000);
+  };
+  useEffect(() => () => clearTimeout(toastTimer.current), []);
+
+  // Impossible d'ajouter des règles sur un jour déjà couvert (sinon les
+  // périodes se cumuleraient et fausseraient les prédictions).
+  const todayHasPeriod = isPeriodDay(cycleData.periods, new Date());
+
   // Fonction pour enregistrer rapidement une période commençant aujourd'hui
   const handleQuickPeriodStart = () => {
-    addPeriod({
+    const ok = addPeriod({
       startDate: toLocalISODate(new Date()),
       endDate: null,
       flowLevel: 'medium',
     });
+    if (ok === false) {
+      showToast("Des règles sont déjà enregistrées pour aujourd'hui.");
+    }
   };
 
   const phaseInfo = PHASE_INFO[currentPhase];
@@ -67,9 +84,18 @@ function Dashboard() {
       <section className="quick-actions">
         <h2>Actions rapides</h2>
         <div className="action-buttons">
-          <button className="action-button" onClick={handleQuickPeriodStart}>
+          <button
+            className={`action-button${todayHasPeriod ? ' disabled' : ''}`}
+            onClick={handleQuickPeriodStart}
+            disabled={todayHasPeriod}
+            title={todayHasPeriod ? "Des règles sont déjà enregistrées pour aujourd'hui" : undefined}
+          >
             <span className="action-icon"><Icon name="droplet" size={22} /></span>
-            <span>Mes règles commencent aujourd'hui</span>
+            <span>
+              {todayHasPeriod
+                ? "Règles déjà enregistrées aujourd'hui"
+                : "Mes règles commencent aujourd'hui"}
+            </span>
           </button>
           <button className="action-button" onClick={() => setShowPeriodModal(true)}>
             <span className="action-icon"><Icon name="calendar" size={22} /></span>
@@ -167,10 +193,16 @@ function Dashboard() {
           onSubmit={(periodData) => {
             if (periodData.action === 'delete') {
               deletePeriod(periodData.id);
-            } else if (editingPeriod) {
-              updatePeriod(editingPeriod.id, periodData);
             } else {
-              addPeriod(periodData);
+              const ok = editingPeriod
+                ? updatePeriod(editingPeriod.id, periodData)
+                : addPeriod(periodData);
+              if (ok === false) {
+                // chevauchement avec une période existante -> modale ouverte,
+                // le PeriodTracker affiche l'erreur et bloque le submit
+                showToast('Cette période chevauche une période existante — ajustement impossible.');
+                return;
+              }
             }
             setShowPeriodModal(false);
             setEditingPeriod(null);
@@ -189,6 +221,14 @@ function Dashboard() {
           }}
           date={toLocalISODate(new Date())}
         />
+      )}
+      {toast && (
+        <div className="toast-container">
+          <div className={`toast ${toast.type}`}>
+            <Icon name={toast.type === 'error' ? 'alert-triangle' : 'check-circle'} size={18} />
+            {toast.msg}
+          </div>
+        </div>
       )}
     </div>
   );

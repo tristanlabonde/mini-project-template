@@ -65,7 +65,13 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
       alert('Veuillez sélectionner une date de début');
       return;
     }
-    
+    // BLOQUANT : aucune période ne peut chevaucher une période existante
+    // (sinon les règles se cumuleraient sur un même jour et fausseraient
+    // le calcul des prochaines règles).
+    if (hasOverlap()) {
+      return;
+    }
+
     // Si c'est une édition, inclure l'ID de la période
     const periodData = {
       startDate,
@@ -144,8 +150,8 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
           </div>
 
           {hasOverlap() && (
-            <div className="warning-message">
-              <Icon name="alert-triangle" size={14} className="inline-icon" /> Attention : cette période chevauche une période existante
+            <div className="error-message">
+              <Icon name="alert-triangle" size={14} className="inline-icon" /> Impossible : cette période chevauche une période existante (règles déjà enregistrées sur ces jours). Choisissez d'autres dates.
             </div>
           )}
 
@@ -165,7 +171,7 @@ function PeriodTracker({ onClose, onSubmit, existingPeriods = [], initialPeriod 
             <button
               type="submit"
               className="submit-button"
-              disabled={!isStartDateValid || !isEndDateValid}
+              disabled={!isStartDateValid || !isEndDateValid || hasOverlap()}
             >
               {isEditMode ? 'Enregistrer les modifications' : 'Enregistrer'}
             </button>

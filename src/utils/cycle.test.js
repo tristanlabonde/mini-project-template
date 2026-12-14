@@ -32,6 +32,7 @@ const {
   getSymptomsForDate,
   getEffectiveCycleLength,
   getEffectivePeriodLength,
+  periodsOverlap,
 } = cycleModule;
 
 const { startOfDay, daysBetween, formatDate, toLocalISODate } = datesModule;
@@ -669,6 +670,38 @@ describe('constantes — sourcing du contenu éducatif', () => {
     for (const s of used) {
       ok(knownUrls.has(s.url), `source non déclarée dans SOURCES: ${s.url}`);
     }
+  });
+});
+
+// =============================================================================
+// Tests pour periodsOverlap() — blocage des règles sur un jour déjà couvert
+// =============================================================================
+
+describe('periodsOverlap()', () => {
+  const periods = [
+    { id: 'a', startDate: '2026-01-10', endDate: '2026-01-14' },
+    { id: 'b', startDate: '2026-02-01', endDate: null }, // période ouverte
+  ];
+
+  it('détecte les chevauchements partiels, inclus, identiques et jour isolé', () => {
+    ok(periodsOverlap(periods, '2026-01-12', '2026-01-20'), 'chevauche la fin');
+    ok(periodsOverlap(periods, '2026-01-01', '2026-01-11'), 'chevauche le début');
+    ok(periodsOverlap(periods, '2026-01-12', '2026-01-13'), 'inclus dans la période');
+    ok(periodsOverlap(periods, '2026-01-10', '2026-01-14'), 'identique à la période');
+    ok(periodsOverlap(periods, '2026-01-14', null), 'jour de fin seul');
+    ok(periodsOverlap(periods, '2026-02-01', null), 'période ouverte (endDate null)');
+  });
+
+  it('ne détecte rien hors des périodes enregistrées', () => {
+    ok(!periodsOverlap(periods, '2026-01-15', '2026-01-20'));
+    ok(!periodsOverlap(periods, '2026-01-09', null));
+    ok(!periodsOverlap(periods, '2026-03-01', '2026-03-05'));
+    ok(!periodsOverlap([], '2026-01-10', '2026-01-14'));
+  });
+
+  it("ignore la période exclue par excludeId (mode édition)", () => {
+    ok(!periodsOverlap(periods, '2026-01-10', '2026-01-14', 'a'));
+    ok(periodsOverlap(periods, '2026-01-10', '2026-01-14', 'b'), 'une autre période chevauche toujours');
   });
 });
 

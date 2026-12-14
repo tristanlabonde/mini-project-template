@@ -21,6 +21,7 @@ import {
   getCurrentCyclePhase,
   getCycleDay,
   getPredictions,
+  periodsOverlap,
 } from '../utils/cycle.js';
 
 const CycleContext = createContext(null);
@@ -67,27 +68,39 @@ export function CycleProvider({ children }) {
   // Actions CRUD — périodes
   // ----------------------------------------------------------
 
+  // Retourne false (et n'ajoute rien) si la période chevauche une période
+  // existante : impossible d'enregistrer des règles sur un jour déjà couvert,
+  // sinon les périodes se cumulent et faussent les prédictions.
   const addPeriod = useCallback(
     ({ startDate, endDate = null, flowLevel = 'medium' }) => {
+      if (periodsOverlap(cycleData.periods, startDate, endDate)) return false;
       const newPeriod = createPeriod({ startDate, endDate, flowLevel });
       updateData((prev) => ({
         ...prev,
         periods: sortPeriods([...prev.periods, newPeriod]),
       }));
+      return true;
     },
-    [updateData]
+    [cycleData.periods, updateData]
   );
 
   const updatePeriod = useCallback(
     (id, updates) => {
+      const current = cycleData.periods.find((p) => p.id === id);
+      if (!current) return false;
+      const merged = { ...current, ...updates };
+      if (periodsOverlap(cycleData.periods, merged.startDate, merged.endDate ?? null, id)) {
+        return false;
+      }
       updateData((prev) => ({
         ...prev,
         periods: prev.periods.map((p) =>
           p.id === id ? { ...p, ...updates } : p
         ),
       }));
+      return true;
     },
-    [updateData]
+    [cycleData.periods, updateData]
   );
 
   const deletePeriod = useCallback(

@@ -80,6 +80,21 @@ describe('CLI - add-period', () => {
     assert.equal(end.getDate(), 5);
   });
 
+  test('refuse une période qui chevauche une existante (exit 1, aucun cumul)', () => {
+    run(['add-period', '--start', '2025-11-01', '--end', '2025-11-05']);
+    const { code, stderr } = run(['add-period', '--start', '2025-11-03', '--end', '2025-11-07'], { expectFail: true });
+    assert.equal(code, 1);
+    assert.match(stderr, /chevauche/);
+    const onDisk = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
+    assert.equal(onDisk.periods.length, 1, 'la période qui chevauche ne doit pas être ajoutée');
+  });
+
+  test('refuse aussi un jour isolé déjà couvert par une période', () => {
+    run(['add-period', '--start', '2025-11-01', '--end', '2025-11-05']);
+    const { code } = run(['add-period', '--start', '2025-11-03'], { expectFail: true });
+    assert.equal(code, 1);
+  });
+
   test('--json retourne la période créée en JSON', () => {
     const period = runJson(['add-period', '--start', '2025-11-01']);
     assert.equal(period.flowLevel, 'medium'); // défaut

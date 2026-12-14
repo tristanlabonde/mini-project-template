@@ -1,0 +1,32 @@
+{
+  "seq": 2112,
+  "received_at": "2026-12-14T14:47:00.948279+00:00",
+  "hook_event_name": "post_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_agent",
+    "agent_name": "default",
+    "turn_id": "turn-3b60cb2b7a3bbb4d36a3701143ce0d40",
+    "response_text": [
+      "Terminé et pushé (`4d134e6`) ✅",
+      "",
+      "## Formes « fancy » ajoutées",
+      "- **Pilules partout** : boutons primaires, filtres de catégories, actions rapides du dashboard (maintenant en pilules horizontales avec pastille d'icône), boutons de navigation du calendrier — `border-radius-full` + ombre colorée chaude `rgba(235,122,90,.35)`",
+      "- **Navbar translucide floutée** (`backdrop-filter: blur(14px)`, fond à 85 %) avec l'onglet actif en **pilule terracotta**",
+      "- **Calendrier** : cellules arrondies 16px, « aujourd'hui » en pastille pleine terracotta avec ombre, jours de règles en terracotta clair borduré",
+      "- **Cartes** (overview, prédictions, entrées du journal, période, carte de phase) en radius 30px avec bordure chaude ; champs de formulaire crème `#fdf6ec` à coins 14px",
+      "",
+      "## Lisibilité du journal des symptômes (corrigée)",
+      "- Les 4 cartes de stats étaient **terracotta plein avec texte clair** à cause d'un piège CSS trouvé et documenté : le `.stat-card` du Dashboard utilise `background: linear-gradient(...)` — c'est une *image* opaque qui recouvre toute `background-color` (même inline `!important`). Fix : réécrire le **shorthand `background:`** dans le scope `.symptoms-stats .stat-card` → cartes claires, chiffre terracotta en Fraunces, label cacao",
+      "- `--text-secondary` assombri `#977463 → #7d5a45` (contraste ≈ 4,8:1 sur le fond crème) — ça améliore tout le site",
+      "- Badges de sévérité/catégorie : fond `color-mix 20%` + texte cacao foncé (au lieu de blanc sur sauge/miel illisible)",
+      "- Titres de cartes et dates en Fraunces",
+      "- Sweep des derniers reliquats de l’ancienne palette : `rgba(255,107,157,…)` → terracotta dans 6 fichiers CSS",
+      "",
+      "Vérifié visuellement : shots `da4-dashboard`, `da4-calendar`, `da4-symptoms` dans `devlog/screenshots/` — 95/95 tests OK, build OK."
+    ]
+  }
+}
