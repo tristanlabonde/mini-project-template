@@ -1,0 +1,18 @@
+{
+  "seq": 2002,
+  "received_at": "2026-12-14T14:34:49.404160+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "JnR1JX3yj",
+    "tool_input": {
+      "timeout": 180,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && git status --short | grep -v \"^?? events/\" && node scripts/devlog.js log \"chore[clean]: relecture post-DA — reliquats supprimés (manifest theme_color, .artifacts/ obsolète dans le skill node-app-development, refs 5173 obsolètes, .shot-lock gitignoré); intégration vérifiée: ui_shot_hook fallback dev 5173 → dist 4180 + réécriture IP + timeout/pkill, testé de bout en bout (shot auto pris); skills mycycle/health-sourcing à jour avec la procédure serve-dist + devlog shot\" 2>&1 | tail -1"
+    }
+  }
+}

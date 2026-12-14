@@ -7,7 +7,9 @@ description: Use this skill whenever the user talks about their menstrual cycle,
 
 MyCycle est une app de suivi de cycle menstruel. Dans ce projet il y a **deux interfaces** :
 
-- **Web** : app React/Vite (`npm run dev` → http://localhost:5173), données en `localStorage`
+- **Web** : app React/Vite (`npm run dev` → écoute sur 0.0.0.0:5173 grâce à `--host`, données en `localStorage`).
+  Pour les screenshots headless (firefox ne joint pas le loopback ici), servir le build :
+  `npm run build` + `node scripts/serve-dist.js 4180` puis `npm run devlog -- shot <nom> http://localhost:4180/...`
 - **CLI** : `cli/mycycle.js` (Node, aucun dépendance externe), données dans un fichier JSON
 
 👉 **Règle d'or : quand un agent doit lire ou écrire des données de cycle, il passe

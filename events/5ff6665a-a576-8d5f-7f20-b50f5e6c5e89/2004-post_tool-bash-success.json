@@ -1,0 +1,48 @@
+{
+  "seq": 2004,
+  "received_at": "2026-12-14T14:34:58.061628+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "JnR1JX3yj",
+    "tool_input": {
+      "timeout": 180,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && git status --short | grep -v \"^?? events/\" && node scripts/devlog.js log \"chore[clean]: relecture post-DA — reliquats supprimés (manifest theme_color, .artifacts/ obsolète dans le skill node-app-development, refs 5173 obsolètes, .shot-lock gitignoré); intégration vérifiée: ui_shot_hook fallback dev 5173 → dist 4180 + réécriture IP + timeout/pkill, testé de bout en bout (shot auto pris); skills mycycle/health-sourcing à jour avec la procédure serve-dist + devlog shot\" 2>&1 | tail -1"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && npm test 2>&1 | grep -E \"^# (pass|fail)\" && npm run build 2>&1 | tail -1 && git status --short | grep -v \"^?? events/\" && node scripts/devlog.js log \"chore[clean]: relecture post-DA — reliquats supprimés (manifest theme_color, .artifacts/ obsolète dans le skill node-app-development, refs 5173 obsolètes, .shot-lock gitignoré); intégration vérifiée: ui_shot_hook fallback dev 5173 → dist 4180 + réécriture IP + timeout/pkill, testé de bout en bout (shot auto pris); skills mycycle/health-sourcing à jour avec la procédure serve-dist + devlog shot\" 2>&1 | tail -1",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "# pass 95",
+        "# fail 0",
+        "\u001b[32m✓ built in 1.36s\u001b[39m",
+        " M .gitignore",
+        " M .vibe/hooks/__pycache__/ui_shot_hook.cpython-312.pyc",
+        " M .vibe/hooks/ui_shot_hook.py",
+        " M .vibe/skills/health-sourcing/SKILL.md",
+        " M .vibe/skills/mycycle/SKILL.md",
+        " M .vibe/skills/node-app-development/SKILL.md",
+        " M README.md",
+        " M devlog/.shot-state.json",
+        " M devlog/LOG.md",
+        " M public/manifest.json",
+        "?? devlog/checks/2026-12-14T14-34-55-tests.txt",
+        "?? devlog/checks/2026-12-14T14-34-57-build.txt",
+        "?? devlog/screenshots/2026-12-14T14-34-17-uifix-dashboard.png",
+        "📝 - [2026-12-14T14-34-57] `android-capacitor@2a5110a` chore[clean]: relecture post-DA — reliquats supprimés (manifest theme_color, .artifacts/ obsolète dans le skill node-app-development, refs 5173 obsolètes, .shot-lock gitignoré); intégration vérifiée: ui_shot_hook fallback dev 5173 → dist 4180 + réécriture IP + timeout/pkill, testé de bout en bout (shot auto pris); skills mycycle/health-sourcing à jour avec la procédure serve-dist + devlog shot",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 8583
+  }
+}

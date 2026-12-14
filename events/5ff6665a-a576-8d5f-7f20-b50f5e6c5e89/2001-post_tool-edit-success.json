@@ -1,0 +1,36 @@
+{
+  "seq": 2001,
+  "received_at": "2026-12-14T14:34:39.779326+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.edit",
+    "tool_call_id": "v6LLUSOtH",
+    "tool_input": {
+      "file_path": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "new_string": [
+        "  dans `LOG.md` et un message de rappel est renvoyé à l'agent. La base utilisée est le",
+        "  dev server (`npm run dev`, écoute sur 0.0.0.0:5173 via `--host`) **ou**, à défaut, le",
+        "  build statique (`npm run build && node scripts/serve-dist.js 4180`) — `localhost`",
+        "  est réécrit en IP du conteneur (firefox headless ne joint pas le loopback), avec",
+        "  `timeout -k` + kill des `firefox-bin` orphelins."
+      ],
+      "old_string": [
+        "  dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server",
+        "  doit tourner (`npm run dev`, `http://localhost:5173`)."
+      ]
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "file": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template/README.md",
+      "lines_changed": 5,
+      "warnings": []
+    },
+    "tool_error": null,
+    "duration_ms": 33
+  }
+}

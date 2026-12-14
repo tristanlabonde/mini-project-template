@@ -26,6 +26,11 @@ Thumbs.db
 
 # Cache
 .cache/
+__pycache__/
+*.pyc
+
+# Lock temporaire du screenshot devlog (jamais commité)
+devlog/.shot-lock
 
 # Android / Capacitor (on commit le projet natif, pas les outputs de build)
 android/app/build/

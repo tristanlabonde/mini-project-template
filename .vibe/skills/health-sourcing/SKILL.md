@@ -83,7 +83,9 @@ chaque édition : < 2 domaines = rappel automatique de croisement.
 5. Ajouter / mettre à jour un test dans `src/utils/cycle.test.js`
    (chaque phase sourcée, URLs en `https://`, cohérence avec `SOURCES`).
 6. Vérifier : `npm test` (tous les tests passent) + `npm run build` +
-   screenshot devlog si l'UI change (`node scripts/devlog.js shot <nom> <url> 390 844`).
+   screenshot devlog si l'UI change : `npm run build` + `node scripts/serve-dist.js 4180`
+   (détaché) puis `npm run devlog -- shot <nom> http://localhost:4180/<route> 390 844`
+   (réécriture auto localhost→IP, lock + timeout intégrés — voir README « Devlog »).
 7. Le `MEDICAL_DISCLAIMER` doit rester à proximité de tout contenu éducatif.
 
 ## Anti-patterns interdits

@@ -5,7 +5,8 @@ de vérifier le rendu visuel.
 
 - détecte les éditions de fichiers UI (src/**/*.jsx|css, src/styles/*, index.html)
 - mappe le fichier vers la/les page(s) à capturer
-- prend les screenshots (firefox headless, dev server localhost:5173) dans
+- prend les screenshots (firefox headless, base = dev server 5173 ou dist statique
+  4180 via scripts/serve-dist.js ; localhost est réécrit en IP conteneur) dans
   devlog/screenshots/ avec un throttle (pas 2 shots de la même page en <30s)
 - loggue un rappel ⚠️ dans devlog/LOG.md
 - écrit un message de rappel sur stdout (vu par l'agent)
@@ -52,6 +53,7 @@ def resolve_dev_url(url):
 
 
 DEV_URL = resolve_dev_url(DEV_URL)
+DIST_URL = resolve_dev_url(os.environ.get("DEVLOG_DIST_URL", "http://localhost:4180"))
 THROTTLE_S = 30
 
 PAGES = {
@@ -122,12 +124,15 @@ def urls_for(paths: list) -> list:
     return [u for u in urls if not (u in seen or seen.add(u))]
 
 
-def dev_server_up() -> bool:
-    try:
-        urllib.request.urlopen(DEV_URL, timeout=2)
-        return True
-    except Exception:
-        return False
+def pick_base_url() -> str | None:
+    """Retourne la première base qui répond : dev server (5173) puis dist statique (4180)."""
+    for base in (DEV_URL, DIST_URL):
+        try:
+            urllib.request.urlopen(base, timeout=2)
+            return base
+        except Exception:
+            continue
+    return None
 
 
 def load_state() -> dict:
@@ -144,13 +149,13 @@ def save_state(state: dict) -> None:
         pass
 
 
-def take_shot(url_path: str, dest: Path) -> bool:
+def take_shot(url_path: str, dest: Path, base: str) -> bool:
     profile = tempfile.mkdtemp(prefix="devlog-ui-")
     try:
         # "timeout 45" borne dure externe : firefox est tué quoi qu'il arrive
         subprocess.run(
             ["timeout", "45", "firefox", "--headless", "--profile", profile, "--screenshot", str(dest),
-             "--window-size=390,844", DEV_URL + url_path],
+             "--window-size=390,844", base + url_path],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=55,
         )
         return dest.exists() and dest.stat().st_size > 1000
@@ -183,11 +188,13 @@ def main() -> int:
             f"- [{ts()}] `{git_info()}` ⚠️ **UI modifiée** (`{', '.join(ui_paths)}`) → vérification visuelle recommandée"
         )
 
-        if not dev_server_up():
-            append_log(f"- [{ts()}] ⚠️ dev server down ({DEV_URL}) → screenshots sautés (lancer `npm run dev`)")
+        base = pick_base_url()
+        if not base:
+            append_log(f"- [{ts()}] ⚠️ aucun serveur up (dev {DEV_URL} / dist {DIST_URL}) → screenshots sautés")
             reminder = (
-                f"⚠️ UI modifiée ({', '.join(ui_paths)}) mais le dev server ({DEV_URL}) ne répond pas : "
-                "lance `npm run dev` puis refais un screenshot pour vérifier le rendu."
+                f"⚠️ UI modifiée ({', '.join(ui_paths)}) mais aucun serveur ne répond : "
+                "lance `npm run dev` (5173) ou `npm run build && node scripts/serve-dist.js 4180`, "
+                "puis refais un screenshot (`npm run devlog -- shot <nom> http://localhost:4180/...`)."
             )
             print(reminder)
             return 0
@@ -201,7 +208,7 @@ def main() -> int:
             SHOTS.mkdir(parents=True, exist_ok=True)
             page = u.strip("/") or "dashboard"
             dest = SHOTS / f"{ts()}-uifix-{page}.png"
-            if take_shot(u, dest):
+            if take_shot(u, dest, base):
                 state[u] = now
                 taken.append((u, dest.name))
         save_state(state)

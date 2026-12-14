@@ -1,0 +1,18 @@
+{
+  "seq": 1978,
+  "received_at": "2026-12-14T14:33:08.509138+00:00",
+  "hook_event_name": "pre_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "UNNWizvYO",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && echo \"=== node-app-development: refs screenshots ===\"; grep -n -B2 -A4 \"screenshot\\|5173\\|firefox\\|artifacts\" .vibe/skills/node-app-development/SKILL.md | head -40; echo; echo \"=== mycycle SKILL.md ===\"; grep -n -B1 -A3 \"screenshot\\|5173\\|devlog\\|shot\" .vibe/skills/mycycle/SKILL.md .vibe/skills/mycycle/references/commands.md 2>/dev/null | head -30; echo; echo \"=== health-sourcing ===\"; grep -n -B1 -A2 \"shot\\|screenshot\" .vibe/skills/health-sourcing/SKILL.md"
+    }
+  }
+}

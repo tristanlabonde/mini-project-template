@@ -340,8 +340,11 @@ Le suivi ne dépend pas de l'agent qui pense à logger :
   `src/components`, `src/pages`, `src/styles`, `index.html`), un **screenshot
   automatique** de la page concernée est pris dans `devlog/screenshots/`
   (fichier global → toutes les pages, throttle 30 s), un rappel ⚠️ est écrit
-  dans `LOG.md` et un message de rappel est renvoyé à l'agent. Le dev server
-  doit tourner (`npm run dev`, `http://localhost:5173`).
+  dans `LOG.md` et un message de rappel est renvoyé à l'agent. La base utilisée est le
+  dev server (`npm run dev`, écoute sur 0.0.0.0:5173 via `--host`) **ou**, à défaut, le
+  build statique (`npm run build && node scripts/serve-dist.js 4180`) — `localhost`
+  est réécrit en IP du conteneur (firefox headless ne joint pas le loopback), avec
+  `timeout -k` + kill des `firefox-bin` orphelins.
 - **Hook Vibe `post_tool` « source-check »** (`.vibe/hooks/source_check_hook.py`,
   row `source-check-post-tool`) → dès qu'un fichier `src/` ou `cli/` est édité
   avec du **contenu de santé** (ovulation, fertile, SPM, hormone, grossesse…)

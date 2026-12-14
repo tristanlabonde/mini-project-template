@@ -1,0 +1,43 @@
+{
+  "seq": 1996,
+  "received_at": "2026-12-14T14:34:27.989558+00:00",
+  "hook_event_name": "post_tool",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "post_tool",
+    "tool_name": "file_system.bash",
+    "tool_call_id": "BevXtTWva",
+    "tool_input": {
+      "timeout": 120,
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && for p in $(ps aux | grep -E \"[v]ite preview|[h]ttp.server|[v]ite$\" | awk '{print $2}'); do kill $p 2>/dev/null && echo \"tué $p\"; done; sleep 1; echo \"--- serveurs restants:\"; ss -tlnp 2>/dev/null | grep -E \"417[0-9]|5173|4180\" | grep -oE \"pid=[0-9]+|[0-9]{4,5}\" | sort -u | head; echo \"--- reliques restantes:\"; grep -rn \"artifacts/screenshots\\|pkill.*-x.*firefox\\|timeout 150\\|fonts.googleapis\" .vibe/ scripts/ README.md index.html public/ src/ 2>/dev/null | grep -v node_modules | head; echo \"--- 5173 refs restantes (contexte):\"; grep -rn \"5173\" .vibe/ scripts/ README.md 2>/dev/null | grep -v node_modules | head -8"
+    },
+    "tool_status": "success",
+    "tool_output": {
+      "command": "cd /home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template && for p in $(ps aux | grep -E \"[v]ite preview|[h]ttp.server|[v]ite$\" | awk '{print $2}'); do kill $p 2>/dev/null && echo \"tué $p\"; done; sleep 1; echo \"--- serveurs restants:\"; ss -tlnp 2>/dev/null | grep -E \"417[0-9]|5173|4180\" | grep -oE \"pid=[0-9]+|[0-9]{4,5}\" | sort -u | head; echo \"--- reliques restantes:\"; grep -rn \"artifacts/screenshots\\|pkill.*-x.*firefox\\|timeout 150\\|fonts.googleapis\" .vibe/ scripts/ README.md index.html public/ src/ 2>/dev/null | grep -v node_modules | head; echo \"--- 5173 refs restantes (contexte):\"; grep -rn \"5173\" .vibe/ scripts/ README.md 2>/dev/null | grep -v node_modules | head -8",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": [
+        "--- serveurs restants:",
+        "4180",
+        "pid=37678",
+        "--- reliques restantes:",
+        "--- 5173 refs restantes (contexte):",
+        ".vibe/skills/mycycle/SKILL.md:10:- **Web** : app React/Vite (`npm run dev` → écoute sur 0.0.0.0:5173 grâce à `--host`, données en `localStorage`).",
+        ".vibe/hooks/ui_shot_hook.py:8:- prend les screenshots (firefox headless, base = dev server 5173 ou dist statique",
+        ".vibe/hooks/ui_shot_hook.py:36:DEV_URL = os.environ.get(\"DEVLOG_DEV_URL\", \"http://localhost:5173\")",
+        ".vibe/hooks/ui_shot_hook.py:128:    \"\"\"Retourne la première base qui répond : dev server (5173) puis dist statique (4180).\"\"\"",
+        ".vibe/hooks/ui_shot_hook.py:196:                \"lance `npm run dev` (5173) ou `npm run build && node scripts/serve-dist.js 4180`, \"",
+        "README.md:87:http://localhost:5173",
+        "README.md:344:  doit tourner (`npm run dev`, `http://localhost:5173`).",
+        ""
+      ],
+      "timed_out": false,
+      "was_truncated": false
+    },
+    "tool_error": null,
+    "duration_ms": 1757
+  }
+}

@@ -32,7 +32,15 @@ Pour tout ajout ou changement visible de l'interface, même mineur :
 2. Ouvrir réellement l'application dans un navigateur. Utiliser les outils de navigateur disponibles, ou Playwright si disponible. Si aucun outil ne permet de le faire, demander l'autorisation nécessaire pour installer/configurer un outil adapté plutôt que de prétendre avoir vérifié l'interface.
 3. Naviguer jusqu'à la fonctionnalité, reproduire le parcours utilisateur et vérifier son comportement réel. Utiliser des données de test non sensibles.
 4. Prendre une capture avant modification si possible et utile, puis obligatoirement une ou plusieurs captures après modification, montrant la fonctionnalité et son intégration dans la page. Pour un élément interactif, capturer les états significatifs (menu ouvert, formulaire, erreur, etc.). Vérifier aussi un affichage étroit si le changement affecte le responsive.
-5. Enregistrer les captures dans `.artifacts/screenshots/` (ou dans le dossier d'artefacts déjà prévu par le projet), avec des noms explicites, par exemple `profil-formulaire-desktop.png`. Ne pas versionner les captures temporaires ; utiliser les exclusions Git existantes ou ajouter une exclusion ciblée si nécessaire. Ne pas capturer de secrets ni de données personnelles.
+5. Enregistrer les captures dans `devlog/screenshots/` via le processus robuste du projet :
+   `npm run build` puis `node scripts/serve-dist.js 4180` (serveur statique Node, lancé détaché avec `setsid`, fallback SPA),
+   puis `npm run devlog -- shot <nom> http://localhost:4180/<route> 390 844`
+   (`devlog.js` réécrit automatiquement `localhost` en IP du conteneur car firefox headless
+   ne joint pas le loopback dans ce sandbox ; lock stale-proof + `timeout -k` + kill des
+   `firefox-bin` orphelins intégrés, un shot ≈ 1 s). Les captures sont committées dans
+   `devlog/` (ne JAMAIS les gitignorer — c'est le feedback visuel du projet).
+   Le hook `ui-shot-post-tool` prend aussi des screenshots automatiquement après chaque
+   édition de fichier UI. Ne pas capturer de secrets ni de données personnelles.
 6. Ouvrir et examiner les images avec un outil capable de les interpréter visuellement. Contrôler l'alignement, les débordements, la lisibilité, les espacements, la cohérence avec le reste de l'application et les régressions visibles. Examiner aussi les erreurs de console et les requêtes échouées lorsque possible.
 7. Corriger les défauts liés au changement, puis refaire la vérification et les captures correspondantes. Ne pas confondre la réussite d'une compilation ou la création d'un fichier PNG avec une validation visuelle.
 8. Dans le bilan final, indiquer les chemins des captures, les parcours réellement vérifiés et les limites éventuelles. Arrêter uniquement les serveurs démarrés pour cette tâche lorsqu'ils ne sont plus utiles.

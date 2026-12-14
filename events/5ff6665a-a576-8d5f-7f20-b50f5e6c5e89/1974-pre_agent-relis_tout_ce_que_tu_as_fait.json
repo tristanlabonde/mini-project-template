@@ -1,0 +1,16 @@
+{
+  "seq": 1974,
+  "received_at": "2026-12-14T14:32:31.574764+00:00",
+  "hook_event_name": "pre_agent",
+  "event": {
+    "session_id": "5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "transcript_path": "/home/tcollemiche/.vibe/logs/session/unified/5ff6665a-a576-8d5f-7f20-b50f5e6c5e89",
+    "cwd": "/home/tcollemiche/myfiles/enseirb/s9/gl_agentique/mini-project-template",
+    "parent_session_id": null,
+    "hook_event_name": "pre_agent",
+    "agent_name": "default",
+    "turn_id": "turn-87c7fcd22da96f9a8c7bc043ff2bc181",
+    "input_kind": "user",
+    "prompt": "relis tout ce que tu as fait sur ces trois derniers prompts, depuis que tu as essayer de rpendre les screenshots pour la première fois apres avoir modifié le style graphique. Pendant ta relecture, compare avec ce que tu as gardé comme solution et vérifie qu'il ne reste aucun relicats inutiles liés à tes essais ou a tes fausses solutions. vérifie l'intégration de la nouvelle solution de screenshots dans les hooks et les skills concernés"
+  }
+}
